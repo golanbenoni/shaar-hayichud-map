@@ -2263,8 +2263,8 @@
           "id": "ch07-reference-first-last",
           "kind": "external",
           "label": "I am first and I am last",
-          "status": "unresolved",
-          "note": "The original verse remains unchecked; the chapter supplies its own cosmological reading.",
+          "status": "verified",
+          "note": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
           "evidence": [
             {
               "passageId": "sy-f114a-p002",
@@ -2273,8 +2273,12 @@
           ],
           "target": {
             "work": "Isaiah",
-            "locator": "44:6, per editorial note 11 at קיד, א"
-          }
+            "locator": "44:6",
+            "url": "https://www.sefaria.org/Isaiah.44.6"
+          },
+          "checkedSources": [
+            "sources/references/Isaiah.44.6.json"
+          ]
         },
         {
           "id": "ch07-reference-end-beginning",
@@ -2555,8 +2559,8 @@
           "id": "ch08-reference-wisdom-verse",
           "kind": "external",
           "label": "All made in wisdom",
-          "status": "unresolved",
-          "note": "The external verse remains unchecked.",
+          "status": "verified",
+          "note": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
           "evidence": [
             {
               "passageId": "sy-f115a-p002",
@@ -2565,8 +2569,12 @@
           ],
           "target": {
             "work": "Psalms",
-            "locator": "104:24, per editorial note 8 at קטו, א"
-          }
+            "locator": "104:24",
+            "url": "https://www.sefaria.org/Psalms.104.24"
+          },
+          "checkedSources": [
+            "sources/references/Psalms.104.24.json"
+          ]
         },
         {
           "id": "ch08-reference-solomon",
@@ -2589,8 +2597,8 @@
           "id": "ch08-reference-place",
           "kind": "external",
           "label": "He is the place of the world",
-          "status": "unresolved",
-          "note": "The source invokes the saying to characterize dependence; its original target remains unchecked.",
+          "status": "verified",
+          "note": "The complete Hebrew section was read. It explicitly calls the Holy One the place of the world while denying that the world is His place. This verifies the cited maxim; the book’s cosmological application remains its own.",
           "evidence": [
             {
               "passageId": "sy-f115b-p001",
@@ -2598,9 +2606,13 @@
             }
           ],
           "target": {
-            "work": "Bereishit Rabbah",
-            "locator": "68:9, per editorial note 16 at קטו, ב"
-          }
+            "work": "Genesis Rabbah",
+            "locator": "68:9",
+            "url": "https://www.sefaria.org/Genesis_Rabbah.68.9"
+          },
+          "checkedSources": [
+            "sources/references/Genesis_Rabbah.68.9.json"
+          ]
         }
       ],
       "relations": [
@@ -2877,8 +2889,8 @@
           "id": "ch09-reference-fills",
           "kind": "external",
           "label": "I fill heaven and earth",
-          "status": "unresolved",
-          "note": "The chapter stresses inward presence; its biblical context remains unchecked.",
+          "status": "verified",
+          "note": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
           "evidence": [
             {
               "passageId": "sy-f116a-p002",
@@ -2887,8 +2899,12 @@
           ],
           "target": {
             "work": "Jeremiah",
-            "locator": "23:24, per editorial note 9 at קטז, א"
-          }
+            "locator": "23:24",
+            "url": "https://www.sefaria.org/Jeremiah.23.24"
+          },
+          "checkedSources": [
+            "sources/references/Jeremiah.23.24.json"
+          ]
         },
         {
           "id": "ch09-reference-etz-chaim",
@@ -2911,8 +2927,8 @@
           "id": "ch09-reference-dark-light",
           "kind": "external",
           "label": "First darkness and then light",
-          "status": "unresolved",
-          "note": "The text’s application is recorded; the Talmudic context remains unchecked.",
+          "status": "verified",
+          "note": "The surrounding Aramaic exchange was read. It explicitly describes darkness preceding light by analogy with creation. The book recalls that formula in its own account of concealment.",
           "evidence": [
             {
               "passageId": "sy-f116b-p001",
@@ -2921,8 +2937,12 @@
           ],
           "target": {
             "work": "Babylonian Talmud, Shabbat",
-            "locator": "77b, per editorial note 22 at קטז, ב"
-          }
+            "locator": "77b:8",
+            "url": "https://www.sefaria.org/Shabbat.77b"
+          },
+          "checkedSources": [
+            "sources/references/Shabbat.77b.json"
+          ]
         }
       ],
       "relations": [
@@ -3546,8 +3566,8 @@
           "id": "ch11-reference-declares",
           "kind": "external",
           "label": "Declaring the end from the beginning",
-          "status": "unresolved",
-          "note": "The editor flags the singular/plural wording at the continuation; external collation is still required.",
+          "status": "verified",
+          "note": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
           "evidence": [
             {
               "passageId": "sy-f118a-p001",
@@ -3556,8 +3576,12 @@
           ],
           "target": {
             "work": "Isaiah",
-            "locator": "46:10, per editorial notes 4 at קיח, א–5 at קיח, א"
-          }
+            "locator": "46:10",
+            "url": "https://www.sefaria.org/Isaiah.46.10"
+          },
+          "checkedSources": [
+            "sources/references/Isaiah.46.10.json"
+          ]
         }
       ],
       "relations": [
@@ -3877,8 +3901,8 @@
           "id": "ch12-reference-signs",
           "kind": "external",
           "label": "Make signs for yourself",
-          "status": "unresolved",
-          "note": "The editor notes different wording in the verse; that target needs independent checking.",
+          "status": "verified",
+          "note": "The target was read at Jeremiah 31:21 in the inspected Hebrew numbering: it says הציבי לך ציונים, whereas the book uses עשה לך ציונים. The earlier proposed locator 31:20 does not contain these words. The identification is checked, with this paraphrase and numbering correction preserved explicitly.",
           "evidence": [
             {
               "passageId": "sy-f119a-p001",
@@ -3887,8 +3911,12 @@
           ],
           "target": {
             "work": "Jeremiah",
-            "locator": "31:20, per editorial note 3 at קיט, א"
-          }
+            "locator": "31:21 in the inspected Hebrew witness",
+            "url": "https://www.sefaria.org/Jeremiah.31.21"
+          },
+          "checkedSources": [
+            "sources/references/Jeremiah.31.21.json"
+          ]
         },
         {
           "id": "ch12-reference-elsewhere",
@@ -4222,8 +4250,8 @@
           "id": "ch13-reference-light",
           "kind": "external",
           "label": "In Your light we see light",
-          "status": "unresolved",
-          "note": "The external verse remains unchecked; the author distinguishes the source light from the derivative light of the kav.",
+          "status": "verified",
+          "note": "Psalm 36:10 was read in full and says באורך נראה אור. The book inserts העצמי as its explanatory qualification; that word is not presented as part of the biblical verse.",
           "evidence": [
             {
               "passageId": "sy-f120a-p001",
@@ -4232,8 +4260,12 @@
           ],
           "target": {
             "work": "Psalms",
-            "locator": "36:10, per editorial note 1 at קכ, א"
-          }
+            "locator": "36:10",
+            "url": "https://www.sefaria.org/Psalms.36.10"
+          },
+          "checkedSources": [
+            "sources/references/Psalms.36.10.json"
+          ]
         }
       ],
       "relations": [
@@ -4506,7 +4538,7 @@
           "kind": "external",
           "label": "Occupied in absorbing and not emitting",
           "status": "unresolved",
-          "note": "The author applies a borrowed formula to the student; its original context remains unchecked.",
+          "note": "The cited folio was read at the relevant absorption/expulsion passages. It says מבלע בלע מפלט לא פלט, but the exact איידי דטריד formula used by the book was not found there. The related mechanism is checked; the precise wording identification remains unresolved.",
           "evidence": [
             {
               "passageId": "sy-f120a-p002",
@@ -4515,8 +4547,12 @@
           ],
           "target": {
             "work": "Babylonian Talmud, Chullin",
-            "locator": "108b, per editorial note 4 at קכ, א"
-          }
+            "locator": "108b:4,12; exact איידי דטריד wording not found",
+            "url": "https://www.sefaria.org/Chullin.108b"
+          },
+          "checkedSources": [
+            "sources/references/Chullin.108b.json"
+          ]
         },
         {
           "id": "ch14-reference-etz-chaim",
@@ -5163,8 +5199,8 @@
           "id": "ch16-reference-wheel",
           "kind": "external",
           "label": "A wheel within a wheel",
-          "status": "unresolved",
-          "note": "The original vision remains unchecked; the text uses its language in the nested order comparison.",
+          "status": "verified",
+          "note": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
           "evidence": [
             {
               "passageId": "sy-f121b-p001",
@@ -5173,8 +5209,13 @@
           ],
           "target": {
             "work": "Ezekiel",
-            "locator": "1:16;10:10, per editorial note 17 at קכא, ב"
-          }
+            "locator": "1:16;10:10",
+            "url": "https://www.sefaria.org/Ezekiel.1.16"
+          },
+          "checkedSources": [
+            "sources/references/Ezekiel.1.16.json",
+            "sources/references/Ezekiel.10.10.json"
+          ]
         }
       ],
       "relations": [
@@ -5840,8 +5881,8 @@
           "id": "ch18-reference-think-do",
           "kind": "external",
           "label": "Thought to act",
-          "status": "unresolved",
-          "note": "The editor notes a wording difference; the external passages remain unchecked.",
+          "status": "verified",
+          "note": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
           "evidence": [
             {
               "passageId": "sy-f123a-p001",
@@ -5850,8 +5891,13 @@
           ],
           "target": {
             "work": "Jeremiah",
-            "locator": "26:3;36:3, per editorial note 1 at קכג, א"
-          }
+            "locator": "26:3;36:3",
+            "url": "https://www.sefaria.org/Jeremiah.26.3"
+          },
+          "checkedSources": [
+            "sources/references/Jeremiah.26.3.json",
+            "sources/references/Jeremiah.36.3.json"
+          ]
         },
         {
           "id": "ch18-reference-rambam",
@@ -7940,7 +7986,7 @@
           "teaches": [
             "ch25-qualities-in-will"
           ],
-          "limits": "The author describes the mechanism of bias, not an endorsement of biased judgment. The cited rabbinic episode and its wording require checking.",
+          "limits": "The author describes the mechanism of bias, not an endorsement of biased judgment. The inspected Talmudic episode says the basket was refused; the book’s differing shorthand is recorded in the reference note.",
           "basis": "explicit",
           "evidence": [
             {
@@ -7993,8 +8039,8 @@
           "id": "ch25-rabbinic-favor",
           "kind": "external",
           "label": "R. Yishmael and the basket of fruit",
-          "status": "unresolved",
-          "note": "Editorial note 40 at קכז, ב flags differing formulations, including whether the gift was accepted. Do not turn the source’s shorthand into a verified historical account.",
+          "status": "verified",
+          "note": "The fruit-basket episode and its continuation were read. Rabbi Yishmael son of Rabbi Yosei refuses the delivery and withdraws from judging, yet notices himself formulating favorable arguments. The book’s shorthand about taking the basket differs from this inspected Talmudic wording; its illustration of bias is retained without silently rewriting either witness.",
           "evidence": [
             {
               "passageId": "sy-f127b-p001",
@@ -8002,9 +8048,13 @@
             }
           ],
           "target": {
-            "work": "כתובות",
-            "locator": "קה,ב"
-          }
+            "work": "Babylonian Talmud, Ketubot",
+            "locator": "105b:11–12",
+            "url": "https://www.sefaria.org/Ketubot.105b"
+          },
+          "checkedSources": [
+            "sources/references/Ketubot.105b.json"
+          ]
         },
         {
           "id": "ch25-palm-cedar",
@@ -8080,7 +8130,7 @@
       "uncertainties": [
         {
           "id": "ch25-rabbinic-wording",
-          "text": "The fruit-basket episode’s wording differs between the shorthand here and references noted by the editorial apparatus. Check the original episode before using it as a factual teaching narrative.",
+          "text": "The fruit-basket episode has now been checked at Ketubot 105b. The inspected Talmud says the basket was refused; the book’s shorthand differs. Preserve that distinction when teaching the illustration of bias.",
           "passageIds": [
             "sy-f127b-p001"
           ]
@@ -11034,8 +11084,8 @@
           "id": "ch34-paternal-property",
           "kind": "external",
           "label": "Competence to sell paternal property",
-          "status": "unresolved",
-          "note": "Editorial note 20 at קלג, ב supplies these legal discussions. Their precise rules and application are not independently resolved here.",
+          "status": "verified",
+          "note": "The Hebrew/Aramaic passages on paternal property were read. The discussion records competing ages of eighteen and twenty, then states twenty in the later formulation. This identifies the legal illustration without treating the book’s developmental analogy as a complete legal ruling.",
           "evidence": [
             {
               "passageId": "sy-f133b-p001",
@@ -11043,9 +11093,14 @@
             }
           ],
           "target": {
-            "work": "בבא בתרא",
-            "locator": "קנה,א; קנו,א"
-          }
+            "work": "Babylonian Talmud, Bava Batra",
+            "locator": "155a:3;156a:3,7",
+            "url": "https://www.sefaria.org/Bava_Batra.155a"
+          },
+          "checkedSources": [
+            "sources/references/Bava_Batra.155a.json",
+            "sources/references/Bava_Batra.156a.json"
+          ]
         },
         {
           "id": "ch34-yisrael-name",
@@ -12467,15 +12522,22 @@
           "label": "Twenty-two letters fixed in the soul",
           "target": {
             "work": "Likkutei Amarim Tanya",
-            "locator": "Passage on twenty-two powers or movements; exact chapter not specified here"
+            "locator": "Iggeret HaKodesh 5 is the source edition’s editorial proposed aid; exact formulation on 22powers/22movements remains unresolved",
+            "url": "https://www.sefaria.org/Tanya%2C_Part_IV%3B_Iggeret_HaKodesh.5?lang=he"
           },
           "status": "unresolved",
-          "note": "The citation is present in the Hebrew source; its external target has not yet been independently collated.",
+          "note": "Source editorial note 28 at reader 135b explicitly proposes Iggeret HaKodesh 5. That entire Hebrew epistle was retrieved and read: it locates letter articulation above the apprehended intellect and in the soul’s will, and distinguishes the form of 22letters from their breath material. It does not contain the specific wording “twenty-two powers/twenty-two movements of the soul” quoted in Shaar Hayichud 38. Shaar HaYichud VehaEmunah 11:8 was also read and does explicitly speak of 22different flows of vitality/powers and letters fixed in mouth and tongue, but this is not the same claim as 22powers fixed in the soul. The exact recalled formulation was not located, so a related editorial aid is not promoted to a fully verified citation.",
           "evidence": [
             {
               "passageId": "sy-f135b-p002",
               "quote": "וכמ\"ש בלק\"א בכ\"ב אותיות שקבועים בנפש"
             }
+          ],
+          "checkedSources": [
+            "sources/references/Tanya.Part_IV.5.json",
+            "sources/references/Tanya.Part_II.11.json",
+            "sources/references/Tanya.Part_IV.19.json",
+            "sources/references/Tanya.Part_I.20.json"
           ]
         },
         {
@@ -12572,7 +12634,7 @@
         },
         {
           "id": "ch38-external-targets",
-          "text": "The Tanya and Zohar allusions need exact target identification and collation; the later completion is addressed in chapters 53–54.",
+          "text": "Related Tanya passages have been checked, but the exact formulation about twenty-two powers and twenty-two movements remains unresolved. The Zohar allusion still requires exact target identification. The later in-book completion is addressed in chapters 53–54.",
           "passageIds": [
             "sy-f135b-p002",
             "sy-f136a-p001"
@@ -13159,7 +13221,7 @@
       "uncertainties": [
         {
           "id": "ch40-earlier-crossrefs",
-          "text": "The references to chapters 2,10,17 need integration with those earlier analyses; they have not been reclassified as verified merely from the printed numbers.",
+          "text": "Thought names concealed will, prior will, and intellectual reflection in different contexts. Their recurring names must retain each level’s distinct relation to its source and manifestation.",
           "passageIds": [
             "sy-f136b-p002",
             "sy-f137a-p001",
@@ -13962,16 +14024,20 @@
           "kind": "external",
           "label": "Knowing everything through knowing Himself",
           "target": {
-            "work": "Maimonides",
-            "locator": "Formulation on divine self-knowledge; exact work and locator not specified here"
+            "work": "Mishneh Torah",
+            "locator": "Foundations of the Torah (Hilkhot Yesodei HaTorah)2:10",
+            "url": "https://www.sefaria.org/Mishneh_Torah%2C_Foundations_of_the_Torah.2.10?lang=he"
           },
-          "status": "unresolved",
-          "note": "The citation is present in the Hebrew source; its external target has not yet been independently collated.",
+          "status": "verified",
+          "note": "The whole Hebrew halakhah was retrieved and read. It explicitly contrasts knowledge external to the knower with the Creator’s unity of knower, known and knowledge, and concludes that knowing Himself He knows all, because everything depends on Him for its existence. This identifies the formulation Shaar Hayichud 43 explicitly contrasts with its present model. The target check does not erase or harmonize that authorial distinction.",
           "evidence": [
             {
               "passageId": "sy-f138b-p002",
               "quote": "ודלא כל' הרמב\"ם בידיעת עצמו יודע את הכל"
             }
+          ],
+          "checkedSources": [
+            "sources/references/Mishneh_Torah.Foundations.2.10.json"
           ]
         },
         {
@@ -13980,15 +14046,19 @@
           "label": "The depth of divine thoughts",
           "target": {
             "work": "Psalms",
-            "locator": "92:6"
+            "locator": "92:6",
+            "url": "https://www.sefaria.org/Psalms.92.6"
           },
-          "status": "unresolved",
-          "note": "The citation is present in the Hebrew source; its external target has not yet been independently collated.",
+          "status": "verified",
+          "note": "Psalm 92:6 was read in full. The book condenses wording from the verse around מאד עמקו מחשבותיך rather than reproducing its opening phrase verbatim.",
           "evidence": [
             {
               "passageId": "sy-f138b-p002",
               "quote": "מה מאד עמקו מחשבותיך"
             }
+          ],
+          "checkedSources": [
+            "sources/references/Psalms.92.6.json"
           ]
         },
         {
@@ -13997,15 +14067,19 @@
           "label": "Understanding beyond number",
           "target": {
             "work": "Psalms",
-            "locator": "147:5"
+            "locator": "147:5",
+            "url": "https://www.sefaria.org/Psalms.147.5"
           },
-          "status": "unresolved",
-          "note": "The citation is present in the Hebrew source; its external target has not yet been independently collated.",
+          "status": "verified",
+          "note": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
           "evidence": [
             {
               "passageId": "sy-f138b-p002",
               "quote": "לתבונתו אין מספר"
             }
+          ],
+          "checkedSources": [
+            "sources/references/Psalms.147.5.json"
           ]
         },
         {
@@ -14014,15 +14088,19 @@
           "label": "Humility and fear",
           "target": {
             "work": "Proverbs",
-            "locator": "22:4"
+            "locator": "22:4",
+            "url": "https://www.sefaria.org/Proverbs.22.4"
           },
-          "status": "unresolved",
-          "note": "The citation is present in the Hebrew source; its external target has not yet been independently collated.",
+          "status": "verified",
+          "note": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
           "evidence": [
             {
               "passageId": "sy-f139a-p001",
               "quote": "עקב ענוה יראת ה'"
             }
+          ],
+          "checkedSources": [
+            "sources/references/Proverbs.22.4.json"
           ]
         },
         {
@@ -14124,7 +14202,7 @@
         },
         {
           "id": "ch43-maimonides-locator",
-          "text": "The source explicitly distinguishes its present model from a Maimonidean formulation, but the exact cited passage has not been collated.",
+          "text": "The cited Maimonidean formulation has been checked at Yesodei HaTorah 2:10. The author explicitly distinguishes the present model from it; preserve that distinction rather than silently harmonizing the two.",
           "passageIds": [
             "sy-f138b-p002",
             "sy-f139a-p001"
@@ -14351,15 +14429,19 @@
           "label": "The closed mem of lemarbeh",
           "target": {
             "work": "Isaiah",
-            "locator": "9:6"
+            "locator": "9:6",
+            "url": "https://www.sefaria.org/Isaiah.9.6"
           },
-          "status": "unresolved",
-          "note": "The citation is present in the Hebrew source; its external target has not yet been independently collated.",
+          "status": "verified",
+          "note": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
           "evidence": [
             {
               "passageId": "sy-f139b-p001",
               "quote": "מ\"ם דלמרבה המשרה"
             }
+          ],
+          "checkedSources": [
+            "sources/references/Isaiah.9.6.json"
           ]
         },
         {
@@ -14368,15 +14450,19 @@
           "label": "Hovering over fledglings",
           "target": {
             "work": "Deuteronomy",
-            "locator": "32:11"
+            "locator": "32:11",
+            "url": "https://www.sefaria.org/Deuteronomy.32.11"
           },
-          "status": "unresolved",
-          "note": "The citation is present in the Hebrew source; its external target has not yet been independently collated.",
+          "status": "verified",
+          "note": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
           "evidence": [
             {
               "passageId": "sy-f140a-p001",
               "quote": "ועל גוזליו ירחף"
             }
+          ],
+          "checkedSources": [
+            "sources/references/Deuteronomy.32.11.json"
           ]
         },
         {
@@ -14385,15 +14471,19 @@
           "label": "Firmament like ice over the living beings",
           "target": {
             "work": "Ezekiel",
-            "locator": "1:22"
+            "locator": "1:22",
+            "url": "https://www.sefaria.org/Ezekiel.1.22"
           },
-          "status": "unresolved",
-          "note": "The citation is present in the Hebrew source; its external target has not yet been independently collated.",
+          "status": "verified",
+          "note": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
           "evidence": [
             {
               "passageId": "sy-f139b-p001",
               "quote": "ועל ראשי החיו' רקיע כעין הקרח"
             }
+          ],
+          "checkedSources": [
+            "sources/references/Ezekiel.1.22.json"
           ]
         },
         {
@@ -14402,15 +14492,19 @@
           "label": "Knowledge encompassing the earth",
           "target": {
             "work": "Likkutei Amarim Tanya",
-            "locator": "Passage on divine knowledge and encompassing; exact chapter not specified"
+            "locator": "Part I, chapter 48, especially paragraphs 8–13 (Sefaria paragraph numbering)",
+            "url": "https://www.sefaria.org/Tanya%2C_Part_I%3B_Likkutei_Amarim.48?lang=he"
           },
-          "status": "unresolved",
-          "note": "The citation is present in the Hebrew source; its external target has not yet been independently collated.",
+          "status": "verified",
+          "note": "The complete Hebrew chapter was retrieved, and the relevant human-knowledge analogy, divine encompassing knowledge, and earth example were read. Paragraph 8 describes a human mental image encompassing a thing; paragraphs 9–10 apply encompassing knowledge to every depth of the earth, and paragraph 13 explicitly calls this knowledge encompassing and surrounding. This directly identifies the passage recalled in Shaar Hayichud 44; the short citation there is a paraphrase. Tanya also explicitly distinguishes divine knowledge from human external knowledge.",
           "evidence": [
             {
               "passageId": "sy-f139b-p001",
               "quote": "כמ\"ש בלק\"א בידיעה שיודע כל הארץ"
             }
+          ],
+          "checkedSources": [
+            "sources/references/Tanya.Part_I.48.json"
           ]
         },
         {
@@ -14461,7 +14555,7 @@
       "uncertainties": [
         {
           "id": "ch44-relative-openness",
-          "text": "Closed/open terminology is relative: articulated thought can be open within binah while remaining concealed relative to speech. The external Zohar and Tanya loci remain to be collated.",
+          "text": "Closed/open terminology is relative: articulated thought can be open within Binah while remaining concealed relative to speech. The recalled Tanya knowledge passage is checked in the reference list; the precise Zohar locus remains unresolved.",
           "passageIds": [
             "sy-f139a-p002",
             "sy-f139b-p001",
@@ -14664,15 +14758,19 @@
           "label": "Garments of skin",
           "target": {
             "work": "Genesis",
-            "locator": "3:21"
+            "locator": "3:21",
+            "url": "https://www.sefaria.org/Genesis.3.21"
           },
-          "status": "unresolved",
-          "note": "The citation is present in the Hebrew source; its external target has not yet been independently collated.",
+          "status": "verified",
+          "note": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
           "evidence": [
             {
               "passageId": "sy-f140a-p002",
               "quote": "ויעש ה' לאדם ולאשתו כתנות עור וילבישם"
             }
+          ],
+          "checkedSources": [
+            "sources/references/Genesis.3.21.json"
           ]
         },
         {
@@ -14680,16 +14778,20 @@
           "kind": "external",
           "label": "Rabbi Meir’s reading garments of light",
           "target": {
-            "work": "Bereshit Rabbah",
-            "locator": "20:12; editorial locator to be checked"
+            "work": "Genesis Rabbah",
+            "locator": "20:12",
+            "url": "https://www.sefaria.org/Genesis_Rabbah.20.12"
           },
-          "status": "unresolved",
-          "note": "The citation is present in the Hebrew source; its external target has not yet been independently collated.",
+          "status": "verified",
+          "note": "The complete Hebrew section was read. It expressly reports garments of light in Rabbi Meir’s Torah. This verifies that tradition; the book’s further interpretation of light, skin, and refined garments remains separately attributable.",
           "evidence": [
             {
               "passageId": "sy-f140a-p002",
               "quote": "בתורתו של ר\"מ הי' כתוב אור באלף"
             }
+          ],
+          "checkedSources": [
+            "sources/references/Genesis_Rabbah.20.12.json"
           ]
         },
         {
@@ -14698,15 +14800,19 @@
           "label": "You shattered the sea",
           "target": {
             "work": "Psalms",
-            "locator": "74:13"
+            "locator": "74:13",
+            "url": "https://www.sefaria.org/Psalms.74.13"
           },
-          "status": "unresolved",
-          "note": "The citation is present in the Hebrew source; its external target has not yet been independently collated.",
+          "status": "verified",
+          "note": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
           "evidence": [
             {
               "passageId": "sy-f140a-p002",
               "quote": "אתה פוררת בעזך ים"
             }
+          ],
+          "checkedSources": [
+            "sources/references/Psalms.74.13.json"
           ]
         },
         {
@@ -14715,15 +14821,19 @@
           "label": "The words of sages and their riddles",
           "target": {
             "work": "Proverbs",
-            "locator": "1:6"
+            "locator": "1:6",
+            "url": "https://www.sefaria.org/Proverbs.1.6"
           },
-          "status": "unresolved",
-          "note": "The citation is present in the Hebrew source; its external target has not yet been independently collated.",
+          "status": "verified",
+          "note": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
           "evidence": [
             {
               "passageId": "sy-f140b-p001",
               "quote": "דברי חכמי' וחידותם"
             }
+          ],
+          "checkedSources": [
+            "sources/references/Proverbs.1.6.json"
           ]
         },
         {
@@ -14732,15 +14842,19 @@
           "label": "Three thousand parables",
           "target": {
             "work": "I Kings",
-            "locator": "5:12 in Hebrew verse numbering"
+            "locator": "5:12",
+            "url": "https://www.sefaria.org/I_Kings.5.12"
           },
-          "status": "unresolved",
-          "note": "The citation is present in the Hebrew source; its external target has not yet been independently collated.",
+          "status": "verified",
+          "note": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
           "evidence": [
             {
               "passageId": "sy-f140b-p001",
               "quote": "וידבר ג' אלפי' משל"
             }
+          ],
+          "checkedSources": [
+            "sources/references/I_Kings.5.12.json"
           ]
         },
         {
@@ -14799,7 +14913,7 @@
         },
         {
           "id": "ch45-rabbimeir-target",
-          "text": "The Rabbi Meir garments-of-light tradition and references to his parables require direct target collation; the chapter’s wording alone does not verify their external locations.",
+          "text": "The Rabbi Meir garments-of-light tradition has been checked at Genesis Rabbah 20:12. References to his parables need their own target collation; verification of the garments tradition does not verify every associated narrative.",
           "passageIds": [
             "sy-f140a-p002",
             "sy-f140b-p001"
@@ -15044,16 +15158,20 @@
           "kind": "external",
           "label": "Garments of light in Rabbi Meir’s Torah",
           "target": {
-            "work": "Bereshit Rabbah",
-            "locator": "20:12; target not independently checked"
+            "work": "Genesis Rabbah",
+            "locator": "20:12",
+            "url": "https://www.sefaria.org/Genesis_Rabbah.20.12"
           },
-          "status": "unresolved",
-          "note": "The citation is present in the Hebrew source; its external target has not yet been independently collated.",
+          "status": "verified",
+          "note": "The complete Hebrew section was read. It expressly reports garments of light in Rabbi Meir’s Torah. This verifies that tradition; the book’s further interpretation of light, skin, and refined garments remains separately attributable.",
           "evidence": [
             {
               "passageId": "sy-f140b-p002",
               "quote": "בתורתו של ר\"מ הי' כתוב כתנות אור"
             }
+          ],
+          "checkedSources": [
+            "sources/references/Genesis_Rabbah.20.12.json"
           ]
         },
         {
@@ -15079,15 +15197,19 @@
           "label": "Rainbow and the appearance of radiance",
           "target": {
             "work": "Ezekiel",
-            "locator": "1:28"
+            "locator": "1:28",
+            "url": "https://www.sefaria.org/Ezekiel.1.28"
           },
-          "status": "unresolved",
-          "note": "The citation is present in the Hebrew source; its external target has not yet been independently collated.",
+          "status": "verified",
+          "note": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
           "evidence": [
             {
               "passageId": "sy-f141a-p001",
               "quote": "כמראה הקשת כו' כן מראה הנוגה"
             }
+          ],
+          "checkedSources": [
+            "sources/references/Ezekiel.1.28.json"
           ]
         },
         {
@@ -15096,15 +15218,19 @@
           "label": "Clothed in light as a garment",
           "target": {
             "work": "Psalms",
-            "locator": "104:2"
+            "locator": "104:2",
+            "url": "https://www.sefaria.org/Psalms.104.2"
           },
-          "status": "unresolved",
-          "note": "The citation is present in the Hebrew source; its external target has not yet been independently collated.",
+          "status": "verified",
+          "note": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
           "evidence": [
             {
               "passageId": "sy-f141b-p001",
               "quote": "עוטה אור כשלמה"
             }
+          ],
+          "checkedSources": [
+            "sources/references/Psalms.104.2.json"
           ]
         }
       ],
@@ -15371,15 +15497,19 @@
           "label": "Building the side into woman",
           "target": {
             "work": "Genesis",
-            "locator": "2:22–23"
+            "locator": "2:22–23",
+            "url": "https://www.sefaria.org/Genesis.2.22-23"
           },
-          "status": "unresolved",
-          "note": "The citation is present in the Hebrew source; its external target has not yet been independently collated.",
+          "status": "verified",
+          "note": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
           "evidence": [
             {
               "passageId": "sy-f141b-p002",
               "quote": "ויבן ה' אלקים את הצלע"
             }
+          ],
+          "checkedSources": [
+            "sources/references/Genesis.2.22-23.json"
           ]
         },
         {
@@ -15388,15 +15518,19 @@
           "label": "In our image and likeness",
           "target": {
             "work": "Genesis",
-            "locator": "1:26"
+            "locator": "1:26",
+            "url": "https://www.sefaria.org/Genesis.1.26"
           },
-          "status": "unresolved",
-          "note": "The citation is present in the Hebrew source; its external target has not yet been independently collated.",
+          "status": "verified",
+          "note": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
           "evidence": [
             {
               "passageId": "sy-f141b-p002",
               "quote": "נעשה אדם בצלמינו כדמותינו"
             }
+          ],
+          "checkedSources": [
+            "sources/references/Genesis.1.26.json"
           ]
         },
         {
@@ -15405,15 +15539,19 @@
           "label": "Your word stands in the heavens",
           "target": {
             "work": "Psalms",
-            "locator": "119:89"
+            "locator": "119:89",
+            "url": "https://www.sefaria.org/Psalms.119.89"
           },
-          "status": "unresolved",
-          "note": "The citation is present in the Hebrew source; its external target has not yet been independently collated.",
+          "status": "verified",
+          "note": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
           "evidence": [
             {
               "passageId": "sy-f142a-p001",
               "quote": "לעולם ה' דברך נצב בשמים"
             }
+          ],
+          "checkedSources": [
+            "sources/references/Psalms.119.89.json"
           ]
         },
         {
@@ -15719,15 +15857,19 @@
           "label": "I am first and I am last",
           "target": {
             "work": "Isaiah",
-            "locator": "44:6"
+            "locator": "44:6",
+            "url": "https://www.sefaria.org/Isaiah.44.6"
           },
-          "status": "unresolved",
-          "note": "The citation is present in the Hebrew source; its external target has not yet been independently collated.",
+          "status": "verified",
+          "note": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
           "evidence": [
             {
               "passageId": "sy-f142b-p001",
               "quote": "אני ראשון ואני אחרון"
             }
+          ],
+          "checkedSources": [
+            "sources/references/Isaiah.44.6.json"
           ]
         },
         {
@@ -15736,15 +15878,19 @@
           "label": "Clothed in majesty",
           "target": {
             "work": "Psalms",
-            "locator": "93:1"
+            "locator": "93:1",
+            "url": "https://www.sefaria.org/Psalms.93.1"
           },
-          "status": "unresolved",
-          "note": "The citation is present in the Hebrew source; its external target has not yet been independently collated.",
+          "status": "verified",
+          "note": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
           "evidence": [
             {
               "passageId": "sy-f143a-p001",
               "quote": "מלך גאות לבש"
             }
+          ],
+          "checkedSources": [
+            "sources/references/Psalms.93.1.json"
           ]
         },
         {
@@ -16028,15 +16174,19 @@
           "label": "A king establishes by justice",
           "target": {
             "work": "Proverbs",
-            "locator": "29:4"
+            "locator": "29:4",
+            "url": "https://www.sefaria.org/Proverbs.29.4"
           },
-          "status": "unresolved",
-          "note": "The citation is present in the Hebrew source; its external target has not yet been independently collated.",
+          "status": "verified",
+          "note": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
           "evidence": [
             {
               "passageId": "sy-f143a-p002",
               "quote": "מלך במשפט יעמיד"
             }
+          ],
+          "checkedSources": [
+            "sources/references/Proverbs.29.4.json"
           ]
         },
         {
@@ -16045,15 +16195,19 @@
           "label": "All made with wisdom",
           "target": {
             "work": "Psalms",
-            "locator": "104:24"
+            "locator": "104:24",
+            "url": "https://www.sefaria.org/Psalms.104.24"
           },
-          "status": "unresolved",
-          "note": "The citation is present in the Hebrew source; its external target has not yet been independently collated.",
+          "status": "verified",
+          "note": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
           "evidence": [
             {
               "passageId": "sy-f143a-p002",
               "quote": "כולם בחכמה עשית"
             }
+          ],
+          "checkedSources": [
+            "sources/references/Psalms.104.24.json"
           ]
         },
         {
@@ -16061,16 +16215,20 @@
           "kind": "external",
           "label": "The twelve-hour divine day",
           "target": {
-            "work": "Babylonian Talmud Avodah Zarah",
-            "locator": "3b; target not independently checked"
+            "work": "Babylonian Talmud, Avodah Zarah",
+            "locator": "3b:7–8",
+            "url": "https://www.sefaria.org/Avodah_Zarah.3b"
           },
-          "status": "unresolved",
-          "note": "The citation is present in the Hebrew source; its external target has not yet been independently collated.",
+          "status": "verified",
+          "note": "The complete adjacent Aramaic paragraphs were read. They state twelve hours and divide their activities into four groups of three. The book’s application to changing expression and Malchut remains its interpretation.",
           "evidence": [
             {
               "passageId": "sy-f143a-p002",
               "quote": "י\"ב שעות הוי היום"
             }
+          ],
+          "checkedSources": [
+            "sources/references/Avodah_Zarah.3b.json"
           ]
         },
         {
@@ -16079,15 +16237,19 @@
           "label": "Let there be light and its result",
           "target": {
             "work": "Genesis",
-            "locator": "1:3"
+            "locator": "1:3",
+            "url": "https://www.sefaria.org/Genesis.1.3"
           },
-          "status": "unresolved",
-          "note": "The citation is present in the Hebrew source; its external target has not yet been independently collated.",
+          "status": "verified",
+          "note": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
           "evidence": [
             {
               "passageId": "sy-f143b-p001",
               "quote": "ויהי אור וכה\"ג כדבר מלך"
             }
+          ],
+          "checkedSources": [
+            "sources/references/Genesis.1.3.json"
           ]
         },
         {
@@ -16412,15 +16574,19 @@
           "label": "Your neck with strings of jewels",
           "target": {
             "work": "Song of Songs",
-            "locator": "1:10"
+            "locator": "1:10",
+            "url": "https://www.sefaria.org/Song_of_Songs.1.10"
           },
-          "status": "unresolved",
-          "note": "The citation is present in the Hebrew source; its external target has not yet been independently collated.",
+          "status": "verified",
+          "note": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
           "evidence": [
             {
               "passageId": "sy-f144a-p001",
               "quote": "צווארך בחרוזים"
             }
+          ],
+          "checkedSources": [
+            "sources/references/Song_of_Songs.1.10.json"
           ]
         },
         {
@@ -16429,15 +16595,19 @@
           "label": "A thousand years as yesterday",
           "target": {
             "work": "Psalms",
-            "locator": "90:4"
+            "locator": "90:4",
+            "url": "https://www.sefaria.org/Psalms.90.4"
           },
-          "status": "unresolved",
-          "note": "The citation is present in the Hebrew source; its external target has not yet been independently collated.",
+          "status": "verified",
+          "note": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
           "evidence": [
             {
               "passageId": "sy-f144a-p001",
               "quote": "אלף שנה כיום אתמול"
             }
+          ],
+          "checkedSources": [
+            "sources/references/Psalms.90.4.json"
           ]
         },
         {
@@ -16445,16 +16615,20 @@
           "kind": "external",
           "label": "He who told oil to burn can tell vinegar",
           "target": {
-            "work": "Babylonian Talmud Taanit",
-            "locator": "25a; target not independently checked"
+            "work": "Babylonian Talmud, Taanit",
+            "locator": "25a:5",
+            "url": "https://www.sefaria.org/Taanit.25a"
           },
-          "status": "unresolved",
-          "note": "The citation is present in the Hebrew source; its external target has not yet been independently collated.",
+          "status": "verified",
+          "note": "The full Aramaic narrative was read. It contains the oil-and-vinegar statement of Rabbi Chanina ben Dosa and the continuation about the lamp burning until Havdalah. The book abbreviates the wording; its source identification is confirmed.",
           "evidence": [
             {
               "passageId": "sy-f144b-p001",
               "quote": "שאמר לשמן וידליק"
             }
+          ],
+          "checkedSources": [
+            "sources/references/Taanit.25a.json"
           ]
         },
         {
@@ -16463,15 +16637,19 @@
           "label": "All He desired He made",
           "target": {
             "work": "Psalms",
-            "locator": "135:6"
+            "locator": "135:6",
+            "url": "https://www.sefaria.org/Psalms.135.6"
           },
-          "status": "unresolved",
-          "note": "The citation is present in the Hebrew source; its external target has not yet been independently collated.",
+          "status": "verified",
+          "note": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
           "evidence": [
             {
               "passageId": "sy-f144b-p001",
               "quote": "כל אשר חפץ ה' עשה"
             }
+          ],
+          "checkedSources": [
+            "sources/references/Psalms.135.6.json"
           ]
         },
         {
@@ -16544,7 +16722,7 @@
         },
         {
           "id": "ch50-talmud-quotation",
-          "text": "The source’s oil–vinegar wording and the exact Taanit target require direct collation; retain the distinction between authorial paraphrase and canonical wording.",
+          "text": "The oil-and-vinegar narrative has been checked at Taanit 25a. The book abbreviates its wording; preserve the difference between that shorthand and the full narrative.",
           "passageIds": [
             "sy-f143b-p002",
             "sy-f144a-p001",
@@ -16800,15 +16978,19 @@
           "label": "In Your light we see light",
           "target": {
             "work": "Psalms",
-            "locator": "36:10"
+            "locator": "36:10",
+            "url": "https://www.sefaria.org/Psalms.36.10"
           },
-          "status": "unresolved",
-          "note": "The citation is present in the Hebrew source; its external target has not yet been independently collated.",
+          "status": "verified",
+          "note": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
           "evidence": [
             {
               "passageId": "sy-f144b-p002",
               "quote": "באורך נראה אור"
             }
+          ],
+          "checkedSources": [
+            "sources/references/Psalms.36.10.json"
           ]
         },
         {
@@ -16817,15 +16999,19 @@
           "label": "Sun and shield",
           "target": {
             "work": "Psalms",
-            "locator": "84:12"
+            "locator": "84:12",
+            "url": "https://www.sefaria.org/Psalms.84.12"
           },
-          "status": "unresolved",
-          "note": "The citation is present in the Hebrew source; its external target has not yet been independently collated.",
+          "status": "verified",
+          "note": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
           "evidence": [
             {
               "passageId": "sy-f144b-p002",
               "quote": "שמש ומגן הוי' אלקים"
             }
+          ],
+          "checkedSources": [
+            "sources/references/Psalms.84.12.json"
           ]
         },
         {
@@ -16834,15 +17020,19 @@
           "label": "Moses approaches the thick darkness",
           "target": {
             "work": "Exodus",
-            "locator": "20:18 in Hebrew numbering"
+            "locator": "20:18",
+            "url": "https://www.sefaria.org/Exodus.20.18"
           },
-          "status": "unresolved",
-          "note": "The citation is present in the Hebrew source; its external target has not yet been independently collated.",
+          "status": "verified",
+          "note": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
           "evidence": [
             {
               "passageId": "sy-f144b-p002",
               "quote": "ומשה נגש אל הערפל"
             }
+          ],
+          "checkedSources": [
+            "sources/references/Exodus.20.18.json"
           ]
         },
         {
@@ -16884,16 +17074,20 @@
           "kind": "external",
           "label": "Jacob and his sons proclaim unity",
           "target": {
-            "work": "Babylonian Talmud Pesachim",
-            "locator": "56a; target not independently checked"
+            "work": "Babylonian Talmud, Pesachim",
+            "locator": "56a:7–8",
+            "url": "https://www.sefaria.org/Pesachim.56a"
           },
-          "status": "unresolved",
-          "note": "The citation is present in the Hebrew source; its external target has not yet been independently collated.",
+          "status": "verified",
+          "note": "The full Aramaic account of Yaakov and his sons was read, including their declaration of unity and the following explanation of the quiet response. This verifies the narrative source without collapsing the book’s technical account into the narrative alone.",
           "evidence": [
             {
               "passageId": "sy-f145a-p001",
               "quote": "כשם שאין בלבך אלא אחד"
             }
+          ],
+          "checkedSources": [
+            "sources/references/Pesachim.56a.json"
           ]
         },
         {
@@ -17198,16 +17392,20 @@
           "kind": "external",
           "label": "Rabbi Yishmael’s blessing",
           "target": {
-            "work": "Babylonian Talmud Berakhot",
-            "locator": "7a; target not independently checked"
+            "work": "Babylonian Talmud, Berakhot",
+            "locator": "7a:4",
+            "url": "https://www.sefaria.org/Berakhot.7a"
           },
-          "status": "unresolved",
-          "note": "The citation is present in the Hebrew source; its external target has not yet been independently collated.",
+          "status": "verified",
+          "note": "The complete Hebrew/Aramaic account was read. It names Rabbi Yishmael ben Elisha, the vision, and the request for a blessing. The book’s location of this imagery within its hierarchy is its own interpretation.",
           "evidence": [
             {
               "passageId": "sy-f145a-p002",
               "quote": "ישמעאל בני ברכני"
             }
+          ],
+          "checkedSources": [
+            "sources/references/Berakhot.7a.json"
           ]
         },
         {
@@ -17216,15 +17414,19 @@
           "label": "For My glory I created formed and made",
           "target": {
             "work": "Isaiah",
-            "locator": "43:7"
+            "locator": "43:7",
+            "url": "https://www.sefaria.org/Isaiah.43.7"
           },
-          "status": "unresolved",
-          "note": "The citation is present in the Hebrew source; its external target has not yet been independently collated.",
+          "status": "verified",
+          "note": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
           "evidence": [
             {
               "passageId": "sy-f145b-p001",
               "quote": "לכבודי בראתיו יצרתיו אף עשיתיו"
             }
+          ],
+          "checkedSources": [
+            "sources/references/Isaiah.43.7.json"
           ]
         },
         {
@@ -17233,15 +17435,19 @@
           "label": "Seraphim proclaim holy",
           "target": {
             "work": "Isaiah",
-            "locator": "6:2–3"
+            "locator": "6:2–3",
+            "url": "https://www.sefaria.org/Isaiah.6.2-3"
           },
-          "status": "unresolved",
-          "note": "The citation is present in the Hebrew source; its external target has not yet been independently collated.",
+          "status": "verified",
+          "note": "Isaiah 6:2–3 was read in full and describes the seraphim and their proclamation. This verifies the biblical scene, not the book’s assignment of that angelic order to Beriah.",
           "evidence": [
             {
               "passageId": "sy-f145b-p001",
               "quote": "השרפים שהם בעולם הבריאה"
             }
+          ],
+          "checkedSources": [
+            "sources/references/Isaiah.6.2-3.json"
           ]
         },
         {
@@ -17250,15 +17456,19 @@
           "label": "My name is within him",
           "target": {
             "work": "Exodus",
-            "locator": "23:21"
+            "locator": "23:21",
+            "url": "https://www.sefaria.org/Exodus.23.21"
           },
-          "status": "unresolved",
-          "note": "The citation is present in the Hebrew source; its external target has not yet been independently collated.",
+          "status": "verified",
+          "note": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
           "evidence": [
             {
               "passageId": "sy-f145b-p001",
               "quote": "כי שמי בקרבו"
             }
+          ],
+          "checkedSources": [
+            "sources/references/Exodus.23.21.json"
           ]
         },
         {
@@ -17266,16 +17476,20 @@
           "kind": "external",
           "label": "No blade of grass without a mazal",
           "target": {
-            "work": "Bereshit Rabbah",
-            "locator": "10:6; target not independently checked"
+            "work": "Genesis Rabbah",
+            "locator": "10:6",
+            "url": "https://www.sefaria.org/Genesis_Rabbah.10.6"
           },
-          "status": "unresolved",
-          "note": "The citation is present in the Hebrew source; its external target has not yet been independently collated.",
+          "status": "verified",
+          "note": "The complete Hebrew section was read and contains the teaching about each blade of grass having a mazal that directs its growth. This verifies the cited teaching; the detailed planetary and world assignments in the book remain contextual.",
           "evidence": [
             {
               "passageId": "sy-f146a-p001",
               "quote": "אין לך עשב שאין לו מזל"
             }
+          ],
+          "checkedSources": [
+            "sources/references/Genesis_Rabbah.10.6.json"
           ]
         },
         {
@@ -17284,15 +17498,19 @@
           "label": "His kingship rules over all",
           "target": {
             "work": "Psalms",
-            "locator": "103:19"
+            "locator": "103:19",
+            "url": "https://www.sefaria.org/Psalms.103.19"
           },
-          "status": "unresolved",
-          "note": "The citation is present in the Hebrew source; its external target has not yet been independently collated.",
+          "status": "verified",
+          "note": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
           "evidence": [
             {
               "passageId": "sy-f146a-p001",
               "quote": "ומלכותו בכל משלה"
             }
+          ],
+          "checkedSources": [
+            "sources/references/Psalms.103.19.json"
           ]
         },
         {
@@ -17634,15 +17852,19 @@
           "label": "All He desired He made",
           "target": {
             "work": "Psalms",
-            "locator": "135:6"
+            "locator": "135:6",
+            "url": "https://www.sefaria.org/Psalms.135.6"
           },
-          "status": "unresolved",
-          "note": "The citation is present in the Hebrew source; its external target has not yet been independently collated.",
+          "status": "verified",
+          "note": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
           "evidence": [
             {
               "passageId": "sy-f146a-p002",
               "quote": "כל אשר חפץ ה' עשה"
             }
+          ],
+          "checkedSources": [
+            "sources/references/Psalms.135.6.json"
           ]
         },
         {
@@ -17651,15 +17873,19 @@
           "label": "The hosts of heaven bow",
           "target": {
             "work": "Nehemiah",
-            "locator": "9:6"
+            "locator": "9:6",
+            "url": "https://www.sefaria.org/Nehemiah.9.6"
           },
-          "status": "unresolved",
-          "note": "The citation is present in the Hebrew source; its external target has not yet been independently collated.",
+          "status": "verified",
+          "note": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
           "evidence": [
             {
               "passageId": "sy-f146b-p001",
               "quote": "וצבא השמים לך משתחוים"
             }
+          ],
+          "checkedSources": [
+            "sources/references/Nehemiah.9.6.json"
           ]
         },
         {
@@ -17668,15 +17894,19 @@
           "label": "Balaam cannot transgress the word",
           "target": {
             "work": "Numbers",
-            "locator": "22:18"
+            "locator": "22:18",
+            "url": "https://www.sefaria.org/Numbers.22.18"
           },
-          "status": "unresolved",
-          "note": "The citation is present in the Hebrew source; its external target has not yet been independently collated.",
+          "status": "verified",
+          "note": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
           "evidence": [
             {
               "passageId": "sy-f146b-p001",
               "quote": "לא אוכל לעבור את פי ה'"
             }
+          ],
+          "checkedSources": [
+            "sources/references/Numbers.22.18.json"
           ]
         },
         {
@@ -17685,15 +17915,19 @@
           "label": "The donkey turns aside",
           "target": {
             "work": "Numbers",
-            "locator": "22:23–33"
+            "locator": "22:23–33",
+            "url": "https://www.sefaria.org/Numbers.22.23-33"
           },
-          "status": "unresolved",
-          "note": "The citation is present in the Hebrew source; its external target has not yet been independently collated.",
+          "status": "verified",
+          "note": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
           "evidence": [
             {
               "passageId": "sy-f146b-p001",
               "quote": "ותט האתון"
             }
+          ],
+          "checkedSources": [
+            "sources/references/Numbers.22.23-33.json"
           ]
         },
         {
@@ -17702,15 +17936,19 @@
           "label": "My river is mine",
           "target": {
             "work": "Ezekiel",
-            "locator": "29:3"
+            "locator": "29:3",
+            "url": "https://www.sefaria.org/Ezekiel.29.3"
           },
-          "status": "unresolved",
-          "note": "The citation is present in the Hebrew source; its external target has not yet been independently collated.",
+          "status": "verified",
+          "note": "Ezekiel 29:3 was read in full and attributes the boast לי יאורי ואני עשיתני to Pharaoh. The book’s description of Egypt’s spiritual prince is its interpretive application, not wording asserted to appear in that verse.",
           "evidence": [
             {
               "passageId": "sy-f146b-p001",
               "quote": "כמו שר של מצרים שאמר לי יאורי"
             }
+          ],
+          "checkedSources": [
+            "sources/references/Ezekiel.29.3.json"
           ]
         },
         {
@@ -17782,7 +18020,7 @@
         },
         {
           "id": "ch53-reference-precision",
-          "text": "The Balaam, donkey, prophetic, and liturgical references have been identified but their exact target wording still needs independent collation; no verification is inferred merely from familiar wording.",
+          "text": "The identified biblical targets have been checked against their Hebrew wording. The book’s metaphysical applications and any unlocated liturgical allusions remain distinct from those source identifications.",
           "passageIds": [
             "sy-f146a-p002",
             "sy-f146b-p001"
@@ -18053,15 +18291,19 @@
           "label": "One opposite the other",
           "target": {
             "work": "Ecclesiastes",
-            "locator": "7:14"
+            "locator": "7:14",
+            "url": "https://www.sefaria.org/Ecclesiastes.7.14"
           },
-          "status": "unresolved",
-          "note": "The citation is present in the Hebrew source; its external target has not yet been independently collated.",
+          "status": "verified",
+          "note": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
           "evidence": [
             {
               "passageId": "sy-f147a-p001",
               "quote": "אזלע\"ז עשה"
             }
+          ],
+          "checkedSources": [
+            "sources/references/Ecclesiastes.7.14.json"
           ]
         },
         {
@@ -18070,15 +18312,19 @@
           "label": "Evil does not dwell with You",
           "target": {
             "work": "Psalms",
-            "locator": "5:5"
+            "locator": "5:5",
+            "url": "https://www.sefaria.org/Psalms.5.5"
           },
-          "status": "unresolved",
-          "note": "The citation is present in the Hebrew source; its external target has not yet been independently collated.",
+          "status": "verified",
+          "note": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
           "evidence": [
             {
               "passageId": "sy-f147a-p001",
               "quote": "לא יגורך רע"
             }
+          ],
+          "checkedSources": [
+            "sources/references/Psalms.5.5.json"
           ]
         },
         {
@@ -18086,16 +18332,20 @@
           "kind": "external",
           "label": "Satan and Peninnah intended for Heaven",
           "target": {
-            "work": "Babylonian Talmud Bava Batra",
-            "locator": "16a; target not independently checked"
+            "work": "Babylonian Talmud, Bava Batra",
+            "locator": "16a:9",
+            "url": "https://www.sefaria.org/Bava_Batra.16a"
           },
-          "status": "unresolved",
-          "note": "The citation is present in the Hebrew source; its external target has not yet been independently collated.",
+          "status": "verified",
+          "note": "The complete Aramaic paragraph and its immediate context were read. It expressly attributes heavenly intention to Satan and Peninnah and explains each case. This verifies the target while retaining the book’s distinct classification of opposing forms.",
           "evidence": [
             {
               "passageId": "sy-f147b-p001",
               "quote": "שטן ופנינה לש\"ש נתכוונו"
             }
+          ],
+          "checkedSources": [
+            "sources/references/Bava_Batra.16a.json"
           ]
         },
         {
@@ -18104,15 +18354,19 @@
           "label": "Does Job fear for nothing",
           "target": {
             "work": "Job",
-            "locator": "1:9"
+            "locator": "1:9",
+            "url": "https://www.sefaria.org/Job.1.9"
           },
-          "status": "unresolved",
-          "note": "The citation is present in the Hebrew source; its external target has not yet been independently collated.",
+          "status": "verified",
+          "note": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
           "evidence": [
             {
               "passageId": "sy-f147b-p001",
               "quote": "החנם ירא איוב"
             }
+          ],
+          "checkedSources": [
+            "sources/references/Job.1.9.json"
           ]
         },
         {
@@ -18121,15 +18375,19 @@
           "label": "The leech says give give",
           "target": {
             "work": "Proverbs",
-            "locator": "30:15"
+            "locator": "30:15",
+            "url": "https://www.sefaria.org/Proverbs.30.15"
           },
-          "status": "unresolved",
-          "note": "The citation is present in the Hebrew source; its external target has not yet been independently collated.",
+          "status": "verified",
+          "note": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
           "evidence": [
             {
               "passageId": "sy-f147b-p001",
               "quote": "לעלוקה כו' הב הב"
             }
+          ],
+          "checkedSources": [
+            "sources/references/Proverbs.30.15.json"
           ]
         },
         {
@@ -18138,15 +18396,19 @@
           "label": "They will not harm or destroy",
           "target": {
             "work": "Isaiah",
-            "locator": "11:9"
+            "locator": "11:9",
+            "url": "https://www.sefaria.org/Isaiah.11.9"
           },
-          "status": "unresolved",
-          "note": "The citation is present in the Hebrew source; its external target has not yet been independently collated.",
+          "status": "verified",
+          "note": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
           "evidence": [
             {
               "passageId": "sy-f147a-p001",
               "quote": "לא ירעו ולא ישחיתו"
             }
+          ],
+          "checkedSources": [
+            "sources/references/Isaiah.11.9.json"
           ]
         },
         {
@@ -18155,15 +18417,19 @@
           "label": "Removing the spirit of impurity",
           "target": {
             "work": "Zechariah",
-            "locator": "13:2"
+            "locator": "13:2",
+            "url": "https://www.sefaria.org/Zechariah.13.2"
           },
-          "status": "unresolved",
-          "note": "The citation is present in the Hebrew source; its external target has not yet been independently collated.",
+          "status": "verified",
+          "note": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
           "evidence": [
             {
               "passageId": "sy-f147b-p001",
               "quote": "ואת רוח הטומאה אעביר"
             }
+          ],
+          "checkedSources": [
+            "sources/references/Zechariah.13.2.json"
           ]
         },
         {
@@ -18252,7 +18518,7 @@
         },
         {
           "id": "ch54-future-refinement",
-          "text": "The chapter distinguishes current clarification of mixtures from the future removal of the wholly impure category; its prophetic targets remain to be directly collated.",
+          "text": "The prophetic targets have been checked in Hebrew. The chapter’s distinction between present clarification and future removal remains its interpretive account; the verses alone do not supply every technical stage.",
           "passageIds": [
             "sy-f146b-p002",
             "sy-f147a-p001",
@@ -25451,7 +25717,8 @@
       "pdfPages": [
         223
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f109b-p001",
@@ -25481,7 +25748,8 @@
       "pdfPages": [
         224
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f110a-p001",
@@ -25509,7 +25777,8 @@
       "pdfPages": [
         225
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f110a-p002",
@@ -25534,7 +25803,8 @@
       "pdfPages": [
         225
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f110b-p001",
@@ -25569,7 +25839,8 @@
       "pdfPages": [
         226
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f111a-p001",
@@ -25595,7 +25866,8 @@
       "pdfPages": [
         227
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f111a-p002",
@@ -25625,7 +25897,10 @@
       "pdfPages": [
         227
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": [
+        "On scan page 227, the selected edition reads וידעת כו׳ ודע את אלקי; the reader omits the conjunction before דע. This minor wording variant does not change the argument."
+      ]
     },
     {
       "id": "sy-f111b-p001",
@@ -25648,7 +25923,10 @@
       "pdfPages": [
         228
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": [
+        "On scan page 228, the Yiddish words אז, אליין and פאר contain alef. The online reader represents those three alefs with the low quotation mark „. The reader transcription is preserved and this encoding difference is recorded explicitly."
+      ]
     },
     {
       "id": "sy-f111b-p002",
@@ -25675,7 +25953,8 @@
       "pdfPages": [
         228
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f112a-p001",
@@ -25706,7 +25985,8 @@
       "pdfPages": [
         229
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f112a-p002",
@@ -25726,7 +26006,8 @@
       "pdfPages": [
         229
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f112b-p001",
@@ -25754,7 +26035,8 @@
       "pdfPages": [
         230
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f113a-p001",
@@ -25776,7 +26058,8 @@
       "pdfPages": [
         231
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f113a-p002",
@@ -25804,7 +26087,8 @@
       "pdfPages": [
         231
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f113b-p001",
@@ -25846,7 +26130,8 @@
       "pdfPages": [
         232
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f114a-p001",
@@ -25876,7 +26161,8 @@
       "pdfPages": [
         233
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f114a-p002",
@@ -25905,7 +26191,8 @@
       "pdfPages": [
         233
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f114b-p001",
@@ -25944,7 +26231,8 @@
       "pdfPages": [
         234
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f115a-p001",
@@ -25969,7 +26257,8 @@
       "pdfPages": [
         235
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f115a-p002",
@@ -25998,7 +26287,8 @@
       "pdfPages": [
         235
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f115b-p001",
@@ -26024,7 +26314,8 @@
       "pdfPages": [
         236
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f116a-p001",
@@ -26044,7 +26335,8 @@
       "pdfPages": [
         237
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f116a-p002",
@@ -26086,7 +26378,8 @@
       "pdfPages": [
         237
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f116b-p001",
@@ -26109,7 +26402,8 @@
       "pdfPages": [
         238
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f116b-p002",
@@ -26140,7 +26434,8 @@
       "pdfPages": [
         238
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f117a-p001",
@@ -26162,7 +26457,8 @@
       "pdfPages": [
         239
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f117b-p001",
@@ -26182,7 +26478,8 @@
       "pdfPages": [
         240
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f117b-p002",
@@ -26204,7 +26501,8 @@
       "pdfPages": [
         240
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f118a-p001",
@@ -26231,7 +26529,8 @@
       "pdfPages": [
         241
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f118b-p001",
@@ -26251,7 +26550,8 @@
       "pdfPages": [
         242
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f118b-p002",
@@ -26280,7 +26580,8 @@
       "pdfPages": [
         242
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f119a-p001",
@@ -26304,7 +26605,8 @@
       "pdfPages": [
         243
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f119a-p002",
@@ -26334,7 +26636,8 @@
       "pdfPages": [
         243
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f119b-p001",
@@ -26365,7 +26668,8 @@
       "pdfPages": [
         244
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f120a-p001",
@@ -26387,7 +26691,8 @@
       "pdfPages": [
         245
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f120a-p002",
@@ -26415,7 +26720,8 @@
       "pdfPages": [
         245
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f120b-p001",
@@ -26437,7 +26743,8 @@
       "pdfPages": [
         246
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f120b-p002",
@@ -26467,7 +26774,8 @@
       "pdfPages": [
         246
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f121a-p001",
@@ -26498,7 +26806,8 @@
       "pdfPages": [
         247
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f121a-p002",
@@ -26522,7 +26831,8 @@
       "pdfPages": [
         247
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f121b-p001",
@@ -26547,7 +26857,8 @@
       "pdfPages": [
         248
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f122a-p001",
@@ -26567,7 +26878,8 @@
       "pdfPages": [
         249
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f122a-p002",
@@ -26601,7 +26913,8 @@
       "pdfPages": [
         249
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f122b-p001",
@@ -26631,7 +26944,8 @@
       "pdfPages": [
         250
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f122b-p002",
@@ -26653,7 +26967,8 @@
       "pdfPages": [
         250
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f123a-p001",
@@ -26677,7 +26992,8 @@
       "pdfPages": [
         251
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f123a-p002",
@@ -26699,7 +27015,8 @@
       "pdfPages": [
         251
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f123b-p001",
@@ -26726,7 +27043,8 @@
       "pdfPages": [
         252
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f124a-p001",
@@ -26750,7 +27068,8 @@
       "pdfPages": [
         253
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f124a-p002",
@@ -26779,7 +27098,8 @@
       "pdfPages": [
         253
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f124b-p001",
@@ -26810,7 +27130,8 @@
       "pdfPages": [
         254
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f124b-p002",
@@ -26842,7 +27163,8 @@
       "pdfPages": [
         254
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f125a-p001",
@@ -26877,7 +27199,8 @@
       "pdfPages": [
         255
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f125a-p002",
@@ -26902,7 +27225,8 @@
       "pdfPages": [
         255
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f125b-p001",
@@ -26947,7 +27271,8 @@
       "pdfPages": [
         256
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f126a-p001",
@@ -26970,7 +27295,8 @@
       "pdfPages": [
         257
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f126a-p002",
@@ -27000,7 +27326,8 @@
       "pdfPages": [
         257
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f126b-p001",
@@ -27024,7 +27351,8 @@
       "pdfPages": [
         258
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f126b-p002",
@@ -27052,7 +27380,8 @@
       "pdfPages": [
         258
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f127a-p001",
@@ -27084,7 +27413,8 @@
       "pdfPages": [
         259
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f127a-p002",
@@ -27113,7 +27443,8 @@
       "pdfPages": [
         259
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f127b-p001",
@@ -27156,7 +27487,8 @@
       "pdfPages": [
         260
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f128a-p001",
@@ -27187,7 +27519,8 @@
       "pdfPages": [
         261
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f128a-p002",
@@ -27227,7 +27560,8 @@
       "pdfPages": [
         261
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f128b-p001",
@@ -27253,7 +27587,8 @@
       "pdfPages": [
         262
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f128b-p002",
@@ -27293,7 +27628,8 @@
       "pdfPages": [
         262
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f129a-p001",
@@ -27324,7 +27660,8 @@
       "pdfPages": [
         263
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f129a-p002",
@@ -27348,7 +27685,8 @@
       "pdfPages": [
         263
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f129b-p001",
@@ -27373,7 +27711,8 @@
       "pdfPages": [
         264
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f129b-p002",
@@ -27393,7 +27732,8 @@
       "pdfPages": [
         264
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f130a-p001",
@@ -27423,7 +27763,8 @@
       "pdfPages": [
         265
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f130a-p002",
@@ -27445,7 +27786,8 @@
       "pdfPages": [
         265
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f130b-p001",
@@ -27479,7 +27821,8 @@
       "pdfPages": [
         266
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f131a-p001",
@@ -27503,7 +27846,8 @@
       "pdfPages": [
         267
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f131a-p002",
@@ -27530,7 +27874,8 @@
       "pdfPages": [
         267
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f131b-p001",
@@ -27561,7 +27906,8 @@
       "pdfPages": [
         268
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f131b-p002",
@@ -27597,7 +27943,8 @@
       "pdfPages": [
         268
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f132a-p001",
@@ -27628,7 +27975,8 @@
       "pdfPages": [
         269
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f132a-p002",
@@ -27650,7 +27998,8 @@
       "pdfPages": [
         269
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f132b-p001",
@@ -27686,7 +28035,8 @@
       "pdfPages": [
         270
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f133a-p001",
@@ -27710,7 +28060,8 @@
       "pdfPages": [
         271
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f133a-p002",
@@ -27746,7 +28097,8 @@
       "pdfPages": [
         271
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f133b-p001",
@@ -27774,7 +28126,8 @@
       "pdfPages": [
         272
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f133b-p002",
@@ -27819,7 +28172,8 @@
       "pdfPages": [
         272
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f134a-p001",
@@ -27863,7 +28217,8 @@
       "pdfPages": [
         273
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f134a-p002",
@@ -27892,7 +28247,8 @@
       "pdfPages": [
         273
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f134b-p001",
@@ -27943,7 +28299,8 @@
       "pdfPages": [
         274
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f134b-p002",
@@ -27973,7 +28330,8 @@
       "pdfPages": [
         274
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f135a-p001",
@@ -28010,7 +28368,8 @@
       "pdfPages": [
         275
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f135b-p001",
@@ -28035,7 +28394,8 @@
       "pdfPages": [
         276
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f135b-p002",
@@ -28065,7 +28425,8 @@
       "pdfPages": [
         276
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f136a-p001",
@@ -28089,7 +28450,8 @@
       "pdfPages": [
         277
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f136a-p002",
@@ -28112,7 +28474,8 @@
       "pdfPages": [
         277
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f136b-p001",
@@ -28136,7 +28499,8 @@
       "pdfPages": [
         278
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f136b-p002",
@@ -28160,7 +28524,8 @@
       "pdfPages": [
         278
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f137a-p001",
@@ -28191,7 +28556,8 @@
       "pdfPages": [
         279
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f137b-p001",
@@ -28212,7 +28578,8 @@
         279
       ],
       "pdfLocatorStatus": "Visually confirmed on scan279; reader places this chapter40 closing fragment on folio קלז,ב.",
-      "nominalPdfPage": 280
+      "nominalPdfPage": 280,
+      "witnessNotes": []
     },
     {
       "id": "sy-f137b-p002",
@@ -28250,7 +28617,8 @@
         280
       ],
       "pdfLocatorStatus": "Chapter41 opens in last3lines of scan279 and continues280; reader begins this fragment on folio קלז,ב.",
-      "nominalPdfPage": 280
+      "nominalPdfPage": 280,
+      "witnessNotes": []
     },
     {
       "id": "sy-f138a-p001",
@@ -28273,7 +28641,8 @@
       "pdfPages": [
         281
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f138a-p002",
@@ -28301,7 +28670,8 @@
       "pdfPages": [
         281
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f138b-p001",
@@ -28329,7 +28699,8 @@
       "pdfPages": [
         282
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f138b-p002",
@@ -28365,7 +28736,8 @@
       "pdfPages": [
         282
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f139a-p001",
@@ -28407,7 +28779,8 @@
       "pdfPages": [
         283
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f139a-p002",
@@ -28433,7 +28806,8 @@
       "pdfPages": [
         283
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f139b-p001",
@@ -28471,7 +28845,8 @@
       "pdfPages": [
         284
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f140a-p001",
@@ -28499,7 +28874,8 @@
       "pdfPages": [
         285
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f140a-p002",
@@ -28533,7 +28909,8 @@
       "pdfPages": [
         285
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f140b-p001",
@@ -28570,7 +28947,8 @@
       "pdfPages": [
         286
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f140b-p002",
@@ -28599,7 +28977,8 @@
       "pdfPages": [
         286
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f141a-p001",
@@ -28640,7 +29019,10 @@
       "pdfPages": [
         287
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": [
+        "On scan page 287, the selected edition reads כן מראה הנוגה כו׳, with a numeric note callout. The reader has an additional standalone ד before כו׳. The extra letter is recorded as a minor reader difference; it does not affect the interpretation."
+      ]
     },
     {
       "id": "sy-f141b-p001",
@@ -28669,7 +29051,8 @@
       "pdfPages": [
         288
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f141b-p002",
@@ -28708,7 +29091,8 @@
       "pdfPages": [
         288
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f142a-p001",
@@ -28756,7 +29140,8 @@
       "pdfPages": [
         289
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f142a-p002",
@@ -28780,7 +29165,8 @@
       "pdfPages": [
         289
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f142b-p001",
@@ -28814,7 +29200,8 @@
       "pdfPages": [
         290
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f143a-p001",
@@ -28841,7 +29228,8 @@
       "pdfPages": [
         291
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f143a-p002",
@@ -28870,7 +29258,8 @@
       "pdfPages": [
         291
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f143b-p001",
@@ -28897,7 +29286,8 @@
       "pdfPages": [
         292
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f143b-p002",
@@ -28922,7 +29312,8 @@
       "pdfPages": [
         292
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f144a-p001",
@@ -28958,7 +29349,8 @@
       "pdfPages": [
         293
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f144b-p001",
@@ -28982,7 +29374,8 @@
       "pdfPages": [
         294
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f144b-p002",
@@ -29018,7 +29411,8 @@
       "pdfPages": [
         294
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f145a-p001",
@@ -29057,7 +29451,8 @@
       "pdfPages": [
         295
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f145a-p002",
@@ -29081,7 +29476,8 @@
       "pdfPages": [
         295
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f145b-p001",
@@ -29129,7 +29525,8 @@
       "pdfPages": [
         296
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f146a-p001",
@@ -29159,7 +29556,8 @@
       "pdfPages": [
         297
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f146a-p002",
@@ -29187,7 +29585,8 @@
       "pdfPages": [
         297
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f146b-p001",
@@ -29237,7 +29636,8 @@
       "pdfPages": [
         298
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f146b-p002",
@@ -29260,7 +29660,8 @@
       "pdfPages": [
         298
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f147a-p001",
@@ -29301,7 +29702,8 @@
       "pdfPages": [
         299
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     },
     {
       "id": "sy-f147b-p001",
@@ -29337,7 +29739,8 @@
       "pdfPages": [
         300
       ],
-      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report."
+      "pdfLocatorStatus": "Nominal scan-page alignment; see source-verification report.",
+      "witnessNotes": []
     }
   ],
   "introductions": [
@@ -47513,14 +47916,49 @@
     }
   },
   "sourceVerification": {
-    "publicSummary": "The complete searchable text is preserved: 54 numbered sections, 78 printed page sides, and 131 source fragments. Every scanned core page was compared with the reader by ordered Hebrew-letter matching, and the section boundaries and flagged pagination difference were visually checked.",
+    "publicSummary": "The complete searchable text is preserved: 54 numbered sections, 78 printed page sides, and 131 source fragments. Every core page underwent an ordered Hebrew-letter comparison with the selected scan. All 1,533 differences flagged by that comparison were visually reviewed, and minor reader differences are recorded below and beside their source passages.",
     "publicDetails": [
-      "This comparison is alignment evidence, rather than a word-for-word proofread of every page. The scan is the selected edition; the Hebrew transcription comes from Chabad Library, whose exact edition is not declared in the inspected reader metadata. Quotations in the guide are checked against that preserved transcription. Every unique supporting quotation was also compared with the scan text layer; all quotations flagged by that comparison were visually checked, with one minor wording variant recorded.",
+      "The scan is the selected edition; the Hebrew transcription comes from Chabad Library, whose exact edition is not declared in the inspected reader metadata. The comparison of Hebrew letters combines automated agreement with visual review of every flagged difference and inspection of all core scan pages. Visual review focused on those differences; it is not an independent proofreading of every matching word, space, or punctuation mark. The reader is preserved without silently substituting scan readings. Supporting quotations were separately checked against the reader and scan.",
       "The reader and the 2003 scan differ in pagination near sections 40–41. The affected passages retain their reader folio and link to their actual scan page or span. The separate introduction was transcribed and checked from the scan.",
       "Editorial notes are preserved separately from the author’s core text. An external reference is marked checked only when its target has been inspected; other targets remain openly identified for further study."
+    ],
+    "witnessDifferences": [
+      {
+        "id": "witness-227-conjunction",
+        "pdfPage": 227,
+        "passageIds": [
+          "sy-f111a-p002"
+        ],
+        "note": "On scan page 227, the selected edition reads וידעת כו׳ ודע את אלקי; the reader omits the conjunction before דע. This minor wording variant does not change the argument.",
+        "scanUrl": "https://media.col.org.il/files/uploads/original/2019/03/5c9cc0d177eb2_1553776849.pdf#page=227",
+        "classification": "minor-witness-variant",
+        "attribution": "Comparison of the 2003 Kehot scan with the preserved Chabad Library reader."
+      },
+      {
+        "id": "witness-228-yiddish-alef",
+        "pdfPage": 228,
+        "passageIds": [
+          "sy-f111b-p001"
+        ],
+        "note": "On scan page 228, the Yiddish words אז, אליין and פאר contain alef. The online reader represents those three alefs with the low quotation mark „. The reader transcription is preserved and this encoding difference is recorded explicitly.",
+        "scanUrl": "https://media.col.org.il/files/uploads/original/2019/03/5c9cc0d177eb2_1553776849.pdf#page=228",
+        "classification": "minor-witness-variant",
+        "attribution": "Comparison of the 2003 Kehot scan with the preserved Chabad Library reader."
+      },
+      {
+        "id": "witness-287-extra-letter",
+        "pdfPage": 287,
+        "passageIds": [
+          "sy-f141a-p001"
+        ],
+        "note": "On scan page 287, the selected edition reads כן מראה הנוגה כו׳, with a numeric note callout. The reader has an additional standalone ד before כו׳. The extra letter is recorded as a minor reader difference; it does not affect the interpretation.",
+        "scanUrl": "https://media.col.org.il/files/uploads/original/2019/03/5c9cc0d177eb2_1553776849.pdf#page=287",
+        "classification": "minor-witness-variant",
+        "attribution": "Comparison of the 2003 Kehot scan with the preserved Chabad Library reader."
+      }
     ]
   },
   "partial": false,
-  "revision": "d41c230aad47",
+  "revision": "f3e8e4d931a4",
   "generatedDate": "November 28, 2026"
 }
