@@ -12522,11 +12522,11 @@
           "label": "Twenty-two letters fixed in the soul",
           "target": {
             "work": "Likkutei Amarim Tanya",
-            "locator": "Iggeret HaKodesh 5 is the source edition’s editorial proposed aid; exact formulation on 22powers/22movements remains unresolved",
+            "locator": "Iggeret HaKodesh 5 is the source edition’s editorial proposed aid; exact formulation on 22 powers/22 movements remains unresolved",
             "url": "https://www.sefaria.org/Tanya%2C_Part_IV%3B_Iggeret_HaKodesh.5?lang=he"
           },
           "status": "unresolved",
-          "note": "Source editorial note 28 at reader 135b explicitly proposes Iggeret HaKodesh 5. That entire Hebrew epistle was retrieved and read: it locates letter articulation above the apprehended intellect and in the soul’s will, and distinguishes the form of 22letters from their breath material. It does not contain the specific wording “twenty-two powers/twenty-two movements of the soul” quoted in Shaar Hayichud 38. Shaar HaYichud VehaEmunah 11:8 was also read and does explicitly speak of 22different flows of vitality/powers and letters fixed in mouth and tongue, but this is not the same claim as 22powers fixed in the soul. The exact recalled formulation was not located, so a related editorial aid is not promoted to a fully verified citation.",
+          "note": "Source editorial note 28 at reader 135b explicitly proposes Iggeret HaKodesh 5. That entire Hebrew epistle was retrieved and read: it locates letter articulation above the apprehended intellect and in the soul’s will, and distinguishes the form of 22 letters from their breath material. It does not contain the specific wording “twenty-two powers/twenty-two movements of the soul” quoted in Shaar Hayichud 38. Shaar HaYichud VehaEmunah 11:8 was also read and does explicitly speak of 22 different flows of vitality/powers and letters fixed in mouth and tongue, but this is not the same claim as 22 powers fixed in the soul. The exact recalled formulation was not located, so a related editorial aid is not promoted to a fully verified citation.",
           "evidence": [
             {
               "passageId": "sy-f135b-p002",
@@ -47959,6 +47959,6 @@
     ]
   },
   "partial": false,
-  "revision": "f3e8e4d931a4",
+  "revision": "38b2d4e5bb55",
   "generatedDate": "November 28, 2026"
 }
