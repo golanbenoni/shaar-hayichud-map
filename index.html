@@ -4,9 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#122b40">
-  <meta name="description" content="Read the Mitteler Rebbe’s Shaar Hayichud through its original Hebrew, a guide to the complete book, and a source-linked map of its concepts.">
+  <meta name="description" content="Read the Mitteler Rebbe’s complete Shaar Hayichud in explanatory English alongside its Hebrew sources and an interactive map of its concepts.">
   <title>Shaar Hayichud · A map for study</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="translation.js" defer></script>
   <script src="app.js" defer></script>
 </head>
 <body>
@@ -14,7 +15,7 @@
   <header class="masthead">
     <a class="brand" href="#/home" aria-label="Shaar Hayichud home"><span class="brand-he" lang="he" dir="rtl">שער היחוד</span><span class="brand-en">SHAAR HAYICHUD<span>The Mitteler Rebbe</span></span></a>
     <button id="menu-toggle" class="mobile-menu" aria-expanded="false" aria-controls="navigation">Browse</button>
-    <nav id="navigation" aria-label="Main navigation"><a href="#/book" data-nav="book">Book order</a><a href="#/concepts" data-nav="concepts">Concept map</a><a href="#/paths" data-nav="paths">Learning paths</a><a href="#/reference" data-nav="reference">Sources & reference</a></nav>
+    <nav id="navigation" aria-label="Main navigation"><a href="#/translation" data-nav="translation" id="translation-nav" hidden>Read the translation</a><a href="#/book" data-nav="book">Book order</a><a href="#/concepts" data-nav="concepts">Concept map</a><a href="#/paths" data-nav="paths">Learning paths</a><a href="#/reference" data-nav="reference">Sources & reference</a></nav>
     <form id="search-form" class="search-form" role="search"><label class="sr-only" for="search">Search in English or Hebrew</label><input id="search" type="search" placeholder="Search English or Hebrew" autocomplete="off"><button aria-label="Search">Search</button></form>
   </header>
   <div id="app" aria-busy="true"><main id="main"><p class="loading">Opening the book…</p></main></div>

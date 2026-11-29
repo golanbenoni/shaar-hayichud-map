@@ -6,3 +6,35 @@ dialog{max-height:90vh}dialog .source-text{max-height:40vh}
 @media print{.masthead,.book-sidebar,.actions,.level-control,dialog,#footer{display:none}.shell{max-width:none;padding:0}.book-layout{display:block}.source-block{break-inside:avoid}body{background:white;color:black}.card{break-inside:avoid}.grid,.two-col,.concept-list{display:block}.map-wrap{break-inside:avoid}a{color:black}}
 /* Keep the return control available while reading long source notes. */
 #close-source{position:sticky;bottom:0;z-index:2;background:#fff;box-shadow:0 -5px 12px rgba(255,255,255,.95)}
+/* Translation keeps source alignment available without interrupting English. */
+[hidden]{display:none!important}
+.translation-contents{padding-left:1.4rem;line-height:1.7}
+.translation-contents li{padding:.55rem 0;border-bottom:1px solid #dce4e3}
+.translation-contents li:first-child{list-style:none;margin-left:-1.4rem}
+.translation-reader{display:grid;grid-template-columns:235px minmax(0,1fr);gap:3rem;align-items:start}
+.translation-sidebar{position:sticky;top:1.5rem;padding:1rem;background:#f0f4f1;border-radius:8px}
+.translation-sidebar h2{font-size:1.15rem;margin-top:0}
+.translation-sidebar select{width:100%;margin:.5rem 0;font:inherit;padding:.5rem;border:1px solid #bacbc8;border-radius:4px;background:white}
+.translation-sidebar .download-list{display:grid;gap:.5rem}
+.translation-sidebar .button{font-size:.85rem;padding:.6rem .7rem}
+.hebrew-toggle{display:flex;align-items:start;gap:.5rem;font-size:.9rem}
+.translation-reading{min-width:0;max-width:1050px}
+.translation-reading h1{max-width:900px}
+.translation-source-label{display:flex;flex-wrap:wrap;gap:.7rem 1.2rem;align-items:center;margin:2.5rem 0 1rem;border-top:1px solid #c9d6d3;padding-top:1rem;font-size:.8rem;color:#49615e}
+.translation-source-label>span{font-size:1rem;font-weight:600}
+.translation-row{padding:.25rem 0 .9rem;scroll-margin-top:2rem;min-width:0}
+.translation-english{font-size:1.08rem;line-height:1.86;max-width:76ch}
+.translation-english>p{margin:.45rem 0}
+.editorial-note{color:#49685f;font-size:.94em}
+.translation-expansion{margin:.8rem 0;padding:.7rem 1rem;background:#edf3ee;border-left:3px solid #91ad9a;font-size:.94rem;line-height:1.7}
+.translation-expansion .rebbe-clarification{color:#3e5d75}
+.translation-citation{margin:.55rem 0;font-size:.85rem;line-height:1.6;border-bottom:1px dotted #cad8cf;padding-bottom:.4rem}
+.translation-citation summary,.translation-hebrew summary{cursor:pointer;color:#47665f;font-size:.8rem}
+.translation-citation blockquote{margin:.6rem 0;padding:.4rem .8rem;background:#f5f7f4}
+.translation-hebrew{margin-top:.4rem;min-width:0}
+.translation-hebrew .hebrew{font-size:1.1rem;line-height:1.95;margin:.65rem 0}
+.translation-crosslink{display:inline-block;margin:0 0 1.2rem;font-weight:600}
+.translation-related{margin-top:2rem;border-top:1px solid #d3dfd8;padding-top:1.5rem}
+@media(min-width:1100px){.parallel .translation-row{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:2rem}.parallel .translation-hebrew>div{display:block}.parallel .translation-hebrew{border-left:1px solid #d6e0da;padding-left:1.3rem}.parallel .translation-hebrew summary{display:none}.parallel .translation-hebrew:not([open])>div{display:block}}
+@media(max-width:900px){.translation-reader{display:block}.translation-sidebar{position:static;margin-bottom:1.5rem}.translation-sidebar .download-list{display:flex;flex-wrap:wrap}.translation-reading{max-width:76ch}.translation-english{font-size:1.03rem}.hebrew-toggle{display:none}}
+@media(max-width:1099px){.hebrew-toggle{display:none}}

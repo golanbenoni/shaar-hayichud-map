@@ -1,11 +1,13 @@
-# Shaar Hayichud: a map for study
+# Shaar Hayichud: translation and map for study
 
 A public study and reference website for the Mitteler Rebbe’s **שער היחוד**, distinct from the Alter Rebbe’s שער היחוד והאמונה.
 
-[Open the study website](https://golanbenoni.github.io/shaar-hayichud-map/)
+[Read the complete explanatory translation](https://golanbenoni.github.io/shaar-hayichud-map/#/translation) · [PDF](https://golanbenoni.github.io/shaar-hayichud-map/downloads/shaar-hayichud-translation.pdf) · [Editable Word](https://golanbenoni.github.io/shaar-hayichud-map/downloads/shaar-hayichud-translation.docx)
 
-The complete 54-section work is presented through original Hebrew passages, English explanations at three levels, contextual concepts and relationships, learning paths, and matching PDF and editable written references.
+The introduction and all 54 sections have complete English aligned to the original Hebrew. Square brackets contain explanations, including separately cited expansions from the Rebbe Rashab and clarifications from Rabbi Menachem Mendel Schneerson. The 242-page written edition includes the complete Hebrew source appendix, a 51-term glossary, cited sources, and linked indexes.
 
-The selected source is Kehot / Otzar HaChassidim, *Ner Mitzvah VeTorah Or*, corrected tenth edition, Brooklyn 2003. The website explains the scan comparison, pagination qualification, and extent of reference verification. Unresolved textual and interpretive matters remain visible beside the relevant entries.
+The public reader also preserves the study map: 228 contextual concept entries, 166 relationships, three levels of explanation, and learning paths. Follow book order or concept relationships, inspect corresponding Hebrew, and open the selected scan. The earlier 332-page study guide remains separately identified as revision 38b2d4e5bb55.
 
-The static files in this repository are the public reading edition. The Sources & reference page identifies its content revision and provides the written reference downloads. Later material from the Rebbe Rashab will retain its own attribution and citations.
+The selected base edition is Kehot / Otzar HaChassidim, *Ner Mitzvah VeTorah Or*, corrected tenth edition, Brooklyn 2003. The website explains the searchable witness, scan comparison, pagination, and verification limits. The translation was prepared and compared using GPT-6.1 and Google’s Hydrogen, with primary Hebrew evidence guiding editorial choices. Precise remaining source-identification and syntactic limits stay attached to the relevant passages.
+
+Translation and current website content revision: **2afafcaff8ce**. Private model exchanges and account information are excluded from this public repository.
