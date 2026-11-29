@@ -118,3 +118,21 @@ select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='ht
 #main:focus{outline:0}
 @media(max-width:850px){.map-desktop-help{display:none}}
 h1,.search-results h3{overflow-wrap:anywhere}
+.later-study{max-width:1040px;border-top:1px solid var(--line);margin-top:55px;padding-top:15px}
+.later-study>p:not(.intro-note):not(.scope-note):not(.small){max-width:78ch;font:1.1rem/1.85 var(--serif)}
+.later-study h3{font:500 1.5rem/1.35 var(--serif);margin:26px 0 10px}
+.later-connection{font:14px/1.6 var(--sans)!important;color:var(--teal)}
+.scope-note{font:15px/1.75 var(--sans);color:var(--muted);max-width:82ch;margin-top:18px}
+.later-citation{border-top:1px solid var(--line);padding:14px 0;font-size:15px}
+.later-citation summary,.later-context summary{cursor:pointer;color:var(--teal);font:500 14px/1.6 var(--sans)}
+.later-citation blockquote{margin:20px 0 12px;padding-right:20px;border-right:2px solid #becbb9;font-size:1.3rem}
+.later-context{padding:10px 0 18px}
+.later-context .hebrew{max-height:430px;overflow:auto;padding:15px 12px 5px 0;font-size:1.2rem}
+.later-study .rebbe-heading{margin-top:35px}
+.later-relationships{list-style:none;padding:0}
+.later-relationships li{padding:15px 0;border-top:1px solid var(--line)}
+.later-relationships li>p{font-size:16px;max-width:80ch;margin:7px 0 14px}
+.later-source-entry{margin:30px 0 45px;scroll-margin-top:20px}
+@media(max-width:640px){.later-study{margin-top:35px}.later-study h2{font-size:1.7rem}.later-study>p:not(.intro-note):not(.scope-note):not(.small){font-size:1.1rem}.later-citation summary{font-size:14px}}
+.concept-later-link{display:block;font-size:14px;margin-top:12px}
+.later-jump{display:inline-block;font-size:16px;margin:0 0 20px}

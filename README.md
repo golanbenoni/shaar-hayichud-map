@@ -8,6 +8,10 @@ The introduction and all 54 sections have complete English aligned to the origin
 
 The public reader also preserves the study map: 228 contextual concept entries, 166 relationships, three levels of explanation, and learning paths. Follow book order or concept relationships, inspect corresponding Hebrew, and open the selected scan. The earlier 332-page study guide remains separately identified as revision 38b2d4e5bb55.
 
+All **228 concepts** now include individual study from the Rebbe Rashab’s writings, with 141 precise Rashab passages, 10 passages from the Rebbe, 14 relevant clarifications, and 191 explained later-source links. The 185-page companion includes English explanations, exact Hebrew excerpts, publication details, and links to the originals. Each entry distinguishes direct commentary, development, parallel, and qualification.
+
+[Expanded concepts](https://www.benonionline.com/shaar-hayichud/#/concepts) · [Hebrew source index](https://www.benonionline.com/shaar-hayichud/#/later-sources) · [Concept companion PDF](https://www.benonionline.com/shaar-hayichud/downloads/shaar-hayichud-concepts.pdf) · [Word companion](https://www.benonionline.com/shaar-hayichud/downloads/shaar-hayichud-concepts.docx)
+
 The selected base edition is Kehot / Otzar HaChassidim, *Ner Mitzvah VeTorah Or*, corrected tenth edition, Brooklyn 2003. The website explains the searchable witness, scan comparison, pagination, and verification limits. The translation was prepared and compared using GPT-6.1 and Google’s Hydrogen, with primary Hebrew evidence guiding editorial choices. Precise remaining source-identification and syntactic limits stay attached to the relevant passages.
 
-Translation and current website content revision: **2afafcaff8ce**. Private model exchanges and account information are excluded from this public repository.
+Current website collection: **eb026bee3144**. Translation edition: **feed7f16a7ee**. Concept companion: **18c8991f4e73**. Private model exchanges and account information are excluded from this public repository.
