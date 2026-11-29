@@ -153,3 +153,22 @@ h1,.search-results h3{overflow-wrap:anywhere}
 
 .course-books{margin:2rem 0;padding:1.25rem 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .course-book-list{margin:1rem 0}.course-book-list>div{margin:1rem 0}.course-book-list dt{font-weight:600}.course-book-list dd{margin:.35rem 0 0}.course-book-list a{display:inline-block;padding:.2rem 0}.course-books summary{font-weight:600;cursor:pointer}
+/* Sources remain beside the reader's current place in the study. */
+.text-link{font:inherit;color:var(--accent,#365f4a);background:transparent;border:0;padding:.15rem 0;text-align:start;text-decoration:underline;text-underline-offset:.2em;cursor:pointer}
+.text-link:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+#source-dialog{width:min(72rem,calc(100vw - 2rem));max-width:72rem;max-height:90dvh;overflow:auto;padding:clamp(1rem,3vw,2.5rem)}
+#source-dialog::backdrop{background:rgba(18,27,23,.45)}
+#source-dialog #close-source{position:sticky;bottom:0;margin-top:1.5rem;box-shadow:0 0 0 .5rem var(--paper,#fff)}
+.source-author{font-weight:600}
+.source-pair{padding:1.2rem 0;border-top:1px solid var(--line,#d5dcd6);scroll-margin-top:1rem}
+.source-pair-label{margin:0 0 .7rem}
+.source-pair-text{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start}
+.source-pair-text>div{white-space:pre-line;line-height:1.8;overflow-wrap:anywhere}
+.source-pair-text .hebrew{font-size:1.2rem;line-height:1.9}
+@media(min-width:701px){.source-pair-text>[lang="he"]{grid-column:2;grid-row:1}.source-pair-text>[lang="en"]{grid-column:1;grid-row:1}}
+.source-selected{border-inline-start:3px solid var(--accent,#365f4a);padding-inline-start:1rem}
+.source-editorial{color:var(--muted,#4d5a52)}
+.source-relation{font-style:italic}
+.source-neighbors{margin-top:1rem}
+.source-neighbors>summary,.source-editorial-context>summary{cursor:pointer;font-weight:600;padding:.6rem 0}
+@media(max-width:700px){.source-pair-text{grid-template-columns:1fr;gap:1rem}#source-dialog{width:calc(100vw - 1rem);max-height:94dvh}.source-pair-text .hebrew{font-size:1.15rem}}
