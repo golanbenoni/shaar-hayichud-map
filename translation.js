@@ -30,7 +30,7 @@ function translationParagraph(paragraph,record){
    else{en+=(en&&!/\s$/.test(en)?' ':'')+display.text;citations+=display.evidence;}
   }
  }
- return `<section class="translation-row" id="${E(paragraph.id)}"><div class="translation-english"><p>${en}</p>${after}${citations}</div><details class="translation-hebrew"><summary>Hebrew text</summary><div lang="he" dir="rtl" class="hebrew">${E(paragraph.sourceHebrew)}</div></details></section>`;
+ return `<section class="translation-row" id="${E(paragraph.id)}"><div class="translation-english"><p>${en}</p>${after}${citations}${typeof paragraphReferenceSources==='function'?paragraphReferenceSources(paragraph):''}</div><details class="translation-hebrew"><summary>Hebrew text</summary><div lang="he" dir="rtl" class="hebrew">${E(paragraph.sourceHebrew)}</div></details></section>`;
 }
 function translationRead(section){
  if(section==='glossary')return translationGlossary();
