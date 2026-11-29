@@ -2217,7 +2217,7 @@
           "kind": "external",
           "label": "Etz Chayim’s opening account and Shaar HaKelalim",
           "status": "unresolved",
-          "note": "Etz Chaim establishes the lowest emanator-aspect becoming the next crown, and the rule of repeated descent. An Alter Rebbe discourse from 1812 recorded by the Mitteler Rebbe explicitly repeats the Malchut-of-Ein-Sof/Adam-Kadmon and Malchut-of-Adam-Kadmon/Keter links and names the Gate of General Principles. This confirms the early Chassidic formulation, but the precise printed Etz Chaim passage underlying the combined chain remains unproved. The 13-chapter Gate of General Principles in the checked digital corpus does not furnish the precise whole chain. The early printed Korets 1782 and Shklov 1800 witnesses were identified but could not be retrieved from the linked HebrewBooks scans (HTTP 403). Their layout and exact passage have not been collated. The 1812 discourse’s named-gate clause directly introduces the second contraction; it does not prove every preceding link is quoted verbatim from that gate.",
+          "note": "Etz Chaim’s crown argument explicitly joins the higher Malchut and lower Keter and explains “I am first and I am last.” This principle is confirmed in the early Korets 1784 printing, in the Gate of ABiYA, chapter 1. The same printing’s opening Gate of General Principles has thirteen chapters and does not supply the specific Malchut-of-Ein-Sof / Keter-of-Adam-Kadmon formulation. The Mitteler Rebbe’s presentation can be an authorial synthesis rather than a verbatim quotation; its precise opening-gate locator remains unconfirmed. The opening-gate wording is not verified as the exact historical locator of this argument. Korets 1784 positively confirms that its opening Gate of General Principles is the familiar thirteen-chapter text. The early Alter Rebbe discourse recorded by the Mitteler Rebbe explicitly names the first two transitions, but remains evidence for the Chassidic application rather than an independent Etz Chaim textual location. No claim is made that every link in the chapter’s orientation must appear verbatim in one older passage. The remaining problem concerns the specified first transition and named source location, not the legitimacy of the connected-order interpretation.",
           "evidence": [
             {
               "passageId": "sy-f114b-p001",
@@ -2226,8 +2226,8 @@
           ],
           "target": {
             "work": "Etz Chaim",
-            "locator": "Gate of the Expositions of ABiYA, gate 42, chapter 1, concluding Keter argument",
-            "url": "https://www.sefaria.org/Sefer_Etz_Chaim.42.1"
+            "locator": "Gate of ABiYA, chapter 1 (modern gate 42); Korets 1784, printed folios 113b–114a, reader images 240–241",
+            "url": "https://viewer.rsl.ru/ru/rsl01006728221?page=241"
           }
         },
         {
@@ -3876,8 +3876,8 @@
           "id": "ch12-reference-elsewhere",
           "kind": "external",
           "label": "Other extended explanations of contraction",
-          "status": "unresolved",
-          "note": "An extended primary counterpart is located in Likkutei Torah, Additions to Vayikra 53 c–53 d: the scholar retains all the depth while reciting the concise Mishnah, and the trace conceals only from the recipient. The unnamed “elsewhere” in Shaar Hayichud still cannot be identified uniquely from that close correspondence alone. The compilation appeared after Shaar Hayichud; textual correspondence alone does not establish the direction of dependence or unique intended antecedent. This resolves the relevant argument for study but preserves the genuine unnamed-cross-reference limit.",
+          "status": "verified",
+          "note": "The explanatory source chain is documented by the Rashab’s published autograph-margin reference in Sefer HaMaamarim 5647, p.48: it explicitly names both Likkutei Torah’s explanation of Otzrot Chaim and Shaar Hayichud chapter 12 at the matching discussion. Likkutei Torah 53c–53d contains the full scholar/Mishnah and concealed-trace argument. This identifies an explicitly linked explanatory tradition, rather than relying on thematic resemblance alone; it does not recover one unique earlier manuscript intended by the unnamed “elsewhere”. The edition reports the autograph marginal reference; the underlying handwritten leaf was not independently inspected. The later publication of Likkutei Torah does not date the original discourse. The earlier recension and teacher-language aside support the transmission family, but do not establish a unique manuscript or direction of textual dependence. A separate Vayeshev discourse reference has an unreadable year; the nearby Masei date must not be transferred to it.",
           "evidence": [
             {
               "passageId": "sy-f118b-p002",
@@ -3885,9 +3885,9 @@
             }
           ],
           "target": {
-            "work": "Likkutei Torah, Additions to Vayikra",
-            "locator": "Explanation of “To understand what is written in Otzrot Chaim,” section 5, 53 c–53 d",
-            "url": "https://www.chabadlibrary.org/books/4001380306"
+            "work": "Likkutei Torah; Sefer HaMaamarim 5647",
+            "locator": "Additions to Vayikra 53c–53d; Rashab, “Lehavin Mah SheKatuv Ani Havayah Lo Shaniti,” section 7, pp.48–49, with the published autograph-margin note on p.48",
+            "url": "https://media.col.org.il/files/uploads/original/2019/03/5ca0693854085_1554016568.pdf?ff=ch12#page=17"
           }
         }
       ],
@@ -5513,7 +5513,7 @@
           "kind": "external",
           "label": "The limitation on speaking of Malchut of Ein Sof",
           "status": "unresolved",
-          "note": "Etz Chaim 1:2 and 1:5 locate genuine limits on inquiry into the inwardness of Adam Kadmon and the relative levels discussed. The Mitteler Rebbe’s Wedding Discourses, pp. 407–408, explicitly apply the warning to inward Malchut of Ein Sof, distinguishing it from the outward aspect that contracts into the kav. That edition’s note 117 adds a precise trail to Etz Chaim 39:4, which restricts discussion of the higher union above Abba and Imma. These sources clarify the intended distinction, but no inspected Etz Chaim passage states the full Malchut-of-Ein-Sof wording. The authorial parallel establishes the inward/outward distinction in the Mitteler Rebbe’s own teaching. The Etz Chaim passages state their warnings at other explicitly named levels; a literal identification of the precise Malchut-of-Ein-Sof attribution remains unproved.",
+          "note": "Etz Chaim 1:2 and 1:5 state limits on inquiry at explicitly named levels. The Mitteler Rebbe’s Wedding Discourses 407–408 explain the inward/outward distinction intended by his Malchut-of-Ein-Sof warning. A newly checked direct Rashab repetition, Hemshech 5666 pp.172–173, places the same warning within the distinction between Or Ein Sof and the Divine Essence. These sources clarify the application, but no inspected Etz Chaim passage states the precise Malchut-of-Ein-Sof sentence. The warning is directly documented in the Mitteler Rebbe’s and Rashab’s explanations. A literal historical Etz Chaim locator for its Malchut-of-Ein-Sof wording remains unproved. Etz Chaim’s references to Adam Kadmon, and a separate Rebbe discussion of Keter of Atzilut, have their own relative frames; those names cannot be silently equated with Malchut of Ein Sof.",
           "evidence": [
             {
               "passageId": "sy-f122b-p001",
@@ -6705,8 +6705,8 @@
           "id": "ch21-pardes",
           "kind": "external",
           "label": "Pardes on the inward crown and the division into columns",
-          "status": "unresolved",
-          "note": "Pardes 7:2 gives three channels from Keter; its entry “Shalom” explicitly attributes three aspects and mediation to Keter, and 28:6 distinguishes inward Keter united with its Cause from the outward aspect united with Chochmah. These are genuine components of the discussion. The exact combined attribution—Keter within Keter undivided, with three columns beginning at Chochmah within Keter—has not been located. Rashab explicitly develops the inward/outer distinction, but does not establish the missing Pardes wording. The exact combined inner-Keter/three-columns attribution remains unlocated. Pardes 28’s first/third/final aspects must not be silently relabeled Keter within Keter or Chochmah within Keter. Dvar Malchus’s Pardes 1:2 footnote supports the distinct nature of the middle line. The next inner/outer-Keter assertion has its own footnote to later Chassidic sources. Adjacent footnotes must not be merged.",
+          "status": "verified",
+          "note": "Pardes Rimonim 3:7 distinguishes Keter's concealed being from Chochmah within Keter, places three intellectual roots within that Chochmah, and traces the three lines from them. Chapter 8:25 places Keter itself above the columns as their concealed root. This locates the source argument developed in Shaar Hayichud 21; the labels Keter within Keter and the account of simple will and hidden reason are the Mitteler Rebbe's explanatory formulation, rather than a verbatim Pardes quotation. The located passages establish a source argument, not the exact later wording. Cordovero does not here name Keter within Keter as simple will beyond hidden reason. Cordovero's three relational aspects must not be silently equated with the Mitteler Rebbe's two Keter levels. The new argument rests on explicitly named Chochmah within Keter and the concealed root above columns, rather than that artificial relabeling. The digital witnesses agree on the decisive clauses but are not established as independent manuscript or print witnesses. No early printed-edition collation is claimed. The digital witness omits the diagram after 8:25 paragraph 6; the entire following verbal explanation is retained and translated.",
           "evidence": [
             {
               "passageId": "sy-f124b-p002",
@@ -6715,8 +6715,8 @@
           ],
           "target": {
             "work": "Pardes Rimonim",
-            "locator": "Gate 7 chapter 2; gate 23 chapter 21 entry Shalom; gate 28 chapter 6 paragraphs 3–8",
-            "url": "https://www.sefaria.org/Pardes_Rimmonim.28.6.3-8"
+            "locator": "Gate 3, chapter 7, especially paragraphs 6-9; gate 8, chapter 25, especially paragraphs 6 and 8",
+            "url": "https://www.sefaria.org/Pardes_Rimmonim.3.7"
           }
         },
         {
@@ -97795,7 +97795,7 @@
         "locatorHebrew": "שער דרושי אבי״ע, שער מב, פרק א, ד״ה ועתה נחזור",
         "locatorEnglish": "Gate of the Expositions of ABiYA, gate 42, chapter 1, concluding Keter argument",
         "url": "https://www.sefaria.org/Sefer_Etz_Chaim.42.1",
-        "status": "Primary Kabbalistic text in a digital Hebrew witness",
+        "status": "Digital Hebrew witness, with argument-level comparison against the Korets 1784 printed source.",
         "scope": "The complete Keter application from the explicit return to the supernal analogue through the chapter’s final ani/ayin conclusion. The preceding material develops intermediate examples between spirit, body, garments, and dwelling; this selection begins where the author turns from those examples to the crown itself.",
         "relation": "Original named source; the Mitteler Rebbe’s application and later Chabad explanations remain separately attributed.",
         "paragraphs": [
@@ -97806,9 +97806,10 @@
           }
         ],
         "editorialNotes": [
-          "Hebrew follows the Sefaria digital witness, Hebrew version “Sefer Etz Chaim,” sourced there to Hebrew Grimoar. No printed-edition collation is claimed. The English is a new translation of this Hebrew, not Sefaria’s English translation.",
+          "Hebrew follows the Sefaria digital witness, Hebrew version “Sefer Etz Chaim,” sourced there to Hebrew Grimoar. The argument-level comparison with the early Korets printing is described below; no new diplomatic transcription is claimed. The English is a new translation of this Hebrew, not Sefaria’s English translation.",
           "Body, gender, location, union, and generation are the technical symbolic language of this text; they do not describe Divine corporeality.",
-          "The introductory fourfold scheme is spirit, body, garments, and dwelling. These prior analogical examples frame the application but are not substituted for the complete crown argument translated here. The explicit denial of literal likeness or sefirah in Ein Sof is essential to this text."
+          "The introductory fourfold scheme is spirit, body, garments, and dwelling. These prior analogical examples frame the application but are not substituted for the complete crown argument translated here. The explicit denial of literal likeness or sefirah in Ein Sof is essential to this text.",
+          "A second, early printed witness has now been inspected: Etz Chaim, Korets 1784, Russian State Library copy OEM Ш 7/345, reader images 240–241 (printed folio 113b–114a). The full crown argument and its closing “I am first and I am last” were read against the digital Hebrew. The English and digital Hebrew are unchanged; this is argument-level printed collation, not a new diplomatic transcription or a critical edition. The same early printing labels its separate opening gate Shaar HaKelalim, with thirteen chapters (images 15–24)."
         ],
         "limitations": [
           "The compiled witness includes transmitting voices and editorial interventions. First-person uncertainty is retained rather than attributed indiscriminately to the Ari."
@@ -99775,6 +99776,237 @@
           "The parenthetical letter formula before the Acharei Mot quotation is compressed in the digital witness. Its displayed Hebrew remains available; the English names the letters and relations without resolving every punctuation choice. The modern note labels ז and ח are not additional authorial words."
         ],
         "limitations": []
+      },
+      {
+        "id": "final-four-ch12-rashab5647-memory-short-teaching",
+        "title": "The retained understanding within a concise teaching",
+        "author": "rashab",
+        "authorName": "Rabbi Shalom Dovber Schneersohn (the Rebbe Rashab)",
+        "workHebrew": "ספר המאמרים תרמ״ז",
+        "workEnglish": "Sefer HaMaamarim 5647",
+        "locatorHebrew": "ד״ה להבין מ״ש אני הוי׳ לא שניתי, ש״פ ויחי, סעיף ז, עמ׳ מח–מט",
+        "locatorEnglish": "Discourse “To understand ‘I, Havayah, have not changed,’” Shabbat Vayechi 5647 (1886–1887), complete section 7, printed pp. 48–49; retained PDF pp. 17–18",
+        "url": "https://media.col.org.il/files/uploads/original/2019/03/5ca0693854085_1554016568.pdf?ff=ch12#page=17",
+        "status": "Primary Hebrew print witness; English newly translated.",
+        "scope": "Complete section 7: the memory analogy, its stated human limitation, concealment of intellectual light, and the concise teacher/Mishnah analogy. Ends at the section’s explicit conclusion before section 8 begins a further application to the Divine intention.",
+        "relation": "The printed p.48 note, expressly attributed to the Rashab’s autograph margin, cross-refers to Likkutei Torah’s named Otzrot Chaim discourse and Shaar HaYichud chapter 12. This documents their authorial explanatory connection beyond a modern thematic comparison.",
+        "paragraphs": [
+          {
+            "id": "p01",
+            "hebrew": "ז) ויובן זה עד״מ א׳ שלמד איזה מסכתא ויודע כל הסברות וענינים שבה שירד לעומקו של ההלכה ושגורה בפיו עד שיודעה בע״פ וכשישאלו אצלו איזה ענין מהמס׳ ההוא תומ״י יאמר כל הסבר העמקות שבזה הענין ואריכות הפלפול כו׳ והנה בעת שעוסק במס׳ זו שחושב ומדבר בה, אז הוא בבחי׳ גילוי במחשבתו ודיבורו, אך בעידנא דלא עסיק בה כשעוסק במס׳ אחרת או יושב בטל ואינו חושב כלל מהענינים שבמס׳ זו, אי׳ המה אז כל הסברות והענינים שבמס׳ הנ״ל, וא״א שנסתלקו לגמרי ואינם נמצאים כלל בכח שכלו שהרי אם ישאלו אצלו איזה ענין מהמס׳ הנ״ל הרי תומ״י מאירים בגילוי כל הסברות והענינים, ואם נא׳ שנסתלקו לגמרי מאין יודע כל הסברות וה״ה כמו קודם שלמד כו׳ ומאחר שאנו רואין שכשמעוררים אותו מאירים הסברות בגילוי בהכרח לומר שגם מקודם ישנם במציאות ולא נסתלקו לגמרי רק שהיו בהעלם בכח שכלו שהוא עצם מוח החכ׳ שהוא כח הזכרון שלמעלה מהתגלות באותיות, ולכן כששואלים אותו תומ״י יענה לשואלו דבר באריכות כו׳ מפני שמעולם לא נסתלקו לגמרי וישנם במציאותם רק שנתעלמו לבלי יאירו בגילוי כו׳. ומה שארז״ל כדקאי רבי בהא לא תשאלי׳ במס׳ אחריתא י״ל מפני שהאדם הוא מוגבל וגם כח שכלו מוגבלת ולכן א״א להשכיל ב׳ השכלות כא׳ וכנ״ל בענין ההפרש בין שפע לאור, דבבחי׳ שפע המשפיע מוטרד ומוגבל בההשפעה ולכן כשעוסק באיזה ענין הרי שכלו וכח שכלו מוטרד בענין זה, וכשצריך להעמיק באיזה ענין אחר מוכרח לצמצם שכלו, וה״ז מבלבלו. אבל מ״מ ממה שאנו רואין שא״צ ללמוד מחדש הענין שכבר עסק כ״א לצמצם שכלו שיזכור כל הענין כמו שעסק מכבר, מובן מזה שגם מקודם שהזכירו הי׳ כלול בו בהעלם ולא נסתלק לגמרי. וכמו״כ יובן ענין הצמצום באוא״ס שאינו הסתלקות לגמרי ח״ו כ״א שהאור נכלל במאור ואינו מאיר בגילוי אבל נמצא הוא בהעלם כו׳. ועפי״ז יובן שגם בהאור אין שום שינוי בין קודם הצמצום לאחר הצמצום, שהרי ישנו במציאות שלא נסתלק לגמרי רק נתעלם ואינו מאיר בגילוי, והשינוי הוא רק לגבי המקבלים, אבל לגבי האור אין שום שינוי כלל, וכנ״ל דאין הגילוי התחדשות, והעדר הגילוי אין עושה שינוי כו׳ כנ״ל.",
+            "english": "7. This can be understood through the analogy of someone who has learned a tractate and knows all its reasoning and subjects. He has penetrated the depth of the law, and it is fluent in his mouth until he knows it by heart. When asked about any subject in that tractate, he immediately states the entire deep explanation of that subject and its extended discussion. While he is occupied with the tractate, thinking and speaking about it, it is revealed in his thought and speech. But when he is not occupied with it—when he studies another tractate or sits idle without thinking about any of its subjects—where are all the reasoning and subjects of that tractate? They cannot have departed entirely and ceased to exist in his intellectual faculty. For if he is asked about a subject in the tractate, all its reasoning and subjects immediately shine forth openly. If we said that they had departed entirely, how would he know the reasoning? He would be as he was before learning it. Since we see that the reasoning shines openly when he is prompted, we must say that it already existed beforehand and had not departed entirely. It was concealed in his intellectual faculty, the essential brain of Chochmah: the power of memory that transcends revelation in letters. Therefore, when asked, he immediately answers the questioner at length, because the subjects never departed entirely. They continue to exist; they have only become concealed, so as not to shine openly.\n\nAs for our sages’ statement, “When Rabbi is engaged in this [tractate], do not question him about another tractate,” one may explain that a person is limited, and his intellectual faculty is also limited. He therefore cannot think through two intellectual subjects at once. As explained above concerning the distinction between shefa [an imparted flow] and light, in shefa the giver is occupied with and restricted by the act of imparting. When he is occupied with a subject, his intellect and intellectual faculty are occupied with it; to delve into another subject he must contract his intellect, and this confuses him. Nevertheless, we see that he need not learn anew a subject he has already studied. He need only concentrate his intellect to recall the whole subject as he studied it previously. This shows that even before he was reminded, it was included within him in concealment and had not departed entirely. In this way we can understand tzimtzum in the light of Ein Sof: it is not complete departure, Heaven forbid. Rather, the light is included in the luminary. It does not shine openly, but exists in concealment. Accordingly, even the light undergoes no change between before and after tzimtzum: it exists, having not departed entirely, but only become concealed and ceased to shine openly. The change is only relative to the recipients; relative to the light there is no change at all. As explained above, revelation is not a new coming into being, and absence of revelation produces no change."
+          },
+          {
+            "id": "p02",
+            "hebrew": "ויותר יובן ענין הצמצום מה שנשאר רשימה לאחר הצמצום עד״מ אור שכל עמוק ורחב שבעצמות המשפיע ורוצה להשפיעו למקבל קטן בערך שאינו מערך המשפיע כלל ואם ישפיע לו כל עומק השכל והסברה כמו שהוא אצל המשפיע יתבלבל המקבל לגמרי ולא יקבל השכל כלל מפני שאינו בערך כלי שכלו, הנה בכדי שההשפעה יקובל אצל המקבל, בהכרח שהמשפיע יעלים בעצמו כל עומק השכלתו לבלי יאיר בגילוי כ״א נקודה חדא (ע׳ משית״ל אי״ה בעומק יותר) מכל העומק ורוחב שיהי׳ בערך כלי המקבל שיוכל לקבל אור ההשפעה. והנה מה שנתעלם עצם השכלתו א״ז סילוק לגמרי רק שנתעלם בהעלם כח שכלו לבלי יאיר בגילוי להמקבל, אבל ישנו לעומק עצם ההשכלה אצל המשפיע כמו מקודם שצמצם א״ע רק שבתחילה הי׳ מאיר אצלו בגילוי ועכשיו הוא מעלים עצם אור השכלתו לבלי יאיר בגילוי בכדי שיוכל להשפיע בדרך קצרה בערך המקבל שיקובל אצלו. נמצא שלגבי המשפיע לא יש שום שינוי כלל שגם לאחר הצמצום נמצא אצלו כל עומק ההשכלה כמו שהיא כו׳ והשינוי רק לגבי המקבל דעצם ההשכלה כמו שהיא אצל המשפיע היא בלי גבול בערך המקבל ולא הי׳ יכול לקבל כלל. ועתה נתצמצם בנקודה חדא בלבד שהוא בחי׳ גבול. אך באמת גם בנקודה זו המצומצמת אין זה צמצום גמור ואמיתי שנא׳ שנתצמצם ולא יש בה כלל מעצם אור השכלתו שא״ז צמצום אלא חסרון, והאמת אינו כן אלא שבנקודה המצומצמת הלזו יש בה בדרך קצרה כל העומק ורוחב עצם השכלתו וכמבואר במ״א דמשארז״ל לעולם ישנה אדם לתלמידו בדרך קצרה הכוונה שבהקיצור יהי׳ כל האריכות וכמו שבמשנה נמצא כל אריכות הפלפול שבגמ׳ רק שהוא בקיצור. נמצא שעיקר פעולת הצמצום שנשאר נקודה הוא שכל האריכות ההשכלה שהיא בלתי מוגבלת (בערך המקבל כו׳ כנ״ל) יתצמצם בנקודה זו בבחי׳ גבול והוא ע״י הצמצום בעצמו תחילה שהעלים בעצמו עומק השכלתו כו׳ כנ״ל וד״ל.",
+            "english": "The meaning of tzimtzum, in which a reshima remains after the contraction, can be understood further through the analogy of a deep and broad intellectual light within the giver himself. He wishes to impart it to a recipient of relatively little capacity, who is entirely incommensurate with the giver. If he imparts the full depth of the intellect and reasoning as it exists within himself, the recipient will become completely confused and receive none of the intellect, because it is incommensurate with his intellectual capacity. For the imparting to be received, the giver must conceal within himself the entire depth of his understanding so that, out of all its depth and breadth, only a single point shines openly (see what will be explained below, God willing, in greater depth). This point must be proportionate to the recipient’s capacity, enabling him to receive the light being imparted.\n\nThe concealment of the substance of the giver’s understanding is not complete removal. It is concealed in the concealment of his intellectual faculty, so as not to shine openly to the recipient. But the depth of the understanding itself exists within the giver just as before he contracted himself. Previously it shone openly within him; now he conceals the very light of his understanding so that it does not shine openly, enabling him to impart it concisely, in proportion to the recipient, and have it received. Thus the giver undergoes no change at all: even after the contraction, the full depth of the understanding exists within him as it is. The change is only relative to the recipient. The understanding as it exists within the giver is unlimited relative to the recipient, who could not receive it at all; now it has been contracted into a single point, which is limited.\n\nIn truth, however, even this contracted point is not a complete and actual contraction such that we could say it has been contracted and contains nothing of the very light of his understanding. That would be deficiency, rather than contraction. The truth is that this contracted point contains concisely the entire depth and breadth of the understanding itself. As explained elsewhere, our sages’ instruction, “A person should always teach his pupil concisely,” means that the concise statement should contain the entire extended explanation. So too the Mishnah contains the entire extended discussion of the Gemara, only in concise form. Thus the principal operation of the contraction, leaving a point, is that the entire extended understanding, which is unlimited relative to the recipient, is contracted into this point in a limited form. This occurs through the giver’s first contracting himself and concealing the depth of his understanding within himself, as explained above. Understand this."
+          }
+        ],
+        "editorialNotes": [
+          "Hebrew was manually transcribed from the two retained print images and checked against the complete section. Line and page joins are normalized as spaces; quotation punctuation is supplied for readability.",
+          "The book’s p.48 note reads: בגוכי״ק בשוה״ג: לקו״ת לה׳ מ״ש באוצ״ח. שעה״י פי״ב. Translation: “In the autograph, in the bottom margin: Likkutei Torah, ‘To understand what is written in Otzrot Chaim.’ Shaar HaYichud, chapter 12.” The autograph itself was not independently inspected; this is the published edition’s report.",
+          "The first analogy addresses retained knowledge when not studying; the second addresses an intellectually meaningful concise teaching. These are not asserted to exhaust every sense of reshimu. The source itself retains a human limitation and promises a further explanation."
+        ],
+        "limitations": [
+          "The authorial cross-reference documents the explanatory relation of the two teachings. It does not identify which unique earlier manuscript or oral delivery was intended by the Mitteler Rebbe’s unnamed “elsewhere.”"
+        ]
+      },
+      {
+        "id": "final-four-ch12-rashab5647-published-autograph-note",
+        "title": "The Rashab’s published cross-reference to chapter twelve",
+        "author": "rashab",
+        "authorName": "Rabbi Shalom Dovber Schneersohn (the Rebbe Rashab), as reported in the edition’s source note",
+        "workHebrew": "ספר המאמרים תרמ״ז",
+        "workEnglish": "Sefer HaMaamarim 5647",
+        "locatorHebrew": "ד״ה להבין מ״ש אני הוי׳ לא שניתי, ש״פ ויחי, סעיף ז, עמ׳ מח–מט",
+        "locatorEnglish": "Published bottom-of-page note at printed p.48, expressly reporting an autograph marginal reference; retained PDF p.17",
+        "url": "https://media.col.org.il/files/uploads/original/2019/03/5ca0693854085_1554016568.pdf?ff=ch12#page=17",
+        "status": "Primary Hebrew print witness; English newly translated.",
+        "scope": "The entire short published bibliographic note, including its attribution to the autograph margin.",
+        "relation": "Explicitly cross-links Likkutei Torah’s Otzrot Chaim explanation and Shaar HaYichud chapter 12 at the matching two-analogy discussion.",
+        "paragraphs": [
+          {
+            "id": "p01",
+            "hebrew": "בגוכי״ק בשוה״ג: לקו״ת לה׳ מ״ש באוצ״ח. שעה״י פי״ב.",
+            "english": "In the autograph, in the bottom margin: Likkutei Torah, “To understand what is written in Otzrot Chaim.” Shaar HaYichud, chapter 12."
+          }
+        ],
+        "editorialNotes": [
+          "The heading “in the autograph, in the bottom margin” is the published editor’s description. The two bibliographic references are transmitted there as the Rashab’s marginal note. The underlying handwritten leaf has not been independently collated.",
+          "לה׳ is expanded as the discourse incipit להבין; שעה״י here identifies Shaar HaYichud: its chapter 12 supplies the same distinctive intellectual-light, recipient and concise-teaching argument. It is not silently identified with Tanya’s Shaar HaYichud VehaEmunah."
+        ],
+        "limitations": [
+          "This supports a documented later authorial identification of the explanatory chain, not a uniquely recovered historical manuscript antecedent."
+        ]
+      },
+      {
+        "id": "final-four-rashab-samechvav173-infinite-light",
+        "aliases": [],
+        "title": "Why the language of Ein Sof concerns light rather than the Essence",
+        "author": "rashab",
+        "authorName": "Rabbi Shalom Dovber Schneersohn, the Rebbe Rashab",
+        "workHebrew": "המשך יום טוב של ראש השנה תרס״ו",
+        "workEnglish": "Hemshech Yom Tov Shel Rosh Hashanah 5666",
+        "locatorHebrew": "ד״ה וידבר ה׳ אל משה ואל אהרן לאמר זאת חקת התורה, ש״פ תשא, פ׳ פרה תרס״ו; עמ׳ קעב–קעג, מן ולהבין זה עד בבחי׳ א״ס כו׳",
+        "locatorEnglish": "Discourse Vayedaber Havayah, Shabbat Tissa, Parashat Parah 5666 (1906), printed pp.172–173, complete paragraph beginning “To understand this more fully”",
+        "url": "https://chabadpedia.co.il/images/3/30/%D7%94%D7%9E%D7%A9%D7%9A_%D7%99%D7%95%D7%9D_%D7%98%D7%95%D7%91_%D7%A9%D7%9C_%D7%A8%D7%90%D7%A9_%D7%94%D7%A9%D7%A0%D7%94_%D7%AA%D7%A8%D7%A1%22%D7%95.pdf#page=188",
+        "status": "Printed Hebrew source, visually checked at PDF188–189; no autograph collation claimed.",
+        "scope": "Complete terminological argument concerning Or Ein Sof, including the objection from the earlier discourse, its reconciliation, the prohibition concerning Malchut of Ein Sof, and the conclusion that the tzimtzum discussion concerns light. The next sentence begins the different inquiry into light and shefa.",
+        "relation": "A direct Rashab repetition of the Malchut-of-Ein-Sof warning used in Shaar Hayichud17, placed within a careful distinction of light and Essence. It confirms that the warning is not a prohibition on every use of the words Ein Sof; it does not by itself locate a literal Etz Chaim sentence containing those exact Chassidic terms.",
+        "paragraphs": [
+          {
+            "id": "p01",
+            "hebrew": "ולהבין זה בתוס׳ ביאור צ״ל ענין אור א״ס. דהנה ידוע ומבואר במ״א דענין אור א״ס אין הכוונה אור של א״ס דלפ״ז יהי׳ הכוונה בא״ס על העצמות, א״א לומר כן, דעל עצמות למה נאמר א״ס ולא אין לו תחלה שזה מעלה יתירה על א״ס וכמשנת״ל (ד״ה ויולך ה׳) וגם על עצמות אינו שייך לומר א״ס להתפשטותו דהעצמות אינו בבחי׳ התפשטות, וגם הלא א״ס הוא ג״כ תואר ועל עצמות אינו שייך תואר א״ס ג״כ, כן מבואר במ״א, ולפמשנת״ל (בד״ה הנ״ל) הרי אמיתת ענין א״ס להתפשטותו שייך דוקא על עצמות לבד ונת׳ דהיינו נושא הענין דא״ס להתפשטותו דאמיתית זאת שייך רק על עצמות כו׳ וגם נת׳ דא״ס אינו תואר כ״א שלילת כל התוארים, הנה באמת אמיתת ענין א״ס הוא בבחי׳ עצמות דוקא ומ״מ ענין אור א״ס אין הכוונה אור של א״ס דהול״ל אור אין תחלה ולא אור א״ס כו׳, ועוד שאינם מדברים אודות עצמותו ית׳ ממש ובכ״מ שנז׳ א״ס בסה״ק אין הכוונה על בחי׳ עצמות ממש כי גם בחי׳ מלכות דא״ס אי׳ בע״ח דאין לנו רשות לדבר בו וכ״ש בחי׳ עצמות כו׳, ומה שנז׳ א״ס בסה״ק אין הכוונה על בחי׳ עצמות והראי׳ ממ״ש בע״ח בתחלתו צמצם א״ס א״ע בנקודה האמצעית שבו וצמצם אורו כו׳ מובן דשם א״ס אינו קאי על עצמות דבעצמותו ית׳ לא הי׳ צמצום ח״ו, אלא הכוונה על האור ובהאור גופא יש מדרי׳ שעז״נ צמצם א״ס א״ע כו׳ וצמצם אורו כו׳ אבל הכל בהאור כו׳, וזהו פי׳ אור א״ס שהאור הוא א״ס והיינו לפי שהאור מעין המאור ולכן הוא בבחי׳ א״ס כו׳.",
+            "english": "To understand this more fully, we must explain the meaning of אור אין סוף (Or Ein Sof). As is known and explained elsewhere, Or Ein Sof does not mean “the light of Ein Sof,” for that would make “Ein Sof” refer to the Essence. This cannot be said: why describe the Essence as “without end” rather than “without beginning,” which is a greater quality, as explained earlier in the discourse Vayolech Havayah? Moreover, one cannot speak of the Essence as having an unlimited extension, since the Essence is not in the category of extension. Furthermore, “Ein Sof” is itself a description, and even this description does not apply to the Essence, as explained elsewhere. Yet according to the earlier explanation in that discourse, the true meaning of unlimited extension applies specifically to the Essence alone: it is the underlying ground of unlimited extension, whose full truth belongs only to the Essence. It was also explained that “Ein Sof” is not a positive description, but the negation of all descriptions. In truth, the fullest meaning of Ein Sof belongs specifically to the Essence. Nevertheless, Or Ein Sof does not mean “the light of Ein Sof”: it would then have to say “the light of [the One who is] without beginning,” rather than “light without end.” Furthermore, the discussion is not about His very Essence. Wherever Ein Sof is mentioned in the sacred books, the intention is not the Essence itself. Even concerning Malchut of Ein Sof, Etz Chaim states that we have no permission to speak of it; all the more so concerning the Essence. What the sacred books call Ein Sof does not therefore mean the Essence. This is also proved by Etz Chaim’s opening statement that Ein Sof contracted Himself at His central point and contracted His light: “Ein Sof” there cannot mean the Essence, for contraction does not apply to His Essence, God forbid. The intention is the light. Within the light itself there are levels concerning which it is said that Ein Sof contracted Himself and contracted His light; the entire discussion is within the light. Thus Or Ein Sof means that the light is without limit. Since the light resembles its luminary, it too is without limit."
+          }
+        ],
+        "editorialNotes": [
+          "[Punctuation and straight quotation marks are normalized to Hebrew typographic marks in this transcription. The selected words and their order follow the inspected printed pages; the complete scan is retained.]",
+          "[The scanned page is printed קעג (173), not קנג (153), despite the search engine OCR label. The preceding page is קעב (172).]"
+        ],
+        "limitations": [
+          "[This direct later repetition clarifies the Chassidic reading. It is not an independently located literal Malchut-of-Ein-Sof sentence in Etz Chaim. The original source attribution must retain that distinction.]"
+        ]
+      },
+      {
+        "id": "final-four-pardes-concealed-crown-three-brains",
+        "aliases": [],
+        "title": "Concealed Keter and three roots within Chochmah",
+        "author": "classical",
+        "authorName": "Rabbi Moshe Cordovero",
+        "workHebrew": "פרדס רמונים",
+        "workEnglish": "Pardes Rimonim",
+        "locatorHebrew": "שער ג, פרק ז, הפרק השלם",
+        "locatorEnglish": "Gate 3, chapter 7, complete chapter",
+        "url": "https://www.sefaria.org/Pardes_Rimmonim.3.7",
+        "status": "Primary Hebrew digital witness; English newly translated.",
+        "scope": "The entire chapter, preserving its preliminary distinctions, quoted words and explanations. The neighboring chapters are retained in the complete-gate evidence. The previous chapter quotes the Idra passage interpreted here; the next chapter separately develops Daat, as this chapter’s last sentence expressly announces.",
+        "relation": "Directly distinguishes Keter’s own concealed being from Chochmah within Keter, explicitly includes three brains within that Chochmah, and traces the three lines through the revealed intellectual faculties. The Mitteler Rebbe’s exact sublevel labels and explanation through will are his interpretive articulation.",
+        "paragraphs": [
+          {
+            "id": "p01",
+            "hebrew": "קודם שנכנס בביאור המאמר הזה צריכין אנו להקדים הקדמה אחת בקצרה ויאריך ביאורה בספר או\"ר יק\"ר בפירוש האידרא בע\"ה. והענין הוא שעם היות עשר ספירות נאצלות והם לבושים אל אור השגחת הנהגתו כמו שנבאר בשער עצמות וכלים בע\"ה, עכ\"ז הוא מתלבש בכתר ושם היכל השגחתו ואורו והוא המתדבק ומתאחד במאציל תכלית הדיבוק והיחוד עד שיהיה אסור להאריך הדבור בענין זה.",
+            "english": "Before entering into the explanation of this passage, we must briefly state one preliminary point. Its explanation will be expanded in Or Yakar, in the commentary on the Idra, God willing. Although ten sefirot are emanated and serve as garments for the light of His providential governance, as we shall explain in the Gate of Essence and Vessels, nevertheless He clothes Himself in Keter. There is the chamber of His providence and light; it cleaves to and unites with the Emanator with the utmost attachment and unity, to the point that it is forbidden to elaborate further in speaking of this matter."
+          },
+          {
+            "id": "p02",
+            "hebrew": "והנה ע\"י הכתר העלם מציאותו העלם ראשון. ולפ\"ז הוכרח העלם הכתר עד שאין מציאותו ממש מתגלה בשאר הספי' ולא יגלה בהם וכמו שלא יוכללו ממציאות המאציל כן אינן נכללות מהכתר אלא שהכתר שופע שפעו בכח המאציל בספי' ע\"י הדעת שיתבאר בע\"ה. ולרוב העלם הכתר לא נקראהו תחלת האצילות מפני שאינו תחלת האצילות המתגלה אלינו אלא החכמה ומחכמה ולמטה הם כללות הספירות מעשר באמצעות הדעת המשלים. ולא שהדעת היא ספירה, אמנם היא בחינה משלמת כללות הספירות להיותם כלולות מעשר מחכמה ולמטה כמו שנרחיב הביאור בספר הנזכר. וידענו היות ענין זה מבהיל לב המתחילים בחכמת הקבלה ואין הדברים מתישבים אליהם עד שיבאו אל המקום שיעדנו אל הדרוש הזה ואז יפתחו שערי אורה.",
+            "english": "Through Keter comes the first concealment of His being. Accordingly, Keter’s concealment is necessary, so that its actual being is not revealed in the other sefirot and will not be revealed in them. Just as they do not contain the Emanator’s being, so they do not contain Keter. Rather, Keter pours its flow into the sefirot through the power of the Emanator, by means of Daat, which will be explained, God willing. Because Keter is so deeply concealed, we do not call it the beginning of emanation: it is not the beginning of the emanation revealed to us. Chochmah is that beginning, and from Chochmah downward the sefirot comprise ten through the completing agency of Daat. This does not mean that Daat is a [separate] sefirah; rather, it is an aspect that completes the sefirot’s inclusion of ten from Chochmah downward, as we shall explain more fully in the aforementioned book. We know that this matter dismays those beginning the wisdom of Kabbalah, and that these statements will not sit easily with them until they reach the place we have designated for this discussion; then gates of light will open."
+          },
+          {
+            "id": "p03",
+            "hebrew": "והנה אצילות הכתר נקרא אריך אנפין והוא העלם ראשון אל המאציל. העלם ב' הוא זעיר אנפין והוא כולל כל ח' ספירות שהם מחכמה עד יסוד וזהו סוד העלם שני אל המאציל. העלם ג' הוא נקרא נוקבא דזעיר אנפין והוא המלכות. וסוד ג' העלמים אלה הם מתבארים באדרא בפטירת הרשב\"י ע\"ה כאשר יתרחב לנו הביאור שם. ועכ\"ז יהיו הדברים האלה נגד המעיין ואל יתריס כנגדם וישק שפתיו ויאמר אם קבלה נקבל כי מקום ביאורם יעדנו אל הספר הנזכר בעה\"ו.",
+            "english": "The emanation of Keter is called Arich Anpin, and it is the first concealment of the Emanator. The second concealment is Zeir Anpin, which includes all eight sefirot from Chochmah to Yesod: this is the second concealment of the Emanator. The third concealment is called the female of Zeir Anpin, namely Malchut. The mystery of these three concealments is explained in the Idra at Rabbi Shimon bar Yochai’s passing; our explanation will be expanded there. Nevertheless, let the reader keep these matters before him, not contend against them, but close his lips and say, “If it is a received tradition, we shall receive it,” for we have assigned their explanation to that book, with God’s help."
+          },
+          {
+            "id": "p04",
+            "hebrew": "ועוד צריכין אנו להקדים הקדמה קבלנוה ממורינו ורבינו הר\"ר שלמה נר\"ו, שכל ספירה וספירה תבחן בג' בחינות. בחינה ראשונה בערך מה שמקבלת, ושנייה בערך עצמותה, שלישית בערך מה שמשפעת. המשל בזה בחכמה שהוא הנדון שלפנינו יש לה בחינה ראשונה בערך שמשתוות אל הכתר שבבחינה זו היא מקבלת ומאירה ממנה ובחי' זו היא דקותה ורוחניותה עליונה במעלה יותר מבחינת עצמותה להיות שנצטרף אליה הכתר עליון. ויש לה בחי' שניה והיא בחינת עצמותה אשר היא תכונתה אשר הוא האור המאיר בעצמותה בלי שיצטרף אליה שום ספי' אחרת זולתה. ויש לה בחי' ג' היא בחינת שהיא משתווית בה אל הבינה כדי להשפיע לה משפעה.",
+            "english": "We must also state a preliminary teaching received from our master and teacher Rabbi Shlomo, may his light shine: every sefirah is considered under three aspects. The first concerns what it receives; the second concerns its own being; and the third concerns what it bestows. For example, Chochmah, our present subject, has a first aspect in which it corresponds to Keter; in this aspect it receives and shines from it. This is its subtlety and spirituality, higher in rank than its own aspect, because supernal Keter is joined to it. It has a second aspect, its own being and character: the light shining within it without any other sefirah being joined to it. It has a third aspect in which it corresponds to Binah so as to bestow upon it from its flow."
+          },
+          {
+            "id": "p05",
+            "hebrew": "והנה הבחינה הזאת אינה דקה ורוחניות כשני בחי' הראשונות מטעם שנצטרף אליה מדה התחתונה שהיא למטה ממנה. ולאו דוקא הבינה אלא ה\"ה החסד ושאר הספי' היונקות ממנה.",
+            "english": "This [third] aspect is not as subtle and spiritual as the first two, because the lower quality beneath it has been joined to it. This applies not only to Binah but also to Chesed and the other sefirot that draw nourishment from it."
+          },
+          {
+            "id": "p06",
+            "hebrew": "ועוד צריכים אנו להקדים בענין המאמר הזה בכללו כי המאמר הזה נדרש בפרשת האזינו בשעת פטירת הרשב\"י ע\"ה אחר שהפליג לדבר בענין הכתר והעלמו ושבו תלוי כל עיקר האצילות. אח\"כ התחיל לומר במציאות האצילות המתגלה ואמר כי מצד שהכתר אינו מתגלה לכן תחלת כל אברי עתיקא קדישא תחלתם הם החכמה וענין ג' מוחין שהם כנגד ג' עליונות ביען שהכתר הוא נעלם כאשר באר שם. אמר בכללות המאמר הזה כי מציאות ג' מוחות הנכללות בחכמה שבכתר הם ג' ספי' ובאים שתי בחינותיה במקום שתי הספי' שהם כתר ובינה ונמצאת בחינת הדעת שבחכמה במקום הכתר בעצמו כדמפרש ואזיל. ומאחר שבא לבאר ענין ג' מוחות שבאריך אנפין אגב אורחיה הורה לנו סדר יניקת המעלות ר\"ל ג' אבות שהם גדולה גבורה תפארת יונקים מג' מוחות כי הא' מהם ר\"ל ענין הדעת כאשר יתבאר והוא במקום הכתר ומשם יניקתם ר\"ל מג' בחינות אלה. ומג' אבות יניקת ג' ענפים שהם נצח הוד יסוד. ועתה יובן ענין יניקת הספירות מג' לג' עם היות שהכתר הוא נעלם. ועתה נבא בביאור לשון המאמר בע\"ה. אתר דשרותא אשתכח, פירוש מקום התגלות האצילות והיותו נמצא אלינו ר\"ל כי אע\"פ שתחלת האצילות הוא מכ\"ע שהוא אריך אנפין עכ\"ז הוא נעלם ואינו מתגלה לרוב העלמו ותחלת התגלות דאצילות הוא מז\"א שתחלתו החכמה והוא נק' שירותא לפי שהוא תחלת הגלוי ואמר כי אצילותה ומציאותה במציאות הוא מאריך אנפין שהוא הכתר. וז\"ש אתר דשרותא אשתכח פי' מקום שהחכמה נאצלה ונמצאת ונגלית הוא מעתיקא קדישא ר\"ל כתר אריך אנפין הנקרא ע\"ק. ולשון עתיקא מורה על הקדימה כאשר הורה בפסוק (דניאל ז ט) ועתיק יומין. ונקרא קדישא כי שם מקור הקדושות כולן, או ירצה כי קדוש פי' נבדל ונעלה והוא קדש בערך ז\"א הנאצל בגלוי.",
+            "english": "We must also state a general preliminary point about this passage. It was expounded in the portion Haazinu at Rabbi Shimon bar Yochai’s passing, after he had spoken at length about Keter, its concealment, and the whole of emanation’s dependence upon it. He then began to speak of emanation as revealed. Since Keter is not revealed, the beginning of all the limbs of Atika Kadisha is Chochmah and the three intellectual faculties corresponding to the three upper [sefirot], because Keter is concealed, as he explained there. The general statement of this passage is that the three brains included in Chochmah within Keter are three sefirot: two of its aspects occupy the place of the two sefirot Keter and Binah, so that the aspect of Daat within Chochmah occupies the place of Keter itself, as he proceeds to explain. In explaining the three brains of Arich Anpin, he also teaches us the order in which the levels draw nourishment: the three patriarchs, Gedulah, Gevurah, and Tiferet, draw from the three brains, since one of these—Daat, as will be explained—is in the place of Keter. From there they draw, that is, from these three aspects; and from the three patriarchs the three branches, Netzach, Hod, and Yesod, draw. The sefirot’s drawing in groups of three is thus understood even though Keter is concealed. We now turn, God willing, to the passage’s wording. “The place where a beginning is found” means the place where emanation is revealed and becomes present to us. Although emanation begins with supernal Keter, which is Arich Anpin, it is nevertheless concealed and, through its great concealment, is not revealed. The revelation of emanation begins with Zeir Anpin, whose beginning is Chochmah. It is called “beginning” because it is the beginning of revelation; its emanation and actual existence come from Arich Anpin, which is Keter. Thus, “the place where a beginning is found” means that the place where Chochmah is emanated, comes to be, and is revealed is Atika Kadisha—Keter, Arich Anpin, called Atika Kadisha. The word atika denotes priority, as indicated in the verse “and the Ancient of Days.” It is called kadisha because the source of all holiness is there. Alternatively, kadosh means separate and exalted: it is holy in relation to Zeir Anpin, which is emanated openly."
+          },
+          {
+            "id": "p07",
+            "hebrew": "ועוד לפי שיש ב' זקנים, זקן זה שקנה חכמה, ויש בסטרא אחרא זקן אשמאי כנודע בסוד לבן הארמי. לכן קראו זקן הקדוש פי' בסוד הקדושה ובשמחתו לא יתערב זר. דאתנהיר ממזלא, פי' כי שרותא הזאת שאמר אינה מאירה מצד עצם הכתר כי הוא נעלם תכלית ההעלם אלא מצד בחי' מתגלת שבו שהוא סוד דיקנא דע\"ק דיקנא דא\"א והיא נקראת מזלא. והוא סוד בחינת הבינה שבכתר כאשר יתבאר בספר הנז'. ונקראת בחינה זו בכתר בשם מזל להורות על בחינה המשפעת שבכ\"ע שהוא משפיע בה בז\"א כי אותה בחי' יקרא מזל מלשון יזל מים מדליו (במדבר כד ז). ונוזלים מן לבנון (שה\"ש ד טו). והכוונה עתה אעפ\"י שהכתר היה נאצל, תחלת התגלות האצי' הוא בחכמה בבחינת קבלתה מכ\"ע. ונמצא לפ\"ז כי בחינת דיקנא שבכתר משפיע בבחינה ראשונה דז\"א שהיא חכמה וזהו הנרצה באומרו דאתנהיר ממזלא וכן הדרך כי בחי' אחרונה של זו משפעת בראשונה ובחינה ראשונה של חכמה היא תחלת ההתגלות. הוא נהירו דחכמתא דאתפשטא לל\"ב עיבר. קודם פירושו צריכין אנו להקדים כי ב' חכמות הן ועליהם נאמר (משלי א כ) חכמות בחוץ תרונה. וכדפי' הרשב\"י ע\"ה באידרא והם חכמה נעלמת שבכתר והיא מוחא דא\"א וזו נקראת מוחא סתימאה שאינה נפתחת אפי' אל הבינה ונתיבותיה לא נודעו. וזו נקרא מוחא דשקיט על דורדייה שאינו מתפשט כלל כמו שפי' שם הרשב\"י ע\"ה. אמנם מוחא דזעיר אנפין היא חכמה הנאצלת היא מתפשטת ומתגלית מצד נתיבותיה המתפשטים ממנה אל הבינה. ולא שהיא נגלית ממש אלא שאינה נעלמת כהעלם החכמה העליונה שבכתר. והרחבנו פי' ענין זה בפי' האדרא בספר הנזכר.",
+            "english": "Furthermore, there are two elders: the elder who has acquired wisdom, and, on the other side, an unlearned elder, as is known in the mystery of Laban the Aramean. He therefore calls this one the holy elder: within holiness, no stranger shares in his joy. “Which shines from mazala”: this beginning of which he speaks does not shine from Keter’s own being, for that is concealed in the utmost concealment. Rather, it shines from an aspect revealed within it: the beard of Atika Kadisha, the beard of Arich Anpin, called mazala. This is the aspect of Binah within Keter, as will be explained in the aforementioned book. This aspect within Keter is called mazal to indicate the bestowing aspect of supernal Keter, through which it bestows upon Zeir Anpin. That aspect is called mazal in the sense of “water shall flow from his buckets” and “flowing streams from Lebanon.” The meaning here is that, although Keter was emanated, the revelation of emanation begins with Chochmah in its aspect of receiving from supernal Keter. Thus, the beard-aspect of Keter bestows upon the first aspect of Zeir Anpin, namely Chochmah; this is meant by “which shines from mazala.” Such is the order: the last aspect of one bestows upon the first [aspect of the next], and Chochmah’s first aspect is the beginning of revelation. “It is the radiance of Chochmah extending to thirty-two directions”: before explaining this, we must state that there are two [levels of] wisdom, of which it is said, “Wisdoms cry aloud outside,” as Rabbi Shimon bar Yochai explains in the Idra. There is the concealed Chochmah within Keter, the brain of Arich Anpin. This is called the concealed brain, which does not open even toward Binah and whose paths are unknown. It is called the brain resting upon its lees, which does not spread at all, as Rabbi Shimon explains there. The brain of Zeir Anpin, however, is emanated Chochmah. It spreads and becomes revealed through its paths extending from it to Binah. This does not mean that it is actually revealed [without qualification], but that it is not concealed with the concealment of the higher Chochmah within Keter. We have expanded the explanation of this matter in the commentary on the Idra in the aforementioned book."
+          },
+          {
+            "id": "p08",
+            "hebrew": "והנה אצילות החכמה המתגלית היא מהחכמה הנעלמה. ועתה בזה אמר כי השרותא הנזכר היא החכמה ומפני שהן שתי חכמות כדפירש' אמר דהיינו אותה החכמה המתגלית המתפשטת לל\"ב, משא\"כ החכמה הנעלמת כדפי'. ואמר ונפקין מההוא מוחא, פי' כי החכמה הזאת ול\"ב נתיבותיה הם מתאצלים ונמצאין מהחכמה הנעלמה שבכתר שהיא מוחא דעתיקא קדישא מוחא דאריך אנפין. והוכרח לומר כן שלא נטעה לומר שהחכמה הזאת נאצלת מעצם הכתר, שא\"כ נמצא שעצם הכתר מתגלה וזה אינו כמו שהפליג שם בהעלמו. לכן אמר כי מוצאה ואצילותה הוא מחכמה שבכתר. ואית דגרסי מההוא סתימאה והכוונה על החכמה הסתומה שבכתר, ועכ\"ז היותר נכון מההוא מוחא והכונה מוחא דאריך אנפין. ואפשר היות הגרסא האמיתית מההוא מוחא סתימאה והכל ענין אחד. וסוד מנהירו דביה. הכוונה על החסד שבתוך החכמה שבתוך הכתר ודבר זה מבואר ומוכרח באדרא כמו שנבאר בספר אור יקר בשער ז' סימן ט\"ו. ומה דעתיקא קדישא נהיר וכו'. הוקשה לו לפי דבריו תרתי. חדא אחר שאין אצילות החכמה מהכתר כדפי' אלא מבחינת החכמה הנעלמת א\"כ מאי קאמר דשרותא אשתכח מע\"ק כדפי' לעיל. ולזה תירץ ומה דע\"ק נהיר כו' דא היא. פי' מה שכל עצם הכתר מתגלה אינו אלא זאת. ואחר שאין לכתר גלוי אחר אלא החכמה ראוי שניחס אצילותה אליו. שוב הוקשה לו שנית למה אמר שהחכמה הוא שרותא שהרי לפי האמת הכתר וכל תקוניו הם ראשית לכל הנאצלים. ותירץ כי אין הכוונה באמרו שרותא ראשית הנאצלים אלא ראשית גלויים והכתר אינו מתגלה וז\"ש ושרותא ממה דאתגלייא הוה פי' החכמה הזאת כדפי'. ואתעבידא לתלת רישין, הכונה אל ג' בחינות אשר האחד כנגד הכתר הוא הדעת ב' כנגד חכמה ג' כנגד בינה, והן ג' מוחות כי לעולם מוח הוא בחכמה כדמוכח בזהר ולכן המוח נעשה ג' רישין בג' חללין כדמוכח שם באידרא. ורישא חדא כליל, פי' כי שלשתם הם בחכמה נגד ג' בחינותיה הכלולות יחד והיא נקרא גולגלתא כדפי'. ואינון תלת מתפשטין בז\"א, הוא כללות האצילות עד המלכות. ובערך א\"א וקשוטיו ותיקוניו נקרא הכל ז\"א.",
+            "english": "The emanation of revealed Chochmah comes from concealed Chochmah. Accordingly, he says that the aforementioned beginning is Chochmah. Since there are two [levels of] Chochmah, as explained, he specifies the revealed Chochmah extending to thirty-two [paths], unlike concealed Chochmah. “And they emerge from that brain”: this Chochmah and its thirty-two paths are emanated and brought into being from the concealed Chochmah within Keter, which is the brain of Atika Kadisha, the brain of Arich Anpin. He had to say this so that we should not mistakenly think that this Chochmah is emanated from Keter’s own being, for that would mean Keter’s own being is revealed; this is not so, as he emphasized its concealment there. He therefore says that its emergence and emanation are from Chochmah within Keter. Some read “from that concealed [one],” meaning the concealed Chochmah within Keter; nevertheless, “from that brain” is the more correct reading, referring to the brain of Arich Anpin. Perhaps the true reading is “from that concealed brain”; all convey one meaning. The mystery of “from the radiance within it” refers to Chesed within Chochmah within Keter. This is explained and compelled by the Idra, as we shall explain in Or Yakar, gate7, section15. “And what shines from Atika Kadisha,” and so forth: two difficulties arose for him. First, since Chochmah’s emanation is not from Keter, as explained, but from the aspect of concealed Chochmah, why does he say that a beginning is found from Atika Kadisha? He answers, “And what shines from Atika Kadisha … is this”: whatever is revealed of Keter’s own being is only this. Since Keter has no other revelation than Chochmah, it is fitting to attribute its emanation to Keter. A second difficulty arose: why call Chochmah the beginning, when in truth Keter and all its configurations are the beginning of all emanated beings? He answers that “beginning” does not mean the beginning of emanated beings, but the beginning of their revelation; Keter is not revealed. Thus “the beginning was from what was revealed” means this Chochmah. “And it became three heads” refers to three aspects: one, corresponding to Keter, is Daat; the second corresponds to Chochmah; and the third to Binah. These are three brains, for a brain is always in Chochmah, as the Zohar demonstrates. The brain therefore becomes three heads in three cavities, as is clear there in the Idra. “And one head comprises [them]”: all three are within Chochmah, corresponding to its three aspects included together, and it is called the skull, as explained. “And those three spread within Zeir Anpin”: this is the whole of emanation down to Malchut. In relation to Arich Anpin and its adornments and configurations, all is called Zeir Anpin."
+          },
+          {
+            "id": "p09",
+            "hebrew": "וענין התפשטו בזעיר אנפין מפרש לקמיה. ומאילין נהרין כלא, פי' ג' קוין שהן גג\"ת וכן נה\"י והן חסד דין רחמים וכדמסיק. והענין כי אין יניקתם ממש מכתר לרוב העלמו אם לא ע\"י בחינה הזאת שהוא מוחא דז\"א כדפי'. והן ג' שרשים חכמה שורש אל החסד דעת שרש אל הרחמים בינה שורש אל הדין. ואתגליף האי חכמתא כו', הכוונה לבאר סדר ג' מוחות בזעיר אנפין היותם ג' ראשים דכלולין כחד כדפי'. ואמר כי החכמה הכלולה מג' ראשים היא בעצמה נתגלה ונתחקקה והאצילה הבינה מתוך הבחי' השלישית ולכן אמר בבחינה זו ואפיק מה שלא נאמר כן בכל שאר הבחינות. ואפיק חד נהרא פירוש הבינה שהוא הנהר והוא יוצא מעדן שהוא החכמה וענין יוצא היינו לישנא דאפיק דקאמר שהוא אצילותה להשקות את הגן שהם ז' נטיעות שהן ז' ימי הבנין כאשר נתבאר. ואעיל ברישא דז\"א, היינו מוח ראשון מלמטה למעלה בז\"א. ושם אתעביד חד מוחא, ומתמן אתמשך ונגיד בכל גופא, ירצה התפשטות הבינה מרישא דזעיר בשש ספי' שבז\"א דהיינו שנמשך מהראש להשקות הגוף. והכונה שמעצם החכמה מתגלפים במציאותה ואח\"כ ממקומה נמשכת להשקות את הגוף דהיינו בנטיעות הגן שהן ו' קצוות שעם הת\"ת הנקרא גוף שבו ו' שבשם שזעיר אנפין הוא הת\"ת כמו שנאריך ביאורו בס' אור יקר. ואמר שמשם מראש ז\"א שבת\"ת שהוא כללות ג' ראשונות שבו נמשכת הבינה להשקות שאר הנטיעות שהן ו' קצוות שבו דהיינו גוף כדפי'. תו אתגליף האי חכמתא כו'. היא בחינת החכמה בעצמה. ולא אמר ואפיק מפני שאין אצילות מתחדשות אלא המשכה שהוא התפשטות אורה דרישא דז\"א דהיינו בחינת גולגלתא הכוללת שלשתן על ז\"א ובה נעשה מוח שני. ההוא נהירו דאתמשך, אפשר היותו מוסב למעלה ואהדר לגבי חכמתא. והיותר נכון שהוא נמשך למטה וירצה ההוא נהירו דאתמשך מניה אלין תרין משיכין דהיינו חכמה הכוללת הבינה והחכמה במציאות חכמה. אתגלפו, פי' נחקקו שתי בחינות אלה לבחינת עצמם שהיא חכמה ובינה ממש. ואין אתגליפו זה כענין גליפו הנזכר למעלה כי למעלה נתגלה להתפשט אל ז\"א וכאן אתגליפו אל בחינת עצמם כדפי'.",
+            "english": "He proceeds to explain their spreading within Zeir Anpin. “And from these all shine” means the three lines—Gedulah, Gevurah, Tiferet, and likewise Netzach, Hod, and Yesod—namely kindness, judgment, and mercy, as he concludes. They do not actually draw nourishment from Keter, because of its great concealment, except through this aspect, the brain of Zeir Anpin, as explained. These are three roots: Chochmah is the root of kindness, Daat the root of mercy, and Binah the root of judgment. “And this Chochmah was engraved,” and so forth, explains the order of the three brains within Zeir Anpin, their being three heads included as one, as explained. He says that Chochmah, which includes three heads, itself became revealed and engraved and emanated Binah from its third aspect. Therefore, concerning this aspect he says “and brought forth,” unlike the other aspects. “And brought forth one river” means Binah, the river emerging from Eden, which is Chochmah. “Emerging” is the expression “brought forth” used here: its emanation to water the garden, the seven plantings, which are the seven days of construction, as explained. “And it entered the head of Zeir Anpin” means the first brain counted from below upward within Zeir Anpin. There “one brain was made, and from there it extended and flowed throughout the body”: Binah’s spreading from the head of Zeir into the six sefirot within Zeir Anpin, extending from the head to water the body. The meaning is that they are engraved from Chochmah’s own being within its existence, and afterward [Binah] extends from its place to water the body—the garden’s plantings, the six extremities with Tiferet called the body, in which is the vav of the Name, for Zeir Anpin is Tiferet, as we shall explain more fully in Or Yakar. He says that from there, from the head of Zeir Anpin within Tiferet, which comprises its first three [sefirot], Binah extends to water the other plantings, its six extremities, the body, as explained. “Again this Chochmah was engraved,” and so forth: this is Chochmah’s own aspect. He does not say “and brought forth,” because no new emanation occurs; rather, it is a drawing forth, the spreading of the light of the head of Zeir Anpin—the skull-aspect comprising all three—over Zeir Anpin, where a second brain is made. “That radiance which extended” may refer backward to Chochmah. More correctly, it continues forward and means that radiance from which these two streams extended: Chochmah comprising Binah and Chochmah within Chochmah’s own existence. “Were engraved” means that these two aspects were engraved as their own aspects, actual Chochmah and Binah. This engraving differs from that mentioned above: above, it became revealed to spread into Zeir Anpin; here they became engraved as their own aspects, as explained."
+          },
+          {
+            "id": "p10",
+            "hebrew": "וענין הגליפה וההתראות הזה הוא כדי להתיחד כדי להאציל מוח שלישי כמו שנבאר בע\"ה. ואתחברן כחד ע\"י חד משיכו וכו'. יען כי לבאר לשון זה צריך לבאר ענין הדעת והוא ענין נכבד מאד וארוך וביאורו יפה לכן ראינו ליחד לו פרק בפני עצמו:",
+            "english": "The purpose of this engraving and manifestation is their union, to emanate a third brain, as we shall explain, God willing. “And they joined as one through one stream,” and so forth: explaining this expression requires explaining Daat. It is a very important and lengthy matter whose explanation deserves attention; we have therefore seen fit to assign it a chapter of its own."
+          }
+        ],
+        "editorialNotes": [
+          "Hebrew follows the retained Sefaria digital witness, version “Pardes Rimonim,” whose source is Hebrew Grimoar and whose license metadata says Public Domain. English is newly translated here. No early printed-edition collation is claimed.",
+          "Cordovero’s local use of Arich Anpin, Atika Kadisha, Zeir Anpin and Daat is preserved; these terms must not be silently replaced by a later Chabad scheme.",
+          "The three relational aspects of receiving, own being and bestowing are not relabeled Keter within Keter, Chochmah within Keter, or inner and outer Keter."
+        ],
+        "limitations": [
+          "This identifies Cordovero’s argument, not a verbatim quotation of Shaar Hayichud’s Keter-within-Keter and simple-will terminology.",
+          "Historical print witnesses were sought but not acquired for collation; the selected witness is digital."
+        ]
+      },
+      {
+        "id": "final-four-pardes-concealed-root-three-columns",
+        "aliases": [],
+        "title": "The concealed root above the three columns",
+        "author": "classical",
+        "authorName": "Rabbi Moshe Cordovero",
+        "workHebrew": "פרדס רמונים",
+        "workEnglish": "Pardes Rimonim",
+        "locatorHebrew": "שער ח, פרק כה, הפרק השלם",
+        "locatorEnglish": "Gate 8, chapter 25, complete chapter",
+        "url": "https://www.sefaria.org/Pardes_Rimmonim.8.25",
+        "status": "Primary Hebrew digital witness; English newly translated.",
+        "scope": "The entire chapter, preserving its preliminary distinctions, quoted words and explanations. The neighboring chapters are retained in the complete-gate evidence. An absent digital diagram is explicitly noted; its full verbal explanation remains present.",
+        "relation": "Directly places Keter itself above the three columns as their concealed root, while assigning actual mediation to Daat. Together with gate3 chapter7 this gives a substantive original source for the distinction developed in Shaar Hayichud21, without pretending Cordovero uses all of the later formulation.",
+        "paragraphs": [
+          {
+            "id": "p01",
+            "hebrew": "הכוונה בפ' זה הוא לבאר ב' בחי' שבהם נבחן האצילות. הבחי' הא' נחלקת לג' בחי'. הא' קראו העולם מושכל והם כ\"ח\"ב, הב' נקרא עולם המורגש והם גדולה גבורה תפארת, הג' קראוה עולם המוטבע והם נה\"י, ובכל א' מג' בחינות אלה מג' ג' ספירות, בזולת המלכו' שהיא המקבלת מן הכל כדפי'. והשנית היא ג\"כ נחלקת לג' בחינות אחרות. והם בחינה ראשונה בחינת הימין והוא בחינת החסד ובה נכללו ג' ספירות והם חכמה חסד נצח, והב' בחינת השמאל והיא בחינת הדין ובה נכללות ג' ספירות והם בינה גבורה הוד, והג' בחינות האמצע והיא בחינת הרחמים ובה נכללו ג' ספירות והם דעת תפארת יסוד. והמלכות מקבלת מכלן וכתר כלול מכלן כאשר ביאר.",
+            "english": "The purpose of this chapter is to explain two ways in which emanation is considered. The first is divided into three aspects: the first is called the intellectual world—Keter, Chochmah, and Binah; the second, the felt world—Gedulah, Gevurah, and Tiferet; and the third, the naturally disposed world—Netzach, Hod, and Yesod. Each of these three aspects contains three sefirot, apart from Malchut, which receives from all, as explained. The second [way] is also divided into three further aspects: first, the right, the aspect of kindness, including Chochmah, Chesed, and Netzach; second, the left, the aspect of judgment, including Binah, Gevurah, and Hod; and third, the middle, the aspect of mercy, including Daat, Tiferet, and Yesod. Malchut receives from all of them, and Keter comprises all of them, as explained."
+          },
+          {
+            "id": "p02",
+            "hebrew": "וענין זה נתבאר בזהר פ' ויחי (דף רט\"ז ע\"ב) דאמר ר' אלעזר לית שכינתא שריא מגו עצבות דכתיב ועתה קחו לי מנגן והיה כנגן המנגן. מנגן מנגן תלת זמני אמאי בגין לאתערא רוחא משלימותא דכלא דהוא רוחא שלימא. ר' אבא אמר תרין. [טז] תנינן מד' סטרין כלא אשתכח. א\"ר אבא וכל שרשין דעלאין ותתאין כלא אחידן בהו. ותנא דא עייל ודא נפיק דא סתים ודא פריש אתאחד חדא בחברתא ואינון אבהן דכלא. ר' שמעון אמר רק באבותיך חשק ה' כתיב באבותיך ממש תלתא, ומשמע דכתיב רק, רק ממש, ומאלין מתפרשן ומתאחדין כל שאר אחרנין וסלקין שמא לאתעטרא עכ\"ל.",
+            "english": "This matter is explained in the Zohar, Vayechi216b: Rabbi Elazar said, “The Shekhinah does not rest amid sadness, as it is written, ‘Now bring me a musician; and when the musician played…’ Why [is the expression] ‘musician/playing’ [mentioned] three times? To arouse a spirit from the completeness of all, which is a complete spirit.” Rabbi Abba said: “Two.” [The witness has a note marker here.] “We have learned: everything exists from four sides.” Rabbi Abba said, “All the roots of the higher and lower [worlds] are held in them.” It was taught: “This enters and this goes out; this is concealed and this manifest. One joins the other, and they are the fathers of all.” Rabbi Shimon said, “It is written, ‘Only in your fathers did the Lord delight’—in your fathers, literally: three. The wording ‘only’ indicates precisely ‘only.’ From these all the others branch out and are united, and the Name ascends to be crowned.” This concludes the quotation."
+          },
+          {
+            "id": "p03",
+            "hebrew": "ופי' כי בענין אלישע הנז' בכתוב ג' נגונין. ור' אלעזר פירש שרומזים אל התפארת בהיותו כלול מג' אבות וזהו אמרו לאתערא רוחא משלימותא דכלא, וכוון אל מה שהיה צריך אלישע רוח נבואה שלא היה לו, היה צריך התעוררות מהתפארת הנקרא רוח, ובהיותו שלם עם הגדולה והגבורה הוא רוח שלם כולל כל הבחינות שהם חסד דין ורחמים כדי שתחול על אלישע רוח נבואה מן הימין ומן השמאל ומן האמצע בסוד משך השפע אל הנצח וההוד שהם מקום הנבואה והיסוד שהוא המיחדם, וזה ענין ג' נגונים שהם כנגד ג' אבות כלולים בתפארת הנקרא רוח ונשפע למלכות שהיא נקראת נבואה. וזהו סוד רוח נבואה ת\"ת ומלכות מתיחדים ע\"י הנצח וההוד, ת\"ת אל הימין ומלכות אל השמאל, ושניהם מתיחדים ע\"י היסוד בסוד יאהדונה\"י כמו שנבאר בשער השמות בפ\"ב וכמו שביארנו לעיל בפרק כ\"ג. ור' אבא חלק על ר' אלעזר משום דסבירא ליה שאין בכתוב כ\"א ב' נגונין כי ועתה קחו לי מנגן אינו מן המנין כי הוא ספור דברים בעלמא והעקר הוא והיה כנגן המנגן שהם ב' נגונים, וז\"ש רבי אבא אמר תרין פי' ב' נגונים לבד, וחלק עליו ג\"כ שאין כללות האצילות בשלש אלא בד' ונכללות בשתים והם חסד גבורה ת\"ת ומלכות כי הת\"ת מתייחד עם המלכות וחסד עם הגבורה.",
+            "english": "The explanation is that the verse about Elisha mentions three [expressions of] music. Rabbi Elazar interprets them as referring to Tiferet when it includes the three patriarchs. This is what he means by “to arouse a spirit from the completeness of all.” Elisha needed the spirit of prophecy, which he lacked; he needed an arousal from Tiferet, called spirit. When it is complete with Gedulah and Gevurah, it is a complete spirit embracing kindness, judgment, and mercy, so that a spirit of prophecy should rest upon Elisha from the right, left, and middle, through the flow’s extension to Netzach and Hod, the place of prophecy, and Yesod, which unites them. This is the meaning of the three [expressions of] music: the three patriarchs included in Tiferet, called spirit, which is bestowed upon Malchut, called prophecy. This is the mystery of the spirit of prophecy: Tiferet and Malchut are united through Netzach and Hod, Tiferet to the right and Malchut to the left; both unite through Yesod in the combined Name Y-A-H-D-V-N-H-Y, as we shall explain in the Gate of Names, chapter2, and as we explained above in chapter23. Rabbi Abba disagrees with Rabbi Elazar: he holds that the verse contains only two [expressions of] music, because “Now bring me a musician” does not count; it is merely narrative. The essential wording is “and when the musician played,” two [expressions of] music. Thus “Rabbi Abba said: two” means only two. He also disagrees that the whole of emanation is included in three; rather, it is included in four, which are comprised within two: Chesed, Gevurah, Tiferet, and Malchut, for Tiferet unites with Malchut, and Chesed with Gevurah."
+          },
+          {
+            "id": "p04",
+            "hebrew": "והנה בהיותם נכללים בשתים שהם שני נגונים אז הי' הנבואה שורה על אלישע. וזהו אמרו תנינן מד' סטרין כלא אשתכח. פי' שכל הנמצאים מורכבים מד' יסודות אלו הרוחניים. והוסיף עוד מימרא דר' אבא אחריו להורות שדעת ר' אבא שבד' אלו נכללים כל האצילות, וז\"ש וכל שרשין דעלאין ותתאין כולהו אחידן בהו פי' בד' אלו נכללים הכל. ותאנא וכו'. הוסיף לבאר היאך הם ד' ונכללים בשתים, כי דא עייל ודא נפיק, פי' החסד מלאכתו לכנס ולקרב והשמאל לפזר ולרחק, כאמרם שמאל דוחה וימין מקרבת, ולכן צריך ליחדם ולהמזיגם אל המיצוע. דא סתים ודא פריש פי' הת\"ת הוא מתעלם והמלכות מתגלה ולכן צריך ליחדם כדי לגלות הנעלם מתוך הנגלה וזהו אתאחד חדא בחברתה. פי' להיותם ד' נכללות בשתי כוחות אל המיצוע. ואנון אבהן דכלא, פי' שארבעה אלו הם האבות ושרש לאצילות, הכוונה שבד' בחינות האלה נכלל הכל. ורבי שמעון חלק על רבי אבא ואמר שהכל נכלל בחסד גבורה ת\"ת שהם חסד דין ורחמים כי המלכות מקבלת מהם והיא מכללם לא שתהיה בחינה ד' בפ\"ע, וז\"ש באבותיך ממש אבות שלשה שהם אברהם יצחק ויעקב דהיינו הגדולה והגבורה והתפארת שהם החסד והדין והרחמים. תלתא דוקא ולא ד' כמו שפי' ר' אבא. ומשמע דכתיב רק. פי' שכוון הכתוב לשלול דעת רבי אבא באמרו רק, כלומר אלו ולא אחרים עמהם שבג' אלו לבד נכלל הכל. ומאלין מתפרשן. פי' ואע\"פ שיראה לכאורה כי בחינת המלכות בחינה מיוחדת בפ\"ע, אינה ראיה. כי היא נכללת באלו ומאלו הג' היא מסתעפת ולא שתהיה בחינה בפ\"ע כפי הנראה. ע\"כ.",
+            "english": "When they were included within two, the two [expressions of] music, prophecy rested upon Elisha. This is what “We have learned: everything exists from four sides” means: all beings are composed of these four spiritual elements. [The text] adds another statement of Rabbi Abba to indicate that, in his view, these four include all of emanation. Thus “all the roots of the higher and lower [worlds] are held in them” means that all are included within these four. “It was taught,” and so forth, further explains how they are four included within two. “This enters and this goes out”: Chesed’s work is to gather in and draw near, whereas the left disperses and distances, as they said, “The left pushes away and the right draws near.” They must therefore be united and blended into a middle [measure]. “This is concealed and this manifest”: Tiferet is concealed and Malchut revealed; they must therefore be united to reveal the concealed through the revealed. Thus “one joins the other” means that, as four, they are included in two powers toward mediation. “And they are the fathers of all” means that these four are the fathers and root of emanation: everything is included in these four aspects. Rabbi Shimon disagrees with Rabbi Abba and says that everything is included in Chesed, Gevurah, and Tiferet—kindness, judgment, and mercy—because Malchut receives from them and is included in them, rather than being a fourth, independent aspect. “In your fathers, literally” means the three patriarchs, Abraham, Isaac, and Jacob: Gedulah, Gevurah, and Tiferet, kindness, judgment, and mercy. Precisely three, not four as Rabbi Abba explains. “The wording ‘only’ indicates…” means that Scripture intends to exclude Rabbi Abba’s view by saying “only”: these and no others together with them, since everything is included in these three alone. “From these they branch out”: although Malchut apparently seems an independent aspect, this is no proof, for it is included in these and branches from these three, rather than being an independent aspect as it appears. This concludes the explanation."
+          },
+          {
+            "id": "p05",
+            "hebrew": "והנה מתוך המאמר הזה מתבאר היות האצילות כלו נכלל בג' בחינות אלה שהם חסד דין רחמים דהיינו קו ימין קו השמאל קו האמצע. עוד ביאר הענין הזה רבי אלעזר בפ' שמות (דף י\"ד) וז\"ל הא תנינן בעשרה מאמרות נברא העולם, וכד תסתכל תלתא אינון ועלמא בהון אתברי בחכמה ובתבונה ובדעת עכ\"ל לענייננו.",
+            "english": "From this passage it becomes clear that all of emanation is included in these three aspects: kindness, judgment, and mercy—the right, left, and middle lines. Rabbi Elazar further explains this in Shemot14: “We have learned that the world was created through ten utterances; when you examine [them], they are three, and through them the world was created: through Chochmah, Tevunah, and Daat.” This concludes the quotation relevant to our subject."
+          },
+          {
+            "id": "p06",
+            "hebrew": "והנה ג' אלה הם ג' מדרגות שהם חסד דין ורחמים. אמנם הם שרשים ובהם נעלמים הענפים שהם ג' וג' כמו שבארנו. וראוי לדקדק למה אינם נכללים בכתר חכמה ובינה שהם שרשים אל ג' קוים כמבואר בשער סדר האצילות. ודעת מאי בעא הכא. והטעם הוא מפני שבכתר לא שייך לא דין ולא רחמים מפני שהרחמים נכללים מדין וחסד שהם קו המיצוע והכתר הוא סוד חסד ורחמים שאין בו תערובת דין כלל ולכן לא יצדק אמרנו בו שהוא קו הרחמים באמיתות. והדעת הוא בחינת הת\"ת קודם התפשטותו. בערך בחינתו בכתר בין חכמה ובינה בסוד ההכרעה כמו שיתבאר בשער הבא. ולכן כשנרצה לכלול הבחינה השנית שהוא בחינת הרחמים אין אנו יכולין לכללו בכתר בעצם כי לא יצדק מן הטעם שבארנו. אמנם נוכל לכללו בדעת שהוא בחי' הת\"ת ובחי' הכתר דהיינו הת\"ת המתעלה עד כתר ובעלותו שם במציאותן העליון נמצא שהוא שורש וכללות הרחמים בקצת דין הנכלל עמו. אבל הכתר בעצמו הוא שורש נעלם בו יוכללו ג' הבחינות בהעלם כדמיון הסתר והעלם הענפים הנאצלים בהמאציל. ולכן מפני זה לא יצדק בו דין כדפי' לעיל בפ\"ג. ועתה לפי זה נמצאו הספי' נכללות ונבחנות בג' בחינות לרחבם ולארכם עם היות שאין בהם לא אורך ולא רוחב כזה:",
+            "english": "These three are the three levels of kindness, judgment, and mercy. They are roots, however, within which the branches are concealed, three [branches] in each [root], as explained. We should ask why they are not included within Keter, Chochmah, and Binah, the roots of the three lines as explained in the Gate of the Order of Emanation. What is Daat doing here? The reason is that neither judgment nor mercy [in its mediating sense] applies to Keter, because mercy comprises judgment and kindness as the middle line, whereas Keter is kindness and mercy with no admixture of judgment at all. It would therefore not be true to call it the line of mercy in the proper sense. Daat is the aspect of Tiferet before its spreading, considered in its aspect within Keter between Chochmah and Binah, through mediation, as will be explained in the next gate. Therefore, when we wish to include the second [way of consideration], the aspect of mercy, we cannot include it within Keter itself, for the reason explained. We can, however, include it within Daat, the aspect of Tiferet and the aspect of Keter: Tiferet ascending to Keter. When it ascends there in its higher existence, it is found to be the root and inclusive principle of mercy with a little judgment included with it. Keter itself, however, is a concealed root within which the three aspects are included in concealment, like the concealment and hiddenness of emanated branches within their Emanator. For this reason, judgment does not apply to it, as explained above in chapter3. Accordingly, the sefirot are included and considered under three aspects in their breadth and length, although they possess neither length nor breadth, as follows:"
+          },
+          {
+            "id": "p08",
+            "hebrew": "הרי שלשה על שלשה. כתר חכמה בינה עולם מושכל, גדולה גבורה תפארת עולם מורגש, נצח הוד יסוד מלכות עולם מוטבע. הרי בחינתם נחלקת לרוחב. ולאורך הם חכמה גדולה נצח הרי עולם החסד, בינה גבורה הוד הרי עולם הדין, דעת ת\"ת יסוד הם עולם הרחמים. ולמעלה מהם כתר כלול כל שלשה בחינות כמו שהוא כולל ג' ראשונות ובהיות כלול מן הדין שהרי הוא כלול מהבינה שהוא שורש הדין ולא יחייב הענין הזה בו הדין כלל כמו שבארנו בפ\"ג. ולמטה מכלם מלכות כוללת ג' בחינות שהיא הכוללת כל הספירות כנודע. נמצא לפ\"ז כי חכמה ובינה ודעת שהוא במקום הכתר סוד הפעולות בכח, וגדולה וגבורה ת\"ת סוד הפעולות בפועל, נצח הוד יסוד הם השלוחים הפועלים הפעולות. נמצא לפ\"ז שכתר נשמה לת\"ת בסוד דעת, והחכמה נשמה לגדולה, ובינה נשמה לגבורה, וחסד נשמה לנצח, וגבורה נשמה להוד, ות\"ת נשמה ליסוד, ויסוד המקבל משלשתן נשמה למלכות הכלולה מכלם:",
+            "english": "Thus there are three upon three: Keter, Chochmah, and Binah—the intellectual world; Gedulah, Gevurah, and Tiferet—the felt world; Netzach, Hod, Yesod, and Malchut—the naturally disposed world. This is their division across their breadth. Along their length, Chochmah, Gedulah, and Netzach constitute the world of kindness; Binah, Gevurah, and Hod the world of judgment; and Daat, Tiferet, and Yesod the world of mercy. Above them is Keter, comprising all three aspects, just as it comprises the first three [sefirot]. Its inclusion of judgment, since it includes Binah, the root of judgment, does not entail judgment in Keter at all, as we explained in chapter3. Beneath them all is Malchut, comprising three aspects, for it includes all the sefirot, as is known. Accordingly, Chochmah, Binah, and Daat, which is in the place of Keter, are the mystery of actions in potential; Gedulah, Gevurah, and Tiferet are actions in actuality; and Netzach, Hod, and Yesod are the agents performing those actions. Thus Keter is a soul to Tiferet through Daat; Chochmah is a soul to Gedulah; Binah, a soul to Gevurah; Chesed, a soul to Netzach; Gevurah, a soul to Hod; Tiferet, a soul to Yesod; and Yesod, receiving from all three, is a soul to Malchut, which includes them all."
+          }
+        ],
+        "editorialNotes": [
+          "Hebrew follows the retained Sefaria digital witness, version “Pardes Rimonim,” whose source is Hebrew Grimoar and whose license metadata says Public Domain. English is newly translated here. No early printed-edition collation is claimed.",
+          "Cordovero’s local use of Arich Anpin, Atika Kadisha, Zeir Anpin and Daat is preserved; these terms must not be silently replaced by a later Chabad scheme.",
+          "The three relational aspects of receiving, own being and bestowing are not relabeled Keter within Keter, Chochmah within Keter, or inner and outer Keter.",
+          "The source has an empty paragraph between the diagram introduction and its verbal explanation. The absent diagram is not reconstructed. Its complete following verbal explanation is translated.",
+          "The word “second” in paragraph6 refers back to the second way of considering emanation introduced in paragraph1, the three columns, rather than a new unmentioned degree of Keter.",
+          "Paragraph8 groups Malchut with the naturally disposed world, while paragraph1 lists Netzach, Hod and Yesod and treats Malchut separately. Both formulations are retained."
+        ],
+        "limitations": [
+          "This identifies Cordovero’s argument, not a verbatim quotation of Shaar Hayichud’s Keter-within-Keter and simple-will terminology.",
+          "Historical print witnesses were sought but not acquired for collation; the selected witness is digital."
+        ]
       },
       {
         "id": "supplement-rebbe-11200014645",
@@ -108411,7 +108643,7 @@
         "limitations": []
       }
     ],
-    "revision": "e4dba827218e"
+    "revision": "6291d52e8b1d"
   },
   "referenceDiscussions": {
     "entries": [
@@ -108834,6 +109066,8 @@
         "referenceId": "ch12-reference-elsewhere",
         "discussionIds": [
           "remaining-opening-likut-scholar-trace",
+          "final-four-ch12-rashab5647-memory-short-teaching",
+          "final-four-ch12-rashab5647-published-autograph-note",
           "opening-casting-trace",
           "opening-unchanged-light",
           "rebbe-igrot2-p395-396-reshimu-analogies"
@@ -108905,7 +109139,8 @@
           "kabbalah-etz-limits-of-inquiry",
           "remaining-middle-etz39-upper-union-warning",
           "opening-relative-labels",
-          "remaining-middle-chatuna-inner-malchut-warning"
+          "remaining-middle-chatuna-inner-malchut-warning",
+          "final-four-rashab-samechvav173-infinite-light"
         ]
       },
       {
@@ -108926,6 +109161,8 @@
       {
         "referenceId": "ch21-pardes",
         "discussionIds": [
+          "final-four-pardes-concealed-crown-three-brains",
+          "final-four-pardes-concealed-root-three-columns",
           "kabbalah-pardes-three-crown-channels",
           "remaining-middle-pardes-peace-three-aspects",
           "remaining-middle-pardes-inner-outer-crown",
@@ -109156,7 +109393,7 @@
         ]
       }
     ],
-    "revision": "1404f6c89b65"
+    "revision": "f50a63161a64"
   },
   "referenceResolutions": {
     "schemaVersion": 1,
@@ -109267,13 +109504,13 @@
       {
         "referenceId": "ch07-reference-etz-chaim",
         "identificationType": "qualified",
-        "finding": "Etz Chaim establishes the lowest emanator-aspect becoming the next crown, and the rule of repeated descent. An Alter Rebbe discourse from 1812 recorded by the Mitteler Rebbe explicitly repeats the Malchut-of-Ein-Sof/Adam-Kadmon and Malchut-of-Adam-Kadmon/Keter links and names the Gate of General Principles. This confirms the early Chassidic formulation, but the precise printed Etz Chaim passage underlying the combined chain remains unproved.",
+        "finding": "Etz Chaim’s crown argument explicitly joins the higher Malchut and lower Keter and explains “I am first and I am last.” This principle is confirmed in the early Korets 1784 printing, in the Gate of ABiYA, chapter 1. The same printing’s opening Gate of General Principles has thirteen chapters and does not supply the specific Malchut-of-Ein-Sof / Keter-of-Adam-Kadmon formulation. The Mitteler Rebbe’s presentation can be an authorial synthesis rather than a verbatim quotation; its precise opening-gate locator remains unconfirmed.",
         "target": {
           "work": "Etz Chaim",
-          "locator": "Gate of the Expositions of ABiYA, gate 42, chapter 1, concluding Keter argument",
-          "url": "https://www.sefaria.org/Sefer_Etz_Chaim.42.1"
+          "locator": "Gate of ABiYA, chapter 1 (modern gate 42); Korets 1784, printed folios 113b–114a, reader images 240–241",
+          "url": "https://viewer.rsl.ru/ru/rsl01006728221?page=241"
         },
-        "remainingLimit": "The 13-chapter Gate of General Principles in the checked digital corpus does not furnish the precise whole chain. The early printed Korets 1782 and Shklov 1800 witnesses were identified but could not be retrieved from the linked HebrewBooks scans (HTTP 403). Their layout and exact passage have not been collated. The 1812 discourse’s named-gate clause directly introduces the second contraction; it does not prove every preceding link is quoted verbatim from that gate.",
+        "remainingLimit": "The opening-gate wording is not verified as the exact historical locator of this argument. Korets 1784 positively confirms that its opening Gate of General Principles is the familiar thirteen-chapter text. The early Alter Rebbe discourse recorded by the Mitteler Rebbe explicitly names the first two transitions, but remains evidence for the Chassidic application rather than an independent Etz Chaim textual location. No claim is made that every link in the chapter’s orientation must appear verbatim in one older passage. The remaining problem concerns the specified first transition and named source location, not the legitimacy of the connected-order interpretation.",
         "chapterNumber": 7,
         "label": "Etz Chayim’s opening account and Shaar HaKelalim",
         "paragraphIds": [
@@ -109401,14 +109638,14 @@
       },
       {
         "referenceId": "ch12-reference-elsewhere",
-        "identificationType": "qualified",
-        "finding": "An extended primary counterpart is located in Likkutei Torah, Additions to Vayikra 53 c–53 d: the scholar retains all the depth while reciting the concise Mishnah, and the trace conceals only from the recipient. The unnamed “elsewhere” in Shaar Hayichud still cannot be identified uniquely from that close correspondence alone.",
+        "identificationType": "located",
+        "finding": "The explanatory source chain is documented by the Rashab’s published autograph-margin reference in Sefer HaMaamarim 5647, p.48: it explicitly names both Likkutei Torah’s explanation of Otzrot Chaim and Shaar Hayichud chapter 12 at the matching discussion. Likkutei Torah 53c–53d contains the full scholar/Mishnah and concealed-trace argument. This identifies an explicitly linked explanatory tradition, rather than relying on thematic resemblance alone; it does not recover one unique earlier manuscript intended by the unnamed “elsewhere”.",
         "target": {
-          "work": "Likkutei Torah, Additions to Vayikra",
-          "locator": "Explanation of “To understand what is written in Otzrot Chaim,” section 5, 53 c–53 d",
-          "url": "https://www.chabadlibrary.org/books/4001380306"
+          "work": "Likkutei Torah; Sefer HaMaamarim 5647",
+          "locator": "Additions to Vayikra 53c–53d; Rashab, “Lehavin Mah SheKatuv Ani Havayah Lo Shaniti,” section 7, pp.48–49, with the published autograph-margin note on p.48",
+          "url": "https://media.col.org.il/files/uploads/original/2019/03/5ca0693854085_1554016568.pdf?ff=ch12#page=17"
         },
-        "remainingLimit": "The compilation appeared after Shaar Hayichud; textual correspondence alone does not establish the direction of dependence or unique intended antecedent. This resolves the relevant argument for study but preserves the genuine unnamed-cross-reference limit.",
+        "remainingLimit": "The edition reports the autograph marginal reference; the underlying handwritten leaf was not independently inspected. The later publication of Likkutei Torah does not date the original discourse. The earlier recension and teacher-language aside support the transmission family, but do not establish a unique manuscript or direction of textual dependence. A separate Vayeshev discourse reference has an unreadable year; the nearby Masei date must not be transferred to it.",
         "chapterNumber": 12,
         "label": "Other extended explanations of contraction",
         "paragraphIds": [
@@ -109416,6 +109653,8 @@
         ],
         "discussionIds": [
           "remaining-opening-likut-scholar-trace",
+          "final-four-ch12-rashab5647-memory-short-teaching",
+          "final-four-ch12-rashab5647-published-autograph-note",
           "opening-casting-trace",
           "opening-unchanged-light",
           "rebbe-igrot2-p395-396-reshimu-analogies"
@@ -109424,6 +109663,8 @@
           "remaining-opening-likut-scholar-trace"
         ],
         "laterDiscussionIds": [
+          "final-four-ch12-rashab5647-memory-short-teaching",
+          "final-four-ch12-rashab5647-published-autograph-note",
           "opening-casting-trace",
           "opening-unchanged-light",
           "rebbe-igrot2-p395-396-reshimu-analogies"
@@ -109645,13 +109886,13 @@
       {
         "referenceId": "ch17-reference-limit-speech",
         "identificationType": "qualified",
-        "finding": "Etz Chaim 1:2 and 1:5 locate genuine limits on inquiry into the inwardness of Adam Kadmon and the relative levels discussed. The Mitteler Rebbe’s Wedding Discourses, pp. 407–408, explicitly apply the warning to inward Malchut of Ein Sof, distinguishing it from the outward aspect that contracts into the kav. That edition’s note 117 adds a precise trail to Etz Chaim 39:4, which restricts discussion of the higher union above Abba and Imma. These sources clarify the intended distinction, but no inspected Etz Chaim passage states the full Malchut-of-Ein-Sof wording.",
+        "finding": "Etz Chaim 1:2 and 1:5 state limits on inquiry at explicitly named levels. The Mitteler Rebbe’s Wedding Discourses 407–408 explain the inward/outward distinction intended by his Malchut-of-Ein-Sof warning. A newly checked direct Rashab repetition, Hemshech 5666 pp.172–173, places the same warning within the distinction between Or Ein Sof and the Divine Essence. These sources clarify the application, but no inspected Etz Chaim passage states the precise Malchut-of-Ein-Sof sentence.",
         "target": {
           "work": "Etz Chaim",
           "locator": "Gate 1, branch 2 concluding paragraph and branch 5 inquiry objection/answer",
           "url": "https://www.sefaria.org/Sefer_Etz_Chaim.1.2.8"
         },
-        "remainingLimit": "The authorial parallel establishes the inward/outward distinction in the Mitteler Rebbe’s own teaching. The Etz Chaim passages state their warnings at other explicitly named levels; a literal identification of the precise Malchut-of-Ein-Sof attribution remains unproved.",
+        "remainingLimit": "The warning is directly documented in the Mitteler Rebbe’s and Rashab’s explanations. A literal historical Etz Chaim locator for its Malchut-of-Ein-Sof wording remains unproved. Etz Chaim’s references to Adam Kadmon, and a separate Rebbe discussion of Keter of Atzilut, have their own relative frames; those names cannot be silently equated with Malchut of Ein Sof.",
         "chapterNumber": 17,
         "label": "The limitation on speaking of Malchut of Ein Sof",
         "paragraphIds": [
@@ -109662,7 +109903,8 @@
           "kabbalah-etz-limits-of-inquiry",
           "remaining-middle-etz39-upper-union-warning",
           "opening-relative-labels",
-          "remaining-middle-chatuna-inner-malchut-warning"
+          "remaining-middle-chatuna-inner-malchut-warning",
+          "final-four-rashab-samechvav173-infinite-light"
         ],
         "primaryDiscussionIds": [
           "remaining-middle-etz-inner-adam-inquiry",
@@ -109671,7 +109913,8 @@
         ],
         "laterDiscussionIds": [
           "opening-relative-labels",
-          "remaining-middle-chatuna-inner-malchut-warning"
+          "remaining-middle-chatuna-inner-malchut-warning",
+          "final-four-rashab-samechvav173-infinite-light"
         ]
       },
       {
@@ -109730,26 +109973,30 @@
       },
       {
         "referenceId": "ch21-pardes",
-        "identificationType": "qualified",
-        "finding": "Pardes 7:2 gives three channels from Keter; its entry “Shalom” explicitly attributes three aspects and mediation to Keter, and 28:6 distinguishes inward Keter united with its Cause from the outward aspect united with Chochmah. These are genuine components of the discussion. The exact combined attribution—Keter within Keter undivided, with three columns beginning at Chochmah within Keter—has not been located. Rashab explicitly develops the inward/outer distinction, but does not establish the missing Pardes wording.",
+        "identificationType": "located",
+        "finding": "Pardes Rimonim 3:7 distinguishes Keter's concealed being from Chochmah within Keter, places three intellectual roots within that Chochmah, and traces the three lines from them. Chapter 8:25 places Keter itself above the columns as their concealed root. This locates the source argument developed in Shaar Hayichud 21; the labels Keter within Keter and the account of simple will and hidden reason are the Mitteler Rebbe's explanatory formulation, rather than a verbatim Pardes quotation.",
         "target": {
           "work": "Pardes Rimonim",
-          "locator": "Gate 7 chapter 2; gate 23 chapter 21 entry Shalom; gate 28 chapter 6 paragraphs 3–8",
-          "url": "https://www.sefaria.org/Pardes_Rimmonim.28.6.3-8"
+          "locator": "Gate 3, chapter 7, especially paragraphs 6-9; gate 8, chapter 25, especially paragraphs 6 and 8",
+          "url": "https://www.sefaria.org/Pardes_Rimmonim.3.7"
         },
-        "remainingLimit": "The exact combined inner-Keter/three-columns attribution remains unlocated. Pardes 28’s first/third/final aspects must not be silently relabeled Keter within Keter or Chochmah within Keter. Dvar Malchus’s Pardes 1:2 footnote supports the distinct nature of the middle line. The next inner/outer-Keter assertion has its own footnote to later Chassidic sources. Adjacent footnotes must not be merged.",
+        "remainingLimit": "The located passages establish a source argument, not the exact later wording. Cordovero does not here name Keter within Keter as simple will beyond hidden reason. Cordovero's three relational aspects must not be silently equated with the Mitteler Rebbe's two Keter levels. The new argument rests on explicitly named Chochmah within Keter and the concealed root above columns, rather than that artificial relabeling. The digital witnesses agree on the decisive clauses but are not established as independent manuscript or print witnesses. No early printed-edition collation is claimed. The digital witness omits the diagram after 8:25 paragraph 6; the entire following verbal explanation is retained and translated.",
         "chapterNumber": 21,
         "label": "Pardes on the inward crown and the division into columns",
         "paragraphIds": [
           "sy-f124b-p002-en-001"
         ],
         "discussionIds": [
+          "final-four-pardes-concealed-crown-three-brains",
+          "final-four-pardes-concealed-root-three-columns",
           "kabbalah-pardes-three-crown-channels",
           "remaining-middle-pardes-peace-three-aspects",
           "remaining-middle-pardes-inner-outer-crown",
           "middle-ab-1668"
         ],
         "primaryDiscussionIds": [
+          "final-four-pardes-concealed-crown-three-brains",
+          "final-four-pardes-concealed-root-three-columns",
           "kabbalah-pardes-three-crown-channels",
           "remaining-middle-pardes-peace-three-aspects",
           "remaining-middle-pardes-inner-outer-crown"
@@ -110563,13 +110810,13 @@
         "laterDiscussionIds": []
       }
     ],
-    "revision": "a1a373477cca"
+    "revision": "c17e6d20c4ff"
   },
   "courseMaterials": {
     "schemaVersion": 1,
-    "revision": "376e4e20f140",
+    "revision": "8d5464666a77",
     "courseRevision": "3498c40765cd",
-    "sourceDiscussionRevision": "27d3583f8a39",
+    "sourceDiscussionRevision": "779177b036d4",
     "items": [
       {
         "courseId": "foundations",
@@ -110593,13 +110840,13 @@
           "files": {
             "pdf": {
               "file": "shaar-hayichud-foundations-student-workbook.pdf",
-              "bytes": 3178977,
-              "sha256": "83eb240a6ebf50d454505274a207c241823247592b325b1343fba90f0e6cfc74"
+              "bytes": 3180596,
+              "sha256": "0667ff0d1b1318bc3c8e7a13eafb4e9d84e4f7889c27390636f2aa4bbe62ccf7"
             },
             "docx": {
               "file": "shaar-hayichud-foundations-student-workbook.docx",
-              "bytes": 413712,
-              "sha256": "4b7016e8e70c4306a29708530850d64a7e1e8b943fac551d99c12281dee5c535"
+              "bytes": 414016,
+              "sha256": "bc2cff3498cabc87656ebd1d29dc5c3441e643a1d8eaf7aec3a18db4b81a39fa"
             }
           }
         },
@@ -110623,13 +110870,13 @@
           "files": {
             "pdf": {
               "file": "shaar-hayichud-foundations-teacher-guide.pdf",
-              "bytes": 3537971,
-              "sha256": "d743142a175c3541f9370015a109c6042e47c0ed6ba987a6b7d0bc7d01d574fe"
+              "bytes": 3539594,
+              "sha256": "dbd60777d59c7cc82f2b48a9c605bef53729bdd356733d3cbe8927a8696ab5a0"
             },
             "docx": {
               "file": "shaar-hayichud-foundations-teacher-guide.docx",
-              "bytes": 439153,
-              "sha256": "ca76eaf857b57114184a23ae14632605404552acfe07be59aa8d8433192cd057"
+              "bytes": 439453,
+              "sha256": "0f8e06314451ec4741c9e13839d907146d9c0ae2f7f9f3ab1da8ab8fd7d28c3f"
             }
           }
         }
@@ -110638,7 +110885,7 @@
         "courseId": "closer-study",
         "workbook": {
           "title": "Shaar Hayichud Closer study Student Workbook",
-          "pages": 501,
+          "pages": 514,
           "lessonPages": {
             "closer-study-01": 3,
             "closer-study-02": 9,
@@ -110662,19 +110909,19 @@
           "files": {
             "pdf": {
               "file": "shaar-hayichud-closer-study-student-workbook.pdf",
-              "bytes": 5859042,
-              "sha256": "0a7759d63e837e266199974696c4478b3fc21b29bbd93e82053d530463d8d2fa"
+              "bytes": 5986349,
+              "sha256": "082a02b5e2dd4ea5bceacfd23bf6c5bd5ced3e4287860641d102d85216cef3b1"
             },
             "docx": {
               "file": "shaar-hayichud-closer-study-student-workbook.docx",
-              "bytes": 747145,
-              "sha256": "1d55a2d6996d66a0fa86867b009345379320ba993b3f350abff5d9545cde99ea"
+              "bytes": 771467,
+              "sha256": "83d115eba851cc4da8d34cae3117841dadb19fd66fbd0c08600c50390b95b662"
             }
           }
         },
         "teacherGuide": {
           "title": "Shaar Hayichud Closer study Teacher Guide",
-          "pages": 510,
+          "pages": 523,
           "lessonPages": {
             "closer-study-01": 3,
             "closer-study-02": 9,
@@ -110698,13 +110945,13 @@
           "files": {
             "pdf": {
               "file": "shaar-hayichud-closer-study-teacher-guide.pdf",
-              "bytes": 6501956,
-              "sha256": "02df7a33c125641bd5cb330287a9127eb9777edd59f24ef29955c6799f3833cb"
+              "bytes": 6629931,
+              "sha256": "980281f456184644daf441782abd07e109d9279f5015367cdf87372ad2284065"
             },
             "docx": {
               "file": "shaar-hayichud-closer-study-teacher-guide.docx",
-              "bytes": 785201,
-              "sha256": "7aa38d0a3ca55c1c189fa7e1289126452977c9eabbdce9e43160a6a301cea21e"
+              "bytes": 809376,
+              "sha256": "6a131599dd712a59fb4ef6c9dc16002c6641564b596550bc9288e89bf73bae90"
             }
           }
         }
@@ -110737,13 +110984,13 @@
           "files": {
             "pdf": {
               "file": "shaar-hayichud-in-depth-student-workbook.pdf",
-              "bytes": 4998119,
-              "sha256": "5ac796dec175bc1ce507740e36634a9dc4088a397910ca3e3f00b325c8a37127"
+              "bytes": 4998135,
+              "sha256": "e29272e82d77e557f9e95103dfafc2df81d0f0bc3c2f2c8eef8486f04b9f928d"
             },
             "docx": {
               "file": "shaar-hayichud-in-depth-student-workbook.docx",
-              "bytes": 556475,
-              "sha256": "a6937978f843fb0d9eb7fcc05bb2cd6490eba9238e096ba8372e2914bcb42d09"
+              "bytes": 556474,
+              "sha256": "c112956dbec96701effd6841ddd7069869859cad419cbf763f95280d4220a322"
             }
           }
         },
@@ -110773,13 +111020,13 @@
           "files": {
             "pdf": {
               "file": "shaar-hayichud-in-depth-teacher-guide.pdf",
-              "bytes": 5589429,
-              "sha256": "8854c612d975b149cd80a4026ef554586c5a810350f8ed3e268779fbe1e32779"
+              "bytes": 5589436,
+              "sha256": "1f0d921a40e23c85a589637168751bdfdbc5a4bafbbe911f3c82a5ec7e3c7ef5"
             },
             "docx": {
               "file": "shaar-hayichud-in-depth-teacher-guide.docx",
-              "bytes": 592635,
-              "sha256": "fbaf62e7fb673a6c0d82be732d5102e410d9aa71203d42bdce66dfba7a08855d"
+              "bytes": 592633,
+              "sha256": "d5e99daf482f0ca4dd316683b9f0d500c4b76d1e20f4488707332d1caf255c7b"
             }
           }
         }
@@ -110789,20 +111036,20 @@
   },
   "lessonDecks": {
     "schemaVersion": 1,
-    "revision": "f452d961fb4d",
+    "revision": "4bcd3cd6c849",
     "courseRevision": "3498c40765cd",
     "courseFiles": [
       {
         "courseId": "foundations",
         "file": "shaar-hayichud-foundations-lesson-slides.zip",
-        "bytes": 9446355,
-        "sha256": "97b874c552067de50fc0928b2e0233694e33accc5fa9d80fd20ded3d633b9a38"
+        "bytes": 9450050,
+        "sha256": "0fc7435fecec93db3e4a4af1e080688a8faf5840a80796c85286e8bbe0cbdef6"
       },
       {
         "courseId": "closer-study",
         "file": "shaar-hayichud-closer-study-lesson-slides.zip",
-        "bytes": 18122093,
-        "sha256": "1f0c257502c48e2728902285f8cef6143270fd72b0dc59e741ec90553467617a"
+        "bytes": 18616296,
+        "sha256": "fdb88be97857c8e3846679a9cc421697ede3be1f65c1c85087d3c36d8b31332a"
       },
       {
         "courseId": "in-depth",
@@ -110858,20 +111105,20 @@
         "lessonId": "closer-study-03",
         "courseId": "closer-study",
         "title": "A connected order and an unchanged source",
-        "pages": 208,
+        "pages": 209,
         "audienceSlides": 12,
         "appendixStartsAt": 31,
-        "sourceRevision": "df49e3dc7acb",
+        "sourceRevision": "78b236ad7c61",
         "files": {
           "pdf": {
             "file": "shaar-hayichud-closer-study-03-slides.pdf",
-            "bytes": 1282047,
-            "sha256": "d7de3af621998768fa11634888a53c881fecb171da92a7f3fc5d32eda34a863f"
+            "bytes": 1288159,
+            "sha256": "7779463c2af090c32d35d532e85ff57173c4f72ec2c2c23c1eb57bb6422cdef2"
           },
           "pptx": {
             "file": "shaar-hayichud-closer-study-03-slides.pptx",
-            "bytes": 945190,
-            "sha256": "edf8c2fae56b964dd68397e18043d0a14d16ad6790cc35ebbeb3e4975d6a2018"
+            "bytes": 954934,
+            "sha256": "feb2db33ea6f2d96cb0e850b02a50531c771069a3dc5a39ee59e2016d2b6b868"
           }
         }
       },
@@ -110879,20 +111126,20 @@
         "lessonId": "closer-study-04",
         "courseId": "closer-study",
         "title": "Before expression: unity, readiness, and measure",
-        "pages": 248,
+        "pages": 268,
         "audienceSlides": 12,
         "appendixStartsAt": 31,
-        "sourceRevision": "eceb0214c232",
+        "sourceRevision": "a741aea74f97",
         "files": {
           "pdf": {
             "file": "shaar-hayichud-closer-study-04-slides.pdf",
-            "bytes": 1534602,
-            "sha256": "3759ec7be5cce2eb49ed44fd76a8e241e907d702ebfa22a7724aaba164eaac0c"
+            "bytes": 1656315,
+            "sha256": "5068477ce02ee6adf577fc53ac3c83a546db2a7bda5b8d9dd548fdfe66b8ac50"
           },
           "pptx": {
             "file": "shaar-hayichud-closer-study-04-slides.pptx",
-            "bytes": 1143557,
-            "sha256": "309017567bc8f1be9fc276f74d57a20fbfbe7542aad2b9eff0a95fb054e11a33"
+            "bytes": 1244168,
+            "sha256": "bcb554ac5fbf0a41917f136b5cf0ceaa62fa4650c24513928ae28100f2813ca6"
           }
         }
       },
@@ -110921,20 +111168,20 @@
         "lessonId": "closer-study-06",
         "courseId": "closer-study",
         "title": "From settled will to the will to will",
-        "pages": 216,
+        "pages": 225,
         "audienceSlides": 12,
         "appendixStartsAt": 31,
-        "sourceRevision": "2603154a9587",
+        "sourceRevision": "733acc3566a1",
         "files": {
           "pdf": {
             "file": "shaar-hayichud-closer-study-06-slides.pdf",
-            "bytes": 1330344,
-            "sha256": "e4eb35f61a085995dcb0d329e99582e46aa4907a5f931dc2aecd20d2bd14a026"
+            "bytes": 1383484,
+            "sha256": "26be6717ac3b26316bb61bb86b32a3dd9aba80daa3dbbe4c658614ea662a28f8"
           },
           "pptx": {
             "file": "shaar-hayichud-closer-study-06-slides.pptx",
-            "bytes": 980172,
-            "sha256": "07d3acdeeaf79699ef6c0d183713b0e9b094fc0750e914871905908047b43c12"
+            "bytes": 1023690,
+            "sha256": "65017645ca5499b4a197dedd363b0ce2e60524df108828a77d7b1b78ea6cd7f2"
           }
         }
       },
@@ -110942,20 +111189,20 @@
         "lessonId": "closer-study-07",
         "courseId": "closer-study",
         "title": "From disclosed powers to an integrated configuration",
-        "pages": 231,
+        "pages": 296,
         "audienceSlides": 12,
         "appendixStartsAt": 30,
-        "sourceRevision": "af4b554d893c",
+        "sourceRevision": "fd9309a16efc",
         "files": {
           "pdf": {
             "file": "shaar-hayichud-closer-study-07-slides.pdf",
-            "bytes": 1390640,
-            "sha256": "715717074949ec365fc7623d205d07e94e6bcfa0d4d75d4869cfe9d43bd8f2aa"
+            "bytes": 1779917,
+            "sha256": "e1aab24879159115e6fb39eec54a0225a236b2b74f1b4166e1827c39e3fd3e4a"
           },
           "pptx": {
             "file": "shaar-hayichud-closer-study-07-slides.pptx",
-            "bytes": 1043106,
-            "sha256": "f24a527ea3376c6b72a675953d6219152778115a6add3b1f7d0a3a124cff342f"
+            "bytes": 1366443,
+            "sha256": "0ec2e5069ccff5ecd7b4d70480927a19ffda32cf61949fcaa18f557b664cd9ba"
           }
         }
       },
@@ -110963,20 +111210,20 @@
         "lessonId": "closer-study-08",
         "courseId": "closer-study",
         "title": "Opposites, delight, and the crown’s unresolved tensions",
-        "pages": 219,
+        "pages": 220,
         "audienceSlides": 12,
         "appendixStartsAt": 31,
-        "sourceRevision": "2533642eb152",
+        "sourceRevision": "61465788e6df",
         "files": {
           "pdf": {
             "file": "shaar-hayichud-closer-study-08-slides.pdf",
-            "bytes": 1350770,
-            "sha256": "b86004c68020a3c6a521918f53f113780492ea0f8bcfd3ec7ff58e1970dc3656"
+            "bytes": 1356269,
+            "sha256": "5ef79ed51d97382b1755c4455b67aa09f4d8ef0bd025895598149b740ec3a614"
           },
           "pptx": {
             "file": "shaar-hayichud-closer-study-08-slides.pptx",
-            "bytes": 992062,
-            "sha256": "e5918932b38d7518674effcbd891558df80a8236a66a6738ddcac290b1c3194e"
+            "bytes": 998927,
+            "sha256": "fa44bba9b20aa001a64794bf0708fd35c6236a03c2b285aae02ea7a31e7eddb0"
           }
         }
       },
@@ -111320,20 +111567,20 @@
         "lessonId": "foundations-07",
         "courseId": "foundations",
         "title": "Will and delight without a premature conclusion",
-        "pages": 197,
+        "pages": 198,
         "audienceSlides": 12,
         "appendixStartsAt": 32,
-        "sourceRevision": "f494a16fabc1",
+        "sourceRevision": "fd74e180ae7f",
         "files": {
           "pdf": {
             "file": "shaar-hayichud-foundations-07-slides.pdf",
-            "bytes": 1220289,
-            "sha256": "749f50d38b28a94800aaf6ea36d690fe225208405e9dbb8323689275afdc6144"
+            "bytes": 1226041,
+            "sha256": "8695d74c926fa593ba2d1669d761020a0233b0a87d6b01d0f23ba95c2aa3ca02"
           },
           "pptx": {
             "file": "shaar-hayichud-foundations-07-slides.pptx",
-            "bytes": 883818,
-            "sha256": "5af9c154ee00bdf818e741d7ac55cf5bf2fda642ab87b29399fe57c4eafa6110"
+            "bytes": 893347,
+            "sha256": "d9e8ace926598cb6e45bda869b039395c49192d338a2a8189cfdbee2e8857a0a"
           }
         }
       },
@@ -111826,79 +112073,79 @@
     "items": [
       {
         "kind": "translation",
-        "revision": "9444b5071687",
-        "pages": 726,
-        "completeDiscussions": 239,
+        "revision": "1d04029b9c82",
+        "pages": 741,
+        "completeDiscussions": 244,
         "unresolvedReferences": 0,
         "files": {
           "docx": {
             "file": "shaar-hayichud-translation.docx",
-            "bytes": 1055626,
-            "sha256": "59f67ef0c14e969c509f5767468b4c8e2c4aa0ee02674ad0204786e02a4f8b90"
+            "bytes": 1080043,
+            "sha256": "30504006f64409bfa8d669e86169681c5dd733a5e9603c9eb0d321eeeb96dcfe"
           },
           "pdf": {
             "file": "shaar-hayichud-translation.pdf",
-            "bytes": 7895315,
-            "sha256": "3b65def44290963031b2d1445ba5ef332a6a31ee73878109cae842a5763b9638"
+            "bytes": 7991133,
+            "sha256": "167f689576e8bbdb08e9573fb7e72bc32d0a310a91cbfa5529622979289fdd32"
           },
           "html": {
             "file": "shaar-hayichud-translation.html",
-            "bytes": 3622310,
-            "sha256": "5f9383b84b6a597db4c1d18efd1095b601fa9f0704608451bf92c6e59a1c3c74"
+            "bytes": 3704084,
+            "sha256": "a27da895fa1b81bd044117cd01181daa9e3754304bd5f4f9389907773bbe670a"
           }
         }
       },
       {
         "kind": "concepts",
-        "revision": "74394a2580e7",
-        "pages": 551,
-        "completeDiscussions": 210,
+        "revision": "bac4cf2c1001",
+        "pages": 567,
+        "completeDiscussions": 215,
         "unresolvedReferences": 0,
         "files": {
           "docx": {
             "file": "shaar-hayichud-concepts.docx",
-            "bytes": 821305,
-            "sha256": "f05eeea7b7baf4b2fccb38da941ca93cb6dabd9127949ebe310d828b4cfe1c1a"
+            "bytes": 845508,
+            "sha256": "43b1ee4152d5493330018d9aefd6a42c210768f427e0b3a481037316a20ca5e7"
           },
           "pdf": {
             "file": "shaar-hayichud-concepts.pdf",
-            "bytes": 6580272,
-            "sha256": "9d4e41f0e52dca121b7c61d18e2bcfe2bf28d65a7d2f9872ad28ff5c91e18cfc"
+            "bytes": 6696648,
+            "sha256": "b1957c5facd0ae69c8c3a427c7daca0a8e9af41e05e0c687a890ca61d0ea4aa3"
           },
           "html": {
             "file": "shaar-hayichud-concepts.html",
-            "bytes": 2636274,
-            "sha256": "89b02fc83c33bfcecffee36c6440a7f97b3d0f9e8c2cac609f52af76adcc6af7"
+            "bytes": 2718048,
+            "sha256": "f477284505006b4ddffd68d7bddf5c4ebce12e24e65f75eeae78dd6f4a3f4552"
           }
         }
       },
       {
         "kind": "reference",
-        "revision": "e46d7009736b",
-        "pages": 624,
-        "completeDiscussions": 219,
+        "revision": "4ffc4a8dd58e",
+        "pages": 639,
+        "completeDiscussions": 224,
         "unresolvedReferences": 0,
         "files": {
           "docx": {
             "file": "shaar-hayichud-reference.docx",
-            "bytes": 1443997,
-            "sha256": "033a898857c15cc14c9346eb1bee62c87068961950f1bde7623b498047a62cb7"
+            "bytes": 1469070,
+            "sha256": "7ad90186b3f18f465a1347080485b1423c0d815e725c9eb6b88846af9ba9b9cd"
           },
           "pdf": {
             "file": "shaar-hayichud-reference.pdf",
-            "bytes": 9114335,
-            "sha256": "2d85fdfe3ddc8d8dc2d9a6e6bd32b3bde8000ce245898c819308344aaa0b2206"
+            "bytes": 9226997,
+            "sha256": "c60cb9cd7fb032db1f7cad3127ff83bdfaee510df5ef999db8230f36e0e3a999"
           },
           "html": {
             "file": "shaar-hayichud-reference.html",
-            "bytes": 2396116,
-            "sha256": "04554bc2f035375023024ca9e45b8d0bebe13264083be181f59e7882b4754ab6"
+            "bytes": 2479035,
+            "sha256": "4fd1dcf1dd432b11edc1c0ba5a52a137242bc7233066769cdd5193b01e7c39cc"
           }
         }
       }
     ],
-    "revision": "717096718470"
+    "revision": "4bf7f416b3f2"
   },
-  "revision": "f5552455ee02",
+  "revision": "39098f844d2b",
   "generatedDate": "November 29, 2026"
 }
