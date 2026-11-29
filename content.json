@@ -96087,6 +96087,227 @@
     "partial": false,
     "revision": "3498c40765cd"
   },
-  "revision": "32570a4e9420",
+  "courseMaterials": {
+    "schemaVersion": 1,
+    "revision": "b4795ef8a96e",
+    "courseRevision": "3498c40765cd",
+    "items": [
+      {
+        "courseId": "foundations",
+        "workbook": {
+          "title": "Shaar Hayichud Foundations Student Workbook",
+          "pages": 54,
+          "lessonPages": {
+            "foundations-01": 3,
+            "foundations-02": 7,
+            "foundations-03": 11,
+            "foundations-04": 15,
+            "foundations-05": 19,
+            "foundations-06": 23,
+            "foundations-07": 27,
+            "foundations-08": 32,
+            "foundations-09": 36,
+            "foundations-10": 40,
+            "foundations-11": 45,
+            "foundations-12": 49
+          },
+          "files": {
+            "pdf": {
+              "file": "shaar-hayichud-foundations-student-workbook.pdf",
+              "bytes": 781443,
+              "sha256": "ac62600583db26d20f4b3d508c48f1a1dc85e9363b536b9c21039476a2278382"
+            },
+            "docx": {
+              "file": "shaar-hayichud-foundations-student-workbook.docx",
+              "bytes": 86263,
+              "sha256": "9247ad72e763f4752d9cbcd2d4d80085dc36b21b1f759d49e7f8604f6ca0cbd4"
+            }
+          }
+        },
+        "teacherGuide": {
+          "title": "Shaar Hayichud Foundations Teacher Guide",
+          "pages": 61,
+          "lessonPages": {
+            "foundations-01": 3,
+            "foundations-02": 8,
+            "foundations-03": 12,
+            "foundations-04": 16,
+            "foundations-05": 21,
+            "foundations-06": 25,
+            "foundations-07": 30,
+            "foundations-08": 36,
+            "foundations-09": 41,
+            "foundations-10": 46,
+            "foundations-11": 51,
+            "foundations-12": 56
+          },
+          "files": {
+            "pdf": {
+              "file": "shaar-hayichud-foundations-teacher-guide.pdf",
+              "bytes": 1083675,
+              "sha256": "cb6addc5790ae6cc866697456ded92ef28aa388f4de573ff0d866b020b020fce"
+            },
+            "docx": {
+              "file": "shaar-hayichud-foundations-teacher-guide.docx",
+              "bytes": 112506,
+              "sha256": "583f5942d55802e1c8b76f0fc200d7d88f0f7d105ae6f27027b9b73c8226e447"
+            }
+          }
+        }
+      },
+      {
+        "courseId": "closer-study",
+        "workbook": {
+          "title": "Shaar Hayichud Closer study Student Workbook",
+          "pages": 82,
+          "lessonPages": {
+            "closer-study-01": 3,
+            "closer-study-02": 8,
+            "closer-study-03": 13,
+            "closer-study-04": 18,
+            "closer-study-05": 23,
+            "closer-study-06": 27,
+            "closer-study-07": 31,
+            "closer-study-08": 35,
+            "closer-study-09": 40,
+            "closer-study-10": 44,
+            "closer-study-11": 48,
+            "closer-study-12": 52,
+            "closer-study-13": 56,
+            "closer-study-14": 60,
+            "closer-study-15": 64,
+            "closer-study-16": 68,
+            "closer-study-17": 73,
+            "closer-study-18": 77
+          },
+          "files": {
+            "pdf": {
+              "file": "shaar-hayichud-closer-study-student-workbook.pdf",
+              "bytes": 1282398,
+              "sha256": "983699f3a3dd70d32419ec143eb724902982109d91b0d4c3168611166614cc0b"
+            },
+            "docx": {
+              "file": "shaar-hayichud-closer-study-student-workbook.docx",
+              "bytes": 110949,
+              "sha256": "ac54f8eee3907fe9e556850a97e9f02a332fd7ab658b851f119900621afd960e"
+            }
+          }
+        },
+        "teacherGuide": {
+          "title": "Shaar Hayichud Closer study Teacher Guide",
+          "pages": 93,
+          "lessonPages": {
+            "closer-study-01": 3,
+            "closer-study-02": 8,
+            "closer-study-03": 13,
+            "closer-study-04": 18,
+            "closer-study-05": 23,
+            "closer-study-06": 28,
+            "closer-study-07": 33,
+            "closer-study-08": 38,
+            "closer-study-09": 43,
+            "closer-study-10": 48,
+            "closer-study-11": 53,
+            "closer-study-12": 58,
+            "closer-study-13": 63,
+            "closer-study-14": 68,
+            "closer-study-15": 73,
+            "closer-study-16": 78,
+            "closer-study-17": 83,
+            "closer-study-18": 88
+          },
+          "files": {
+            "pdf": {
+              "file": "shaar-hayichud-closer-study-teacher-guide.pdf",
+              "bytes": 1771299,
+              "sha256": "28d3f6c64447f18a3c04426e0e2f66581965e1fc4a8c4f29f9f09eb93ed550fa"
+            },
+            "docx": {
+              "file": "shaar-hayichud-closer-study-teacher-guide.docx",
+              "bytes": 147570,
+              "sha256": "7b03e9273aa09ef81ed28cf54f4ae2ea3dcf283a121e9187cf96e2e832932092"
+            }
+          }
+        }
+      },
+      {
+        "courseId": "in-depth",
+        "workbook": {
+          "title": "Shaar Hayichud In depth Student Workbook",
+          "pages": 95,
+          "lessonPages": {
+            "in-depth-01": 3,
+            "in-depth-02": 8,
+            "in-depth-03": 13,
+            "in-depth-04": 18,
+            "in-depth-05": 23,
+            "in-depth-06": 28,
+            "in-depth-07": 33,
+            "in-depth-08": 38,
+            "in-depth-09": 43,
+            "in-depth-10": 48,
+            "in-depth-11": 53,
+            "in-depth-12": 58,
+            "in-depth-13": 63,
+            "in-depth-14": 68,
+            "in-depth-15": 73,
+            "in-depth-16": 78,
+            "in-depth-17": 83,
+            "in-depth-18": 88
+          },
+          "files": {
+            "pdf": {
+              "file": "shaar-hayichud-in-depth-student-workbook.pdf",
+              "bytes": 1633526,
+              "sha256": "6fa1267646eab9e5a497dfb41570f21e2f22391124dc90ee2de15a8109be016d"
+            },
+            "docx": {
+              "file": "shaar-hayichud-in-depth-student-workbook.docx",
+              "bytes": 114212,
+              "sha256": "18882a794b66fa7d9595163121f0d7dc72cd91a6b9965dbe186dcfa6df8a6f49"
+            }
+          }
+        },
+        "teacherGuide": {
+          "title": "Shaar Hayichud In depth Teacher Guide",
+          "pages": 95,
+          "lessonPages": {
+            "in-depth-01": 3,
+            "in-depth-02": 8,
+            "in-depth-03": 13,
+            "in-depth-04": 18,
+            "in-depth-05": 23,
+            "in-depth-06": 28,
+            "in-depth-07": 33,
+            "in-depth-08": 38,
+            "in-depth-09": 43,
+            "in-depth-10": 48,
+            "in-depth-11": 53,
+            "in-depth-12": 58,
+            "in-depth-13": 64,
+            "in-depth-14": 69,
+            "in-depth-15": 74,
+            "in-depth-16": 79,
+            "in-depth-17": 84,
+            "in-depth-18": 89
+          },
+          "files": {
+            "pdf": {
+              "file": "shaar-hayichud-in-depth-teacher-guide.pdf",
+              "bytes": 2064695,
+              "sha256": "5365f4c0d5dac2206db5b5efe4824962d553f3a04a91be9ab5986521af22cb99"
+            },
+            "docx": {
+              "file": "shaar-hayichud-in-depth-teacher-guide.docx",
+              "bytes": 147285,
+              "sha256": "4c1d78d527de1acb4f00ea6540343fa89dbd56840e2cc924e30fd6338e120790"
+            }
+          }
+        }
+      }
+    ],
+    "partial": false
+  },
+  "revision": "178a4170cc55",
   "generatedDate": "November 28, 2026"
 }

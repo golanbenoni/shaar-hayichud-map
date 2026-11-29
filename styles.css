@@ -150,3 +150,6 @@ h1,.search-results h3{overflow-wrap:anywhere}
 @media(max-width:640px){.course-return.shell{padding-inline:24px}}
 .lesson-reading-list{border-block:1px solid var(--line);padding:16px 0;margin:18px 0 28px}.lesson-reading-list>summary{cursor:pointer;font-size:16px;line-height:1.6;color:var(--teal);font-weight:550}
 .lesson-source-refs{margin:12px 0 20px}.lesson-source-refs>summary{cursor:pointer;font:14px/1.7 var(--sans);color:var(--teal)}.lesson-source-refs>ul{list-style:none;padding:0;margin:12px 0}.lesson-source-refs>ul>li{margin:7px 0;line-height:1.65}.lesson-source-refs li a{overflow-wrap:anywhere}
+
+.course-books{margin:2rem 0;padding:1.25rem 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.course-book-list{margin:1rem 0}.course-book-list>div{margin:1rem 0}.course-book-list dt{font-weight:600}.course-book-list dd{margin:.35rem 0 0}.course-book-list a{display:inline-block;padding:.2rem 0}.course-books summary{font-weight:600;cursor:pointer}
