@@ -2,7 +2,7 @@
 
 A public study and reference website for the Mitteler Rebbe’s **שער היחוד**, distinct from the Alter Rebbe’s שער היחוד והאמונה.
 
-[Read the complete explanatory translation](https://golanbenoni.github.io/shaar-hayichud-map/#/translation) · [PDF](https://golanbenoni.github.io/shaar-hayichud-map/downloads/shaar-hayichud-translation.pdf) · [Editable Word](https://golanbenoni.github.io/shaar-hayichud-map/downloads/shaar-hayichud-translation.docx)
+[Read on Benoni Online](https://www.benonionline.com/shaar-hayichud/#/translation) · [Read the complete explanatory translation](https://golanbenoni.github.io/shaar-hayichud-map/#/translation) · [PDF](https://golanbenoni.github.io/shaar-hayichud-map/downloads/shaar-hayichud-translation.pdf) · [Editable Word](https://golanbenoni.github.io/shaar-hayichud-map/downloads/shaar-hayichud-translation.docx)
 
 The introduction and all 54 sections have complete English aligned to the original Hebrew. Square brackets contain explanations, including separately cited expansions from the Rebbe Rashab and clarifications from Rabbi Menachem Mendel Schneerson. The 242-page written edition includes the complete Hebrew source appendix, a 51-term glossary, cited sources, and linked indexes.
 
