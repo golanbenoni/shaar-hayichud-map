@@ -8,15 +8,15 @@ The introduction and all **54 sections** are translated in **721 aligned English
 
 ## Read sources without leaving the lesson
 
-The collection includes **341 complete relevant Hebrew–English source discussions**. Hebrew passages are paired with readable English translations, with authorship, precise locators, the extent of the selected argument, and necessary qualifications. These discussions are available inside the online study context and embedded where relevant in the books and lesson presentations.
+The collection includes **354 complete relevant Hebrew–English source discussions**. Hebrew passages are paired with readable English translations, with authorship, precise locators, the extent of the selected argument, and necessary qualifications. These discussions are available inside the online study context and embedded where relevant in the books and lesson presentations.
 
 “Complete relevant discussion” means the coherent argument selected for that citation. It does not mean the whole cited book or every surrounding discourse has been translated. Original sources, later explanations, conceptual parallels, and editorial comments remain distinguishable.
 
 The latest source investigation addresses **53 chapter references**:
 
-- **34 located:** the cited target was identified, including cases in which the book paraphrases or applies its wording.
-- **4 corrected:** the evidence requires correcting an assumed attribution, identification, or narrative detail.
-- **15 qualified:** complete related discussions are supplied, while the exact intended source or antecedent remains unproved.
+- **44 located:** the cited target was identified, including cases in which the book paraphrases or applies its wording.
+- **5 corrected:** the evidence requires correcting an assumed attribution, identification, or narrative detail.
+- **4 qualified:** complete related discussions are supplied, while a specific historical locator or antecedent remains unproved in sections 7, 12, 17, and 21.
 
 These findings appear with the relevant passages. A linked discussion does not silently turn a qualified identification into an exact one. Textual disagreements and uncertain readings remain visible.
 
