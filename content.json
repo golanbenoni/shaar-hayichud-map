@@ -2216,8 +2216,8 @@
           "id": "ch07-reference-etz-chaim",
           "kind": "external",
           "label": "Etz Chayim’s opening account and Shaar HaKelalim",
-          "status": "unresolved",
-          "note": "Etz Chaim’s crown argument explicitly joins the higher Malchut and lower Keter and explains “I am first and I am last.” This principle is confirmed in the early Korets 1784 printing, in the Gate of ABiYA, chapter 1. The same printing’s opening Gate of General Principles has thirteen chapters and does not supply the specific Malchut-of-Ein-Sof / Keter-of-Adam-Kadmon formulation. The Mitteler Rebbe’s presentation can be an authorial synthesis rather than a verbatim quotation; its precise opening-gate locator remains unconfirmed. The opening-gate wording is not verified as the exact historical locator of this argument. Korets 1784 positively confirms that its opening Gate of General Principles is the familiar thirteen-chapter text. The early Alter Rebbe discourse recorded by the Mitteler Rebbe explicitly names the first two transitions, but remains evidence for the Chassidic application rather than an independent Etz Chaim textual location. No claim is made that every link in the chapter’s orientation must appear verbatim in one older passage. The remaining problem concerns the specified first transition and named source location, not the legitimacy of the connected-order interpretation.",
+          "status": "verified",
+          "note": "The source argument is located by reading Etz Chaim’s first-circle account together with its two-sided crown argument. The first names Keter of Adam Kadmon; the second describes the lowest aspect of Ein Sof as the inward source of the crown. The Rashab and the Rebbe explicitly explain the transition as Malchut of Ein Sof becoming Atik for Adam Kadmon, the general world of Beriah. This identifies the argument developed here; the specific title “Shaar HaKelalim” remains an unconfirmed historical locator. The named opening-gate title remains unconfirmed as the exact historical locator. The finding identifies a combined original-source argument and an explicitly documented Chassidic explanation, not one continuous verbatim quotation. Atik is the inward aspect of Keter in this comparison. It must not be silently substituted for every aspect of Keter or used to equate Malchut of Ein Sof and Malchut of Adam Kadmon in all contexts. The Rebbe’s letter explains a particular relative use of Malchut terminology; it is not permission to replace the named levels indiscriminately.",
           "evidence": [
             {
               "passageId": "sy-f114b-p001",
@@ -2226,8 +2226,8 @@
           ],
           "target": {
             "work": "Etz Chaim",
-            "locator": "Gate of ABiYA, chapter 1 (modern gate 42); Korets 1784, printed folios 113b–114a, reader images 240–241",
-            "url": "https://viewer.rsl.ru/ru/rsl01006728221?page=241"
+            "locator": "Iggulim veYosher, gate 1, branch 2, contraction through the complete ten-circle argument; Derushei ABiYA, gate 42, chapter 1, concluding two-sided Keter argument",
+            "url": "https://www.sefaria.org/Sefer_Etz_Chaim.1.2"
           }
         },
         {
@@ -5512,8 +5512,8 @@
           "id": "ch17-reference-limit-speech",
           "kind": "external",
           "label": "The limitation on speaking of Malchut of Ein Sof",
-          "status": "unresolved",
-          "note": "Etz Chaim 1:2 and 1:5 state limits on inquiry at explicitly named levels. The Mitteler Rebbe’s Wedding Discourses 407–408 explain the inward/outward distinction intended by his Malchut-of-Ein-Sof warning. A newly checked direct Rashab repetition, Hemshech 5666 pp.172–173, places the same warning within the distinction between Or Ein Sof and the Divine Essence. These sources clarify the application, but no inspected Etz Chaim passage states the precise Malchut-of-Ein-Sof sentence. The warning is directly documented in the Mitteler Rebbe’s and Rashab’s explanations. A literal historical Etz Chaim locator for its Malchut-of-Ein-Sof wording remains unproved. Etz Chaim’s references to Adam Kadmon, and a separate Rebbe discussion of Keter of Atzilut, have their own relative frames; those names cannot be silently equated with Malchut of Ein Sof.",
+          "status": "verified",
+          "note": "The original restriction is located in Etz Chaim’s account of inward Adam Kadmon and its Ab/cranium level, followed by explanation of the emanated light below that boundary. An early Chassidic exposition explicitly draws the inference that Keter of Adam Kadmon and above are outside this discussion; the Mitteler Rebbe applies the upper boundary to Malchut of Ein Sof. The chapter’s permission to discuss kav and Adam Kadmon concerns manifested influence, not every inward aspect. This identifies the source argument; the exact Malchut-of-Ein-Sof wording is not established as a verbatim Etz Chaim quotation. No independently inspected Etz Chaim witness has yielded the exact Malchut-of-Ein-Sof sentence. The positive finding concerns the original argument and its explicit Chassidic inference/application. Rabbi Aharon of Strashelye documents an early inferential reading; no literary dependence of the Mitteler Rebbe on that author is established. Etz Chaim’s ears/Sag threshold and the chapter’s broad permission to discuss kav/Adam Kadmon have different scopes. Neither author authorizes unrestricted investigation of inward Adam Kadmon. The Rebbe’s letter clarifies relative naming in its own Torah Or context and does not independently locate the section 17 warning.",
           "evidence": [
             {
               "passageId": "sy-f122b-p001",
@@ -5522,8 +5522,8 @@
           ],
           "target": {
             "work": "Etz Chaim",
-            "locator": "Gate 1, branch 2 concluding paragraph and branch 5 inquiry objection/answer",
-            "url": "https://www.sefaria.org/Sefer_Etz_Chaim.1.2.8"
+            "locator": "Iggulim veYosher, gate 1, branch 2, concluding inward-Adam-Kadmon restriction; Taamim Nekudot Tagin Otiyot, chapter 1, opening methodological argument (modern gate 5; Korets 1784 named gate 4, folio 12a, reader 37)",
+            "url": "https://viewer.rsl.ru/ru/rsl01006728221?page=37"
           }
         }
       ],
@@ -100009,6 +100009,247 @@
         ]
       },
       {
+        "id": "final-two-etz-first-circle-keter-ak",
+        "aliases": [],
+        "title": "Why the first circle is Keter of Adam Kadmon",
+        "author": "classical",
+        "authorName": "Rabbi Chaim Vital; transmitted in the compiled Etz Chaim",
+        "workHebrew": "עץ חיים",
+        "workEnglish": "Etz Chaim",
+        "locatorHebrew": "היכל אדם קדמון, שער א: דרוש עגולים ויושר, ענף ב; מן דע כי טרם עד הרי נתבאר בחי׳ העיגולים של הי״ס",
+        "locatorEnglish": "Palace of Adam Kadmon, gate 1, Discourse on Circles and Uprightness, branch 2; contraction, line and the complete account of the ten circles",
+        "url": "https://www.sefaria.org/Sefer_Etz_Chaim.1.2",
+        "status": "Primary Kabbalistic text in a digital Hebrew witness",
+        "scope": "The continuous argument from the simple light before emanation through contraction, the single line, the reason for beginning and end, and the first circle as Keter of Adam Kadmon through the full sequence of circles and their common connection. The next paragraph begins the distinct account of the upright arrangement.",
+        "relation": "Names Keter of Adam Kadmon as the first circle nearest Ein Sof. Read with Etz Chaim’s complete crown argument, it supplies an original textual basis for identifying the first emanated Keter with Adam Kadmon; it does not supply a passage bearing the title Gate of General Principles.",
+        "paragraphs": [
+          {
+            "id": "p01",
+            "hebrew": "דע כי טרם שנאצלו הנאצלים ונבראו הנבראים היה אור עליון פשוט ממלא כל המציאות ולא היה שום מקום פנוי בבחי' אויר ריקני וחלל אלא הכל היה ממולא מן אור א\"ס פשוט ההוא ולא היה לו בחי' ראש ולא בחי' סוף אלא הכל היה אור א' פשוט שוה בהשוואה א' והוא הנק' אור א\"ס. וכאשר עלה ברצונו הפשוט לברוא העולמות ולהאציל הנאצלים להוציא לאור שלימות פעולותיו ושמותיו וכנוייו אשר זאת היה סיבה בריאת העולמות כמבואר אצלינו בענף הא' בחקירה הראשונה. והנה אז צמצם את עצמו א\"ס בנקודה האמצעית אשר בו באמצע אורו ממש (אמר מאיר בערכינו אמר הרב זה וק\"ל) וצמצם האור ההוא ונתרחק אל צדדי סביבות הנקודה האמצעית ואז נשאר מקום פנוי ואויר וחלל רקני מנקודה אמצעית ממש כזה <ציור> והנה הצמצום הזה היה בהשואה א' בסביבות הנקודה האמצעית ריקנית ההוא באופן שמקום החלל ההוא היה עגול מכל סביבותיו בהשוואה גמורה ולא היה בתמונת מרובע בעל זויות נצבת לפי שגם א\"ס צמצם עצמו בבחי' עגול בהשוואה א' מכל צדדים והסיבה היתה לפי שכיון שאור הא\"ס שוה בהשוואה גמורה הוכרח גם כן שיצמצם עצמו בהשוואה א' מכל הצדדים ולא שיצמצם עצמו מצד א' יותר משאר הצדדים. ונודע בחכמת השיעור שאין תמונה כ\"כ שוה כמו תמונת העיגול משא\"כ בתמונת מרובע בעל זויות נצבת בולטות וכן תמונת המשולש וכיוצא בשאר התמונות וע\"כ מוכרח הוא להיות צמצום הא\"ס בבחי' עיגול והסיבה הוא בעבור שהוא שוה בכל מידותיו כנ\"ל. גם בפ' בא דמ\"ב איתא מנא בעיגולא דאיהו י' ועיין בפ' פקודי דרנ\"ח דקאמר כי היכלות ומה שבהם הם עיגולים. עוד יש סיבה אחרת והוא בעבור הנאצלים אשר עתיד להאצילם אחר כך בתוך המקום החלל ההוא הריק ופנוי כנ\"ל. והענין הוא כי בהיות הנאצלים בתמונת העגולים הנה אזי יהיו כולם קרובים ודבוקים בא\"ס הסובב אותם בהשוואה א' גמורה והאור והשפע הצריך להם יקבלום מן א\"ס מכל צדדיהם בשיקול א' משא\"כ אם היו הנאצלים בבחי' מרובע או משולש וכיוצא בשאר תמונות כי אז היה בהם זויות בולטות קרובות אל הא\"ס יותר משאר צדדיהם ולא היה מקבלים אור א\"ס בהשוואה אחת. ובסוף ענף ג' יתבאר טעם למה הוצרך ענין הצמצום הזה ומה ענינו:",
+            "english": "Know that before the emanated beings were emanated and the created beings were created, a simple supernal light filled all existence. There was no vacant place in the sense of empty air or a void: everything was filled with that simple light of Ein Sof. It had neither a beginning nor an end; everything was one simple light, equal in a single equality. This is what is called the light of Ein Sof. When it arose in His simple will to create the worlds and emanate the emanated beings, to bring to light the perfection of His actions, names and appellations—which was the reason for the worlds’ creation, as explained in the first inquiry in branch 1—Ein Sof then contracted Himself at His central point, at the very center of His light. (Meir said: the master said this in relation to us; understand this.) He contracted that light, and it withdrew toward the sides surrounding the central point. A vacant place, air and an empty void then remained at that very central point, as follows [diagram].\n\nThis contraction was equal all around that empty central point, so that the vacant place was circular on all sides, in complete equality, rather than a square with right angles. For Ein Sof too contracted Himself circularly, equally on all sides. The reason was that, since the light of Ein Sof is completely equal, He necessarily contracted Himself equally on all sides, rather than contracting on one side more than the others. It is known in the science of measurement that no figure is as equal as a circle; this is unlike a square, with its projecting right angles, or a triangle and other figures. The contraction of Ein Sof must therefore be circular, because He is equal in all His measures, as stated above. Likewise, in Bo, folio 42, it says, “a circular vessel, which is yud”; see also Pekudei, folio 258, where it says that the palaces and what is within them are circular.\n\nThere is another reason, concerning the emanated beings that He would subsequently emanate within that empty and vacant place. When the emanated beings have the form of circles, they are all equally close and attached to Ein Sof, who surrounds them, in complete equality. They receive from Ein Sof the light and influence they need equally on all sides. If the emanated beings were square, triangular or of another such shape, their projecting corners would be closer to Ein Sof than their other sides, and they would not receive the light of Ein Sof equally. At the end of branch 3, the reason why this contraction was necessary, and its meaning, will be explained."
+          },
+          {
+            "id": "p02",
+            "hebrew": "(מ\"ב ענין הצמצום הזה הוא לגלות שורש הדינין כדי לתת מדת הדין אח\"כ בעולמות וכח ההוא נקרא בוצינא דקרדינותא כמו חטי קרדינותא):",
+            "english": "(Later recension [מ״ב]: the purpose of this contraction is to reveal the root of the judgments, in order subsequently to place the attribute of judgment in the worlds. That power is called butzina de-kardinuta, like ḥittei kardinuta [the source’s comparison with wheat].)"
+          },
+          {
+            "id": "p03",
+            "hebrew": "והנה אחר הצמצום הנ\"ל אשר אז נשאר מקום החלל ואויר פנוי וריקני באמצע אור הא\"ס ממש כנ\"ל הנה כבר היה מקום שיוכלו להיות שם הנאצלים והנבראים ויצורים והנעשים ואז המשיך מן אור א\"ס קו א' ישר מן האור העגול שלו מלמעלה למטה ומשתלשל ויורד תוך החלל ההוא כזה. וראש העליון של הקו נמשך מן הא\"ס עצמו ונוגע בו. אמנם סיום הקו הזה למטה בסופו אינו נוגע באור א\"ס ודרך הקו הזה נמשך ונתפשט אור א\"ס למטה. ובמקום החלל ההוא האציל וברא ויצר ועשה כל העולמות כולם וקו זה כעין צנור דק א' אשר בו מתפשט ונמשך מימי אור העליון של א\"ס אל העולמות אשר במקום האויר והחלל ההוא. ונבאר עתה קצת ענין חקירת המקובלים לדעת איך יש ראש תוך סוף בספירות הנ\"ל. אמנם בהיות כי הקו ההוא ראשו נוגע באור א\"ס מצד העליון וסופו אינו נמשך למטה עד מקום אור הא\"ס הסובב תחת העולמות ואינו דבוק בו לכן אז יצדק בו ראש וסוף כי אם דרך ב' הקצוות היה מקבל שפע הא\"ס היו ב' הקצוות בחי' ראשים שוים זה לזה ולא היה אז בחי' מעלה ומטה. וכן אם היה הא\"ס נמשך מכל סביבות צדדי המקום החלל ההוא לא היה לא מעלה ולא מטה לא פנים ולא אחור לא מזרח ולא מערב וצפון ודרום אך בהיות אור א\"ס נמשך דרך קו א' וצינור דק בלבד יצדק בו מעלה ומטה פנים ואחור מזרח ומערב וכמ\"ש בע\"ה בענף זה בכלל דברינו:",
+            "english": "After the contraction described above, when the empty void and vacant air remained within the light of Ein Sof itself, as stated above, there was now a place in which emanated, created, formed and made beings could exist. He then drew from the light of Ein Sof one straight line, from His circular light above downward, extending and descending into that void, as follows [diagram]. The upper end of the line is drawn from Ein Sof Himself and touches Him; the termination of this line below, at its end, does not touch the light of Ein Sof. Through this line, the light of Ein Sof is drawn and spreads downward. Within that vacant place He emanated, created, formed and made all the worlds. This line is like a single narrow conduit, through which the water of the supernal light of Ein Sof spreads and is drawn into the worlds within that air and void.\n\nWe will now explain a little of the Kabbalists’ inquiry into how the sefirot mentioned above have a beginning, middle and end. Since the upper end of that line touches the light of Ein Sof, while its lower end does not extend down to the light of Ein Sof that surrounds the worlds beneath them and is not attached to it, beginning and end can then be spoken of. If it received the influence of Ein Sof through both ends, both ends would be equal beginnings, and there would be no above and below. Likewise, if Ein Sof were drawn in from every side surrounding that vacant place, there would be neither above nor below, front nor back, east nor west, north nor south. But because the light of Ein Sof is drawn through only one line and one narrow conduit, above and below, front and back, east and west, can apply to it, as will be explained, God willing, in this branch in the course of our discussion."
+          },
+          {
+            "id": "p04",
+            "hebrew": "והנה בהיות אור הא\"ס נמשך בבחי' קו ישר תוך החלל הנ\"ל לא נמשך ונתפשט תכף עד למטה. אמנם היה מתפשט לאט לאט ר\"ל כי בתחלה התחיל קו האור להתפשט שם ותכף בתחלת התפשטותו בסוד קו נתפשט ונמשך ונעשה כעין גלגל א' עגול מסביב והעגול הזה היה בלתי דבוק עם אור הא\"ס הסובב עליו מכל צדדיו שאם יתדבק בו יחזור הדבר לכמות שהיה ויהיה מתבטל באור א\"ס ולא יתראה כחו כלל ויהיה הכל אור א\"ס לבד כבראשונה לכן העיגול הזה סמוך אל עיגול הא\"ס ובלתי מתדבק בו. וכל עיקר התקשרות ודביקות העגול הנאצל ההוא עם א\"ס המאציל הוא ע\"י הקו ההוא הנ\"ל אשר דרך בו יורד ונמשך אור מן א\"ס ומשפיע בעיגול ההוא והא\"ס סובב ומקיף עליו מכל צדדיו כי גם הוא בבחי' עגול סביב עליו ורחוק ממנו כנ\"ל כי הוא מוכרח שהארה א\"ס בנאצלים תהיה דרך קו ההוא לבד. כי אם היה האור נמשך להם דרך גם מכל סביבותיהם היו הנאצלים בבחינת המאציל עצמו בלתי גבול וקצבה ולא עוד אלא אפי' גם הקו ההוא דק מאד ולא בהתרחבות גדול כדי שיהיה האור הנמשך אל הנאצלים במדה וקצבה אשר לסיבה זו נקרא הנאצלים י' מדות וי\"ס להורות שיש להם מדה וקצבה ומספר קצוב משא\"כ בא\"ס וכמ\"ש בס\"ה פ' פנחס פקודא תליסר דא ק\"ש כו' אבל דלא אית ליה מדה ולא שם ידיע כגוונא דספירן כו'. דכל ספי' אית לה שם ידיע ומדה וגבול ותחום ובהיות הקו דק ימשיך להם שפע כדי צרכם בלבד בערך היותם נאצלים ולא יותר מדאי בערך היותם מאצילים. והנה העגול הזה הראשון היותר דבוק עם הא\"ס הוא הנקרא כתר דא\"ק ואחר כך נתפשט עוד הקו הזה ונמשך מעט וחזר להתעגל ונעשה עגול ב' תוך עיגול הא' וזה נק' עיגול החכמה דא\"ק. עוד מתפשט יותר למטה וחזר להתעגל ונעשה עיגול ג' תוך העיגול הב' ונק' עיגול בינה דא\"ק ועד\"ז היה הולך ומתפשט ומתעגל עד עגול י' הנק' עיגול מלכות דא\"ק הרי נתבאר ענין הי\"ס שנאצלו בסוד י' עיגולים זה תוך זה וכ\"ז הוא בחי' עשר ספירות הכוללות דרך סתם כל בחי' העולמות כולם. אמנם מבואר ופשוט הוא שכמה מיני עולמות נאצלו ונבראו ונוצרו ונעשו אלף אלפים ורבוא רבואות וכולם כא' הם תוך המקום החלל הנ\"ל ואין דבר חוצה לו. והנה כל עולם ועולם יש בו י\"ס פרטית וכל ספי' וספי' פרטית שבכל עולם ועולם כלול מי' ספי' פרטי פרטית וכולם הם בצורת עיגולים זה תוך זה וזה לפנים מזה עד אין קץ ומספר וכולם כגלדי בצלים זה תוך זה ע\"ד תמונת הגלגלים כנזכר בספרי תוכניים. והנה הבחי' המחברת כל העיגולים יחד הוא ענין קו הדק הזה המתפשט מן הא\"ס ועובר ויורד ונמשך מעיגול אל עיגול עד סיום תכלית כולם כנ\"ל ודרך הקו הזה נמשך האור והשפע הצריך לכל א' וא' מהם והרי נתבאר בחי' העיגולים של הי\"ס:",
+            "english": "When the light of Ein Sof was drawn as a straight line into that void, it did not immediately extend and spread all the way downward. Rather, it spread gradually. That is, as the line of light first began to spread there, immediately at the beginning of its extension as a line it spread and was drawn into the form of a single circular wheel around [the space]. This circle was not attached to the light of Ein Sof surrounding it on every side. If it were attached, matters would revert to their former state: it would be nullified within the light of Ein Sof, its power would not appear at all, and everything would be the light of Ein Sof alone, as at first. This circle is therefore close to the circle of Ein Sof without being attached to it.\n\nThe entire principal connection and attachment of that emanated circle to Ein Sof, the Emanator, is through the line mentioned above. Through it light descends and is drawn from Ein Sof, imparting to that circle. Ein Sof surrounds and encompasses it on every side, for He too is circular around it, and distant from it, as stated above. The illumination of Ein Sof within the emanated beings must come through that line alone. If light were also drawn to them from all around, the emanated beings would be of the character of the Emanator Himself, without limit or measure. Moreover, even that line is exceedingly narrow, rather than broad, so that the light drawn to the emanated beings will have measure and limitation. This is why the emanated beings are called ten measures and ten sefirot: to indicate that they have measure, limitation and a fixed number, unlike Ein Sof. As stated in the holy Zohar, Pinchas, the thirteenth commandment, “This is the recitation of Shema,” and so forth: “But He has no measure or known name, as the sefirot do,” and so forth. For every sefirah has a known name, measure, boundary and limit. Since the line is narrow, it draws to them only the influence they need in their character as emanated beings, rather than an excess appropriate to their being emanators.\n\nThis first circle, which is most closely attached to Ein Sof, is called Keter of Adam Kadmon. Afterward this line extended further and was drawn a little farther, then again formed a circle: a second circle within the first, called the circle of Chochmah of Adam Kadmon. It extended farther downward and again formed a third circle within the second, called the circle of Binah of Adam Kadmon. In this manner it continued extending and forming circles until the tenth circle, called the circle of Malchut of Adam Kadmon. The ten sefirot emanated as ten circles, one within another, have thus been explained. All this is the aspect of the ten sefirot that, spoken of without further specification, encompass all the worlds.\n\nIt is clear and evident, however, that many kinds of worlds were emanated, created, formed and made—thousands upon thousands and myriads upon myriads—and all together are within that vacant place, with nothing outside it. Every world has its own ten sefirot; every particular sefirah in every world includes ten still more particular sefirot. All have the form of circles, one within another, one farther inward than another, without end or number, all like the layers of onions, one within another, after the form of the celestial spheres described in astronomical books. What joins all these circles together is this narrow line, extending from Ein Sof and passing, descending and continuing from circle to circle to the final end of them all, as stated above. Through that line the light and influence needed by each of them are drawn. The circular aspect of the ten sefirot has thus been explained."
+          }
+        ],
+        "editorialNotes": [
+          "Hebrew follows the Sefaria digital witness, Hebrew version “Sefer Etz Chaim,” attributed there to Hebrew Grimoar. The English is newly translated from that Hebrew. No new diplomatic collation with a printed page is claimed.",
+          "The text’s own parenthesis beginning “Meir said” and separate later-recension insertion are retained and translated as such. They are not silently attributed to the same speaking voice as the surrounding exposition.",
+          "The digital witness has one explicit diagram placeholder and a second verbal diagram cue, כזה. English [diagram] records an omitted illustration at those points; this unit does not reconstruct an absent drawing.",
+          "The spatial and bodily vocabulary belongs to the source’s symbolic exposition; the compiled text itself qualifies its language in relation to the recipients.",
+          "The description of the circles as layers and celestial spheres is translated as the historical source’s comparison, not asserted as a modern cosmological description."
+        ],
+        "limitations": [
+          "This passage identifies the first circle as Keter of Adam Kadmon but does not itself call its source Malchut of Ein Sof. That last-aspect terminology belongs to the separately supplied crown argument. Combining the two texts is an explicit source-identification argument, not a claim of one continuous quotation.",
+          "The exact historical referent of the Mitteler Rebbe’s named Gate of General Principles remains unproved by this passage."
+        ]
+      },
+      {
+        "id": "final-two-rashab-kav-atik-ak",
+        "aliases": [],
+        "title": "The line, Malchut of Ein Sof, and Atik of Adam Kadmon",
+        "author": "rashab",
+        "authorName": "Rabbi Shalom Dovber Schneersohn, the Rebbe Rashab",
+        "workHebrew": "המשך יום טוב של ראש השנה — תרס״ו",
+        "workEnglish": "Hemshech Yom Tov Shel Rosh Hashanah 5666",
+        "locatorHebrew": "ד״ה קדש ישראל, פרשת שמות רס״ח; עמ׳ תקטז–תקיז; הוצאה שישית, תשע״ז, עמודי PDF 532–533",
+        "locatorEnglish": "Discourse Kodesh Yisrael, parashat Shemot 5668; printed pp. 516–517, sixth edition, 5777 (2017), PDF pp. 532–533",
+        "url": "https://chabadpedia.co.il/images/3/30/%D7%94%D7%9E%D7%A9%D7%9A_%D7%99%D7%95%D7%9D_%D7%98%D7%95%D7%91_%D7%A9%D7%9C_%D7%A8%D7%90%D7%A9_%D7%94%D7%A9%D7%A0%D7%94_%D7%AA%D7%A8%D7%A1%22%D7%95.pdf#page=532",
+        "status": "Authorial discourse text in a published Kehot scan",
+        "scope": "Complete local argument comparing two explanations for calling the line Shekhinah, explicitly identifying its root in Malchut of Ein Sof and its Atik role for the general Adam of Beriah, then resolving why Malchut can bear this name both as a source in Atzilut and as it descends. Stops before the following application to the previously distinguished levels of pre-contraction light.",
+        "relation": "Direct Rashab explanation of the first transition: the line is rooted in Malchut of Ein Sof and serves as Atik for Adam Kadmon, called the Adam of the general Beriah. The passage identifies the Atik aspect rather than erasing the distinction between Atik and the whole Keter. It points expressly to Likkutei Torah and to Etz Chaim’s analogy of Atik above Adam Kadmon.",
+        "paragraphs": [
+          {
+            "id": "p01",
+            "hebrew": "ועוי״ל דהנה בהטעם שהקו נק׳ שכינה מבואר בד״ה וככה הגדול, רל״ז, פכ״ז לפי שהקו הוא בא בבחי׳ התלבשות בעולמות ונש״י ומאיר בהם בבחי׳ פנימיות עש״ז נק׳ שכינה ע״ש ששוכן בתוכם כו׳, ולפ״ז מובן דבחי׳ אוא״ס שלפני הקו היינו לפני הצמצום הוא בבחי׳ קוב״ה כו׳. אמנם במ״א מבואר מה שהקו נק׳ שכינה הוא דכשם דבחי׳ מלכות דאצי׳ שנעשה עתיק לבריאה נק׳ שכינה ע״ש ששוכנת בתחתונים כו׳, כמו״כ בחי׳ הקו שנעשה עתיק לבחי׳ אדם דבריאה דכללות שזהו מ״ש בע״ח שיש כדוגמת עתיק לעילא מגולגלתא דא״ק דהיינו בחי׳ ראשית הקו כו׳ (וע׳ מה שנת״ל ד״ה וידבר כו׳ במדב״ס) ה״ז ג״כ בחי׳ שכינה כו׳ ועמ״ש בלק״ת בהביאור דראיתי והנה מנורת זהב ובהביאור לענין מוצאיהם מובן שם דהקו שרשו מבחי׳ מלכות דא״ס ונעשה בבחי׳ עתיק כו׳.",
+            "english": "Another explanation may also be offered. In the great discourse VeKakhah, 5637, chapter 27, the reason the line [kav] is called Shekhinah is explained as follows: the line becomes clothed within the worlds and the souls of Israel and illuminates them inwardly. It is therefore called Shekhinah, because it dwells [shokhen] within them. Accordingly, the light of Ein Sof before the line—that is, before the contraction—is understood to be the aspect of ‘the Holy One, blessed be He.’ Elsewhere, however, the line’s being called Shekhinah is explained by analogy: just as Malchut of Atzilut, which becomes Atik for Beriah, is called Shekhinah because it dwells within the lower beings, so too the line, which becomes Atik for the ‘Adam of Beriah’ in the general order. This is what Etz Chaim says: there is a counterpart of Atik above the skull of Adam Kadmon, meaning the beginning of the line. (See what was explained above in the discourse VaYedabber, in the wilderness of Sinai.) This too is an aspect of Shekhinah. See what is written in Likkutei Torah, in the explanation of ‘I saw, and behold, a golden menorah,’ and in the explanation concerning ‘their departures’: it is understood there that the line is rooted in Malchut of Ein Sof and becomes the aspect of Atik."
+          },
+          {
+            "id": "p02",
+            "hebrew": "והנה בלק״ת בהביאור דשחורה אני איתא דל׳ שכינה שייך רק כשיורדת המלכות בבריאה אבל כשהיא באצי׳ לא שייך ל׳ שכינה מאחר שמיוחדת שם באוא״ס ב״ה ואינה מתלבשת ושורה במקור הנבראים עדיין כו׳, ועמ״ש בהביאור דמי מנה דבחי׳ מלכות דאצי׳ היא בבחי׳ רוממות והתנשאות כו׳ וכמ״ש במ״א בענין הב׳ מדריגות שבמלכות בחי׳ ריחוק וקירוב דבחי׳ המלכות כמו שהיא באצילות היא בבחי׳ ריחוק וכמו שנעשה עתיק לבריאה היא בבחי׳ קירוב כו׳, ומ״מ כ׳ שם בהביאור דשחורה אני דבחי׳ מלכות כמו שהיא באצילות נק׳ ג״כ שכינה, ועמ״ש בד״ה שה״ש ספ״א דבחי׳ שכ״ע ושכ״ת זהו בחי׳ יחו״ע ויחו״ת, ועמ״ש בהביאור דמי מנה הנ״ל דבחי׳ מלכות הנ״ל הוא בחי׳ יחו״ת כו׳, ושם דעיקר מקור היש הוא מבחי׳ הרוממות דמלכות דוקא, וידוע דבחי׳ מלכות כמו שהיא באצילות היא בחי׳ שרש ומקור בי״ע שבאצילות כו׳, ועמ״ש במ״א (ד״ה וכל העם רואים רנ״ה) ונז׳ ג״כ לעיל דבחי׳ מלכות גם כשהיא באצילות נק׳ הארה דהארה דהיינו בחי׳ הארה נבדלת כו׳, ומשו״ז נק׳ בחי׳ המלכות גם כמו שהיא באצילות בשם שכינה, הגם שאיננה שוכנת עדיין בתחתונים מ״מ להיותה מקור האור והחיות דבי״ע שבאצילות עש״ז נק׳ שכינה כו׳.",
+            "english": "In the explanation of ‘I am black’ in Likkutei Torah, it is stated that the expression Shekhinah applies only when Malchut descends into Beriah. While it is in Atzilut, the expression Shekhinah does not apply, since it is united there with the blessed light of Ein Sof and does not yet become clothed and dwell within the source of created beings. See what is written in the explanation of ‘Who has counted,’ that Malchut of Atzilut is the aspect of exaltation and sovereignty; and what is explained elsewhere about Malchut’s two levels, distance and closeness. Malchut as it is in Atzilut is the aspect of distance; as it becomes Atik for Beriah it is the aspect of closeness. Nevertheless, the explanation of ‘I am black’ also says that Malchut as it is in Atzilut is called Shekhinah. See the end of chapter 1 of the discourse on Song of Songs: the higher Shekhinah and lower Shekhinah are the higher unity and lower unity. See also the explanation of ‘Who has counted’ mentioned above, that this Malchut is the lower unity, and that the principal source of the [created] something is specifically Malchut’s exaltation. It is known that Malchut as it is in Atzilut is the root and source of Beriah, Yetzirah and Asiyah within Atzilut. See what is explained elsewhere—in the discourse ‘And all the people saw,’ 5655—and was also mentioned above: even while in Atzilut, Malchut is called an illumination of an illumination, a distinct illumination. For this reason Malchut is called Shekhinah even as it is in Atzilut. Although it does not yet dwell within the lower beings, it is the source of the light and vitality of Beriah, Yetzirah and Asiyah within Atzilut; on this account it is called Shekhinah."
+          }
+        ],
+        "editorialNotes": [
+          "Both printed source pages were actually opened at full resolution and collated against the selected Hebrew. The selection starts at a new local explanatory move and spans the printed page break within its second paragraph.",
+          "The running title is the 5666 continuation, but this discourse’s own dated heading reads parashat Shemot 5668. The later year is retained rather than dating every discourse in the volume to 5666.",
+          "The opening “Another explanation may also be offered” retains the tentative ועוי״ל. “Elsewhere” is not assigned to an unidentified specific work. All the local named cross-references are retained.",
+          "The line’s Atik role does not mean that the light before contraction has become bodily, spatial or divided. The passage compares relations of source and indwelling."
+        ],
+        "limitations": [
+          "This is a later explanation of the original-source relationship, not independent evidence that the Mitteler Rebbe’s historical Gate of General Principles locator identifies the familiar thirteen-chapter gate.",
+          "The following application to three previously discussed levels of pre-contraction light is outside this self-contained local naming argument."
+        ]
+      },
+      {
+        "id": "final-two-etz-tanta5-1-limit",
+        "aliases": [],
+        "title": "The boundary of explanation at Adam Kadmon’s cranium and ears",
+        "author": "classical",
+        "authorName": "Rabbi Chaim Vital, transmitting the teachings of Rabbi Isaac Luria",
+        "workHebrew": "עץ חיים",
+        "workEnglish": "Etz Chaim",
+        "locatorHebrew": "שער טנת״א, פרק א, פתיחת מהדורא תניינא; דפוס קארעץ תקמ״ד, שער ד, דף יב ע״א, תמונת קורא 37",
+        "locatorEnglish": "Gate of Cantillation Marks, Vowel Points, Crowns and Letters, chapter 1, opening of the second recension; commonly numbered gate 5. Korets 1784 printing labels it gate 4, printed folio 12a, reader image 37.",
+        "url": "https://viewer.rsl.ru/ru/rsl01006728221?page=37",
+        "status": "Primary early printed witness and public-domain Hebrew transcription; English newly translated.",
+        "scope": "Complete opening methodological subargument: the four expanded Names, the restricted Ab/cranium level, the nonliteral character of bodily designations, and the explicit decision to begin explanation at the ears/Sag. Stops before the ensuing detailed description of the ear-light’s emergence.",
+        "relation": "Locates an explicit original prohibition at an identified level within Adam Kadmon, rather than only a general warning about transcendence. The application to Malchut of Ein Sof above Adam Kadmon is the Chassidic argument; this passage itself does not use that name.",
+        "paragraphs": [
+          {
+            "id": "p01",
+            "hebrew": "ונבאר עתה עניינם דע כי אין מציאות ציור קומת אדם בעולם שלא היה בו כללות ד' בחי' אשר כוללים כל האצילות וכל העולמות כולם ואלו הם ע\"ב כזה יו\"ד ה\"י וי\"ו ה\"י. ס\"ג יו\"ד ה\"י וא\"ו ה\"י. מ\"ה יו\"ד ה\"א וא\"ו ה\"א. ב\"ן יו\"ד ה\"ה ו\"ו ה\"ה. והנה אלו הד' הויו\"ת הנחלקים לד' מלואין האלו הם ד' בחי' אלו הטעמים שם ע\"ב. הנקודות שם ס\"ג. התגין שם מ\"ה. האותיות שם ב\"ן. וכל אחד מאלו הד' הויו\"ת כלול מכולם ויש בכל הוי\"ה מהם בחי' טנת\"א. והנה בחינת קרקפתא של זה הא\"ק שהוא ראש עד בחי' מקום האזנים שלו נקרא בחי' שם ע\"ב והוא סוד הטעמים שבו כנ\"ל עם היות שגם בבחי' זו לבדה כלולה טנת\"א אלא שאין לנו רשות לדבר בזה.",
+            "english": "We shall now explain their nature. Know that no configuration of a human stature in any world lacks the totality of four aspects that comprise all Atzilut and all the worlds. These are Ab [72], spelled יו״ד ה״י וי״ו ה״י; Sag [63], spelled יו״ד ה״י וא״ו ה״י; Mah [45], spelled יו״ד ה״א וא״ו ה״א; and Ban [52], spelled יו״ד ה״ה ו״ו ה״ה. These four Names Havayah, distinguished by their four expanded spellings, correspond to four aspects: the cantillation marks to the Name Ab, the vowel points to Sag, the crowns to Mah, and the letters to Ban. Each of these four Names Havayah includes all the others, so that each contains cantillation marks, vowel points, crowns, and letters [taamim, nekudot, tagin, otiyot]. The cranium of this Adam Kadmon, from the head as far as the location of its ears, is called the aspect of the Name Ab. It is the mystery of its cantillation marks, as explained above. Although this aspect too includes all four categories, we have no permission to speak about it."
+          },
+          {
+            "id": "p02",
+            "hebrew": "והנה אע\"פ שאנו מכנים וקוראים כאן כנויים אלו כגון אדם ראש אזנים וכיוצא אינו רק לשכך האזן לשיובנו הדברים לכן אנו מכנים כנויים אלו במקום גבוה כזה אמנם עיקר כנויים אלו הם מעולם האצילות ולמטה שהוא מן א\"א דאצילות ולמטה כי משם ואילך יש בחי' פרצוף אבל מא\"א ולמעלה אין שם בחי' פרצוף כלל רק לשכך האזן אנו מכנים כנויים אלו.",
+            "english": "Although we employ such designations here as human being, head, ears, and the like, this is only to accommodate the ear so that the matters may be understood. That is why we use these designations at so exalted a level. These designations properly apply, however, from the world of Atzilut downward—that is, from Arich Anpin of Atzilut downward—because from there onward a configuration [partzuf] exists. Above Arich Anpin there is no configuration at all; we use these designations only to accommodate the ear."
+          },
+          {
+            "id": "p03",
+            "hebrew": "והנה מבחי' האזנים ולמטה נתחיל לבאר בקיצור נמרץ דע כי מהאזנים ולמטה מתחיל שם ס\"ג שבו וכבר נתבאר כי גם הוא כלול מטנת\"א ונודע כי לעולם הטעמים והנקודות נחלקים לג' חלקים כי יש בחי' טעמים ונקודות למעלה ע\"ג האותיות וכן יש למטה מן האותיות וכן יש באמצעית האות והנה או\"פ שבזה הא\"ק יצא לחוץ דרך הנקבים הנ\"ל והנה ההבל היוצא מן הראש יוצאים דרך נקבי שערות וכבר אמרנו לעיל שאין אנו רשאין לדבר ולהתעסק בו ולכן נתחיל לדבר מן הבל היוצא מבחי' האזנים ולמטה (ההבל היוצא מהם) שהוא בחי' ס\"ג.",
+            "english": "From the ears downward we shall begin to explain, very briefly. Know that its Name Sag begins from the ears downward. It has already been explained that Sag too includes cantillation marks, vowel points, crowns, and letters. It is known that cantillation marks and vowel points are always divided into three classes: some are above the letters, some below them, and some in the middle of the letter. The inward light within this Adam Kadmon went outward through the openings mentioned above. The breath issuing from the head emerges through the openings of the hairs. As we have already said, we have no permission to speak about or occupy ourselves with it. We shall therefore begin speaking about the breath issuing from the ears downward—the breath issuing from them—which is the aspect of Sag."
+          }
+        ],
+        "editorialNotes": [
+          "Hebrew follows the retained public-domain digital text, with editorial paragraph alignment. The early printed argument was actually read in reader image 37; this is not a diplomatic transcription or a critical collation of every abbreviation.",
+          "The Korets printing numbers this named gate 4, while the commonly used digital arrangement numbers it 5. The named gate and chapter establish the identity despite the numerical difference.",
+          "The phrase “above Arich Anpin” belongs to the author’s explanation of figurative bodily terminology. It must not be converted into a denial that the text describes higher spiritual levels."
+        ],
+        "limitations": [
+          "The unit does not literally identify Malchut of Ein Sof as the subject of its warning. A source-argument identification must preserve the distinction between this original threshold and its Chassidic application."
+        ]
+      },
+      {
+        "id": "final-two-strashelye-intro7-8-warning-inference",
+        "aliases": [],
+        "title": "An explicit early Chassidic inference from the original limits",
+        "author": "classical",
+        "authorName": "Rabbi Aharon HaLevi Horowitz of Strashelye",
+        "workHebrew": "שערי היחוד והאמונה",
+        "workEnglish": "Shaarei HaYichud VeHaEmunah",
+        "locatorHebrew": "הקדמה, קטעי ובעץ חיים–לכן מכתר דאדם קדמון; חלוקת הקורא פסקאות ז–ח",
+        "locatorEnglish": "Introduction, paragraphs beginning “In Etz Chaim” through “Therefore, from Keter of Adam Kadmon upward”; reader paragraphs 7–8. Digital Hebrew identifies Jerusalem 1990 as its edition; work first published Shklov 1820 according to the retained catalogue metadata.",
+        "url": "https://www.sefaria.org/Sha'arei_HaYichud_VeEmunah,_Introduction.7-8?lang=he",
+        "status": "Primary authorial exposition in a public-domain digital Hebrew witness; no printed collation claimed.",
+        "scope": "Two complete consecutive paragraphs assembling named Etz Chaim passages and drawing the explicit “therefore” conclusion about Keter of Adam Kadmon and above. Ends before a new quotation from Adam Yashar.",
+        "relation": "Documents the inference from several original restrictions to a general upper boundary. It is an early Chassidic explanatory comparison, not evidence that the Mitteler Rebbe copied this author or that Etz Chaim literally states the Malchut-of-Ein-Sof formulation.",
+        "paragraphs": [
+          {
+            "id": "p01",
+            "hebrew": "ובעץ חיים בשער עגולים ויושר בסופו המתחיל דע כי בזה החלל נמצא אדם קדמון לכל הקדומים עד והנה נמצא על ידי הצמצומים הנזכרים לעיל כאשר נעשה האדם הנזכר לעיל היה בו בחינות עצמיות וכלים וכו' ואין לנו רשות לדבר במקום גבוה כזה וכו': ואמנם אינו כלי ממש אלא שבערך האור וכו': והנה האדם קדמון הזה מבריח מן הקצה אל הקצה אבל בבחינת פנימיות ועצמותו של האדם קדמון הזה אין אנו רשאין לדבר בו ולהתעסק בו כלל ובשער אוזן חוטם פה מבואר כבר ידעת כי אין בנו כח להתעסק קודם אצילות ולא לדמות שום דמיון וצורה כלל חס ושלום כי אם לשכך את האוזן אנו צריכים לדבר דרך משל ודמיון וכו':",
+            "english": "In Etz Chaim, at the end of the Gate of Circles and Uprightness, beginning ‘Know that within this empty space there exists Adam Kadmon, preceding all the primordial beings,’ [the discussion continues] until ‘Through the contractions mentioned above, when this Adam came into being, it contained aspects of inner substance and vessels,’ and so forth: ‘We have no permission to speak at so exalted a place,’ and so forth. ‘It is not actually a vessel, however, but [is called one] relative to the light,’ and so forth. ‘This Adam Kadmon extends from one end to the other. But concerning the inwardness and substance of this Adam Kadmon, we are not permitted to speak about it or occupy ourselves with it at all.’ In the Gate of Ear, Nose and Mouth it is explained: ‘You already know that we lack the power to occupy ourselves with what precedes Atzilut, or to imagine any likeness or form whatsoever, Heaven forbid. Only to accommodate the ear must we speak by analogy and likeness,’ and so forth."
+          },
+          {
+            "id": "p02",
+            "hebrew": "והנה נתחיל ונאמר כי הלא אין סוף ברוך הוא אין בו שום ציור כלל חס ושלום ואמנם כשעלה במחשבה לברוא את העולם לעשר מדרגות האציל והמשיך ממנו התפשטות אורות רבים להיותם שרשי אצילות אחר כך ובסוף הפרק כתב אבל דוגמת נשמה הנקרא יחידה אין למטה דוגמתה ולקמן כתב שמהעיניים דאדם קדמון ולמטה שם אפשר לדבר בדרך השאלה לשכך האזן אבל גולגלתא דאדם קדמון הנקרא יחידה אין אנו רשאין לדבר בו כלל: לכן מכתר דאדם קדמון ולמעלה אין אנו רשאין לדבר כלל וכו':",
+            "english": "‘We shall begin and say: Ein Sof, blessed be He, has no form whatsoever, Heaven forbid. When it arose in thought to create the world in ten grades, He emanated and drew forth from Himself an extension of many lights, to become roots of Atzilut afterward.’ At the end of the chapter he writes: ‘But there is no corresponding [lower aspect] analogous to the soul called Yechidah.’ Later he writes that from the eyes of Adam Kadmon downward one may speak by borrowed terminology, to accommodate the ear; but concerning the cranium of Adam Kadmon, called Yechidah, we are not permitted to speak at all. Therefore, from Keter of Adam Kadmon upward we are not permitted to speak at all, and so forth."
+          }
+        ],
+        "editorialNotes": [
+          "The Hebrew’s abbreviated quotations and “and so forth” are the author’s own. They are preserved as abbreviated quotations, not presented as a continuous verbatim passage from Etz Chaim.",
+          "The word “therefore” marks the inference explicitly. The author’s reported eyes/cranium contrast must be distinguished from the ears/Sag threshold in the independently retained original Etz Chaim passage.",
+          "This witness is by Rabbi Aharon of Strashelye. It is not a discourse by the Mitteler Rebbe, Rashab, or Rebbe Menachem Mendel Schneerson, and no dependence between the two authors is established here."
+        ],
+        "limitations": [
+          "The phrase Malchut of Ein Sof does not occur in these two paragraphs. The witness establishes an inferential method and threshold, not the exact wording of the Mitteler Rebbe’s Etz Chaim attribution.",
+          "No historical printed copy of this particular passage has been collated in this investigation."
+        ]
+      },
+      {
+        "id": "final-two-rebbe5727-general-beriah-atik",
+        "aliases": [],
+        "title": "Malchut of Ein Sof and Atik for general Beriah",
+        "author": "rebbe",
+        "authorName": "Rabbi Menachem Mendel Schneerson",
+        "workHebrew": "תורת מנחם, כרך מט",
+        "workEnglish": "Torat Menachem",
+        "locatorHebrew": "באתי לגני, מוצאי ש״ק בשלח, יו״ד שבט תשכ״ז, מאמר ב, סעיף ד, עמ׳ טז–יז",
+        "locatorEnglish": "Bati LeGani, second discourse, 10 Shevat 5727, section 4, Torat Menachem 49, pp.16–17",
+        "url": "https://www.chabadlibrary.org/books/1402860007",
+        "status": "Primary Hebrew digital witness; English newly translated.",
+        "scope": "Complete section 4, from its Avodat HaKodesh premise through its explicit concluding explanation of “before the world was created.” Section 3 precedes and section 5 follows.",
+        "relation": "An explicit later explanation of the Malchut-of-Ein-Sof / Adam-Kadmon transition, with named older sources. It establishes its own general/particular frame rather than silently identifying different levels.",
+        "paragraphs": [
+          {
+            "id": "p01",
+            "hebrew": "ד) והנה פירוש הנ\"ל במאמר הפדר\"א עד שלא נברא העולם הי' הוא ושמו בלבד, שקאי על אוא\"ס שלפני הצמצום, מיוסד על מ\"ש בעבודת הקודש בתחלתו (בפירוש מאמר הפדר\"א עד שלא נברא העולם), שכן הוא עד שלא נאצל אצילות העליון. ומבואר בזה, שהכוונה לא רק לבריאה (נברא) ואצילות (נאצל) הפרטיים, אלא גם לבריאה ואצילות הכלליים. והענין הוא, דהנה, בריאה דכללות הוא בחי' א\"ק, ומה שאפשר לומר עליו שם בריאה, הרי זה לפי שיש בו כבר ענין הכלים [דאף שהכלים דא\"ק הם רק שרש נשמות דגופות (כמ\"ש בע\"ח), מ\"מ, לגבי האור דא\"ק הרי זה באופן של כלים], וכלים הו\"ע של בריאה, שהו\"ע חדש (התהוות חדשה) לגבי האור. משא\"כ האור, הרי אפילו לגבי מי שקדמו הו\"ע של גילוי מן ההעלם, ולכן שייך על זה הלשון אצילות (שהוא גילוי ההעלם). וזהו שאצילות דכללות קאי על ראשית גילוי הקו, שעם היותו קו קצר כו', הרי ענינו הוא אור, ולכן נקרא בשם אצילות.",
+            "english": "4) The preceding interpretation of the statement in Pirkei DeRabbi Eliezer, “Before the world was created, He and His name alone existed,” as referring to Or Ein Sof before the contraction, rests on the beginning of Avodat HaKodesh. In explaining that statement, it says that the same applies before the highest Atzilut was emanated. It is explained that this means not only the particular levels of Beriah (“created”) and Atzilut (“emanated”), but also the general levels of Beriah and Atzilut. General Beriah is Adam Kadmon. It can be called “Beriah” because the element of vessels is already present there. [Although the vessels of Adam Kadmon are only the root of the souls of the bodies, as stated in Etz Chaim, they nevertheless have the character of vessels in relation to the light of Adam Kadmon.] Vessels have the character of Beriah: they are something new, a new coming into being, in relation to the light. Light, by contrast, is a revelation from concealment even in relation to what precedes it. The term Atzilut, which means revelation from concealment, therefore applies to it. This is why general Atzilut refers to the initial revelation of the kav. Although it is a short kav, its nature is light, and it is therefore called Atzilut."
+          },
+          {
+            "id": "p02",
+            "hebrew": "ועפ\"ז מובן שמ\"ש עד שלא נברא העולם כולל גם (לפי פירוש העבוה\"ק) עד שלא נאצל העולם (דהיינו ראשית גילוי הקו), שהרי ענין בריאת העולם דהיינו התהוות הכלים הוא מצד הצמצום (כדאיתא בע\"ח בתחלתו שע\"י הצמצום נתגלה שרש הדין מקור הכלים), וידוע שהצמצום קודם להקו, וכמארז\"ל ברישא חשוכא (בחי' הצמצום) והדר נהורא (בחי' גילוי הקו), וא\"כ, כשאומר עד שלא נברא העולם, דהיינו לפני הצמצום, הרי מובן שזהו גם לפני ראשית גילוי הקו (עד שלא נאצל), כיון שראשית גילוי הקו נעשה רק לאחרי הצמצום.",
+            "english": "Accordingly, “before the world was created” also includes, according to the explanation in Avodat HaKodesh, “before the world was emanated,” meaning before the initial revelation of the kav. The creation of the world, meaning the coming into being of the vessels, results from the contraction. As stated at the beginning of Etz Chaim, the contraction revealed the root of judgment, the source of the vessels. It is known that the contraction precedes the kav. In the words of our Sages, first darkness—the contraction—and then light—the revelation of the kav. Thus, “before the world was created,” meaning before the contraction, clearly also means before the initial revelation of the kav, “before it was emanated,” since the initial revelation of the kav occurs only after the contraction."
+          },
+          {
+            "id": "p03",
+            "hebrew": "והטעם שאעפ\"כ הנה לשון הפדר\"א הוא עד שלא נברא כו', יובן ע\"פ המבואר בלקו\"ת (מיוסד על המבואר בספרי קבלה שלעילא מגולגלתא דא\"ק יש דוגמת בחי' עתיק) דכשם שמלכות דאצילות הפרטית נעשית עתיק לבריאה הפרטית, כך גם מלכות דא\"ס נעשית עתיק לבריאה הכללית. ולכן, כשם שמלכות דאצילות נקראת ע\"ש הבריאה, עתיק דבריאה, כך גם מלכות דא\"ס (עם היותה א\"ס, ה\"ה) נקראת ע\"ש הבריאה, שזהו דיוק הלשון עד שלא נברא העולם כו', אף שבזה נכלל גם ראשית גילוי הקו, שזהו בחי' מלכות דאצילות דכללות. והמורם מכל האמור, שעד שלא נברא העולם כו' – שכולל גם עד שלא נאצל אצילות העליון, ולא רק בריאה ואצילות הפרטיים, אלא גם בריאה ואצילות הכלליים, בחי' מלכות דא\"ס שנעשה עתיק לבריאה, בחי' ראשית גילוי הקו – קאי על לפני הצמצום.",
+            "english": "Why, then, does Pirkei DeRabbi Eliezer nevertheless use the wording “before [the world] was created”? This can be understood from the explanation in Likkutei Torah, based on the teaching in works of Kabbalah that above the skull of Adam Kadmon there is a counterpart of the level of Atik. Just as Malchut of the particular Atzilut becomes Atik for the particular Beriah, so Malchut of Ein Sof becomes Atik for the general Beriah. Therefore, just as Malchut of Atzilut is named for Beriah—Atik of Beriah—so Malchut of Ein Sof, although it is Ein Sof, is named for Beriah. This explains the precise wording “before the world was created,” although it also includes the initial revelation of the kav, the level of Malchut of general Atzilut. The conclusion is that “before the world was created”—which also includes before the highest Atzilut was emanated, and refers not only to the particular Beriah and Atzilut but also to the general Beriah and Atzilut, Malchut of Ein Sof becoming Atik for Beriah and the initial revelation of the kav—refers to before the contraction."
+          }
+        ],
+        "editorialNotes": [
+          "The published discourse is headed “an unedited transcript” (הנחה בלתי מוגה). Its attribution to the Rebbe does not imply that this printed transcript was authorially approved.",
+          "Editorial paragraph divisions; whitespace and the continuous page join normalized. Superscript reference markers are removed; the cited bibliographic basis is retained below. Square brackets in the first paragraph occur in the source.",
+          "Published source note 61 identifies Avodat HaKodesh I, chapter 2; notes 62–65 identify the general/particular framework and the Etz Chaim account of the vessels. These source notes are part of the published apparatus; their separate authorship is not established here.",
+          "The decisive published source notes read: 71) מסעי צה, ב-ג — Likkutei Torah, Masei 95b–c; 72) עץ חיים שער ט (שער שבה״כ) פ״ו. זהר הרקיע לזח״א טו, א — Etz Chaim gate 9 (Breaking of the Vessels), chapter 6; Zohar HaRakia on Zohar I 15a; 73) ראה גם המשך תרס״ו ע׳ תקטז — see also Hemshech 5666, p.516."
+        ],
+        "limitations": [
+          "Atik for general Beriah is the source’s precise formulation; this passage does not replace it with an undifferentiated claim about every aspect of Keter of Adam Kadmon.",
+          "This is a later explicit source chain. It does not prove that Shaar Hayichud’s named opening gate contains the exact later wording.",
+          "Official digital reader witness only; no new printed-page or manuscript collation is claimed."
+        ]
+      },
+      {
+        "id": "final-two-rebbe-igrot12-4056-relative-malchut",
+        "aliases": [],
+        "title": "Reading a relative Malchut designation in its own context",
+        "author": "rebbe",
+        "authorName": "Rabbi Menachem Mendel Schneerson",
+        "workHebrew": "אגרות קודש, כרך יב",
+        "workEnglish": "Igrot Kodesh",
+        "locatorHebrew": "אגרת ד׳נו, כ״ה טבת תשט״ז, אחרית האגרת",
+        "locatorEnglish": "Igrot Kodesh 12, letter 4056, 25 Tevet 5716, complete substantive postscript",
+        "url": "https://www.chabadlibrary.org/books/1200860253",
+        "status": "Primary Hebrew digital witness; English newly translated.",
+        "scope": "Complete substantive postscript, from receipt of the postcard through the concluding Etz Chaim and Ateret Rosh references. The preceding letter’s greetings and enclosure notice concern a different subject.",
+        "relation": "A direct letter explaining a difficult apparent equation of Malchut of Ein Sof and Malchut of Adam Kadmon. It supplies a precise context-specific reading and original-source pointer.",
+        "paragraphs": [
+          {
+            "id": "p01",
+            "hebrew": "ז\"ע נתקבל הגלוי'. ובמש\"כ בתו\"א (נה, א): מל' דאצי' ששורשה מבחי' מל' דא\"ס שהיא מל' דא\"ק - שלכאורה היפך הסדר. דממטלמ\"ע הוא א\"ק ולמעלה מזה א\"ס.",
+            "english": "Your postcard has just been received. Regarding what is written in Torah Or (55a), “Malchut of Atzilut, whose root is the level of Malchut of Ein Sof, which is Malchut of Adam Kadmon”: this apparently reverses the order, since, going from below upward, Adam Kadmon comes first and Ein Sof is above it."
+          },
+          {
+            "id": "p02",
+            "hebrew": "ולדידי הענין שהיא מל' דא\"ק הוא מאמר המוסגר (ולכן אינו בביאור המאמר) ובא רק לתוספת ביאור איך שייך ענין הצמיחה לבחי' מל' דא\"ס ומבאר שזהו מל' דא\"ק הרצון הכולל כל ההשתלשלות, וכמבואר בכ\"מ. ויעוין ע\"ח ש\"ג פ\"א: והעתיק שהוא מל' דא\"ק וכו'. עט\"ר לאדהאמ\"צ בתחלתו. ועוד.",
+            "english": "In my view, “which is Malchut of Adam Kadmon” is a parenthetical statement, which is why it does not appear in the explanation of the discourse. It is added only to explain further how the concept of growth applies to Malchut of Ein Sof. It explains that this is Malchut of Adam Kadmon, the will that encompasses the entire ordered descent, as explained in many places. See Etz Chaim, gate 3, chapter 1: “And Atik, which is Malchut of Adam Kadmon,” and so forth; the beginning of Ateret Rosh by the Mitteler Rebbe; and other places."
+          }
+        ],
+        "editorialNotes": [
+          "The letter is dated 25 Tevet 5716 and addressed to Rabbi Ephraim Eliezer HaKohen Yolles. The recipient’s surname is supplied by the published apparatus.",
+          "The English is newly translated. Abbreviations are expanded in the translation; the Hebrew retains the digital text. Whitespace is normalized. The initial formula ז״ע means “has just now,” not a new discourse title.",
+          "The Rebbe’s proposed punctuation and parenthetical reading are his interpretation of the particular Torah Or passage. They are not silently imposed on the wording of Shaar Hayichud 7 or 17."
+        ],
+        "limitations": [
+          "This letter does not state the exact Shaar Hayichud 17 warning or identify its original historical sentence.",
+          "Its explanation of relative terminology does not make Malchut of Ein Sof and Malchut of Adam Kadmon interchangeable in other contexts.",
+          "Official digital reader witness only; no new printed-page or manuscript collation is claimed."
+        ]
+      },
+      {
         "id": "supplement-rebbe-11200014645",
         "aliases": [
           "cx-supplement-rebbe-11200014645"
@@ -108643,7 +108884,7 @@
         "limitations": []
       }
     ],
-    "revision": "6291d52e8b1d"
+    "revision": "53c8d74e1b8b"
   },
   "referenceDiscussions": {
     "entries": [
@@ -109027,8 +109268,12 @@
       {
         "referenceId": "ch07-reference-etz-chaim",
         "discussionIds": [
+          "final-two-etz-first-circle-keter-ak",
           "kabbalah-etz-crown-mediation-42-1",
           "kabbalah-etz-general-descent-malchut",
+          "final-two-rashab-kav-atik-ak",
+          "final-two-rebbe5727-general-beriah-atik",
+          "final-two-rebbe-igrot12-4056-relative-malchut",
           "remaining-opening-1812-three-contractions",
           "opening-light-trace"
         ]
@@ -109135,9 +109380,12 @@
       {
         "referenceId": "ch17-reference-limit-speech",
         "discussionIds": [
+          "final-two-etz-tanta5-1-limit",
           "remaining-middle-etz-inner-adam-inquiry",
           "kabbalah-etz-limits-of-inquiry",
           "remaining-middle-etz39-upper-union-warning",
+          "final-two-strashelye-intro7-8-warning-inference",
+          "final-two-rebbe-igrot12-4056-relative-malchut",
           "opening-relative-labels",
           "remaining-middle-chatuna-inner-malchut-warning",
           "final-four-rashab-samechvav173-infinite-light"
@@ -109393,7 +109641,7 @@
         ]
       }
     ],
-    "revision": "f50a63161a64"
+    "revision": "77bbeeb2fe78"
   },
   "referenceResolutions": {
     "schemaVersion": 1,
@@ -109503,30 +109751,38 @@
       },
       {
         "referenceId": "ch07-reference-etz-chaim",
-        "identificationType": "qualified",
-        "finding": "Etz Chaim’s crown argument explicitly joins the higher Malchut and lower Keter and explains “I am first and I am last.” This principle is confirmed in the early Korets 1784 printing, in the Gate of ABiYA, chapter 1. The same printing’s opening Gate of General Principles has thirteen chapters and does not supply the specific Malchut-of-Ein-Sof / Keter-of-Adam-Kadmon formulation. The Mitteler Rebbe’s presentation can be an authorial synthesis rather than a verbatim quotation; its precise opening-gate locator remains unconfirmed.",
+        "identificationType": "located",
+        "finding": "The source argument is located by reading Etz Chaim’s first-circle account together with its two-sided crown argument. The first names Keter of Adam Kadmon; the second describes the lowest aspect of Ein Sof as the inward source of the crown. The Rashab and the Rebbe explicitly explain the transition as Malchut of Ein Sof becoming Atik for Adam Kadmon, the general world of Beriah. This identifies the argument developed here; the specific title “Shaar HaKelalim” remains an unconfirmed historical locator.",
         "target": {
           "work": "Etz Chaim",
-          "locator": "Gate of ABiYA, chapter 1 (modern gate 42); Korets 1784, printed folios 113b–114a, reader images 240–241",
-          "url": "https://viewer.rsl.ru/ru/rsl01006728221?page=241"
+          "locator": "Iggulim veYosher, gate 1, branch 2, contraction through the complete ten-circle argument; Derushei ABiYA, gate 42, chapter 1, concluding two-sided Keter argument",
+          "url": "https://www.sefaria.org/Sefer_Etz_Chaim.1.2"
         },
-        "remainingLimit": "The opening-gate wording is not verified as the exact historical locator of this argument. Korets 1784 positively confirms that its opening Gate of General Principles is the familiar thirteen-chapter text. The early Alter Rebbe discourse recorded by the Mitteler Rebbe explicitly names the first two transitions, but remains evidence for the Chassidic application rather than an independent Etz Chaim textual location. No claim is made that every link in the chapter’s orientation must appear verbatim in one older passage. The remaining problem concerns the specified first transition and named source location, not the legitimacy of the connected-order interpretation.",
+        "remainingLimit": "The named opening-gate title remains unconfirmed as the exact historical locator. The finding identifies a combined original-source argument and an explicitly documented Chassidic explanation, not one continuous verbatim quotation. Atik is the inward aspect of Keter in this comparison. It must not be silently substituted for every aspect of Keter or used to equate Malchut of Ein Sof and Malchut of Adam Kadmon in all contexts. The Rebbe’s letter explains a particular relative use of Malchut terminology; it is not permission to replace the named levels indiscriminately.",
         "chapterNumber": 7,
         "label": "Etz Chayim’s opening account and Shaar HaKelalim",
         "paragraphIds": [
           "sy-f114b-p001-en-003"
         ],
         "discussionIds": [
+          "final-two-etz-first-circle-keter-ak",
           "kabbalah-etz-crown-mediation-42-1",
           "kabbalah-etz-general-descent-malchut",
+          "final-two-rashab-kav-atik-ak",
+          "final-two-rebbe5727-general-beriah-atik",
+          "final-two-rebbe-igrot12-4056-relative-malchut",
           "remaining-opening-1812-three-contractions",
           "opening-light-trace"
         ],
         "primaryDiscussionIds": [
+          "final-two-etz-first-circle-keter-ak",
           "kabbalah-etz-crown-mediation-42-1",
           "kabbalah-etz-general-descent-malchut"
         ],
         "laterDiscussionIds": [
+          "final-two-rashab-kav-atik-ak",
+          "final-two-rebbe5727-general-beriah-atik",
+          "final-two-rebbe-igrot12-4056-relative-malchut",
           "remaining-opening-1812-three-contractions",
           "opening-light-trace"
         ]
@@ -109885,33 +110141,39 @@
       },
       {
         "referenceId": "ch17-reference-limit-speech",
-        "identificationType": "qualified",
-        "finding": "Etz Chaim 1:2 and 1:5 state limits on inquiry at explicitly named levels. The Mitteler Rebbe’s Wedding Discourses 407–408 explain the inward/outward distinction intended by his Malchut-of-Ein-Sof warning. A newly checked direct Rashab repetition, Hemshech 5666 pp.172–173, places the same warning within the distinction between Or Ein Sof and the Divine Essence. These sources clarify the application, but no inspected Etz Chaim passage states the precise Malchut-of-Ein-Sof sentence.",
+        "identificationType": "located",
+        "finding": "The original restriction is located in Etz Chaim’s account of inward Adam Kadmon and its Ab/cranium level, followed by explanation of the emanated light below that boundary. An early Chassidic exposition explicitly draws the inference that Keter of Adam Kadmon and above are outside this discussion; the Mitteler Rebbe applies the upper boundary to Malchut of Ein Sof. The chapter’s permission to discuss kav and Adam Kadmon concerns manifested influence, not every inward aspect. This identifies the source argument; the exact Malchut-of-Ein-Sof wording is not established as a verbatim Etz Chaim quotation.",
         "target": {
           "work": "Etz Chaim",
-          "locator": "Gate 1, branch 2 concluding paragraph and branch 5 inquiry objection/answer",
-          "url": "https://www.sefaria.org/Sefer_Etz_Chaim.1.2.8"
+          "locator": "Iggulim veYosher, gate 1, branch 2, concluding inward-Adam-Kadmon restriction; Taamim Nekudot Tagin Otiyot, chapter 1, opening methodological argument (modern gate 5; Korets 1784 named gate 4, folio 12a, reader 37)",
+          "url": "https://viewer.rsl.ru/ru/rsl01006728221?page=37"
         },
-        "remainingLimit": "The warning is directly documented in the Mitteler Rebbe’s and Rashab’s explanations. A literal historical Etz Chaim locator for its Malchut-of-Ein-Sof wording remains unproved. Etz Chaim’s references to Adam Kadmon, and a separate Rebbe discussion of Keter of Atzilut, have their own relative frames; those names cannot be silently equated with Malchut of Ein Sof.",
+        "remainingLimit": "No independently inspected Etz Chaim witness has yielded the exact Malchut-of-Ein-Sof sentence. The positive finding concerns the original argument and its explicit Chassidic inference/application. Rabbi Aharon of Strashelye documents an early inferential reading; no literary dependence of the Mitteler Rebbe on that author is established. Etz Chaim’s ears/Sag threshold and the chapter’s broad permission to discuss kav/Adam Kadmon have different scopes. Neither author authorizes unrestricted investigation of inward Adam Kadmon. The Rebbe’s letter clarifies relative naming in its own Torah Or context and does not independently locate the section 17 warning.",
         "chapterNumber": 17,
         "label": "The limitation on speaking of Malchut of Ein Sof",
         "paragraphIds": [
           "sy-f122b-p001-en-006"
         ],
         "discussionIds": [
+          "final-two-etz-tanta5-1-limit",
           "remaining-middle-etz-inner-adam-inquiry",
           "kabbalah-etz-limits-of-inquiry",
           "remaining-middle-etz39-upper-union-warning",
+          "final-two-strashelye-intro7-8-warning-inference",
+          "final-two-rebbe-igrot12-4056-relative-malchut",
           "opening-relative-labels",
           "remaining-middle-chatuna-inner-malchut-warning",
           "final-four-rashab-samechvav173-infinite-light"
         ],
         "primaryDiscussionIds": [
+          "final-two-etz-tanta5-1-limit",
           "remaining-middle-etz-inner-adam-inquiry",
           "kabbalah-etz-limits-of-inquiry",
           "remaining-middle-etz39-upper-union-warning"
         ],
         "laterDiscussionIds": [
+          "final-two-strashelye-intro7-8-warning-inference",
+          "final-two-rebbe-igrot12-4056-relative-malchut",
           "opening-relative-labels",
           "remaining-middle-chatuna-inner-malchut-warning",
           "final-four-rashab-samechvav173-infinite-light"
@@ -110810,13 +111072,13 @@
         "laterDiscussionIds": []
       }
     ],
-    "revision": "c17e6d20c4ff"
+    "revision": "1b2f59e32686"
   },
   "courseMaterials": {
     "schemaVersion": 1,
-    "revision": "8d5464666a77",
+    "revision": "64b606d6bca1",
     "courseRevision": "3498c40765cd",
-    "sourceDiscussionRevision": "779177b036d4",
+    "sourceDiscussionRevision": "f646d03714cb",
     "items": [
       {
         "courseId": "foundations",
@@ -110840,13 +111102,13 @@
           "files": {
             "pdf": {
               "file": "shaar-hayichud-foundations-student-workbook.pdf",
-              "bytes": 3180596,
-              "sha256": "0667ff0d1b1318bc3c8e7a13eafb4e9d84e4f7889c27390636f2aa4bbe62ccf7"
+              "bytes": 3180549,
+              "sha256": "84e4c7944a1bc910a23af9019ce0839418b93ef6010800d417737a685d3cc1ea"
             },
             "docx": {
               "file": "shaar-hayichud-foundations-student-workbook.docx",
-              "bytes": 414016,
-              "sha256": "bc2cff3498cabc87656ebd1d29dc5c3441e643a1d8eaf7aec3a18db4b81a39fa"
+              "bytes": 414015,
+              "sha256": "68ce42f5cfd4a2f0fe3e8d57dea719d6a25edaa18847c4b479049b6fcb2db6de"
             }
           }
         },
@@ -110870,13 +111132,13 @@
           "files": {
             "pdf": {
               "file": "shaar-hayichud-foundations-teacher-guide.pdf",
-              "bytes": 3539594,
-              "sha256": "dbd60777d59c7cc82f2b48a9c605bef53729bdd356733d3cbe8927a8696ab5a0"
+              "bytes": 3539550,
+              "sha256": "49002833a8c899017fad91d823a9817d9477e26ac9150431239c73f08e3e13ff"
             },
             "docx": {
               "file": "shaar-hayichud-foundations-teacher-guide.docx",
               "bytes": 439453,
-              "sha256": "0f8e06314451ec4741c9e13839d907146d9c0ae2f7f9f3ab1da8ab8fd7d28c3f"
+              "sha256": "9ec053735e38948210265adb016ba161c0fc421e6c4e1f7ca317587621112cdf"
             }
           }
         }
@@ -110885,7 +111147,7 @@
         "courseId": "closer-study",
         "workbook": {
           "title": "Shaar Hayichud Closer study Student Workbook",
-          "pages": 514,
+          "pages": 525,
           "lessonPages": {
             "closer-study-01": 3,
             "closer-study-02": 9,
@@ -110909,19 +111171,19 @@
           "files": {
             "pdf": {
               "file": "shaar-hayichud-closer-study-student-workbook.pdf",
-              "bytes": 5986349,
-              "sha256": "082a02b5e2dd4ea5bceacfd23bf6c5bd5ced3e4287860641d102d85216cef3b1"
+              "bytes": 6145902,
+              "sha256": "1460a49b35f7bf5e1b4f699dd12fb362670ced6fdadd05d1a51eff118def75b7"
             },
             "docx": {
               "file": "shaar-hayichud-closer-study-student-workbook.docx",
-              "bytes": 771467,
-              "sha256": "83d115eba851cc4da8d34cae3117841dadb19fd66fbd0c08600c50390b95b662"
+              "bytes": 790163,
+              "sha256": "12156c37db43249d65d08174ecc7cb1e2801cbd5f5e9b79fcdd4a7a8db36ae07"
             }
           }
         },
         "teacherGuide": {
           "title": "Shaar Hayichud Closer study Teacher Guide",
-          "pages": 523,
+          "pages": 535,
           "lessonPages": {
             "closer-study-01": 3,
             "closer-study-02": 9,
@@ -110929,29 +111191,29 @@
             "closer-study-04": 21,
             "closer-study-05": 28,
             "closer-study-06": 35,
-            "closer-study-07": 41,
-            "closer-study-08": 48,
-            "closer-study-09": 56,
-            "closer-study-10": 62,
-            "closer-study-11": 68,
-            "closer-study-12": 74,
-            "closer-study-13": 80,
-            "closer-study-14": 86,
-            "closer-study-15": 92,
-            "closer-study-16": 98,
-            "closer-study-17": 104,
-            "closer-study-18": 110
+            "closer-study-07": 42,
+            "closer-study-08": 49,
+            "closer-study-09": 57,
+            "closer-study-10": 63,
+            "closer-study-11": 69,
+            "closer-study-12": 75,
+            "closer-study-13": 81,
+            "closer-study-14": 87,
+            "closer-study-15": 93,
+            "closer-study-16": 99,
+            "closer-study-17": 105,
+            "closer-study-18": 111
           },
           "files": {
             "pdf": {
               "file": "shaar-hayichud-closer-study-teacher-guide.pdf",
-              "bytes": 6629931,
-              "sha256": "980281f456184644daf441782abd07e109d9279f5015367cdf87372ad2284065"
+              "bytes": 6789996,
+              "sha256": "c85f26a3e7e23a41409ffd18c8bad8276892df4aeb00191e0f70b8e6b585642a"
             },
             "docx": {
               "file": "shaar-hayichud-closer-study-teacher-guide.docx",
-              "bytes": 809376,
-              "sha256": "6a131599dd712a59fb4ef6c9dc16002c6641564b596550bc9288e89bf73bae90"
+              "bytes": 828118,
+              "sha256": "99697dae4c8aa21f6818818a3fbb28079064318a1dee949fb3d78560db554fd9"
             }
           }
         }
@@ -110984,13 +111246,13 @@
           "files": {
             "pdf": {
               "file": "shaar-hayichud-in-depth-student-workbook.pdf",
-              "bytes": 4998135,
-              "sha256": "e29272e82d77e557f9e95103dfafc2df81d0f0bc3c2f2c8eef8486f04b9f928d"
+              "bytes": 4998090,
+              "sha256": "e7b74192943bb782f08517e4216a88411f7eec619034abf9663d4a1c32221448"
             },
             "docx": {
               "file": "shaar-hayichud-in-depth-student-workbook.docx",
               "bytes": 556474,
-              "sha256": "c112956dbec96701effd6841ddd7069869859cad419cbf763f95280d4220a322"
+              "sha256": "d2de949124fd3108cba307e483a22f7ac779ad4e79324dba3c882915be861262"
             }
           }
         },
@@ -111020,13 +111282,13 @@
           "files": {
             "pdf": {
               "file": "shaar-hayichud-in-depth-teacher-guide.pdf",
-              "bytes": 5589436,
-              "sha256": "1f0d921a40e23c85a589637168751bdfdbc5a4bafbbe911f3c82a5ec7e3c7ef5"
+              "bytes": 5589399,
+              "sha256": "1aa84f144fb1eba18d9208c95c8261fd352894df47dc999927d35ed3da84ed97"
             },
             "docx": {
               "file": "shaar-hayichud-in-depth-teacher-guide.docx",
               "bytes": 592633,
-              "sha256": "d5e99daf482f0ca4dd316683b9f0d500c4b76d1e20f4488707332d1caf255c7b"
+              "sha256": "8c479a9027dadb426055fbad51392b59100118e631b8460ce3185bfa0857fa07"
             }
           }
         }
@@ -111036,7 +111298,7 @@
   },
   "lessonDecks": {
     "schemaVersion": 1,
-    "revision": "4bcd3cd6c849",
+    "revision": "a2450390ddf1",
     "courseRevision": "3498c40765cd",
     "courseFiles": [
       {
@@ -111048,8 +111310,8 @@
       {
         "courseId": "closer-study",
         "file": "shaar-hayichud-closer-study-lesson-slides.zip",
-        "bytes": 18616296,
-        "sha256": "fdb88be97857c8e3846679a9cc421697ede3be1f65c1c85087d3c36d8b31332a"
+        "bytes": 19040608,
+        "sha256": "d565f9b7f364b8a2d3f0575c51fa6b23c72f4d7b2b1991141af32cab2523ea71"
       },
       {
         "courseId": "in-depth",
@@ -111105,20 +111367,20 @@
         "lessonId": "closer-study-03",
         "courseId": "closer-study",
         "title": "A connected order and an unchanged source",
-        "pages": 209,
+        "pages": 265,
         "audienceSlides": 12,
         "appendixStartsAt": 31,
-        "sourceRevision": "78b236ad7c61",
+        "sourceRevision": "eb2c216df62e",
         "files": {
           "pdf": {
             "file": "shaar-hayichud-closer-study-03-slides.pdf",
-            "bytes": 1288159,
-            "sha256": "7779463c2af090c32d35d532e85ff57173c4f72ec2c2c23c1eb57bb6422cdef2"
+            "bytes": 1612859,
+            "sha256": "75887f9830808670307b3af80c82060499faa05475513fb3294c2f48025c2f59"
           },
           "pptx": {
             "file": "shaar-hayichud-closer-study-03-slides.pptx",
-            "bytes": 954934,
-            "sha256": "feb2db33ea6f2d96cb0e850b02a50531c771069a3dc5a39ee59e2016d2b6b868"
+            "bytes": 1236404,
+            "sha256": "d5a2f0150f8e43ebc7553aa544a65ece23f9c1eae8831508136c2d3ee1a066c3"
           }
         }
       },
@@ -111168,20 +111430,20 @@
         "lessonId": "closer-study-06",
         "courseId": "closer-study",
         "title": "From settled will to the will to will",
-        "pages": 225,
+        "pages": 251,
         "audienceSlides": 12,
         "appendixStartsAt": 31,
-        "sourceRevision": "733acc3566a1",
+        "sourceRevision": "a51288333bd4",
         "files": {
           "pdf": {
             "file": "shaar-hayichud-closer-study-06-slides.pdf",
-            "bytes": 1383484,
-            "sha256": "26be6717ac3b26316bb61bb86b32a3dd9aba80daa3dbbe4c658614ea662a28f8"
+            "bytes": 1535915,
+            "sha256": "76dcd37180edfc3985a41d16147c1ec10b498566eac760f39e9307ef1f718a95"
           },
           "pptx": {
             "file": "shaar-hayichud-closer-study-06-slides.pptx",
-            "bytes": 1023690,
-            "sha256": "65017645ca5499b4a197dedd363b0ce2e60524df108828a77d7b1b78ea6cd7f2"
+            "bytes": 1150133,
+            "sha256": "ac747e450ea63bce809e60091e904e365cf59e2d54880b0119ebcee664e4abe9"
           }
         }
       },
@@ -112073,79 +112335,79 @@
     "items": [
       {
         "kind": "translation",
-        "revision": "1d04029b9c82",
-        "pages": 741,
-        "completeDiscussions": 244,
+        "revision": "0a0ad015eb61",
+        "pages": 754,
+        "completeDiscussions": 250,
         "unresolvedReferences": 0,
         "files": {
           "docx": {
             "file": "shaar-hayichud-translation.docx",
-            "bytes": 1080043,
-            "sha256": "30504006f64409bfa8d669e86169681c5dd733a5e9603c9eb0d321eeeb96dcfe"
+            "bytes": 1098887,
+            "sha256": "e8f5e68a7c2aa4f16406b7f4b09ef8e362014115ec1f8f072b65feccf0630d54"
           },
           "pdf": {
             "file": "shaar-hayichud-translation.pdf",
-            "bytes": 7991133,
-            "sha256": "167f689576e8bbdb08e9573fb7e72bc32d0a310a91cbfa5529622979289fdd32"
+            "bytes": 8112988,
+            "sha256": "36759ffac63bb864175b032c94816a690b6f85489dbd9e75ce753b2035fa0986"
           },
           "html": {
             "file": "shaar-hayichud-translation.html",
-            "bytes": 3704084,
-            "sha256": "a27da895fa1b81bd044117cd01181daa9e3754304bd5f4f9389907773bbe670a"
+            "bytes": 3765071,
+            "sha256": "1daa9f38404504c3051a98d1dc08b03db7c4b2c18b0211475d681f290614111c"
           }
         }
       },
       {
         "kind": "concepts",
-        "revision": "bac4cf2c1001",
-        "pages": 567,
-        "completeDiscussions": 215,
+        "revision": "04211a0dab9c",
+        "pages": 579,
+        "completeDiscussions": 221,
         "unresolvedReferences": 0,
         "files": {
           "docx": {
             "file": "shaar-hayichud-concepts.docx",
-            "bytes": 845508,
-            "sha256": "43b1ee4152d5493330018d9aefd6a42c210768f427e0b3a481037316a20ca5e7"
+            "bytes": 864568,
+            "sha256": "04e96167ca70c612179cac8fb1489da46c3d2649695082bb2f49c2baa691e877"
           },
           "pdf": {
             "file": "shaar-hayichud-concepts.pdf",
-            "bytes": 6696648,
-            "sha256": "b1957c5facd0ae69c8c3a427c7daca0a8e9af41e05e0c687a890ca61d0ea4aa3"
+            "bytes": 6849860,
+            "sha256": "989f0f35219444e8ceb63cdbfc9a541051cdb50d85741f37972a1d2969de0c12"
           },
           "html": {
             "file": "shaar-hayichud-concepts.html",
-            "bytes": 2718048,
-            "sha256": "f477284505006b4ddffd68d7bddf5c4ebce12e24e65f75eeae78dd6f4a3f4552"
+            "bytes": 2779035,
+            "sha256": "49f6f58eaf3055c6b11376cd034ea6cec6a0e93636197afc3a83c6cb16622af0"
           }
         }
       },
       {
         "kind": "reference",
-        "revision": "4ffc4a8dd58e",
-        "pages": 639,
-        "completeDiscussions": 224,
+        "revision": "26b608193306",
+        "pages": 651,
+        "completeDiscussions": 230,
         "unresolvedReferences": 0,
         "files": {
           "docx": {
             "file": "shaar-hayichud-reference.docx",
-            "bytes": 1469070,
-            "sha256": "7ad90186b3f18f465a1347080485b1423c0d815e725c9eb6b88846af9ba9b9cd"
+            "bytes": 1489494,
+            "sha256": "5e8fc1efd6939128ca520a008ff7bb709366af3aa030e8e8ecae9ee5329b3d32"
           },
           "pdf": {
             "file": "shaar-hayichud-reference.pdf",
-            "bytes": 9226997,
-            "sha256": "c60cb9cd7fb032db1f7cad3127ff83bdfaee510df5ef999db8230f36e0e3a999"
+            "bytes": 9356889,
+            "sha256": "3e9bbfcf1466df8c24c4d7d7cf0a7f09aaa58af12894d8b9139279d1e45f3c1a"
           },
           "html": {
             "file": "shaar-hayichud-reference.html",
-            "bytes": 2479035,
-            "sha256": "4fd1dcf1dd432b11edc1c0ba5a52a137242bc7233066769cdd5193b01e7c39cc"
+            "bytes": 2541663,
+            "sha256": "843667ba5d7eaf7025e076c1f66a7b1dc9662c0b08e8110eccb39488112840d0"
           }
         }
       }
     ],
-    "revision": "4bf7f416b3f2"
+    "revision": "ec8417fbd9c5"
   },
-  "revision": "39098f844d2b",
+  "revision": "4fb616fe4a33",
   "generatedDate": "November 29, 2026"
 }

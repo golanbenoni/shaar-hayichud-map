@@ -8,17 +8,16 @@ The introduction and all **54 sections** are translated in **721 aligned English
 
 ## Read sources without leaving the lesson
 
-The collection includes **359 complete relevant Hebrew–English source discussions**. Hebrew passages are paired with readable English translations, with authorship, precise locators, the extent of the selected argument, and necessary qualifications. These discussions are available inside the online study context and embedded where relevant in the books and lesson presentations.
+The collection includes **365 complete relevant Hebrew–English source discussions**. Hebrew passages are paired with readable English translations, with authorship, precise locators, the extent of the selected argument, and necessary qualifications. These discussions are available inside the online study context and embedded where relevant in the books and lesson presentations.
 
 “Complete relevant discussion” means the coherent argument selected for that citation. It does not mean the whole cited book or every surrounding discourse has been translated. Original sources, later explanations, conceptual parallels, and editorial comments remain distinguishable.
 
 The latest source investigation addresses **53 chapter references**:
 
-- **46 located:** the cited argument or documented explanatory chain was identified, including cases in which the book paraphrases or develops its wording.
-- **5 corrected:** the evidence requires correcting an assumed attribution, identification, or narrative detail.
-- **2 qualified:** complete related discussions are supplied, while a specific historical locator or attribution remains unproved in sections 7 and 17.
+- **48 source arguments located:** the cited argument or documented explanatory chain was identified, including passages developed through a later explanation.
+- **5 identifications corrected:** the evidence requires correcting an assumed attribution, identification, or narrative detail.
 
-The latest study documents the section 12 explanatory chain through a published Rashab manuscript-reference note and locates the section 21 argument in two complete Pardes chapters. The notes distinguish those positive identifications from a unique historical manuscript or a verbatim quotation of later terminology. Textual disagreements and the remaining attribution limits stay visible beside the passages.
+The final two findings now have positive source chains. In section 7, the original first-circle and crown arguments are connected by explicit Rashab and Rebbe explanations. In section 17, an original level-specific restriction and an explicit early Chassidic inference explain the Mitteler Rebbe’s application. The precise historical “Shaar HaKelalim” locator in section 7 and verbatim Etz Chaim wording in section 17 remain unproved; locating an explanatory argument does not claim either. These limits remain visible beside the sources and in the downloads. The previously identified section 12 and 21 arguments retain their stated scope.
 
 ## Three ways to study
 
