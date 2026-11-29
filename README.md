@@ -4,7 +4,7 @@ A public study and reference website for the Mitteler Rebbe’s **שער היח�
 
 [Read on Benoni Online](https://www.benonionline.com/shaar-hayichud/#/translation) · [Read the complete explanatory translation](https://golanbenoni.github.io/shaar-hayichud-map/#/translation) · [PDF](https://golanbenoni.github.io/shaar-hayichud-map/downloads/shaar-hayichud-translation.pdf) · [Editable Word](https://golanbenoni.github.io/shaar-hayichud-map/downloads/shaar-hayichud-translation.docx)
 
-The introduction and all 54 sections have complete English aligned to the original Hebrew. Square brackets contain explanations, including separately cited expansions from the Rebbe Rashab and clarifications from Rabbi Menachem Mendel Schneerson. The 242-page written edition includes the complete Hebrew source appendix, a 51-term glossary, cited sources, and linked indexes.
+The introduction and all 54 sections have complete English aligned to the original Hebrew. Square brackets contain explanations, including separately cited expansions from the Rebbe Rashab and clarifications from Rabbi Menachem Mendel Schneerson. All 228 expanded concepts are now explained at their corresponding translation passages in 232 new bracketed notes, including 14 new Rebbe clarifications. Source links open precise Hebrew excerpts and publication locators. The 324-page written edition includes the complete Hebrew source appendix, a 51-term glossary, cited sources, and linked indexes.
 
 The public reader also preserves the study map: 228 contextual concept entries, 166 relationships, three levels of explanation, and learning paths. Follow book order or concept relationships, inspect corresponding Hebrew, and open the selected scan. The earlier 332-page study guide remains separately identified as revision 38b2d4e5bb55.
 
@@ -14,4 +14,4 @@ All **228 concepts** now include individual study from the Rebbe Rashab’s writ
 
 The selected base edition is Kehot / Otzar HaChassidim, *Ner Mitzvah VeTorah Or*, corrected tenth edition, Brooklyn 2003. The website explains the searchable witness, scan comparison, pagination, and verification limits. The translation was prepared and compared using GPT-6.1 and Google’s Hydrogen, with primary Hebrew evidence guiding editorial choices. Precise remaining source-identification and syntactic limits stay attached to the relevant passages.
 
-Current website collection: **eb026bee3144**. Translation edition: **feed7f16a7ee**. Concept companion: **18c8991f4e73**. Private model exchanges and account information are excluded from this public repository.
+Current website collection: **ddeda22d4677**. Translation edition: **0ae1f3b4674d**. Concept companion: **3d743d66603e**. Private model exchanges and account information are excluded from this public repository.

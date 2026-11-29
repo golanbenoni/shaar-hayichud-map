@@ -16,8 +16,8 @@ function translationNote(note){
  const role={'rashab-expansion':'Rashab expansion','rebbe-clarification':'Rebbe clarification','textual-uncertainty':'Textual question',clarification:'Explanation'}[note.role]||'Explanation';
  const locators=note.checkedPassageLocators||[];
  const quotes=note.sourceQuotes|| (note.sourceHebrew?[{sourceHebrew:note.sourceHebrew}]:[]);
- const evidence=locators.length?`<details class="translation-citation"><summary>Sources for this explanation · ${E(role)}</summary>${quotes.map(q=>`<blockquote lang="he" dir="rtl" class="hebrew">${E(q.sourceHebrew)}</blockquote>`).join('')}${locators.map((s,i)=>{const canonical=D.translation.sources.find(x=>x.id===(s.id||note.sourceIds?.[i]))||{};return `<p>${E(readableTranslationSource({...canonical,author:s.author||canonical.author,workEnglish:canonical.workEnglish||s.work,locatorEnglish:canonical.locatorEnglish||s.locator}))}${s.reviewStatus?` · ${E(readableCitationText(s.reviewStatus))}`:''} ${s.url?`<a href="${E(s.url)}" target="_blank" rel="noopener">Read source</a>`:''}</p>`}).join('')}${note.relevance?`<p class="small">${E(note.relevance)}</p>`:''}</details>`:'';
- return {text:`<span class="editorial-note ${E(note.role)}">[${E(note.text)}]</span>`,evidence};
+ const evidence=locators.length?`<details class="translation-citation"><summary>Sources for this explanation · ${E(role)}</summary>${quotes.map(q=>`<blockquote lang="he" dir="rtl" class="hebrew">${E(q.sourceHebrew)}</blockquote>`).join('')}${locators.map((s,i)=>{const canonical=D.translation.sources.find(x=>x.id===(s.id||note.sourceIds?.[i]))||{};return `<p>${E(readableTranslationSource({...canonical,author:s.author||canonical.author,workEnglish:canonical.workEnglish||s.work,locatorEnglish:canonical.locatorEnglish||s.locator}))} ${s.url?`<a href="${E(s.url)}" target="_blank" rel="noopener">Read source</a>`:''}</p>`}).join('')}${note.relevance?`<p class="small">${E(note.relevance)}</p>`:''}</details>`:'';
+ return {text:`<span class="editorial-note ${E(note.role)}">[${E(readableCitationText(note.text))}]</span>`,evidence};
 }
 function translationParagraph(paragraph,record){
  const notes=new Map((record.notes||[]).map(n=>[n.id,n]));let en='',after='',citations='';
@@ -25,9 +25,9 @@ function translationParagraph(paragraph,record){
   if(segment.type==='translation'){const part=E(segment.text);if(en.endsWith('</span>')&&part&&!/^\s|^[,.;:!?)]/.test(segment.text))en+=' ';en+=part;}
   else if(segment.type==='note'){
    const note=notes.get(segment.noteId);if(!note)continue;
-   const display=translationNote(note);citations+=display.evidence;
-   if(note.placement==='after-paragraph')after+=`<aside class="translation-expansion">${display.text}</aside>`;
-   else en+=(en&&!/\s$/.test(en)?' ':'')+display.text;
+   const display=translationNote(note);
+   if(note.placement==='after-paragraph')after+=`<aside class="translation-expansion">${display.text}</aside>${display.evidence}`;
+   else{en+=(en&&!/\s$/.test(en)?' ':'')+display.text;citations+=display.evidence;}
   }
  }
  return `<section class="translation-row" id="${E(paragraph.id)}"><div class="translation-english"><p>${en}</p>${after}${citations}</div><details class="translation-hebrew"><summary>Hebrew text</summary><div lang="he" dir="rtl" class="hebrew">${E(paragraph.sourceHebrew)}</div></details></section>`;
