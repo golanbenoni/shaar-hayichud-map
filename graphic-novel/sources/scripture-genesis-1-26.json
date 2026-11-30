@@ -1,0 +1,28 @@
+{
+  "id": "scripture-genesis-1-26",
+  "aliases": [
+    "ch47-genesis1-image"
+  ],
+  "title": "Genesis 1:26",
+  "author": "scripture",
+  "authorName": "Tanakh · Hebrew Bible",
+  "workHebrew": "בראשית",
+  "workEnglish": "Genesis",
+  "locatorHebrew": "בראשית א׳:כ״ו",
+  "locatorEnglish": "Genesis 1:26",
+  "url": "https://www.sefaria.org/Genesis.1.26",
+  "status": "Biblical source; the later Chassidic interpretation retains its separate authorship.",
+  "scope": "Complete cited verse, with its clauses preserved. The verse is the source of the cited expression; the accompanying lesson explains the specific later use.",
+  "relation": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "וַיֹּ֣אמֶר אֱלֹהִ֔ים נַֽעֲשֶׂ֥ה אָדָ֛ם בְּצַלְמֵ֖נוּ כִּדְמוּתֵ֑נוּ וְיִרְדּוּ֩ בִדְגַ֨ת הַיָּ֜ם וּבְע֣וֹף הַשָּׁמַ֗יִם וּבַבְּהֵמָה֙ וּבְכׇל־הָאָ֔רֶץ וּבְכׇל־הָרֶ֖מֶשׂ הָֽרֹמֵ֥שׂ עַל־הָאָֽרֶץ׃",
+      "english": "God said, “Let us make the human being in our image, according to our likeness, and let them rule over the fish of the sea, the birds of the heavens, the animals, the whole earth, and every creeping thing that creeps upon the earth.”"
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew witness: Miqra according to the Masorah (MAM), accessed through Sefaria. The digital Hebrew edition is identified by Sefaria as CC BY-SA. The English here is newly translated for this study."
+  ],
+  "limitations": []
+}

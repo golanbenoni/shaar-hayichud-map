@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536" role="img">
+<title>v01-p010 — What Holds Us</title>
+<style>@import url("../fonts.css");</style><rect width="1024" height="1536" fill="#fffefb"/>
+<g id="v01-s01-p019" data-panel-id="v01-s01-p019" data-lettering-box="26,20,972,256"><title>Return to the three river arrows; length lights up beside analytical examination, breadth beside new developments, and depth beneath both. The panels remain visible together.</title>
+<rect x="3" y="3" width="1018" height="1530" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg id="diagram-scope-v01-s01-p019" x="10" y="306" width="1004" height="1220" preserveAspectRatio="xMidYMin meet" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="v01-s01-p019-title v01-s01-p019-desc">
+<title id="v01-s01-p019-title">Depth governs length and breadth</title><desc id="v01-s01-p019-desc">The river’s length and breadth return with their distinct intellectual capacities; a cross-section identifies the depth on which both depend.</desc>
+
+<defs><marker id="v01-s01-p019-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#20262d" /></marker></defs>
+<style>#diagram-scope-v01-s01-p019 text{font-family:Arial,sans-serif;font-size:20px;fill:#20262d}#diagram-scope-v01-s01-p019 .head{font-family:Georgia,serif;font-size:23px}#diagram-scope-v01-s01-p019 .line{fill:none;stroke:#20262d;stroke-width:2}#diagram-scope-v01-s01-p019 .arrow{fill:none;stroke:#20262d;stroke-width:2;marker-end:url(#v01-s01-p019-arrow)}#diagram-scope-v01-s01-p019 .both{fill:none;stroke:#20262d;stroke-width:2;marker-start:url(#v01-s01-p019-arrow);marker-end:url(#v01-s01-p019-arrow)}</style>
+<text x="320.0" y="29" text-anchor="middle" style="font-size:22px;fill:#20262d;font-weight:600"><tspan x="320.0" dy="0">Depth governs both reaches</tspan></text><path d="M27 83C190 60 361 101 614 77L614 169C372 196 188 152 27 180Z" fill="#e9eef5" stroke="#354d70" stroke-width="2" /><path d="M61 127L345 127" fill="none" stroke="#354d70" stroke-width="2" marker-end="url(#v01-s01-p019-arrow)" /><text x="199" y="114" text-anchor="middle" style="font-size:20px;fill:#20262d"><tspan x="199" dy="0">Length</tspan></text><path d="M434 88L434 166" fill="none" stroke="#99533f" stroke-width="2" marker-end="url(#v01-s01-p019-arrow)" /><text x="500" y="139" text-anchor="middle" style="font-size:20px;fill:#20262d"><tspan x="500" dy="0">Breadth</tspan></text><text x="170" y="212" text-anchor="middle" style="font-size:20px;fill:#20262d"><tspan x="170" dy="0">Examine → reach a learner</tspan></text><text x="477" y="212" text-anchor="middle" style="font-size:20px;fill:#20262d"><tspan x="477" dy="0">Develop new particulars</tspan></text><path d="M235 262Q321 359 405 262" fill="#e9eef5" stroke="#354d70" stroke-width="2" /><path d="M320 268L320 309" fill="none" stroke="#354d70" stroke-width="2" marker-end="url(#v01-s01-p019-arrow)" /><text x="320" y="371" text-anchor="middle" style="font-size:20px;fill:#20262d"><tspan x="320" dy="0">Keter of Binah · depth</tspan></text></svg>
+
+<g class="gn-native-lettering" data-panel-lettering="v01-s01-p019">
+<g class="gn-lettering-block gn-caption" data-kind="caption" data-entry-indices="0">
+<rect x="34" y="28" width="956" height="239.36" fill="#fffdf7" stroke="#a8ad9f" stroke-width="1.2"/>
+<text class="gn-balloon-text" x="50" y="71" font-family="&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="50" y="71">The recap matters. Thorough examination can produce length: many</tspan>
+<tspan x="50" y="105.56">ways to bring one understanding within a child’s reach. Breadth needs</tspan>
+<tspan x="50" y="140.12">fresh development within the understanding. How far either extends</tspan>
+<tspan x="50" y="174.68">depends on the depth called Keter of Binah. The author is</tspan>
+<tspan x="50" y="209.24">distinguishing capacities, not praising a single habit called thinking</tspan>
+<tspan x="50" y="243.8">hard.</tspan>
+</text>
+</g>
+</g>
+<a href="../index.html#read/v01/v01-s01-p019?sources=1" data-source-panel="v01-s01-p019" aria-label="Sources for Chapter 1 · panel 20"><text x="1004" y="295" text-anchor="end" font-size="16" font-family="GN Sans,Noto Sans,sans-serif" fill="#314b61">Chapter 1 · panel 20</text></a>
+</g>
+</svg>

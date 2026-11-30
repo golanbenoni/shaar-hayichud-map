@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536" role="img">
+<title>v07-p035-02 — What Holds Us</title>
+<style>@import url("../fonts.css");</style><rect width="1024" height="1536" fill="#fffefb"/>
+<g id="v07-s43-p011" data-panel-id="v07-s43-p011" data-lettering-box="26,20,972,227"><title>The word אחד is shown legibly, alef-plus-chet grouped as one-plus-eight and dalet as four directions, with the contextual associations plainly labelled.</title>
+<rect x="3" y="3" width="1018" height="1530" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg id="diagram-scope-v07-s43-p011" x="10" y="277" width="1004" height="1249" preserveAspectRatio="xMidYMin meet" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 345" role="img" aria-labelledby="v07-s43-p011-title v07-s43-p011-desc"><title id="v07-s43-p011-title">Echad in this verse-application</title><desc id="v07-s43-p011-desc">The word אחד is shown legibly, alef-plus-chet grouped as one-plus-eight and dalet as four directions, with the contextual associations plainly labelled.</desc><defs><marker id="v07-s43-p011-arr" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="none" stroke="#354d70" stroke-width="1.5" /></marker></defs><g font-family="Arial, sans-serif"><text x="230" y="28" text-anchor="middle" fill="#20262d" font-size="22" font-weight="600"><tspan x="230" dy="0">Echad in this verse-application</tspan></text><text x="230" y="105" text-anchor="middle" fill="#20262d" font-size="64" font-weight="400" direction="rtl" unicode-bidi="plaintext"><tspan x="230" dy="0">אחד</tspan></text><rect x="20" y="145" width="202" height="98" rx="5" fill="#f1f3f6" stroke="#354d70" stroke-width="2" /><text x="121.0" y="189.0" text-anchor="middle" fill="#20262d" font-size="20" font-weight="400"><tspan x="121.0" dy="0">א + ח = 1 + 8</tspan><tspan x="121.0" dy="24">Nine sefirot</tspan></text><rect x="239" y="145" width="201" height="98" rx="5" fill="#f1f3f6" stroke="#99533f" stroke-width="2" /><text x="339.5" y="189.0" text-anchor="middle" fill="#20262d" font-size="20" font-weight="400"><tspan x="339.5" dy="0">ד = four directions</tspan><tspan x="339.5" dy="24">Malchut extension</tspan></text><path d="M340 249 L340 279" fill="none" stroke="#354d70" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#v07-s43-p011-arr)" /><text x="230" y="309" text-anchor="middle" fill="#20262d" font-size="20" font-weight="400"><tspan x="230" dy="0">Prolonged dalet: lower unity / Baruch</tspan><tspan x="230" dy="24">shem</tspan></text></g></svg>
+
+<g class="gn-native-lettering" data-panel-lettering="v07-s43-p011">
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="0,1" data-speaker="yosef">
+<rect x="45" y="28" width="934" height="210.8" fill="#fffdf7" stroke="#a8ad9f" stroke-width="1.2"/>
+<text x="61" y="71" font-family="GN Sans,Noto Sans,sans-serif" font-size="27" font-weight="700">Yosef</text>
+<text class="gn-balloon-text" x="61" y="71" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="61" y="111.56">Here even thinking an idea in combinations counts relatively as speech</tspan>
+<tspan x="61" y="146.12">within thought. Alef and chet, one and eight, are related to the nine</tspan>
+<tspan x="61" y="180.68">sefirot; dalet to Malchut’s extension. Prolonging dalet in the Shema is</tspan>
+<tspan x="61" y="215.24">connected with the four directions and the lower unity of Baruch shem.</tspan>
+</text>
+</g>
+</g>
+<a href="../index.html#read/v07/v07-s43-p011?sources=1" data-source-panel="v07-s43-p011" aria-label="Sources for Chapter 43 · panel 13"><text x="1004" y="266" text-anchor="end" font-size="16" font-family="GN Sans,Noto Sans,sans-serif" fill="#314b61">Chapter 43 · panel 13</text></a>
+</g>
+</svg>

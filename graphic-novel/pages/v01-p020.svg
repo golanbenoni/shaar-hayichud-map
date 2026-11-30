@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536" role="img">
+<title>v01-p020 — What Holds Us</title>
+<style>@import url("../fonts.css");</style><rect width="1024" height="1536" fill="#fffefb"/>
+<g id="v01-s03-p011" data-panel-id="v01-s03-p011" data-lettering-box="26,20,972,187"><title>A small ordinary eye is crossed out only as a label for the wrong category; beside it the words intellectual seeing / heart’s understanding stand in an open field. No Divine eye or heart is drawn.</title>
+<rect x="3" y="3" width="1018" height="1530" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg id="diagram-scope-v01-s03-p011" x="10" y="237" width="1004" height="1289" preserveAspectRatio="xMidYMin meet" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 300" role="img" aria-labelledby="v01-s03-p011-title v01-s03-p011-desc">
+<title id="v01-s03-p011-title">Seeing without bodily vision</title><desc id="v01-s03-p011-desc">An ordinary eye is crossed out only as the wrong category; the positive terms are intellectual seeing and heart’s understanding.</desc>
+
+<defs><marker id="v01-s03-p011-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#20262d" /></marker></defs>
+<style>#diagram-scope-v01-s03-p011 text{font-family:Arial,sans-serif;font-size:20px;fill:#20262d}#diagram-scope-v01-s03-p011 .head{font-family:Georgia,serif;font-size:23px}#diagram-scope-v01-s03-p011 .line{fill:none;stroke:#20262d;stroke-width:2}#diagram-scope-v01-s03-p011 .arrow{fill:none;stroke:#20262d;stroke-width:2;marker-end:url(#v01-s03-p011-arrow)}#diagram-scope-v01-s03-p011 .both{fill:none;stroke:#20262d;stroke-width:2;marker-start:url(#v01-s03-p011-arrow);marker-end:url(#v01-s03-p011-arrow)}</style>
+<text x="230.0" y="29" text-anchor="middle" style="font-size:22px;fill:#20262d;font-weight:600"><tspan x="230.0" dy="0">Intellectual seeing</tspan></text><path d="M30 141Q102 61 174 141Q103 219 30 141Z" fill="none" stroke="#20262d" stroke-width="2" /><circle cx="102" cy="141" r="27" fill="none" stroke="#354d70" stroke-width="2" /><path d="M27 221L179 63" fill="none" stroke="#99533f" stroke-width="3" /><text x="102" y="262" text-anchor="middle" style="font-size:20px;fill:#20262d"><tspan x="102" dy="0">Bodily sight</tspan></text><text x="324" y="109" text-anchor="middle" style="font-size:20px;fill:#20262d"><tspan x="324" dy="0">Intellectual seeing</tspan></text><text x="324" y="189" text-anchor="middle" style="font-size:20px;fill:#20262d"><tspan x="324" dy="0">Heart’s</tspan><tspan x="324" dy="23.599999999999998">understanding</tspan></text></svg>
+
+<g class="gn-native-lettering" data-panel-lettering="v01-s03-p011">
+<g class="gn-lettering-block gn-caption" data-kind="caption" data-entry-indices="0">
+<rect x="34" y="28" width="956" height="170.24" fill="#fffdf7" stroke="#a8ad9f" stroke-width="1.2"/>
+<text class="gn-balloon-text" x="50" y="71" font-family="&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="50" y="71">The source invokes the intellectual eye within the heart and gazing</tspan>
+<tspan x="50" y="105.56">upon glory. These expressions have their own depths; they do not mean</tspan>
+<tspan x="50" y="140.12">bodily vision of a Divine object. They name a mode of understanding</tspan>
+<tspan x="50" y="174.68">whose certainty cannot be reduced to a visible picture.</tspan>
+</text>
+</g>
+</g>
+<a href="../index.html#read/v01/v01-s03-p011?sources=1" data-source-panel="v01-s03-p011" aria-label="Sources for Chapter 3 · panel 11"><text x="1004" y="226" text-anchor="end" font-size="16" font-family="GN Sans,Noto Sans,sans-serif" fill="#314b61">Chapter 3 · panel 11</text></a>
+</g>
+</svg>

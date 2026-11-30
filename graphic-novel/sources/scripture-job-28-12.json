@@ -1,0 +1,28 @@
+{
+  "id": "scripture-job-28-12",
+  "aliases": [
+    "ch25-wisdom-ayin"
+  ],
+  "title": "Job 28:12",
+  "author": "scripture",
+  "authorName": "Tanakh · Hebrew Bible",
+  "workHebrew": "איוב",
+  "workEnglish": "Job",
+  "locatorHebrew": "איוב כ״ח:י״ב",
+  "locatorEnglish": "Job 28:12",
+  "url": "https://www.sefaria.org/Job.28.12",
+  "status": "Biblical source; the later Chassidic interpretation retains its separate authorship.",
+  "scope": "Complete cited verse, with its clauses preserved. The verse is the source of the cited expression; the accompanying lesson explains the specific later use.",
+  "relation": "The full Hebrew target was retrieved and read. Its wording confirms the source identification; the book’s interpretive application remains attributed to the book.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "וְֽ֭הַחׇכְמָה מֵאַ֣יִן תִּמָּצֵ֑א וְאֵ֥י זֶ֝֗ה מְק֣וֹם בִּינָֽה׃",
+      "english": "But wisdom, where can it be found? And where is the place of understanding?"
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew witness: Miqra according to the Masorah (MAM), accessed through Sefaria. The digital Hebrew edition is identified by Sefaria as CC BY-SA. The English here is newly translated for this study."
+  ],
+  "limitations": []
+}

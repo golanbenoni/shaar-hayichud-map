@@ -1,0 +1,28 @@
+{
+  "id": "scripture-ecclesiastes-1-16",
+  "aliases": [
+    "ch36-heart-wisdom"
+  ],
+  "title": "Ecclesiastes 1:16",
+  "author": "scripture",
+  "authorName": "Tanakh · Hebrew Bible",
+  "workHebrew": "קהלת",
+  "workEnglish": "Ecclesiastes",
+  "locatorHebrew": "קהלת א׳:ט״ז",
+  "locatorEnglish": "Ecclesiastes 1:16",
+  "url": "https://www.sefaria.org/Ecclesiastes.1.16",
+  "status": "Biblical source; the later Chassidic interpretation retains its separate authorship.",
+  "scope": "Complete cited verse, with its clauses preserved. The verse is the source of the cited expression; the accompanying lesson explains the specific later use.",
+  "relation": "The complete Hebrew verse was read, including ולבי ראה הרבה חכמה ודעת. The book’s quotation is abbreviated; its source identification is confirmed.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "דִּבַּ֨רְתִּי אֲנִ֤י עִם־לִבִּי֙ לֵאמֹ֔ר אֲנִ֗י הִנֵּ֨ה הִגְדַּ֤לְתִּי וְהוֹסַ֙פְתִּי֙ חׇכְמָ֔ה עַ֛ל כׇּל־אֲשֶׁר־הָיָ֥ה לְפָנַ֖י עַל־יְרוּשָׁלָ֑͏ִם וְלִבִּ֛י רָאָ֥ה הַרְבֵּ֖ה חׇכְמָ֥ה וָדָֽעַת׃",
+      "english": "I said to myself: I have greatly increased in wisdom beyond all who were before me over Jerusalem, and my heart has seen much wisdom and knowledge."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew witness: Miqra according to the Masorah (MAM), accessed through Sefaria. The digital Hebrew edition is identified by Sefaria as CC BY-SA. The English here is newly translated for this study."
+  ],
+  "limitations": []
+}

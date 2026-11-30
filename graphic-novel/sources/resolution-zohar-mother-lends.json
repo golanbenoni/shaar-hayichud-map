@@ -1,0 +1,36 @@
+{
+  "id": "resolution-zohar-mother-lends",
+  "aliases": [],
+  "title": "The mother lends her garments to her daughter",
+  "author": "classical",
+  "authorName": "Zohar; traditionally attributed to Rabbi Shimon bar Yochai",
+  "workHebrew": "ספר הזהר",
+  "workEnglish": "Zohar",
+  "locatorHebrew": "הקדמה, ב ע״א; מאמר מי ברא אלה, המשכו",
+  "locatorEnglish": "Introduction, 2a; continuation of the exposition of Mi and Eleh",
+  "url": "https://www.sefaria.org/Zohar,_Introduction.5",
+  "status": "primary text; digital witness, not a critical edition",
+  "scope": "The complete local application of Mi/ELEH to the lower world: its need for the higher name, the mother’s lending, and Israel’s drawing the letters down. Ends with Rabbi Elazar’s explicit conclusion about the two built worlds. The next paragraph announces completion of the biblical verse and turns to numbering the heavenly hosts.",
+  "relation": "Locates the actual lending metaphor cited in section 41. Its original context is the letters of Elohim and the relation of higher and lower worlds; the later account of mantzepach and the division of thought and speech is an interpretive application, not stated here verbatim.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "אָמַר רִבִּי שִׁמְעוֹן עַל דָּא שְׁמַיָא וְחֵילֵיהוֹן בְּמָּ\"ה אִתְבְּרִיאוּ, דִּכְתִיב (תהלים שם) כִּי אֶרְאֶה שָׁמֶיךָ מַעֲשֵׂה אֶצְבְּעוֹתֶיךָ וְגו' וּכְתִיב, (תהלים שם) מָ\"ה אַדִּיר שִׁמְךָ בְּכָל הָאָרֶץ אֲשֶׁר תְּנָה\" הוֹדְךָ\" עַל\" הַשָּׁמָיִם\", עַל הַשָּׁמַיִם אִיהוּ לְסַלְקָא בִּשְׁמָא. בְּגִין דְּבָרָא נְהוֹרָא לִנְהוֹרֵיהּ וְאִתְלַבַּשׁ דָּא בְדָא וְסָלִיק בִּשְׁמָא עִלָּאָה. וְעַל דָּא בְּרֵאשִׁית בָּרָא אֱלהִים, דָּא אֱלֹהִים עִלָּאָה, דְּהָא מָ\"ה לָא הֲוֵי הָכִי וְלָא אִתְבְּנֵי.",
+      "english": "Rabbi Shimon said: On this account the heavens and their hosts were created through MAH [“what”], as it is written, “When I see Your heavens, the work of Your fingers…” and “How [mah] mighty is Your name throughout the earth, You who have placed Your glory above the heavens.” “Above the heavens” is in order to rise into the name: He created a light for His light, clothed one within the other, and rose into the supernal name. Therefore, “In the beginning Elohim created”—this is the supernal Elohim, for MAH was not yet such and had not been built."
+    },
+    {
+      "id": "p02",
+      "hebrew": "אֶלָּא בְּשַׁעֲתָא דְּאִתְמַשְּׁכָן אַתְוָון אִלֵּין (מאילין) אֵלֶּ\"ה מִלְּעֵילָא לְתַתָּא. וְאִמָּא אוֹזִיפַת לִבְרָתָא מֵאנַּהָא, וְקַשֵּׁיטָא לָהּ בְּקִישׁוּטְהָא. וְאֵימָתַי קַשֵּׁיטָא לָהּ בְּקִישּׁוּטְהָא כְּדַקָּא חַזֵי. בְּשַׁעֲתָא דְּאִתְחֲזוֹן קָמָהּ כָּל דְּכוֹרָא, דִּכְתִיב אֶל פְּנֵי הָאָדוֹן יְיָ, וְדָא אִקְרֵי אָדוֹן כְּמָא דְאַתְּ אָמֵר, (יהושע ג׳:י״א) הִנֵּה אֲרוֹן הַבְּרִית אֲדוֹן כָּל הָאָרֶץ. כְּדֵין נַפְקַת ה' וְאָעִילַת י', וְאִתְקַשִּׁיטַת בְּמָאנֵי דְכוּרָא לְקָבְלֵיהוֹן דְּכָל דְּכַר בְּיִשְׂרָאֵל.",
+      "english": "But when these letters, ELEH [“these”], were drawn from above downward, the mother lent her garments to her daughter and adorned her with her adornments. When does she adorn her fittingly? When every male appears before her, as it is written, “Before the Master, the Lord.” This is called adon, “master,” as in “Behold, the Ark of the Covenant, master of all the earth.” Then heh departs and yud enters, and she is adorned in male garments to receive every male in Israel."
+    },
+    {
+      "id": "p03",
+      "hebrew": "וְאַתְוָון אָחֳרָנִין מָשְׁכָן לוֹן יִשְׂרָאֵל מֵעֵילָא לְגַבֵּי אֲתַר דָּא (תהילים מ״ב:ה׳) אֵלֶּה אֶזְכְּרָה. אַדְכַּרְנָא בְּפוּמָאי וְשָׁפִיכְנָא דִּמְעָאי (ברעות נפשי בגין לאמשכא אתוון אלין) וּכְדֵין אֱדַדֵּם מֵעֵילָא עַד בֵּית אֱלֹהִים, לְמֶהֱוֵי אֱלהִים כְּגַוְונָא דִילֵיהּ. וּבְמַאי, (תהילים מ״ב:ה׳) בְּקוֹל רִנָּה וְתוֹדָה הָמוֹן חוֹגֵג. אָמַר רִבִּי אֶלְעָזָר שְׁתִיקָא דִילִי בְּנָא מַקְדְּשָׁא לְעֵילָא וּבְנָא מַקְדְּשָׁא לְתַתָּא. וּבְוַדַּאי מִלָּה בְּסֶלַע מִשְׁתּוֹקָא בִּתְרֵין. מִלָּה בְּסֶלַע מַה דְּאָמַרְנָא וְאִתְעַרְנָא בֵּיהּ, מִשְׁתּוֹקָא בִּשְׁתַּיִם מַה דְּשָׁתִיקְנָא דְּאִבְרוּ וְאִיבְנוּ תְּרִין עָלְמִין כְּחֲדָא.",
+      "english": "Israel draw the other letters from above to this place: “These [eleh] I remember.” I mention them with my mouth and pour out my tears (with the desire of my soul, to draw these letters); then I lead them from above to the house of Elohim, so that it may be Elohim in His likeness. Through what? “With the voice of joy and thanksgiving, a festive multitude.” Rabbi Elazar said: “My silence built a sanctuary above and a sanctuary below. Certainly a word is worth a sela, but silence two. ‘A word a sela’ is what I said and aroused; ‘silence two’ is what I kept silent, through which two worlds were created and built together.”"
+    }
+  ],
+  "editorialNotes": [],
+  "limitations": [
+    "The mother and daughter are symbolic levels, not embodied Divine persons. The full earlier Mi/ELEH exposition precedes this selected application; this unit does not claim to reproduce the entire opening of the Zohar."
+  ]
+}

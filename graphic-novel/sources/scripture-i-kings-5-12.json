@@ -1,0 +1,28 @@
+{
+  "id": "scripture-i-kings-5-12",
+  "aliases": [
+    "ch45-kings1"
+  ],
+  "title": "I Kings 5:12",
+  "author": "scripture",
+  "authorName": "Tanakh · Hebrew Bible",
+  "workHebrew": "מלכים א",
+  "workEnglish": "I Kings",
+  "locatorHebrew": "מלכים א ה׳:י״ב",
+  "locatorEnglish": "I Kings 5:12",
+  "url": "https://www.sefaria.org/I_Kings.5.12",
+  "status": "Biblical source; the later Chassidic interpretation retains its separate authorship.",
+  "scope": "Complete cited verse, with its clauses preserved. The verse is the source of the cited expression; the accompanying lesson explains the specific later use.",
+  "relation": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "וַיְדַבֵּ֕ר שְׁלֹ֥שֶׁת אֲלָפִ֖ים מָשָׁ֑ל וַיְהִ֥י שִׁיר֖וֹ חֲמִשָּׁ֥ה וָאָֽלֶף׃",
+      "english": "He spoke three thousand proverbs, and his songs numbered one thousand and five."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew witness: Miqra according to the Masorah (MAM), accessed through Sefaria. The digital Hebrew edition is identified by Sefaria as CC BY-SA. The English here is newly translated for this study."
+  ],
+  "limitations": []
+}

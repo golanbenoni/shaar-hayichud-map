@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536" role="img">
+<title>v07-p014-04 — What Holds Us</title>
+<style>@import url("../fonts.css");</style><rect width="1024" height="1536" fill="#fffefb"/>
+<g id="v07-s38-p018" data-panel-id="v07-s38-p018" data-lettering-box="26,20,972,244"><title>Noa carefully erases the proposed film title, leaving the storyboard itself. Maya dries the brush.</title>
+<rect x="3" y="3" width="1018" height="1530" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg x="10.0" y="306" width="1004.0" height="669.3333333333334" viewBox="768 512 768 512" preserveAspectRatio="xMidYMid meet" overflow="hidden"><image href="../art/ca5c468f532701020c85f68a.jpg" width="1536" height="1024"/>
+</svg>
+<g class="gn-native-lettering" data-panel-lettering="v07-s38-p018">
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="0" data-speaker="noa">
+<path d="M 281 28 H 743 Q 762 28 762 47 V 67.56 Q 762 86.56 743 86.56 H 439.562 L 433.562 98.56 L 427.562 86.56 H 281 Q 262 86.56 262 67.56 V 47 Q 262 28 281 28 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="274" y="71" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="274" y="67">I have a wish. I do not yet have a film.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="1" data-speaker="maya">
+<path d="M 314 106.56 H 710 Q 729 106.56 729 125.56 V 146.12 Q 729 165.12 710 165.12 H 707 L 704.348 176.644 L 695 165.12 H 314 Q 295 165.12 295 146.12 V 125.56 Q 295 106.56 314 106.56 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="307" y="149.56" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="307" y="145.56">That is a workable place to start.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="2" data-speaker="noa">
+<path d="M 270 185.12 H 754 Q 773 185.12 773 204.12 V 224.68 Q 773 243.68 754 243.68 H 439.562 L 433.562 255.68 L 427.562 243.68 H 270 Q 251 243.68 251 224.68 V 204.12 Q 251 185.12 270 185.12 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="263" y="228.12" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="263" y="224.12">I was hoping for a less expensive place.</tspan>
+</text>
+</g>
+</g>
+</g>
+</svg>

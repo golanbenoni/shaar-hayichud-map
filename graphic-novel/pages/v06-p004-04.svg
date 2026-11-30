@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536" role="img">
+<title>v06-p004-04 — What Holds Us</title>
+<style>@import url("../fonts.css");</style><rect width="1024" height="1536" fill="#fffefb"/>
+<g id="v06-s32-p013" data-panel-id="v06-s32-p013" data-lettering-box="26,20,972,210"><title>Yosef lifts the phone after the study. Maya does not lean over the screen. Eli remains at the workbench, listening to the ordinary ring tone.</title>
+<rect x="3" y="3" width="1018" height="1530" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg x="10.0" y="272" width="1004.0" height="669.3333333333334" viewBox="768 512 768 512" preserveAspectRatio="xMidYMid meet" overflow="hidden"><image href="../art/6e48c3e2218271cea18ce0c1.jpg" width="1536" height="1024"/>
+</svg>
+<g class="gn-native-lettering" data-panel-lettering="v06-s32-p013">
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="0" data-speaker="yosef">
+<path d="M 134 28 H 890 Q 909 28 909 47 V 75.56 Q 909 94.56 890 94.56 H 554.604 L 548.604 106.56 L 542.604 94.56 H 134 Q 115 94.56 115 75.56 V 47 Q 115 28 134 28 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="131" y="71" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="131" y="71">I’m calling about a press. I can send photographs tomorrow.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-caption" data-kind="caption" data-entry-indices="1">
+<rect x="34" y="120.56" width="956" height="101.12" fill="#fffdf7" stroke="#a8ad9f" stroke-width="1.2"/>
+<text class="gn-balloon-text" x="50" y="163.56" font-family="&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="50" y="163.56">There was no music. The man on the telephone asked for the</tspan>
+<tspan x="50" y="198.12">dimensions.</tspan>
+</text>
+</g>
+</g>
+</g>
+</svg>

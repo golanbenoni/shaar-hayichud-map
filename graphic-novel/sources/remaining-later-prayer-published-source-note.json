@@ -1,0 +1,28 @@
+{
+  "id": "remaining-later-prayer-published-source-note",
+  "aliases": [],
+  "title": "The published source note for prayer directed to Him",
+  "author": "published-source-notes",
+  "authorName": "Published source notes to a teaching of Rabbi Menachem Mendel Schneerson",
+  "workHebrew": "תורת מנחם — הערות ומראי מקומות",
+  "workEnglish": "Torat Menachem — published source notes",
+  "locatorHebrew": "תורת מנחם מא, שיחת ש״פ האזינו, י״ג תשרי תשכ״ה, עמ׳ סב, הערה לז",
+  "locatorEnglish": "Torat Menachem 41, Haazinu, 13 Tishrei 5725, note 37; p. 62",
+  "url": "https://www.chabadlibrary.org/books/1402520038",
+  "status": "Published source apparatus in the official Hebrew reader; the note’s authorship is not separately established.",
+  "scope": "[The complete published source note, rather than a selection from the discourse’s main text. Its role here is to identify the transmitted citation chain.]",
+  "relation": "[The note supplies the precise earlier source chain named in the source clarification. The complete conceptual arguments remain in the separately attributed Hebrew and English discussions.]",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "ספרי – הובא בפרדס של״ב פ״ב.",
+      "english": "Sifrei—as cited in Pardes, Gate 32, chapter 2."
+    }
+  ],
+  "editorialNotes": [
+    "[This is a bibliographic source note printed with the teaching. Its wording is not presented as a verbatim record of the Rebbe’s spoken explanation.]"
+  ],
+  "limitations": [
+    "[This note documents the published attribution chain; it does not independently establish the wording of an earlier witness that has not been located.]"
+  ]
+}

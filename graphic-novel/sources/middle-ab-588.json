@@ -1,0 +1,30 @@
+{
+  "id": "middle-ab-588",
+  "aliases": [],
+  "title": "Essential will is not caused by delight",
+  "author": "rashab",
+  "authorName": "Rabbi Shalom Dovber Schneersohn (Rebbe Rashab)",
+  "workHebrew": "המשך תער״ב",
+  "workEnglish": "Hemshech Ayin Beis",
+  "locatorHebrew": "חלק ראשון / בס\"ד. ש\"ת, תרד\"ע / תט",
+  "locatorEnglish": "Part I, Shabbat Shuvah 5674, reader p.409 (תט)",
+  "url": "https://www.chabadlibrary.org/books/3601330588",
+  "status": "Checked in the Chabad Library Hebrew reader. The printed scan has not been collated.",
+  "scope": "Complete application arguing from the intrinsic bond through the self-sacrifice and statute examples to the explicit causal conclusion. Begins after the preceding covenant discussion and ends before section202 addresses will and delight as opposites.",
+  "relation": "Retains the later Rashab claim creating a scope or terminology tension with mutual kiyum in the Mitteler Rebbe section23.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "וכמו\"כ הוא הרצון העצמי דנש\"י באלקו' שהוא בהתקשרות עצמי בלי שום סבה וטעם כלל, וכמו במס\"נ בפו\"מ על קדה\"ש שאין בזה שום הרגש עונג כלל (שאם הי' בזה איזה הרגש עונג יכול להיות שלא הי' באפשרי להיות במס\"נ בפו\"מ, שהרי השכל אינו מחייב ענין המס\"נ והיינו שאינו מניח למסו\"נ בפו\"מ וכמו\"כ הוא גם בתענוג כו'), רק מצד הרצון העצמי דהיינו עצם ההתקשרות הנשמה באלקו' שא\"א לו כלל להיות נפרד ח\"ו עי\"ז הוא מוסר נפשו בפו\"מ ולא יכבד עליו לקבל כל היסורים ר\"ל רק מצד עצם התקשרותו כו', דכ\"ז הוא רצון בלא תענוג כו', וכמו המצות הנק' חוקים דבד\"כ הרי המצות הן בחי' רצון שלמע' מהטעם דאין טעם לרצון ולכן מצות לאו ליהנות ניתנו כו', ובפרט המצות שהן בבחי' חוקים כו', וכ\"ז הוא מפני שהרצון הוא עצמי שאין התענוג בבחי' סבה אליו כו'.",
+      "english": "The essential will of Jewish souls toward Divinity is likewise an intrinsic bond, without any cause or reason. Consider actual self-sacrifice for the sanctification of God's Name: there is no felt delight in it at all. If there were some felt delight, actual self-sacrifice might be impossible, since intellect does not require self-sacrifice, meaning that it does not allow one actually to sacrifice oneself. The same applies to delight. Rather, it comes solely from essential will, the soul's intrinsic bond with Divinity, through which it cannot possibly be separated, Heaven forbid. It consequently sacrifices itself in actuality, and accepting all the sufferings, may the Merciful One spare us, is not burdensome to it, solely because of this intrinsic bond. All this is will without delight. Similarly, the commandments called statutes [chukim]: generally the commandments are will above reason, since will has no reason, and therefore “commandments were not given for enjoyment.” This is especially so for the commandments that are statutes. All this is because will is essential: delight does not stand in the relation of a cause to it."
+    }
+  ],
+  "editorialNotes": [
+    "Editorial paragraph alignment. Source markup removed, whitespace normalized, marked summaries excluded. Brackets mark supplied clarification."
+  ],
+  "limitations": [
+    "Causal independence does not establish independence of mutual sustaining. These claims remain distinct.",
+    "The Rebbe later qualification of statutes as lacking pleasure associated with understanding is a separate modern source discussion, not silently inserted into this Rashab passage.",
+    "Official reader witness only. No print or manuscript collation claimed."
+  ]
+}

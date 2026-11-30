@@ -1,0 +1,31 @@
+{
+  "id": "chapter-taanit5b-jacob",
+  "aliases": [],
+  "title": "“Jacob did not die”: the objection and scriptural answer",
+  "author": "classical",
+  "authorName": "Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, תענית",
+  "workEnglish": "Babylonian Talmud, Taanit",
+  "locatorHebrew": "ה,ב, יעקב אבינו לא מת",
+  "locatorEnglish": "5 b:8–9",
+  "url": "https://www.sefaria.org/Taanit.5b",
+  "status": "Primary authorial text; the later Chassidic application remains separately attributed.",
+  "scope": "The meal setting and the complete “Jacob did not die” exchange, retaining the physical-death objection and the verse-based answer.",
+  "relation": "Provides the complete relevant primary argument for the cited expression. The Chassidic interpretation is distinguished from the source’s own wording.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "רַב נַחְמָן וְרַבִּי יִצְחָק הֲווֹ יָתְבִי בִּסְעוּדְתָּא. אֲמַר לֵיהּ רַב נַחְמָן לְרַבִּי יִצְחָק: לֵימָא מָר מִילְּתָא. אֲמַר לֵיהּ, הָכִי אָמַר רַבִּי יוֹחָנָן: אֵין מְסִיחִין בִּסְעוּדָה, שֶׁמָּא יַקְדִּים קָנֶה לְוֶשֶׁט וְיָבֹא לִידֵי סַכָּנָה.",
+      "english": "Rav Nachman and Rabbi Yitzchak were sitting at a meal. Rav Nachman said: Let the master say something. Rabbi Yitzchak replied: Thus Rabbi Yochanan said: One does not converse during a meal, lest the windpipe precede the esophagus and one come into danger."
+    },
+    {
+      "id": "p02",
+      "hebrew": "בָּתַר דִּסְעוּד אֲמַר לֵיהּ, הָכִי אָמַר רַבִּי יוֹחָנָן: יַעֲקֹב אָבִינוּ לֹא מֵת. אֲמַר לֵיהּ: וְכִי בִּכְדִי סְפַדוּ סַפְדָּנַיָּא וַחֲנַטוּ חָנְטַיָּיא וּקְבַרוּ קַבָּרַיָּיא? אֲמַר לֵיהּ: מִקְרָא אֲנִי דּוֹרֵשׁ, שֶׁנֶּאֱמַר: ״וְאַתָּה אַל תִּירָא עַבְדִּי יַעֲקֹב נְאֻם ה׳ וְאַל תֵּחַת יִשְׂרָאֵל כִּי הִנְנִי מוֹשִׁיעֲךָ מֵרָחוֹק וְאֶת זַרְעֲךָ מֵאֶרֶץ שִׁבְיָם״, מַקִּישׁ הוּא לְזַרְעוֹ: מָה זַרְעוֹ בַּחַיִּים — אַף הוּא בַּחַיִּים.",
+      "english": "After they had eaten, he said to him: Thus Rabbi Yochanan said: Our father Jacob did not die. He replied: Was it for nothing, then, that the eulogizers eulogized him, the embalmers embalmed him, and the buriers buried him? He answered: I am expounding a verse, as it says: “And you, do not fear, My servant Jacob, says the LORD, and do not be dismayed, Israel; for see, I will save you from afar, and your descendants from the land of their captivity.” It compares him to his descendants: just as his descendants are alive, so he too is alive."
+    }
+  ],
+  "editorialNotes": [
+    "The answer is explicitly a scriptural exposition; the reported embalming and burial objection is preserved, rather than silently erased."
+  ],
+  "limitations": []
+}

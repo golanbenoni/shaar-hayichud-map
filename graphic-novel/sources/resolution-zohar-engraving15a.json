@@ -1,0 +1,31 @@
+{
+  "id": "resolution-zohar-engraving15a",
+  "aliases": [],
+  "title": "Engraving in the supernal luminosity",
+  "author": "classical",
+  "authorName": "Zohar; traditionally attributed to Rabbi Shimon bar Yochai",
+  "workHebrew": "ספר הזהר",
+  "workEnglish": "Zohar",
+  "locatorHebrew": "חלק א, בראשית, טו ע״א; תחילת המאמר",
+  "locatorEnglish": "I, Bereshit, 15a, opening exposition",
+  "url": "https://www.sefaria.org/Zohar,_Bereshit.1.1-2",
+  "status": "primary text; digital witness, not a critical edition",
+  "scope": "The opening two paragraphs form the first movement, from engraving without determinate color to the first knowable point called reshit. The following paragraph begins a new exposition of Daniel 12:3 and expands the point into a palace.",
+  "relation": "Provides the actual wording invoked in sections 10 and 38. The assignment to specific pre-contraction levels and the analogy of intrinsic letters are interpretive developments in the Chassidic texts, not explicit terminology of this opening.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "(נ\"א בראשית בחכמתא דמלכא גליף וכו) בְּרֵישׁ הוּרְמְנוּתָא דְמַלְכָּא, גָּלִיף גְּלוּפֵי (נ\"א גליפו) בִּטְהִירוּ עִלָּאָה בּוּצִינָא דְּקַרְדִינוּתָא, וְנָפִיק גּוֹ סָתִים דִּסְתִימוּ מֵרִישָׁא (נ\"א מרזא) דְּאֵי\"ן סוֹ\"ף קוּטְרָא (פירוש עשן) בְּגוּלְמָא, נָעִיץ בְּעִזְקָא לָא חִוָּור וְלָא אוּכָם וְלָא סוּמָק וְלָא יָרוֹק ולָא גּוָֹון כְּלָל, כַּד (נ\"א הדר) מָדִיד מְשִׁיחָא עָבִיד גּוָֹונִין לְאַנְהָרָא, לְגוֹ בְּגוֹ בּוֹצִינָא נָפִיק (נ\"א ונפיק) חַד נְבִיעוּ דְּמִנֵּיהּ אִצְטַבְּעוּ גּוָֹונִין לְתַתָּא.",
+      "english": "(Another reading: “In the beginning, in the King’s wisdom, He engraved…”) At the beginning of the King’s authority, the dark lamp [butzina de-kardinuta] engraved engravings (another reading: “an engraving”) in the supernal luminosity [tahiru ila’ah]. Within the concealment of the concealed, from the head (another reading: “the mystery”) of Ein Sof, a vapor emerged in formless matter, fixed within a ring: neither white nor black, neither red nor green, nor any color at all. When it measured a line, it made colors shine. Deep within the lamp a single flow emerged, from which colors were impressed below."
+    },
+    {
+      "id": "p02",
+      "hebrew": "סָתִים גּוֹ סְתִימִין דְרָזָא דְּאֵי\"ן סוֹ\"ף בָּקַע וְלָא בָּקַע אֲוִירָא דִּילֵיהּ לָא אִתְיְידַע כְּלָל, עַד דְּמִגּוֹ דְּחִיקוּ דִּבְקִיעוּתֵיהּ נָהִיר (כ' א) נְקוּדָה חָדָא סְתִימָא עִלָּאָה, בָּתַר הַהִיא נְקוּדָה לָא אִתְיְידַע כְּלָל, וּבְגִין כָּךְ אִקְרֵי רֵאשִׁית מַאֲמַר קַדְמָאָה דְּכֹלָּא:",
+      "english": "Concealed within the concealments of the mystery of Ein Sof, it broke through and did not break through its atmosphere; it was not known at all. Only through the pressure of its breaking through did one concealed supernal point shine. Beyond that point nothing was known at all. Therefore it is called reshit, “beginning,” the first utterance of everything."
+    }
+  ],
+  "editorialNotes": [],
+  "limitations": [
+    "The witness prints alternative readings and an explanatory parenthesis for קוטרא; they are retained rather than silently conflated. Tahiru ila’ah is rendered as supernal luminosity, not treated as a physical material."
+  ]
+}

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536" role="img">
+<title>v05-p024 — What Holds Us</title>
+<style>@import url("../fonts.css");</style><rect width="1024" height="1536" fill="#fffefb"/>
+<g id="v05-s28-p011" data-panel-id="v05-s28-p011" data-lettering-box="26,20,972,188"><title>Yosef examines the new estimate’s approval line. He leaves it in place instead of crossing it out. Include maya in the scene or place their dialogue clearly from the adjacent work area.</title>
+<rect x="3" y="3" width="1018" height="1530" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg x="10.0" y="250" width="1004.0" height="671.9479166666667" viewBox="0 0 768 514" preserveAspectRatio="xMidYMid meet" overflow="hidden"><image href="../art/e2769076e7190018be2a2be2.jpg" width="1536" height="1024"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="104.0" height="29.0" viewBox="0 0 104 29" id="prop-v05-s28-p011-0" x="342.0" y="450.0" preserveAspectRatio="xMidYMid meet" overflow="hidden"><rect x="0.6" y="0.6" width="102.8" height="27.8" fill="#fffaf0" stroke="#5a5145" stroke-width="0.8" /></svg>
+<text x="349.0" y="471.1235059760956" font-family="GN Sans,Noto Sans,GN Hebrew,Noto Sans Hebrew,sans-serif" font-size="19.123505976095615" direction="ltr" text-anchor="start" fill="#20271f" style="unicode-bidi:plaintext">Approval</text>
+</svg>
+<g class="gn-native-lettering" data-panel-lettering="v05-s28-p011">
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="0" data-speaker="yosef">
+<path d="M 244.5 28 H 779.5 Q 798.5 28 798.5 47 V 75.56 Q 798.5 94.56 779.5 94.56 H 419.953 L 413.953 106.56 L 407.953 94.56 H 244.5 Q 225.5 94.56 225.5 75.56 V 47 Q 225.5 28 244.5 28 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="241.5" y="71" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="241.5" y="71">Some people won’t agree to the extra cost.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="1" data-speaker="maya">
+<path d="M 306.5 120.56 H 717.5 Q 736.5 120.56 736.5 139.56 V 168.12 Q 736.5 187.12 717.5 187.12 H 714.5 L 710.724 198.912 L 702.5 187.12 H 306.5 Q 287.5 187.12 287.5 168.12 V 139.56 Q 287.5 120.56 306.5 120.56 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="303.5" y="163.56" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="303.5" y="163.56">That has to be a possible answer.</tspan>
+</text>
+</g>
+</g>
+</g>
+</svg>

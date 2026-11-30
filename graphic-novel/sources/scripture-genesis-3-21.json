@@ -1,0 +1,28 @@
+{
+  "id": "scripture-genesis-3-21",
+  "aliases": [
+    "ch45-genesis3"
+  ],
+  "title": "Genesis 3:21",
+  "author": "scripture",
+  "authorName": "Tanakh · Hebrew Bible",
+  "workHebrew": "בראשית",
+  "workEnglish": "Genesis",
+  "locatorHebrew": "בראשית ג׳:כ״א",
+  "locatorEnglish": "Genesis 3:21",
+  "url": "https://www.sefaria.org/Genesis.3.21",
+  "status": "Biblical source; the later Chassidic interpretation retains its separate authorship.",
+  "scope": "Complete cited verse, with its clauses preserved. The verse is the source of the cited expression; the accompanying lesson explains the specific later use.",
+  "relation": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "וַיַּ֩עַשׂ֩ יְהֹוָ֨ה אֱלֹהִ֜ים לְאָדָ֧ם וּלְאִשְׁתּ֛וֹ כׇּתְנ֥וֹת ע֖וֹר וַיַּלְבִּשֵֽׁם׃",
+      "english": "The Lord God made garments of skin for Adam and his wife, and clothed them."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew witness: Miqra according to the Masorah (MAM), accessed through Sefaria. The digital Hebrew edition is identified by Sefaria as CC BY-SA. The English here is newly translated for this study."
+  ],
+  "limitations": []
+}

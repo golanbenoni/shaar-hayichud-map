@@ -1,0 +1,27 @@
+{
+  "id": "rebbe-haggadah-arami-sought-destruction",
+  "aliases": [],
+  "title": "Laban’s intended destruction and the Haggadah’s rescue claim",
+  "author": "rebbe",
+  "authorName": "Rabbi Menachem Mendel Schneerson",
+  "workHebrew": "הגדה של פסח עם לקוטי טעמים ומנהגים",
+  "workEnglish": "Passover Haggadah with Likkutei Taamim UMinhagim",
+  "locatorHebrew": "הגדה של פסח עם לקוטי טעמים ומנהגים / מגיד / צא ולמד — ארמי אבד אבי",
+  "locatorEnglish": "Maggid continuation, lemma Arami Oved Avi",
+  "url": "https://www.chabadlibrary.org/books/6402170012",
+  "status": "Published authorial Haggadah commentary; the main commentary is distinguished from the sources it cites.",
+  "scope": "The complete consecutive commentary on Go out and learn through Arami oved avi, ending before the next lemma And he went down to Egypt. Includes the interpretive movement, rescue claim, and explicit Targum/Sifrei attributions.",
+  "relation": "The Rebbe’s Haggadah explicitly glosses Arami oved avi by the Targum: Laban the Aramean sought to destroy my father. Its immediate discussion explains that Laban sought to uproot everything and God saved them. This directly supports the traditional past-intent rendering sought to destroy in the base chapter54 allusion. The author’s subsequent association of Arami with ormah and wisdom of kelipah is his own metaphysical application and remains separate.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "צא ולמד כו'. ע\"פ מ\"ש במשנה (פסחים קטז, א) ודורש מארמי אובד אבי עד שיגמור כל הפרשה, הוא דורשה עתה כדאיתא בספרי (אבודרהם). צא ולמד. בטוי זה אף שאין יציאה במקום - נמצא גם בקדושין לז, א. סנהדרין פו, א. חולין סג, א. ובכ\"מ במדרשים. ובז\"פ מפרש: צא מענין מצרים שעתה עוסק בו ולמד מספורי לבן ויעקב. ולמד - שהקב\"ה מצילנו מיד הקמים עלינו - שלבן בקש לעקור את הכל - לולא שהצילם הקב\"ה (מח\"ו, שבה\"ל אבודרהם). ארמי אבד אבי (דברים כו, ה) וכתרגומו: לבן ארמאה בעא לאובדא ית אבא. ובספרי (שם): מלמד שלא ירד יעקב לארם אלא להאבד.",
+      "english": "“Go out and learn, and so forth.” The Mishnah, Pesachim 116a, says to expound from “An Aramean sought to destroy my father” until completing the entire passage. He now expounds it as in the Sifrei (Abudraham).\n\n“Go out and learn.” This expression is used even where there is no actual movement from a place: Kiddushin 37a, Sanhedrin 86a, Chullin 63a, and many Midrashic passages. Zevach Pesach explains: leave the subject of Egypt with which one is presently occupied, and learn from Laban and Jacob’s account.\n\n“Learn”—that the Holy One, blessed be He, rescues us from those rising against us—“that Laban sought to uproot everything,” had the Holy One not saved them (Machzor Vitry, Shibbolei HaLeket, Abudraham).\n\n“An Aramean sought to destroy my father” (Deuteronomy 26:5), as the Targum renders: “Laban the Aramean sought to destroy my father.” Sifrei there states: “This teaches that Jacob descended to Aram only to be destroyed.”"
+    }
+  ],
+  "editorialNotes": [
+    "The rendering of ארמי אבד אבי follows the Haggadah/Targum interpretation explicitly being explained, rather than asserting that this is the only possible grammatical reading of the biblical verse.",
+    "The destruction is described as Laban’s intention, prevented by Divine rescue. This passage does not independently identify the metaphysical grade of his intention."
+  ],
+  "limitations": []
+}

@@ -1,0 +1,33 @@
+{
+  "id": "scripture-genesis-2-22-23",
+  "aliases": [
+    "ch47-genesis2-building"
+  ],
+  "title": "Genesis 2:22-23",
+  "author": "scripture",
+  "authorName": "Tanakh · Hebrew Bible",
+  "workHebrew": "בראשית",
+  "workEnglish": "Genesis",
+  "locatorHebrew": "בראשית ב׳:כ״ב–כ״ג",
+  "locatorEnglish": "Genesis 2:22-23",
+  "url": "https://www.sefaria.org/Genesis.2.22-23",
+  "status": "Biblical source; the later Chassidic interpretation retains its separate authorship.",
+  "scope": "Complete cited verse range, with its clauses preserved. The verse is the source of the cited expression; the accompanying lesson explains the specific later use.",
+  "relation": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "וַיִּ֩בֶן֩ יְהֹוָ֨ה אֱלֹהִ֧ים ׀ אֶֽת־הַצֵּלָ֛ע אֲשֶׁר־לָקַ֥ח מִן־הָֽאָדָ֖ם לְאִשָּׁ֑ה וַיְבִאֶ֖הָ אֶל־הָֽאָדָֽם׃",
+      "english": "The Lord God built the side that He had taken from the human being into a woman, and brought her to the human being."
+    },
+    {
+      "id": "p02",
+      "hebrew": "וַיֹּ֘אמֶר֮ הָֽאָדָם֒ זֹ֣את הַפַּ֗עַם עֶ֚צֶם מֵֽעֲצָמַ֔י וּבָשָׂ֖ר מִבְּשָׂרִ֑י לְזֹאת֙ יִקָּרֵ֣א אִשָּׁ֔ה כִּ֥י מֵאִ֖ישׁ לֻֽקְחָה־זֹּֽאת׃",
+      "english": "The human being said, “This time, bone of my bones and flesh of my flesh! She shall be called woman [ishah, אשה], because she was taken from man [ish, איש].”"
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew witness: Miqra according to the Masorah (MAM), accessed through Sefaria. The digital Hebrew edition is identified by Sefaria as CC BY-SA. The English here is newly translated for this study."
+  ],
+  "limitations": []
+}

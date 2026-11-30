@@ -1,0 +1,28 @@
+{
+  "id": "scripture-psalms-147-5",
+  "aliases": [
+    "ch43-psalm147"
+  ],
+  "title": "Psalms 147:5",
+  "author": "scripture",
+  "authorName": "Tanakh · Hebrew Bible",
+  "workHebrew": "תהלים",
+  "workEnglish": "Psalms",
+  "locatorHebrew": "תהלים קמ״ז:ה׳",
+  "locatorEnglish": "Psalms 147:5",
+  "url": "https://www.sefaria.org/Psalms.147.5",
+  "status": "Biblical source; the later Chassidic interpretation retains its separate authorship.",
+  "scope": "Complete cited verse, with its clauses preserved. The verse is the source of the cited expression; the accompanying lesson explains the specific later use.",
+  "relation": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "גָּד֣וֹל אֲדוֹנֵ֣ינוּ וְרַב־כֹּ֑חַ לִ֝תְבוּנָת֗וֹ אֵ֣ין מִסְפָּֽר׃",
+      "english": "Great is our Master and abundant in power; His understanding [Tevunah, תבונה] is beyond numbering."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew witness: Miqra according to the Masorah (MAM), accessed through Sefaria. The digital Hebrew edition is identified by Sefaria as CC BY-SA. The English here is newly translated for this study."
+  ],
+  "limitations": []
+}

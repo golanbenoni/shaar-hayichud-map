@@ -1,0 +1,28 @@
+{
+  "id": "scripture-proverbs-8-14",
+  "aliases": [
+    "ch21-binah-gevurah"
+  ],
+  "title": "Proverbs 8:14",
+  "author": "scripture",
+  "authorName": "Tanakh · Hebrew Bible",
+  "workHebrew": "משלי",
+  "workEnglish": "Proverbs",
+  "locatorHebrew": "משלי ח׳:י״ד",
+  "locatorEnglish": "Proverbs 8:14",
+  "url": "https://www.sefaria.org/Proverbs.8.14",
+  "status": "Biblical source; the later Chassidic interpretation retains its separate authorship.",
+  "scope": "Complete cited verse, with its clauses preserved. The verse is the source of the cited expression; the accompanying lesson explains the specific later use.",
+  "relation": "The full Hebrew target was retrieved and read. Its wording confirms the source identification; the book’s interpretive application remains attributed to the book.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "לִֽי־עֵ֭צָה וְתוּשִׁיָּ֑ה אֲנִ֥י בִ֝ינָ֗ה לִ֣י גְבוּרָֽה׃",
+      "english": "Counsel and sound wisdom are Mine. I am understanding [Binah, בינה]; might is Mine."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew witness: Miqra according to the Masorah (MAM), accessed through Sefaria. The digital Hebrew edition is identified by Sefaria as CC BY-SA. The English here is newly translated for this study."
+  ],
+  "limitations": []
+}

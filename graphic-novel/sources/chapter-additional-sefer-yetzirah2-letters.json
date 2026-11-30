@@ -1,0 +1,43 @@
+{
+  "id": "chapter-additional-sefer-yetzirah2-letters",
+  "aliases": [],
+  "title": "Engraving, the mouth, permutations, and pleasure/affliction",
+  "author": "classical",
+  "authorName": "Sefer Yetzirah",
+  "workHebrew": "ספר יצירה",
+  "workEnglish": "Sefer Yetzirah",
+  "locatorHebrew": "ב:ב–ה, נוסח ורשה תרמ״ד והערת נוסח מנטובה",
+  "locatorEnglish": "2:2–5, Warsaw 1884 recension with its Mantua variant note",
+  "url": "https://www.sefaria.org/Sefer_Yetzirah.2",
+  "status": "Primary authorial text; the later Chassidic application remains separately attributed.",
+  "scope": "The consecutive letter-operation argument: engraving and formation, five mouth articulations, the 231-gate wheel and its delight/affliction example, and the explanation of exchange. The retained edition explicitly inserts a Mantua textual variant and a commentary note within2:3; these are visibly distinguished from the main text in translation. Ends before the new creation-from-tohu formulation in2:6.",
+  "relation": "Provides the complete relevant primary argument for the cited expression. The Chassidic interpretation is distinguished from the source’s own wording.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "עשרים ושתים אותיות חקקן חצבן שקלן והמירן צרפן וצר בהם נפש כל כל היצור ונפש כל העתיד לצור:",
+      "english": "Twenty-two letters: He engraved them, hewed them, weighed them, exchanged them, combined them, and formed through them the soul of every formed being and the soul of everything yet to be formed."
+    },
+    {
+      "id": "p02",
+      "hebrew": "עשרים ושתים אותיות יסוד חקוקות בקול חצובות ברוח קבועות בפה בחמשה מקומות אחה\"ע בומ\"ף גיכ\"ק דטלנ\"ת זסשר\"ץ [בדפוס מנטובה נוסף במשנה זו: קשורות בלשון כשהלבת בגחלת, אחה\"ע משמשת בסוף הלשון ובבית הבליעה, בומ\"ף בין השפתים ובראש הלשון, גיכ\"ק על שלישיתה של לשון נכרתת, דטלנ\"ת בראש הלשון משמשת עם הקול, וסצר\"ש בין השינים ולשון שכובה ושטותה. וע\"ז קאי פי' הרמ\"ב:]:",
+      "english": "Twenty-two foundational letters: engraved in voice, hewn in breath, fixed in the mouth in five places: alef-chet-heh-ayin; bet-vav-mem-peh; gimel-yod-kaf-kuf; dalet-tet-lamed-nun-tav; zayin-samekh-shin-resh-tzadi. [The retained edition’s textual note: The Mantua printing adds to this teaching: “Bound to the tongue like a flame to a coal. Alef-chet-heh-ayin serve at the end of the tongue and in the throat; bet-vav-mem-peh between the lips and at the tip of the tongue; gimel-yod-kaf-kuf are cut off at a third of the tongue; dalet-tet-lamed-nun-tav serve at the tip of the tongue with the voice; samekh-tzadi-resh-shin between the teeth, with the tongue lying flat and spread out.” The edition then notes: “The commentary identified here as הרמ״ב refers to this.”]"
+    },
+    {
+      "id": "p03",
+      "hebrew": "עשרים ושתים אותיות יסוד קבועות בגלגל ברל\"א שערים וחוזר הגלגל פנים ואחור וזהו סימן לדבר אין בטובה למעלה מענג ואין ברעה למטה מנגע:",
+      "english": "Twenty-two foundational letters, fixed in a wheel in two hundred and thirty-one gates. The wheel turns forward and backward. This is a sign of the matter: in good, there is nothing higher than oneg, delight; in evil, there is nothing lower than nega, affliction."
+    },
+    {
+      "id": "p04",
+      "hebrew": "כיצד שקלן והמירן אל\"ף עם כלם וכלם עם אל\"ף, בי\"ת עם כלם וכלם עם בי\"ת וחוזרת חלילה נמצא כל היצור וכל הדבור יוצא בשם אחד:",
+      "english": "How did He weigh and exchange them? Alef with them all and them all with alef; bet with them all and them all with bet; and it continues in a cycle. Thus every formed being and all speech emerge through one name."
+    }
+  ],
+  "editorialNotes": [
+    "In this retained recension the pleasure/affliction formula is2:4, not2:2. It says “in good” and “in evil”; the chapter’s abbreviated “nothing higher than delight” is not silently substituted for the full source. Oneg and nega use the same three Hebrew letters in different order.",
+    "The bracketed Mantua addition and final commentary pointer are edition apparatus, not unmarked parts of the base authorial teaching. The abbreviation הרמ״ב is retained without expanding or identifying the commentator; the retained witness alone does not establish that identification.",
+    "The final group is printed זסשר״ץ in the main text and וסצר״ש in the added variant; both are retained as the source’s actual different ordering rather than silently harmonized."
+  ],
+  "limitations": []
+}

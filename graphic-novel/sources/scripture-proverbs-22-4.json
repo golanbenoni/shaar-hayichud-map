@@ -1,0 +1,28 @@
+{
+  "id": "scripture-proverbs-22-4",
+  "aliases": [
+    "ch43-proverbs22"
+  ],
+  "title": "Proverbs 22:4",
+  "author": "scripture",
+  "authorName": "Tanakh · Hebrew Bible",
+  "workHebrew": "משלי",
+  "workEnglish": "Proverbs",
+  "locatorHebrew": "משלי כ״ב:ד׳",
+  "locatorEnglish": "Proverbs 22:4",
+  "url": "https://www.sefaria.org/Proverbs.22.4",
+  "status": "Biblical source; the later Chassidic interpretation retains its separate authorship.",
+  "scope": "Complete cited verse, with its clauses preserved. The verse is the source of the cited expression; the accompanying lesson explains the specific later use.",
+  "relation": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "עֵ֣קֶב עֲ֭נָוָה יִרְאַ֣ת יְהֹוָ֑ה עֹ֖שֶׁר וְכָב֣וֹד וְחַיִּֽים׃",
+      "english": "The reward of humility is fear of the Lord, wealth, honor, and life."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew witness: Miqra according to the Masorah (MAM), accessed through Sefaria. The digital Hebrew edition is identified by Sefaria as CC BY-SA. The English here is newly translated for this study."
+  ],
+  "limitations": []
+}

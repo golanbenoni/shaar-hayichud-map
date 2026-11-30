@@ -1,0 +1,28 @@
+{
+  "id": "scripture-exodus-20-18",
+  "aliases": [
+    "ch51-exodus20"
+  ],
+  "title": "Exodus 20:18",
+  "author": "scripture",
+  "authorName": "Tanakh · Hebrew Bible",
+  "workHebrew": "שמות",
+  "workEnglish": "Exodus",
+  "locatorHebrew": "שמות כ׳:י״ח",
+  "locatorEnglish": "Exodus 20:18",
+  "url": "https://www.sefaria.org/Exodus.20.18",
+  "status": "Biblical source; the later Chassidic interpretation retains its separate authorship.",
+  "scope": "Complete cited verse, with its clauses preserved. The verse is the source of the cited expression; the accompanying lesson explains the specific later use.",
+  "relation": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "וַיַּעֲמֹ֥ד הָעָ֖ם מֵרָחֹ֑ק וּמֹשֶׁה֙ נִגַּ֣שׁ אֶל־הָֽעֲרָפֶ֔ל אֲשֶׁר־שָׁ֖ם הָאֱלֹהִֽים׃",
+      "english": "The people stood at a distance, while Moses approached the thick darkness where God was."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew witness: Miqra according to the Masorah (MAM), accessed through Sefaria. The digital Hebrew edition is identified by Sefaria as CC BY-SA. The English here is newly translated for this study."
+  ],
+  "limitations": []
+}

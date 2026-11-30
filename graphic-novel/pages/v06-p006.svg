@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536" role="img">
+<title>v06-p006 — What Holds Us</title>
+<style>@import url("../fonts.css");</style><rect width="1024" height="1536" fill="#fffefb"/>
+<g id="v06-s33-p001" data-panel-id="v06-s33-p001" data-lettering-box="26,20,972,244"><title>Noa spreads her film’s scene cards across a long board. The stolen private clip occupies the center, face down but unmistakably marked by its earlier filename. Include rivka in the scene or place their dialogue clearly from the adjacent work area.</title>
+<rect x="3" y="3" width="1018" height="1530" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg x="10.0" y="306" width="1004.0" height="716.3958333333334" viewBox="0 0 768 548" preserveAspectRatio="xMidYMid meet" overflow="hidden"><image href="../art/b1b45bd1ed7ac387b6d6c8d0.jpg" width="1536" height="1024"/>
+<text x="419.0" y="433.0" font-family="GN Sans,Noto Sans,GN Hebrew,Noto Sans Hebrew,sans-serif" font-size="20.0" direction="ltr" text-anchor="start" fill="#20271f" style="unicode-bidi:plaintext">Private</text>
+<text x="419.0" y="457.0" font-family="GN Sans,Noto Sans,GN Hebrew,Noto Sans Hebrew,sans-serif" font-size="20.0" direction="ltr" text-anchor="start" fill="#20271f" style="unicode-bidi:plaintext">clip</text>
+</svg>
+<g class="gn-native-lettering" data-panel-lettering="v06-s33-p001">
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="0" data-speaker="rivka">
+<path d="M 309 28 H 715 Q 734 28 734 47 V 67.56 Q 734 86.56 715 86.56 H 712 L 707.102 98.509 L 700 86.56 H 309 Q 290 86.56 290 67.56 V 47 Q 290 28 309 28 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="302" y="71" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="302" y="67">You’ve turned it over three times.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="1" data-speaker="noa">
+<path d="M 320.5 106.56 H 703.5 Q 722.5 106.56 722.5 125.56 V 146.12 Q 722.5 165.12 703.5 165.12 H 423.875 L 417.875 177.12 L 411.875 165.12 H 320.5 Q 301.5 165.12 301.5 146.12 V 125.56 Q 301.5 106.56 320.5 106.56 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="313.5" y="149.56" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="313.5" y="145.56">It explains the turn in the story.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="2" data-speaker="rivka">
+<path d="M 434 185.12 H 590 Q 609 185.12 609 204.12 V 224.68 Q 609 243.68 590 243.68 H 587 L 587.353 253.861 L 575 243.68 H 434 Q 415 243.68 415 224.68 V 204.12 Q 415 185.12 434 185.12 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="427" y="228.12" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="427" y="224.12">Whose story?</tspan>
+</text>
+</g>
+</g>
+</g>
+</svg>

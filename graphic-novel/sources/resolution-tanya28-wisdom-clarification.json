@@ -1,0 +1,64 @@
+{
+  "id": "resolution-tanya28-wisdom-clarification",
+  "aliases": [],
+  "title": "The wisdom that clarifies and the red-heifer comparison",
+  "author": "classical",
+  "authorName": "Rabbi Shneur Zalman of Liadi, the Alter Rebbe",
+  "workHebrew": "תניא",
+  "workEnglish": "תניא",
+  "locatorHebrew": "אגרת הקודש, סימן כח; למה נסמכה ועד סוף האגרת",
+  "locatorEnglish": "Iggeret HaKodesh, epistle 28, the complete argument beginning with the juxtaposition of Miriam and the red heifer",
+  "url": "https://www.sefaria.org/Tanya,_Part_IV;_Iggeret_HaKodesh.28",
+  "status": "primary text; digital witness, not a critical edition",
+  "scope": "The entire authorial argument of epistle 28, excluding the editorial addressee heading but retaining the witness’s manuscript note. It begins with the juxtaposition question and ends with the explicit answer and variant.",
+  "relation": "Directly establishes the received Chassidic formula בחכמה אתברירו and explains its Chochmah/Arich/Tikkun referent. It also explains why a later author may cite the Zohar’s purification-of-thought passage as a wisdom-clarification source without claiming that the wording is verbatim there.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "לָמָּה נִסְמְכָה פָּרָשַׁת מִרְיָם לְפָרָשַׁת פָּרָה, לוֹמַר לְךָ: מַה פָּרָה מְכַפֶּרֶת וְכוּ׳.",
+      "english": "Why was the passage of Miriam placed next to the passage of the red heifer? To teach you: just as the heifer atones, and so forth."
+    },
+    {
+      "id": "p02",
+      "hebrew": "וְצָרִיךְ לְהָבִין, לָמָּה נִסְמְכָה דַּוְקָא לְפָרָה אֲדוּמָּה הַנַּעֲשֶׂה חוּץ לְשָׁלֹשׁ מַחֲנוֹת, אֶלָּא דְּחַטָּאת קַרְיֵיהּ רַחֲמָנָא וְלֹא נִסְמְכָה לְפָרָשַׁת חַטָּאת הַנַּעֲשֶׂה בִּפְנִים עַל גַּבֵּי הַמִּזְבֵּחַ – כַּפָּרָה מַמָּשׁ.",
+      "english": "This requires explanation. Why was it juxtaposed specifically with the red heifer, prepared outside the three camps, though Scripture calls it a sin-offering? Why was it not juxtaposed with the sin-offering prepared inside, upon the altar—an actual atonement?"
+    },
+    {
+      "id": "p03",
+      "hebrew": "אָמְנָם, נוֹדָע מִזּוֹהַר הַקָּדוֹשׁ וְהָאֲרִיזַ״ל, סוֹד הַקָּרְבָּנוֹת שֶׁעַל גַּבֵּי הַמִּזְבֵּחַ – הֵן בְּחִינַת הַעֲלָאַת ״מַיִּין נוּקְבִין״ מִנֶּפֶשׁ הַבַּהֲמִית שֶׁבְּנוֹגַהּ, אֶל שָׁרְשָׁן וּמְקוֹרָן – הֵן בְּחִינוֹת ד׳ חַיּוֹת שֶׁבַּמֶּרְכָּבָה הַנּוֹשְׂאוֹת אֶת הַכִּסֵּא, פְּנֵי שׁוֹר וּפְנֵי נֶשֶׁר וְכוּ׳, וְעַל־יְדֵי זֶה נִמְשָׁכִים וְיוֹרְדִים ״מַיִּין דּוּכְרִין״ מִבְּחִינַת ״אָדָם״ שֶׁעַל הַכִּסֵּא, הַנִּקְרָא בְּשֵׁם ״מַלְכָּא״ וּ״זְעֵיר אַנְפִּין״.",
+      "english": "It is known from the holy Zohar and the Ari that altar sacrifices involve raising “feminine waters” from the animal soul of nogah to its root and source: the four creatures of the chariot bearing the throne, the face of the ox and eagle, and so forth. Through this, “masculine waters” are drawn down from the “Man” upon the throne, called “the King” and “Ze’ir Anpin.”"
+    },
+    {
+      "id": "p04",
+      "hebrew": "אָכֵן, בִּשְׂרֵפַת הַפָּרָה אֲדוּמָּה, הִנֵּה עַל־יְדֵי הַשְׁלָכַת עֵץ אֶרֶז וְאֵזוֹב וְכוּ׳ וּנְתִינַת מַיִם חַיִּים אֶל הָאֵפֶר – נִקְרָא בְּשֵׁם ״קִידּוּשׁ מֵי חַטָּאת״ בַּמִּשְׁנָה, וְהִיא בְּחִינַת ״קֹדֶשׁ הָעֶלְיוֹן״, הַנִּקְרָא בְּשֵׁם ״טַלָּא דִבְדוּלְחָא״, כְּמוֹ שֶׁכָּתוּב בַּזּוֹהַר הַקָּדוֹשׁ, שֶׁהִיא בְּחִינַת ״חָכְמָה עִילָּאָה״ וּ״מוֹחָא סְתִימָאָה״ דַ״אֲרִיךְ אַנְפִּין״, וַעֲלָהּ אִיתְמַר בְּדוּכְתֵּי טוּבָא בַּזּוֹהַר הַקָּדוֹשׁ: ״בְּחָכְמָה אִתְבְּרִירוּ״, וְ״אִתְהַפְּכָא חֲשׁוֹכָא לִנְהוֹרָא״, דְּהַיְינוּ עוֹלַם הַתִּיקּוּן, שֶׁנִּתְבָּרֵר וְנִתְתַּקֵּן עַל־יְדֵי ״מוֹחָא סְתִימָאָה״ דַ״אֲרִיךְ אַנְפִּין״, מֵעוֹלַם הַתֹּהוּ וּשְׁבִירַת הַכֵּלִים, שֶׁנָּפְלוּ בִּבְרִיאָה־יְצִירָה־עֲשִׂיָּה וְכוּ׳, כַּנּוֹדָע. וְלָזֹאת – מְטַהֶרֶת טוּמְאַת הַמֵּת, אַף שֶׁהוּא אֲבִי אֲבוֹת וְכוּ׳, וּלְמַטָּה מַּטָּה מִנּוֹגַהּ:",
+      "english": "With burning the red heifer, however, casting cedarwood and hyssop, and so forth, and adding living water to the ashes is called “sanctifying the purification water” in the Mishnah. It is the level of supernal holiness called the “crystalline dew,” as stated in the holy Zohar: supernal Chochmah and the “concealed intellect” of Arich Anpin. Of it the Zohar says in many places, “Through wisdom they are clarified,” and darkness is transformed into light. This is the world of Tikkun, clarified and repaired through the concealed intellect of Arich Anpin from the world of Tohu and the shattering of vessels that fell into Beriah, Yetzirah and Asiyah, as is known. Therefore it purifies the impurity of a corpse, though that is the ultimate source of impurity, below even nogah."
+    },
+    {
+      "id": "p05",
+      "hebrew": "וְהִנֵּה, מוּדַעַת זֹאת, דְּ״אַבָּא״ יוֹנֵק מִמַּזָּל הַשְּׁמִינִי הוּא תִּיקּוּן ״נוֹצֵר חֶסֶד״, ״נוֹצֵר״ אוֹתִיּוֹת ״רָצוֹן״, וְהִיא עֵת רָצוֹן הַמִּתְגַּלֶּה וּמֵאִיר בִּבְחִינַת גִּילּוּי מִלְמַעְלָה לְמַטָּה, בְּעֵת פְּטִירַת צַדִּיקֵי עֶלְיוֹן, עוֹבְדֵי ה׳ בְּאַהֲבָה, בִּמְסִירַת נַפְשָׁם לַה׳ בְּחַיֵּיהֶם עַרְבִית וְשַׁחֲרִית בִּקְרִיאַת־שְׁמַע, שֶׁעַל־יְדֵי זֶה הָיוּ מַעֲלִים ״מַיִּין נוּקְבִין״ לְ״אַבָּא״ וְ״אִימָּא״ בִּקְרִיאַת־שְׁמַע, כַּיָּדוּעַ. (וְכֵן בְּתַלְמוּד תּוֹרָה דְּמֵחָכְמָה נָפְקָא), וְעַל־יְדֵי זֶה הָיוּ נִמְשָׁכִים וְיוֹרְדִים בְּחִינַת ״מַיִּין דּוּכְרִין״ מִתִּיקּוּן ״וְנוֹצֵר חֶסֶד״, וְהֵם הֵם הַמְּאִירִים בִּבְחִינַת גִּילּוּי בִּפְטִירָתָם, כַּנּוֹדָע – שֶׁכָּל עֲמַל הָאָדָם שֶׁעָמְלָה נַפְשׁוֹ בְּחַיָּיו לְמַעְלָה בִּבְחִינַת הֶעְלֵם וְהֶסְתֵּר, מִתְגַּלֶּה וּמֵאִיר בִּבְחִינַת גִּילּוּי מִלְמַעְלָה לְמַטָּה בְּעֵת פְּטִירָתו.",
+      "english": "It is well known that Abba draws nourishment from the eighth mazal, the configuration “preserving kindness.” Notzer, “preserving,” has the letters of ratzon, “will.” This is a time of favor revealed from above downward when supernal righteous servants depart. In life they served God lovingly, surrendering their souls to Him morning and evening in the Shema, thereby raising feminine waters to Abba and Imma in the Shema (and likewise in Torah study, which emerges from Chochmah). Through this, masculine waters were drawn down from the configuration “preserving kindness.” These shine openly at their passing, as is known: all the soul’s labor in life above, in concealment, is revealed and shines from above downward at its passing."
+    },
+    {
+      "id": "p06",
+      "hebrew": "וְהִנֵּה, עַל־יְדֵי גִּילּוּי הֶאָרַת תִּיקּוּן ״וְנוֹצֵר חֶסֶד״ בִּפְטִירָתָן, מֵאִיר ״חֶסֶד ה׳ מֵעוֹלָם עַד עוֹלָם עַל יְרֵאָיו״, וּ״פוֹעֵל יְשׁוּעוֹת בְּקֶרֶב הָאָרֶץ״, לְכַפֵּר עַל עֲוֹן הַדּוֹר, אַף גַּם עַל הַזְּדוֹנוֹת שֶׁהֵן מִג׳ קְלִיפּוֹת הַטְּמֵאוֹת שֶׁלְּמַטָּה מִנּוֹגַהּ, לְפִי שֶׁמַּזָּל דְּ״נוֹצֵר״ מִ״מּוֹחָא סְתִימָאָה״ דַ״אֲרִיךְ אַנְפִּין״ מְקוֹר הַבֵּירוּרִים, וְאִתְהַפְּכָא חֲשׁוֹכָא דִשְׁבִירַת הַכֵּלִים לִנְהוֹרָא דְעוֹלַם הַתִּיקּוּן.",
+      "english": "Through the revealed illumination of “preserving kindness” at their passing, “the kindness of the Lord from world to world upon those who fear Him” shines and “works salvations in the midst of the earth,” atoning for the generation’s sin—even deliberate sins, which derive from the three impure kelipot below nogah. For the mazal “preserving” derives from the concealed intellect of Arich Anpin, the source of clarifications, transforming the darkness of shattered vessels into the light of Tikkun."
+    },
+    {
+      "id": "p07",
+      "hebrew": "מַה־שֶּׁאֵין־כֵּן בַּקָּרְבָּנוֹת שֶׁעַל גַּבֵּי הַמִּזְבֵּחַ, שֶׁאֵינָן מְכַפְּרִים אֶלָּא עַל הַשְּׁגָגוֹת, שֶׁהֵן מֵהִתְגַּבְּרוּת נֶפֶשׁ הַבַּהֲמִית שֶׁמִּנּוֹגַהּ, כְּמוֹ שֶׁכָּתוּב בְּ״לִקּוּטֵי תּוֹרָה״ פָּרָשַׁת וַיִּקְרָא.",
+      "english": "Altar sacrifices, by contrast, atone only for inadvertent sins, which derive from the animal soul of nogah gaining strength, as stated in Likkutei Torah, Vayikra."
+    },
+    {
+      "id": "p08",
+      "hebrew": "וְלָכֵן נִסְמְכָה לְפָרָשַׁת פָּרָה דַּוְקָא – ״מַה פָּרָה וְכוּ׳״. וּבְיַלְקוּט פָּרָשַׁת שְׁמִינִי הַגִּירְסָא ״מֵי חַטָּאת וְכוּ׳״:",
+      "english": "Therefore it was juxtaposed specifically with the red-heifer passage: “Just as the heifer…” In Yalkut, Shemini, the reading is “the purification water…”"
+    }
+  ],
+  "editorialNotes": [
+    "The digital witness inserts a manuscript note in the opening question: its manuscript reads “prepared outside” and omits the words from “the three” through “Scripture.” This editorial apparatus is preserved in the evidence response but separated from the authorial Hebrew and translation here."
+  ],
+  "limitations": [
+    "This explanation is the Alter Rebbe’s, not the wording of the Zohar itself. The digital witness’s manuscript note is separately identified in the editorial notes."
+  ],
+  "publicationAttribution": "Hebrew/Aramaic: Kehot Publication Society, via Sefaria; CC-BY-NC (license version not specified in the preserved metadata). This Hebrew reproduction and this source discussion’s new English translation are supplied for attributed noncommercial reuse under the same terms."
+}

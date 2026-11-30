@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536" role="img">
+<title>v05-p001 — What Holds Us</title>
+<style>@import url("../fonts.css");</style><rect width="1024" height="1536" fill="#fffefb"/>
+<g id="v05-s25-p001" data-panel-id="v05-s25-p001" data-lettering-box="26,20,460,313"><title>A line of three repair tickets hangs above the bench. Maya checks the agreed closing time while Eli examines a cover that has come apart farther than expected. Include noa in the scene or place their dialogue clearly from the adjacent work area.</title>
+<rect x="3" y="3" width="506" height="1530" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg x="10.0" y="375" width="492.0" height="738.0" viewBox="0 0 512 768" preserveAspectRatio="xMidYMid meet" overflow="hidden"><image href="../art/6f5aeaae9eec8670ef7bab50.jpg" width="1024" height="1536"/>
+</svg>
+<g class="gn-native-lettering" data-panel-lettering="v05-s25-p001">
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="0" data-speaker="eli">
+<path d="M 78 28 H 434 Q 453 28 453 47 V 102.12 Q 453 121.12 434 121.12 H 423.438 L 417.438 133.12 L 411.438 121.12 H 78 Q 59 121.12 59 102.12 V 47 Q 59 28 78 28 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="71" y="71" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="71" y="67">It looked like an hour when it</tspan>
+<tspan x="71" y="101.56">was closed.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="1" data-speaker="maya">
+<path d="M 178.5 141.12 H 333.5 Q 352.5 141.12 352.5 160.12 V 180.68 Q 352.5 199.68 333.5 199.68 H 256.234 L 250.234 211.68 L 244.234 199.68 H 178.5 Q 159.5 199.68 159.5 180.68 V 160.12 Q 159.5 141.12 178.5 141.12 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="171.5" y="184.12" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="171.5" y="180.12">It’s been two.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="2" data-speaker="noa">
+<path d="M 85.5 219.68 H 426.5 Q 445.5 219.68 445.5 238.68 V 293.8 Q 445.5 312.8 426.5 312.8 H 121.703 L 115.703 324.8 L 109.703 312.8 H 85.5 Q 66.5 312.8 66.5 293.8 V 238.68 Q 66.5 219.68 85.5 219.68 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="78.5" y="262.68" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="78.5" y="258.68">The book was concealing its</tspan>
+<tspan x="78.5" y="293.24">schedule.</tspan>
+</text>
+</g>
+</g>
+</g>
+<g id="v05-s25-p002" data-panel-id="v05-s25-p002" data-lettering-box="538,20,460,406"><title>Yosef reaches for Eli’s handwritten ticket and finds a new checklist beneath it. He reads it with a faintly injured expression. Include maya in the scene or place their dialogue clearly from the adjacent work area.</title>
+<rect x="515" y="3" width="506" height="1530" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg x="522.0" y="468" width="492.0" height="738.0" viewBox="512 0 512 768" preserveAspectRatio="xMidYMid meet" overflow="hidden"><image href="../art/6f5aeaae9eec8670ef7bab50.jpg" width="1024" height="1536"/>
+</svg>
+<g class="gn-native-lettering" data-panel-lettering="v05-s25-p002">
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="0" data-speaker="yosef">
+<path d="M 604 28 H 932 Q 951 28 951 47 V 110.12 Q 951 129.12 932 129.12 H 773.039 L 767.039 141.12 L 761.039 129.12 H 604 Q 585 129.12 585 110.12 V 47 Q 585 28 604 28 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="601" y="71" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="601" y="71">We never needed all these</tspan>
+<tspan x="601" y="105.56">boxes.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="1" data-speaker="maya">
+<path d="M 582 155.12 H 954 Q 973 155.12 973 174.12 V 237.24 Q 973 256.24 954 256.24 H 644.273 L 638.273 268.24 L 632.273 256.24 H 582 Q 563 256.24 563 237.24 V 174.12 Q 563 155.12 582 155.12 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="579" y="198.12" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="579" y="198.12">You were the boxes. Everyone</tspan>
+<tspan x="579" y="232.68">had to ask you.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-caption" data-kind="caption" data-entry-indices="2">
+<rect x="546" y="282.24" width="444" height="135.68" fill="#fffdf7" stroke="#a8ad9f" stroke-width="1.2"/>
+<text class="gn-balloon-text" x="562" y="325.24" font-family="&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="562" y="325.24">That evening’s study began</tspan>
+<tspan x="562" y="359.8">with several accounts of where</tspan>
+<tspan x="562" y="394.36">an influence came from.</tspan>
+</text>
+</g>
+</g>
+</g>
+</svg>

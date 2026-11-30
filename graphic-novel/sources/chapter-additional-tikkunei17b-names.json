@@ -1,0 +1,44 @@
+{
+  "id": "chapter-additional-tikkunei17b-names",
+  "aliases": [],
+  "title": "Names, withdrawal, and the limit of known attributes",
+  "author": "classical",
+  "authorName": "Tikkunei Zohar",
+  "workHebrew": "תקוני זהר, הקדמה, פתח אליהו",
+  "workEnglish": "Tikkunei Zohar, Introduction, Patach Eliyahu",
+  "locatorHebrew": "יז,ב, שמות ומדות",
+  "locatorEnglish": "17b:2–5",
+  "url": "https://www.sefaria.org/Tikkunei_Zohar.17b",
+  "status": "Primary authorial text; the later Chassidic application remains separately attributed.",
+  "scope": "The complete names/withdrawal/wisdom-and-attributes argument, from each sefirah’s known name through the explicit negation of known attributes in the One addressed. Ends before the summons to RabbiShimon and a new exposition.",
+  "relation": "Provides the complete relevant primary argument for the cited expression. The Chassidic interpretation is distinguished from the source’s own wording.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "וכל ספירן כל חד אית ליה שם ידיע. ובהון אתקריאו מלאכיא. ואנת לית לך שם ידיע. דאנת הוא ממלא כל שמהן. ואנת הוא שלימו דכלהו וכד אנת תסתלק מנהון אשתארו כלהו שמהן כגופא בלא נשמתא.",
+      "english": "Each sefirah has a known name, and through them the angels are named. You have no known name, for You fill all names, and You are the perfection of them all. When You withdraw from them, all those names remain like a body without a soul."
+    },
+    {
+      "id": "p02",
+      "hebrew": "אנת חכים ולאו בחכמה ידיעא. אנת הוא מבין ולא מבינה ידיעא. לית לך אתר ידיעא אלא לאשתמודעא תוקפך וחילך לבני נשא. ולאחזאה לון איך אתנהיג עלמא בדינא וברחמי דאינון צדק ומשפט כפום עובדיהון דבני נשא.",
+      "english": "You are wise, but not through known wisdom. You understand, but not through known understanding. You have no known place; rather, [these are] to make Your might and power known to human beings, and to show them how the world is governed through judgment and mercy, which are righteousness and justice, according to human deeds."
+    },
+    {
+      "id": "p03",
+      "hebrew": "דין איהו גבורה. משפט עמודא דאמצעיתא. צדק מלכותא קדישא. מאזני צדק *תרין סמכי קשוט. הין צדק אות ברית. כלא לאחזאה איך אתנהיג עלמא.",
+      "english": "Din, judgment, is Gevurah. Mishpat, justice, is the middle column. Tzedek, righteousness, is holy Malchut. “Just balances” are the two supports of truth. “A just hin” is the sign of the covenant. All this is to show how the world is governed."
+    },
+    {
+      "id": "p04",
+      "hebrew": "אבל לאו דאית לך צדק ידיעא דאיהו דין. ולאו משפט ידיע' דאיהו רחמי ולאו מכל אלין מדות כלל.",
+      "english": "But You do not possess a known tzedek that is judgment, nor a known mishpat that is mercy, nor any of these attributes at all."
+    }
+  ],
+  "editorialNotes": [
+    "The source’s symbolic identification of governance is immediately qualified: the One addressed is not any of these known attributes. The two halves must be read together.",
+    "The source literally says “all those names” remain like a body without a soul. This source translation does not insert a missing object into the accepted chapter 30 base text.",
+    "Section 10 also invokes the distinct “one, not in number” formula on 17a. Read that discussion together with this passage; the two selections make different points."
+  ],
+  "limitations": [],
+  "publicationAttribution": "Hebrew/Aramaic: Constantinople, 1740, via Sefaria; CC-BY-NC (license version not specified in the preserved metadata). This Hebrew reproduction and this source discussion’s new English translation are supplied for attributed noncommercial reuse under the same terms."
+}

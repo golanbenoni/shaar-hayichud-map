@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536" role="img">
+<title>v04-p004-04 — What Holds Us</title>
+<style>@import url("../fonts.css");</style><rect width="1024" height="1536" fill="#fffefb"/>
+<g id="v04-s19-p014" data-panel-id="v04-s19-p014" data-lettering-box="26,20,972,221"><title>A ruled diagram labels source, disclosed radiance, and recipients. Beneath it, the ordinary table scene remains visible in a narrow strip.</title>
+<rect x="3" y="3" width="1018" height="1530" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg id="diagram-scope-v04-s19-p014" x="10" y="271" width="1004" height="1255" preserveAspectRatio="xMidYMin meet" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 300" role="img" aria-labelledby="v04-s19-p014-title v04-s19-p014-desc"><title id="v04-s19-p014-title">Revelation without total transfer</title><desc id="v04-s19-p014-desc">A ruled diagram labels source, disclosed radiance, and recipients. Beneath it, the ordinary table scene remains visible in a narrow strip.</desc><defs><marker id="v04-s19-p014-arr" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="none" stroke="#354d70" stroke-width="1.5" /></marker></defs><g font-family="Arial, sans-serif"><text x="230" y="28" text-anchor="middle" fill="#20262d" font-size="22" font-weight="600"><tspan x="230" dy="0">Revelation without total transfer</tspan></text><rect x="43" y="54" width="374" height="48" rx="5" fill="#f1f3f6" stroke="#354d70" stroke-width="2" /><text x="230.0" y="85.0" text-anchor="middle" fill="#20262d" font-size="20" font-weight="400"><tspan x="230.0" dy="0">Source</tspan></text><path d="M230 108 L230 128" fill="none" stroke="#354d70" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#v04-s19-p014-arr)" /><rect x="43" y="134" width="374" height="48" rx="5" fill="#f1f3f6" stroke="#354d70" stroke-width="2" /><text x="230.0" y="165.0" text-anchor="middle" fill="#20262d" font-size="20" font-weight="400"><tspan x="230.0" dy="0">Communicated radiance</tspan></text><path d="M230 188 L230 208" fill="none" stroke="#354d70" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#v04-s19-p014-arr)" /><rect x="43" y="214" width="374" height="48" rx="5" fill="#f1f3f6" stroke="#354d70" stroke-width="2" /><text x="230.0" y="245.0" text-anchor="middle" fill="#20262d" font-size="20" font-weight="400"><tspan x="230.0" dy="0">Recipients</tspan></text></g></svg>
+
+<g class="gn-native-lettering" data-panel-lettering="v04-s19-p014">
+<g class="gn-lettering-block gn-caption" data-kind="caption" data-entry-indices="0,1,2,3">
+<rect x="34" y="28" width="956" height="204.8" fill="#fffdf7" stroke="#a8ad9f" stroke-width="1.2"/>
+<text class="gn-balloon-text" x="50" y="71" font-family="&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="50" y="71">This is the sense in which the sefirot of Atzilut are called lights: they</tspan>
+<tspan x="50" y="105.56">emerge from concealment into revelation. The biblical phrase about</tspan>
+<tspan x="50" y="140.12">spirit being emanated from Moses does not mean his whole spirit was</tspan>
+<tspan x="50" y="174.68">handed over. It is its communicated radiance. The coal comparison</tspan>
+<tspan x="50" y="209.24">returns, carrying the qualification already established.</tspan>
+</text>
+</g>
+</g>
+<a href="../index.html#read/v04/v04-s19-p014?sources=1" data-source-panel="v04-s19-p014" aria-label="Sources for Chapter 19 · panel 16"><text x="1004" y="260" text-anchor="end" font-size="16" font-family="GN Sans,Noto Sans,sans-serif" fill="#314b61">Chapter 19 · panel 16</text></a>
+</g>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536" role="img">
+<title>v02-p028-03 — What Holds Us</title>
+<style>@import url("../fonts.css");</style><rect width="1024" height="1536" fill="#fffefb"/>
+<g id="v02-s12-p010" data-panel-id="v02-s12-p010" data-lettering-box="26,20,972,323"><title>Maya taps one tiny angled mark on the workshop sketch. Eli sees a position for a sink; Noa sees only an uncertain stroke. Yosef watches the two of them read it differently.</title>
+<rect x="3" y="3" width="1018" height="1530" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg x="10.000000000000057" y="385" width="1003.9999999999999" height="663.1193633952254" viewBox="7 519 754 498" preserveAspectRatio="xMidYMid meet" overflow="hidden"><image href="../art/538dd9b7c0c6ac79e3ca5056.jpg" width="1536" height="1024"/>
+</svg>
+<g class="gn-native-lettering" data-panel-lettering="v02-s12-p010">
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="0" data-speaker="noa">
+<path d="M 361.5 28 H 662.5 Q 681.5 28 681.5 47 V 67.56 Q 681.5 86.56 662.5 86.56 H 376.5 L 365.433 97.438 L 364.5 86.56 H 361.5 Q 342.5 86.56 342.5 67.56 V 47 Q 342.5 28 361.5 28 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="354.5" y="71" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="354.5" y="67">That is all the mark says?</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="1" data-speaker="maya">
+<path d="M 205.5 106.56 H 818.5 Q 837.5 106.56 837.5 125.56 V 146.12 Q 837.5 165.12 818.5 165.12 H 400.822 L 394.822 177.12 L 388.822 165.12 H 205.5 Q 186.5 165.12 186.5 146.12 V 125.56 Q 186.5 106.56 205.5 106.56 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="198.5" y="149.56" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="198.5" y="145.56">It is what it says to someone who knows the plan.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="2" data-speaker="eli">
+<path d="M 235.5 185.12 H 788.5 Q 807.5 185.12 807.5 204.12 V 224.68 Q 807.5 243.68 788.5 243.68 H 645.83 L 639.83 255.68 L 633.83 243.68 H 235.5 Q 216.5 243.68 216.5 224.68 V 204.12 Q 216.5 185.12 235.5 185.12 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="228.5" y="228.12" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="228.5" y="224.12">And someone who knows where the drain is.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="3" data-speaker="maya">
+<path d="M 256 263.68 H 768 Q 787 263.68 787 282.68 V 303.24 Q 787 322.24 768 322.24 H 400.822 L 394.822 334.24 L 388.822 322.24 H 256 Q 237 322.24 237 303.24 V 282.68 Q 237 263.68 256 263.68 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="249" y="306.68" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="249" y="302.68">Which is why we still need the site survey.</tspan>
+</text>
+</g>
+</g>
+</g>
+</svg>

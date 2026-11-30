@@ -1,0 +1,29 @@
+{
+  "id": "scripture-job-19-26",
+  "aliases": [
+    "ch32-flesh-analogy"
+  ],
+  "title": "Job 19:26",
+  "author": "scripture",
+  "authorName": "Tanakh · Hebrew Bible",
+  "workHebrew": "איוב",
+  "workEnglish": "Job",
+  "locatorHebrew": "איוב י״ט:כ״ו",
+  "locatorEnglish": "Job 19:26",
+  "url": "https://www.sefaria.org/Job.19.26",
+  "status": "Biblical source; the later Chassidic interpretation retains its separate authorship.",
+  "scope": "Complete cited verse, with its clauses preserved. The verse is the source of the cited expression; the accompanying lesson explains the specific later use.",
+  "relation": "The complete Hebrew verse was read, including ומבשרי אחזה אלוה. The book abbreviates its wording; the source identification is confirmed.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "וְאַחַ֣ר ע֭וֹרִי נִקְּפוּ־זֹ֑את וּ֝מִבְּשָׂרִ֗י אֶחֱזֶ֥ה אֱלֽוֹהַּ׃",
+      "english": "After this skin of mine has been stripped away, from my flesh I will behold God."
+    }
+  ],
+  "editorialNotes": [
+    "The compressed first clause and the relation of “from my flesh” to it admit different readings. The wording “from my flesh I will behold God” is preserved for comparison with the Chassidic use; no single philosophical conclusion is read into the verse alone.",
+    "Hebrew witness: Miqra according to the Masorah (MAM), accessed through Sefaria. The digital Hebrew edition is identified by Sefaria as CC BY-SA. The English here is newly translated for this study."
+  ],
+  "limitations": []
+}

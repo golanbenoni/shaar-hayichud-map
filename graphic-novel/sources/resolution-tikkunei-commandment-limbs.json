@@ -1,0 +1,31 @@
+{
+  "id": "resolution-tikkunei-commandment-limbs",
+  "aliases": [],
+  "title": "The commandment in every limb of the King",
+  "author": "classical",
+  "authorName": "Tikkunei Zohar; traditionally attributed to Rabbi Shimon bar Yochai",
+  "workHebrew": "תקוני הזהר",
+  "workEnglish": "Tikkunei Zohar",
+  "locatorHebrew": "תקון ל, עד ע״א–ע״ב; אשר קדשנו במצותיו",
+  "locatorEnglish": "Tikkun 30, 74a–b, the exposition of the commandment blessing",
+  "url": "https://www.sefaria.org/Tikkunei_Zohar.74a.7-74b.1",
+  "status": "primary text; digital witness, not a critical edition",
+  "scope": "The complete local explanation of the commandment blessing through commanded/acting, Abba/Imma and the lower Shekhinah, concluding with their joint making of light across the folio break. The next paragraph starts another meaning of אשר and the Exodus.",
+  "relation": "Provides the actual Tikkunei Zohar context for 248 commandments and every limb of the King. Its compact phrase is expanded clearly in Tanya 23; the base author applies it to differentiated mitzvah-vessels.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "אֲשֶׁר אִיהוּ רְמִיז בְּמִלַּת בְּרֵאשִׁית, אֲשֶׁר דָּא אִימָּא, דְאִיהִי אֲשֶׁר אֶהְיֶ\"ה, אֲשֶׁר קִדְּשָׁנוּ בְּמִצְוֹתָיו, אֲשֶׁר קִדֵּשׁ יְדִיד מִבֶּטֶן, דְּאִיהִי בֶּטֶן דְּאִתְּמַר בֵּיהּ (איוב לט כט) מִבֶּטֶן מִי יָצָא הַקָּרַח, הַקֶּרַח הַנּוֹרָא (יחזקאל א כב), מַאי נוֹרָא דָא עַמּוּדָא דְאֶמְצָעִיתָא, מַאי קִדֵּשׁ יְדִיד מִבֶּטֶן, בֶּטֶן דְּאִתְּמַר בֵּיהּ דָּא צַדִּיק, אֲשֶׁר דְּאִיהִי אִימָּא עִלָּאָה, קִדְּשָׁנוּ בְּעַמּוּדָא דְאֶמְצָעִיתָא, וְצִוָּנוּ בְּצַדִּיק, עַל כָּל פִּקּוּדָא וּפִקּוּדָא, בְּגִין דְּחַד אִיהוּ מְצֻוְּה וְחַד עוֹשֶׂה, חַד מְצֻוְּה עַל הַמִּצְוָה דְאִיהִי שְׁכִינְתָּא, מִצְוַת יהו\"ה בָּרָה מְאִירַת עִינָיִם (תהלים יט ט), וְחַד עוֹשֶׂה עֲשִׂיָּיתָהּ דְּאִיהוּ מַעֲשֶׂה דְפִקּוּדָא, דְּהָכִי אוּקְמוּהוּ מָארֵי מַתְנִיתִין גָּדוֹל הַמְּצוּוְה וְעוֹשֶׂה מִמִּי שֶׁאֵינוֹ מְצוּוְה וְעוֹשֶׂה",
+      "english": "Asher [“who”] is hinted in bereshit. Asher is Imma, who is “asher ehyeh,” “who has sanctified us through His commandments,” and “who sanctified the beloved from the womb.” She is the womb of which it is said, “From whose [mi] womb did the ice emerge?”—“the awesome ice.” What is “awesome”? The middle pillar. What is “He sanctified the beloved from the womb”? That womb concerns the righteous one. Asher, the supernal mother, “sanctified us” through the middle pillar and “commanded us” through the righteous one, concerning every commandment. One is commanded and one acts: one is commanded concerning the mitzvah, the Shekhinah—“The commandment of the Lord is pure, illuminating the eyes”—and one performs its making, the deed of the commandment. Thus the masters of the Mishnah explained: “One who is commanded and acts is greater than one who is not commanded and acts.”"
+    },
+    {
+      "id": "p02",
+      "hebrew": "וְעוֹד מְצוּוְה דָא עַמּוּדָא דְאֶמְצָעִיתָא, דְאִיהוּ מְצוּוְה מִסִּטְרָא דְאַבָּא דְאִיהוּ רֹא\"שׁ, וּמִסִּטְרָא דְאִימָּא דְאִיהִי אֲשֶׁ\"ר, וְהָכִי צַדִּיק מְצוּוְה וְעוֹשֶׂה מִתַּרְוַיְיהוּ, וּבְגִין דָּא אִתְּמַר עַל תַּרְוַיְיהוּ אֲשֶׁר קִדְּשָׁנוּ, אִמָּא קִדְּשָׁנוּ וְאַבָּא צִוָּנוּ, עַל מָאן עַל שְׁכִינְתָּא תַּתָּאָה, דְאִיהִי פֶּטֶר כָּל רֶחֶם, פְּתִיחוּ דְרֶחֶם, דְּאִיהוּ רְמַ\"ח פִּקּוּדִין, אִיהִי מִצְוַת יהו\"ה בְּכָל אֵבֶר וְאֵבֶר דְּמַלְכָּא, אִיהִי מִצְוָה, וְעוֹד אֲשֶׁר קִדְּשָׁנוּ מִסִּטְרָא דְאַבָּא וְאִימָּא, הֲדָא הוּא דִכְתִיב (בראשית א ג) וַיֹּאמֶר אלהי\"ם יְהִי אוֹר וַיְהִי אוֹר, וַיֹּאמֶר מִסִּטְרָא דְאַבָּא דְאִיהוּ י', יְהִי מִסִּטְרָא דְאִימָּא דְאִיהִי ה', חַד אֲמִירָה וְחַד הֲוַיָּה, עֲשִׂיָּיתָהּ דְּתַרְוַיְיהוּ יְהִי אוֹר.",
+      "english": "Furthermore, the one commanded is the middle pillar, commanded from Abba, who is ROSH [“head”], and from Imma, who is ASHER. Likewise the righteous one is commanded and acts from both. Therefore of both it is said, “Who sanctified us”: Imma sanctified us and Abba commanded us. Concerning whom? The lower Shekhinah, who is “the opener of every womb” [peter kol rehem], the opening of the womb [rehem, whose letters also spell 248], the 248 commandments. She is the commandment of the Lord in every limb of the King: she is mitzvah. Furthermore, “Who sanctified us” is from Abba and Imma. This is what is written, “God said: Let there be light; and there was light.” “Said” is from Abba, yud; “let there be” is from Imma, heh. One is utterance and one is bringing into being; their joint making is “let there be light.”"
+    }
+  ],
+  "editorialNotes": [],
+  "limitations": [
+    "The exact later maxim combines this passage’s wording into a concise formulation. The original symbolic anatomy does not attribute a body to God. The witness’s printed Job reference for the womb/ice verse is retained; its actual biblical locator is Job 38:29."
+  ]
+}

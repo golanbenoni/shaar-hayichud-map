@@ -1,0 +1,28 @@
+{
+  "id": "scripture-exodus-3-14",
+  "aliases": [
+    "ch40-exodus3"
+  ],
+  "title": "Exodus 3:14",
+  "author": "scripture",
+  "authorName": "Tanakh · Hebrew Bible",
+  "workHebrew": "שמות",
+  "workEnglish": "Exodus",
+  "locatorHebrew": "שמות ג׳:י״ד",
+  "locatorEnglish": "Exodus 3:14",
+  "url": "https://www.sefaria.org/Exodus.3.14",
+  "status": "Biblical source; the later Chassidic interpretation retains its separate authorship.",
+  "scope": "Complete cited verse, with its clauses preserved. The verse is the source of the cited expression; the accompanying lesson explains the specific later use.",
+  "relation": "The Hebrew target was retrieved and read. Its wording confirms this source identification; the book’s interpretation is treated in its own context.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "וַיֹּ֤אמֶר אֱלֹהִים֙ אֶל־מֹשֶׁ֔ה אֶֽהְיֶ֖ה אֲשֶׁ֣ר אֶֽהְיֶ֑ה וַיֹּ֗אמֶר כֹּ֤ה תֹאמַר֙ לִבְנֵ֣י יִשְׂרָאֵ֔ל אֶֽהְיֶ֖ה שְׁלָחַ֥נִי אֲלֵיכֶֽם׃",
+      "english": "God said to Moses, “I will be what I will be [Ehyeh Asher Ehyeh, אהיה אשר אהיה].” He said, “This is what you shall say to the children of Israel: ‘Ehyeh has sent me to you.’”"
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew witness: Miqra according to the Masorah (MAM), accessed through Sefaria. The digital Hebrew edition is identified by Sefaria as CC BY-SA. The English here is newly translated for this study."
+  ],
+  "limitations": []
+}

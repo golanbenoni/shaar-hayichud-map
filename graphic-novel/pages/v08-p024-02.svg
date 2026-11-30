@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536" role="img">
+<title>v08-p024-02 — What Holds Us</title>
+<style>@import url("../fonts.css");</style><rect width="1024" height="1536" fill="#fffefb"/>
+<g id="v08-s50-p900" data-panel-id="v08-s50-p900" data-lettering-box="26,20,972,199"><title>A traditional articulation inset names throat and palate groups without medical instructions.</title>
+<rect x="3" y="3" width="1018" height="1530" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg x="10.000000000000057" y="261" width="1003.9999999999999" height="663.1193633952254" viewBox="7 519 754 498" preserveAspectRatio="xMidYMid meet" overflow="hidden"><image href="../art/a4972431b4b0ea201707fb5d.jpg" width="1536" height="1024"/>
+<text x="371.0" y="665.0" font-family="GN Sans,Noto Sans,GN Hebrew,Noto Sans Hebrew,sans-serif" font-size="22.0" direction="ltr" text-anchor="start" fill="#20271f" style="unicode-bidi:plaintext">Traditional articulation</text>
+<text x="345.0" y="766.0" font-family="GN Sans,Noto Sans,GN Hebrew,Noto Sans Hebrew,sans-serif" font-size="22.0" direction="ltr" text-anchor="start" fill="#20271f" style="unicode-bidi:plaintext">Throat</text>
+<text x="668.0" y="772.0" font-family="GN Sans,Noto Sans,GN Hebrew,Noto Sans Hebrew,sans-serif" font-size="48.0" direction="rtl" text-anchor="start" fill="#20271f" style="unicode-bidi:plaintext">אחהע</text>
+<text x="370.0" y="880.0" font-family="GN Sans,Noto Sans,GN Hebrew,Noto Sans Hebrew,sans-serif" font-size="22.0" direction="ltr" text-anchor="start" fill="#20271f" style="unicode-bidi:plaintext">Palate</text>
+<text x="669.0" y="888.0" font-family="GN Sans,Noto Sans,GN Hebrew,Noto Sans Hebrew,sans-serif" font-size="48.0" direction="rtl" text-anchor="start" fill="#20271f" style="unicode-bidi:plaintext">גיכק</text>
+</svg>
+<g class="gn-native-lettering" data-panel-lettering="v08-s50-p900">
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="0" data-speaker="rivka">
+<path d="M 59 28 H 965 Q 984 28 984 47 V 179.24 Q 984 198.24 965 198.24 H 290.302 L 284.302 210.24 L 278.302 198.24 H 59 Q 40 198.24 40 179.24 V 47 Q 40 28 59 28 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="56" y="71" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="56" y="71">The source gives alef–chet–heh–ayin from the throat and</tspan>
+<tspan x="56" y="105.56">gimel–yud–kaf–kuf from the palate as examples. Each outlet has distinct</tspan>
+<tspan x="56" y="140.12">letters; combinations join across them. This is its traditional</tspan>
+<tspan x="56" y="174.68">classification, not a complete contemporary phonetic model.</tspan>
+</text>
+</g>
+</g>
+<a href="../index.html#read/v08/v08-s50-p900?sources=1" data-source-panel="v08-s50-p900" aria-label="Sources for Chapter 50 · panel 3"><text x="1004" y="238" text-anchor="end" font-size="16" font-family="GN Sans,Noto Sans,sans-serif" fill="#314b61">Chapter 50 · panel 3</text></a>
+</g>
+</svg>

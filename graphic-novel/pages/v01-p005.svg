@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536" role="img">
+<title>v01-p005 — What Holds Us</title>
+<style>@import url("../fonts.css");</style><rect width="1024" height="1536" fill="#fffefb"/>
+<g id="v01-s01-p001" data-panel-id="v01-s01-p001" data-lettering-box="26,20,460,426"><title>Noa replays her footage of the leaking ceiling at the cleared workbench. Maya holds a flashlight on the joist above it; her other hand holds the inspection notes.</title>
+<rect x="3" y="3" width="506" height="762" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg x="42.518072289156606" y="476.0" width="426.9638554216868" height="282.0" viewBox="7 7 754 498" preserveAspectRatio="xMidYMid meet" overflow="hidden"><image href="../art/996f58ee8c0cba9aa5384d24.jpg" width="1536" height="1024"/>
+</svg>
+<g class="gn-native-lettering" data-panel-lettering="v01-s01-p001">
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="0" data-speaker="noa">
+<path d="M 108 28 H 404 Q 423 28 423 47 V 102.12 Q 423 121.12 404 121.12 H 177.627 L 171.627 133.12 L 165.627 121.12 H 108 Q 89 121.12 89 102.12 V 47 Q 89 28 108 28 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="101" y="71" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="101" y="67">I have six minutes of the</tspan>
+<tspan x="101" y="101.56">damage.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="1" data-speaker="maya">
+<path d="M 56 141.12 H 456 Q 475 141.12 475 160.12 V 215.24 Q 475 234.24 456 234.24 H 268.795 L 262.795 246.24 L 256.795 234.24 H 56 Q 37 234.24 37 215.24 V 160.12 Q 37 141.12 56 141.12 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="49" y="184.12" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="49" y="180.12">What is that dark line behind the</tspan>
+<tspan x="49" y="214.68">pipe?</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="2" data-speaker="noa">
+<path d="M 195.5 254.24 H 316.5 Q 335.5 254.24 335.5 273.24 V 293.8 Q 335.5 312.8 316.5 312.8 H 210.5 L 203.243 324.734 L 198.5 312.8 H 195.5 Q 176.5 312.8 176.5 293.8 V 273.24 Q 176.5 254.24 195.5 254.24 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="188.5" y="297.24" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="188.5" y="293.24">A shadow?</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="3" data-speaker="maya">
+<path d="M 57.5 332.8 H 454.5 Q 473.5 332.8 473.5 351.8 V 406.92 Q 473.5 425.92 454.5 425.92 H 268.795 L 262.795 437.92 L 256.795 425.92 H 57.5 Q 38.5 425.92 38.5 406.92 V 351.8 Q 38.5 332.8 57.5 332.8 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="50.5" y="375.8" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="50.5" y="371.8">We need to find out. Six minutes</tspan>
+<tspan x="50.5" y="406.36">is not an answer.</tspan>
+</text>
+</g>
+</g>
+</g>
+<g id="v01-s01-p002" data-panel-id="v01-s01-p002" data-lettering-box="538,20,460,417"><title>Noa stops the video on a blur. Upstairs Yosef’s book is open beneath the work lamp, visible through the doorway.</title>
+<rect x="515" y="3" width="506" height="762" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg x="547.7048192771084" y="467.0" width="440.5903614457832" height="291.0" viewBox="775 7 754 498" preserveAspectRatio="xMidYMid meet" overflow="hidden"><image href="../art/996f58ee8c0cba9aa5384d24.jpg" width="1536" height="1024"/>
+</svg>
+<g class="gn-native-lettering" data-panel-lettering="v01-s01-p002">
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="0" data-speaker="noa">
+<path d="M 592.5 28 H 943.5 Q 962.5 28 962.5 47 V 102.12 Q 962.5 121.12 943.5 121.12 H 653.042 L 647.042 133.12 L 641.042 121.12 H 592.5 Q 573.5 121.12 573.5 102.12 V 47 Q 573.5 28 592.5 28 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="585.5" y="71" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="585.5" y="67">I looked at that ceiling for an</tspan>
+<tspan x="585.5" y="101.56">hour.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="1" data-speaker="yosef">
+<path d="M 573 141.12 H 963 Q 982 141.12 982 160.12 V 249.8 Q 982 268.8 963 268.8 H 750.627 L 744.627 280.8 L 738.627 268.8 H 573 Q 554 268.8 554 249.8 V 160.12 Q 554 141.12 573 141.12 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="566" y="184.12" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="566" y="180.12">There is looking, and then there</tspan>
+<tspan x="566" y="214.68">is finding out what you have</tspan>
+<tspan x="566" y="249.24">looked at.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="2" data-speaker="noa">
+<path d="M 580.5 288.8 H 955.5 Q 974.5 288.8 974.5 307.8 V 397.48 Q 974.5 416.48 955.5 416.48 H 653.042 L 647.042 428.48 L 641.042 416.48 H 580.5 Q 561.5 416.48 561.5 397.48 V 307.8 Q 561.5 288.8 580.5 288.8 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="573.5" y="331.8" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="573.5" y="327.8">If this is the beginning of the</tspan>
+<tspan x="573.5" y="362.36">lesson, it is inconveniently well</tspan>
+<tspan x="573.5" y="396.92">timed.</tspan>
+</text>
+</g>
+</g>
+</g>
+<g id="v01-s01-p003" data-panel-id="v01-s01-p003" data-lettering-box="26,788,460,429"><title>Close on Noa’s notebook headed What is it? What is it about? Yosef keeps his own notebook beside the Hebrew text instead of pointing at her.</title>
+<rect x="3" y="771" width="506" height="762" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg x="44.78915662650604" y="1247.0" width="422.4216867469879" height="279.0" viewBox="7 519 754 498" preserveAspectRatio="xMidYMid meet" overflow="hidden"><image href="../art/996f58ee8c0cba9aa5384d24.jpg" width="1536" height="1024"/>
+</svg>
+<g class="gn-native-lettering" data-panel-lettering="v01-s01-p003">
+<g class="gn-lettering-block gn-caption" data-kind="caption" data-entry-indices="0,1">
+<rect x="34" y="796" width="444" height="412.16" fill="#fffdf7" stroke="#a8ad9f" stroke-width="1.2"/>
+<text class="gn-balloon-text" x="50" y="839" font-family="&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="50" y="839">Section 1 begins after an earlier</tspan>
+<tspan x="50" y="873.56">treatise about inward arousal:</tspan>
+<tspan x="50" y="908.12">what contemplation awakens</tspan>
+<tspan x="50" y="942.68">in mind, heart and thought,</tspan>
+<tspan x="50" y="977.24">through five</tspan>
+<tspan x="50" y="1011.8">soul-levels—Nefesh, Ruach,</tspan>
+<tspan x="50" y="1046.36">Neshamah, Chayah and</tspan>
+<tspan x="50" y="1080.92">Yechidah. Here the questions</tspan>
+<tspan x="50" y="1115.48">are different: what is</tspan>
+<tspan x="50" y="1150.04">contemplation itself, and what</tspan>
+<tspan x="50" y="1184.6">is its subject?</tspan>
+</text>
+</g>
+</g>
+<a href="../index.html#read/v01/v01-s01-p003?sources=1" data-source-panel="v01-s01-p003" aria-label="Sources for Chapter 1 · panel 3"><text x="492" y="1236" text-anchor="end" font-size="16" font-family="GN Sans,Noto Sans,sans-serif" fill="#314b61">Chapter 1 · panel 3</text></a>
+</g>
+<g id="v01-s01-p004" data-panel-id="v01-s01-p004" data-lettering-box="538,788,460,426"><title>Noa enlarges the blurred joist image. It becomes larger without becoming clearer. Rivka turns the screen back to its original size.</title>
+<rect x="515" y="771" width="506" height="762" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg x="554.5180722891566" y="1244.0" width="426.9638554216868" height="282.0" viewBox="775 519 754 498" preserveAspectRatio="xMidYMid meet" overflow="hidden"><image href="../art/996f58ee8c0cba9aa5384d24.jpg" width="1536" height="1024"/>
+</svg>
+<g class="gn-native-lettering" data-panel-lettering="v01-s01-p004">
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="0" data-speaker="rivka">
+<path d="M 639 796 H 897 Q 916 796 916 815 V 841 Q 916 860 897 860 H 894 L 888.593 871.985 L 882 860 H 639 Q 620 860 620 841 V 815 Q 620 796 639 796 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="636" y="837" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="25" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="636" y="837">More of the same blur.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-caption" data-kind="caption" data-entry-indices="1">
+<rect x="546" y="886" width="444" height="320" fill="#fffdf7" stroke="#a8ad9f" stroke-width="1.2"/>
+<text class="gn-balloon-text" x="562" y="927" font-family="&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif" font-size="25" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="562" y="927">Hitbonenut is sustained</tspan>
+<tspan x="562" y="959">examination: remaining with a</tspan>
+<tspan x="562" y="991">subject until its inward and</tspan>
+<tspan x="562" y="1023">outward details make sense. The</tspan>
+<tspan x="562" y="1055">text calls this the inward work of</tspan>
+<tspan x="562" y="1087">Binah, developed understanding,</tspan>
+<tspan x="562" y="1119">and uses the Talmudic term</tspan>
+<tspan x="562" y="1151">iyyun—careful investigation</tspan>
+<tspan x="562" y="1183">rather than the first grasp.</tspan>
+</text>
+</g>
+</g>
+<a href="../index.html#read/v01/v01-s01-p004?sources=1" data-source-panel="v01-s01-p004" aria-label="Sources for Chapter 1 · panel 4"><text x="1004" y="1233" text-anchor="end" font-size="16" font-family="GN Sans,Noto Sans,sans-serif" fill="#314b61">Chapter 1 · panel 4</text></a>
+</g>
+</svg>

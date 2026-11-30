@@ -1,0 +1,29 @@
+{
+  "id": "scripture-psalms-92-13",
+  "aliases": [
+    "ch25-palm-cedar",
+    "ch36-palm-cedar"
+  ],
+  "title": "Psalms 92:13",
+  "author": "scripture",
+  "authorName": "Tanakh · Hebrew Bible",
+  "workHebrew": "תהלים",
+  "workEnglish": "Psalms",
+  "locatorHebrew": "תהלים צ״ב:י״ג",
+  "locatorEnglish": "Psalms 92:13",
+  "url": "https://www.sefaria.org/Psalms.92.13",
+  "status": "Biblical source; the later Chassidic interpretation retains its separate authorship.",
+  "scope": "Complete cited verse, with its clauses preserved. The verse is the source of the cited expression; the accompanying lesson explains the specific later use.",
+  "relation": "The entire Hebrew verse was read. It includes both the righteous palm and Lebanon cedar expressions, so the compound biblical quotation is fully checked.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "צַ֭דִּיק כַּתָּמָ֣ר יִפְרָ֑ח כְּאֶ֖רֶז בַּלְּבָנ֣וֹן יִשְׂגֶּֽה׃",
+      "english": "The righteous person will flourish like a palm tree, and grow tall like a cedar in Lebanon."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew witness: Miqra according to the Masorah (MAM), accessed through Sefaria. The digital Hebrew edition is identified by Sefaria as CC BY-SA. The English here is newly translated for this study."
+  ],
+  "limitations": []
+}

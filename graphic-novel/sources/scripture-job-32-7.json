@@ -1,0 +1,28 @@
+{
+  "id": "scripture-job-32-7",
+  "aliases": [
+    "ch27-years-wisdom"
+  ],
+  "title": "Job 32:7",
+  "author": "scripture",
+  "authorName": "Tanakh · Hebrew Bible",
+  "workHebrew": "איוב",
+  "workEnglish": "Job",
+  "locatorHebrew": "איוב ל״ב:ז׳",
+  "locatorEnglish": "Job 32:7",
+  "url": "https://www.sefaria.org/Job.32.7",
+  "status": "Biblical source; the later Chassidic interpretation retains its separate authorship.",
+  "scope": "Complete cited verse, with its clauses preserved. The verse is the source of the cited expression; the accompanying lesson explains the specific later use.",
+  "relation": "The full Hebrew target was retrieved and read. Its wording confirms the source identification; the book’s interpretive application remains attributed to the book.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "אָ֭מַרְתִּי יָמִ֣ים יְדַבֵּ֑רוּ וְרֹ֥ב שָׁ֝נִ֗ים יֹדִ֥יעוּ חׇכְמָֽה׃",
+      "english": "I said, ‘Let days speak, and let many years make wisdom known.’"
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew witness: Miqra according to the Masorah (MAM), accessed through Sefaria. The digital Hebrew edition is identified by Sefaria as CC BY-SA. The English here is newly translated for this study."
+  ],
+  "limitations": []
+}

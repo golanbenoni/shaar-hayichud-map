@@ -1,0 +1,29 @@
+{
+  "id": "scripture-psalms-104-24",
+  "aliases": [
+    "ch08-reference-wisdom-verse",
+    "ch49-psalm104-wisdom"
+  ],
+  "title": "Psalms 104:24",
+  "author": "scripture",
+  "authorName": "Tanakh · Hebrew Bible",
+  "workHebrew": "תהלים",
+  "workEnglish": "Psalms",
+  "locatorHebrew": "תהלים ק״ד:כ״ד",
+  "locatorEnglish": "Psalms 104:24",
+  "url": "https://www.sefaria.org/Psalms.104.24",
+  "status": "Biblical source; the later Chassidic interpretation retains its separate authorship.",
+  "scope": "Complete cited verse, with its clauses preserved. The verse is the source of the cited expression; the accompanying lesson explains the specific later use.",
+  "relation": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "מָה־רַבּ֬וּ מַעֲשֶׂ֨יךָ ׀ יְֽהֹוָ֗ה כֻּ֭לָּם בְּחׇכְמָ֣ה עָשִׂ֑יתָ מָלְאָ֥ה הָ֝אָ֗רֶץ קִנְיָנֶֽךָ׃",
+      "english": "How many are Your works, Lord! You made them all through wisdom; the earth is filled with Your possessions."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew witness: Miqra according to the Masorah (MAM), accessed through Sefaria. The digital Hebrew edition is identified by Sefaria as CC BY-SA. The English here is newly translated for this study."
+  ],
+  "limitations": []
+}

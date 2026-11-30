@@ -1,0 +1,33 @@
+{
+  "id": "scripture-isaiah-6-2-3",
+  "aliases": [
+    "ch52-isaiah6"
+  ],
+  "title": "Isaiah 6:2-3",
+  "author": "scripture",
+  "authorName": "Tanakh · Hebrew Bible",
+  "workHebrew": "ישעיהו",
+  "workEnglish": "Isaiah",
+  "locatorHebrew": "ישעיהו ו׳:ב׳–ג׳",
+  "locatorEnglish": "Isaiah 6:2-3",
+  "url": "https://www.sefaria.org/Isaiah.6.2-3",
+  "status": "Biblical source; the later Chassidic interpretation retains its separate authorship.",
+  "scope": "Complete cited verse range, with its clauses preserved. The verse is the source of the cited expression; the accompanying lesson explains the specific later use.",
+  "relation": "Isaiah 6:2–3 was read in full and describes the seraphim and their proclamation. This verifies the biblical scene, not the book’s assignment of that angelic order to Beriah.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "שְׂרָפִ֨ים עֹמְדִ֤ים ׀ מִמַּ֙עַל֙ ל֔וֹ שֵׁ֧שׁ כְּנָפַ֛יִם שֵׁ֥שׁ כְּנָפַ֖יִם לְאֶחָ֑ד בִּשְׁתַּ֣יִם ׀ יְכַסֶּ֣ה פָנָ֗יו וּבִשְׁתַּ֛יִם יְכַסֶּ֥ה רַגְלָ֖יו וּבִשְׁתַּ֥יִם יְעוֹפֵֽף׃",
+      "english": "Seraphim stood above Him. Each had six wings: with two it covered its face, with two it covered its feet, and with two it flew."
+    },
+    {
+      "id": "p02",
+      "hebrew": "וְקָרָ֨א זֶ֤ה אֶל־זֶה֙ וְאָמַ֔ר קָד֧וֹשׁ ׀ קָד֛וֹשׁ קָד֖וֹשׁ יְהֹוָ֣ה צְבָא֑וֹת מְלֹ֥א כׇל־הָאָ֖רֶץ כְּבוֹדֽוֹ׃",
+      "english": "One called to another and said, “Holy, holy, holy is the Lord of Hosts; the whole earth is filled with His glory.”"
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew witness: Miqra according to the Masorah (MAM), accessed through Sefaria. The digital Hebrew edition is identified by Sefaria as CC BY-SA. The English here is newly translated for this study."
+  ],
+  "limitations": []
+}

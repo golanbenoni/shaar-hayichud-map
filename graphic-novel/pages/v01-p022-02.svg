@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536" role="img">
+<title>v01-p022-02 — What Holds Us</title>
+<style>@import url("../fonts.css");</style><rect width="1024" height="1536" fill="#fffefb"/>
+<g id="v01-s04-p002" data-panel-id="v01-s04-p002" data-lettering-box="26,20,972,303"><title>Noa pauses on Maya’s hands lifting a book. In the real room, Maya has them folded tightly beneath the table.</title>
+<rect x="3" y="3" width="1018" height="1530" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg x="10.000000000000057" y="365" width="1003.9999999999999" height="663.1193633952254" viewBox="775 7 754 498" preserveAspectRatio="xMidYMid meet" overflow="hidden"><image href="../art/a89cf33e913b6080fec284be.jpg" width="1536" height="1024"/>
+</svg>
+<g class="gn-native-lettering" data-panel-lettering="v01-s04-p002">
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="0" data-speaker="noa">
+<path d="M 402 28 H 622 Q 641 28 641 47 V 75.56 Q 641 94.56 622 94.56 H 417 L 406.904 105.839 L 405 94.56 H 402 Q 383 94.56 383 75.56 V 47 Q 383 28 402 28 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="399" y="71" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="399" y="71">It breaks the flow.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="1" data-speaker="maya">
+<path d="M 266.5 120.56 H 757.5 Q 776.5 120.56 776.5 139.56 V 168.12 Q 776.5 187.12 757.5 187.12 H 754.5 L 751.299 198.789 L 742.5 187.12 H 266.5 Q 247.5 187.12 247.5 168.12 V 139.56 Q 247.5 120.56 266.5 120.56 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="263.5" y="163.56" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="263.5" y="163.56">Perhaps the flow is missing something.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-caption" data-kind="caption" data-entry-indices="2">
+<rect x="34" y="213.12" width="956" height="101.12" fill="#fffdf7" stroke="#a8ad9f" stroke-width="1.2"/>
+<text class="gn-balloon-text" x="50" y="256.12" font-family="&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="50" y="256.12">Noa had worked very hard to make the pieces fit. It was possible she</tspan>
+<tspan x="50" y="290.68">had fitted them to the wrong thing.</tspan>
+</text>
+</g>
+</g>
+</g>
+</svg>

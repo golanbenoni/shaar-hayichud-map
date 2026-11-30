@@ -1,0 +1,64 @@
+{
+  "id": "berakhot18b-two-spirits",
+  "aliases": [],
+  "title": "The two spirits and the limits of the proof",
+  "author": "classical",
+  "authorName": "Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, ברכות",
+  "workEnglish": "Babylonian Talmud, Berakhot",
+  "locatorHebrew": "יח, ב, בני רבי חייא עד דילמא איניש אחרינא שכיב",
+  "locatorEnglish": "18b, Rabbi Chiyya’s sons through the qualification after the three-year cemetery story",
+  "url": "https://www.sefaria.org/Berakhot.18b?lang=he",
+  "status": "Classical primary text; fresh English translation from the attributed source witness.",
+  "scope": "Begins with the brothers’ question and distinction between their own and others’ suffering; includes all three years of the cemetery story, its proposed inference, and the Gemara’s alternative explanation. Stops before the next, separate story about Zeiri.",
+  "relation": "Supplies the original narrative and its explicit evidentiary qualification, rather than treating the story as an unqualified proof of universal knowledge among the dead.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "בְּנֵי רַבִּי חִיָּיא נְפוּק לְקִרְיָיתָא. אִייַּקַּר לְהוּ תַּלְמוּדַיְיהוּ. הֲווֹ קָא מִצַּעֲרִי לְאִדְּכוֹרֵיהּ. אֲמַר לֵיהּ חַד לְחַבְרֵיהּ: יָדַע אֲבוּן בְּהַאי צַעֲרָא? אֲמַר לֵיהּ אִידַּךְ: מְנָא יָדַע? וְהָא כְּתִיב: ״יִכְבְּדוּ בָנָיו וְלֹא יֵדָע״.",
+      "english": "Rabbi Chiyya's sons went out to the countryside. Their learning became difficult for them [to recall], and they were distressed as they tried to remember it. One said to the other: “Does our father know of this distress?” The other replied: “How would he know? It is written: ‘His sons attain honor, but he does not know.’”"
+    },
+    {
+      "id": "p02",
+      "hebrew": "אֲמַר לֵיהּ אִידַּךְ: וְלָא יָדַע? וְהָא כְּתִיב: ״אַךְ בְּשָׂרוֹ עָלָיו יִכְאָב וְנַפְשׁוֹ עָלָיו תֶּאֱבָל״. וְאָמַר רַבִּי יִצְחָק: קָשָׁה רִמָּה לַמֵּת כְּמַחַט בַּבָּשָׂר הַחַי!",
+      "english": "The other said to him: “Does he not know? Is it not written: ‘But his flesh upon him aches, and his soul mourns over him’? And Rabbi Yitzchak said: ‘Worms are as painful to the dead as a needle in living flesh!’”"
+    },
+    {
+      "id": "p03",
+      "hebrew": "אָמְרִי: בְּצַעֲרָא דִידְהוּ — יָדְעִי, בְּצַעֲרָא דְאַחֲרִינָא — לָא יָדְעִי.",
+      "english": "They said: Of their own suffering they know; of another's suffering they do not know."
+    },
+    {
+      "id": "p04",
+      "hebrew": "וְלָא? וְהָתַנְיָא: מַעֲשֶׂה בְּחָסִיד אֶחָד שֶׁנָּתַן דִּינָר לְעָנִי בְּעֶרֶב רֹאשׁ הַשָּׁנָה בִּשְׁנֵי בַצּוֹרֶת, וְהִקְנִיטַתּוּ אִשְׁתּוֹ, וְהָלַךְ וְלָן בְּבֵית הַקְּבָרוֹת. וְשָׁמַע שְׁתֵּי רוּחוֹת שֶׁמְסַפְּרוֹת זוֹ לָזוֹ. אָמְרָה חֲדָא לַחֲבֶרְתָּהּ: חֲבֶרְתִּי, בּוֹאִי וְנָשׁוּט בָּעוֹלָם, וְנִשְׁמַע מֵאֲחוֹרֵי הַפַּרְגּוֹד מַה פּוּרְעָנוּת בָּא לָעוֹלָם? אָמְרָה לָהּ חֲבֶרְתָּהּ: אֵינִי יְכוֹלָה, שֶׁאֲנִי קְבוּרָה בְּמַחְצֶלֶת שֶׁל קָנִים. אֶלָּא לְכִי אַתְּ, וּמַה שֶּׁאַתְּ שׁוֹמַעַת אִמְרִי לִי. הָלְכָה הִיא וְשָׁטָה וּבָאָה. וְאָמְרָה לָהּ חֲבֶרְתָּהּ: חֲבֶרְתִּי, מַה שָּׁמַעְתְּ מֵאֲחוֹרֵי הַפַּרְגּוֹד? אָמְרָה לָהּ: שָׁמַעְתִּי שֶׁכָּל הַזּוֹרֵעַ בִּרְבִיעָה רִאשׁוֹנָה בָּרָד מַלְקֶה אוֹתוֹ. הָלַךְ הוּא וְזָרַע בִּרְבִיעָה שְׁנִיָּה. שֶׁל כָּל הָעוֹלָם כּוּלּוֹ לָקָה, שֶׁלּוֹ — לֹא לָקָה.",
+      "english": "Do they not? Was it not taught: A pious man once gave a dinar to a poor person on the eve of Rosh Hashanah during years of drought. His wife provoked him, and he went and slept in a cemetery. He heard two spirits speaking to one another. One said to her companion: “My friend, come, let us roam through the world and hear from behind the curtain what calamity is coming upon the world.” Her companion replied: “I cannot, for I am buried in a mat of reeds. You go instead, and tell me what you hear.” She went, roamed, and returned. Her companion asked: “My friend, what did you hear from behind the curtain?” She answered: “I heard that hail will strike anyone who sows at the first rainfall.” The man went and sowed at the second rainfall. Everyone else's crop was struck; his was not."
+    },
+    {
+      "id": "p05",
+      "hebrew": "לַשָּׁנָה הָאַחֶרֶת הָלַךְ וְלָן בְּבֵית הַקְּבָרוֹת, וְשָׁמַע אוֹתָן שְׁתֵּי רוּחוֹת שֶׁמְסַפְּרוֹת זוֹ עִם זוֹ. אָמְרָה חֲדָא לַחֲבֶרְתָּהּ: בּוֹאִי וְנָשׁוּט בָּעוֹלָם וְנִשְׁמַע מֵאֲחוֹרֵי הַפַּרְגּוֹד מַה פּוּרְעָנוּת בָּא לָעוֹלָם. אָמְרָה לָהּ: חֲבֶרְתִּי, לֹא כָּךְ אָמַרְתִּי לָךְ, אֵינִי יְכוֹלָה שֶׁאֲנִי קְבוּרָה בְּמַחְצֶלֶת שֶׁל קָנִים?! אֶלָּא לְכִי אַתְּ, וּמַה שֶּׁאַתְּ שׁוֹמַעַת בּוֹאִי וְאִמְרִי לִי. הָלְכָה וְשָׁטָה וּבָאָה. וְאָמְרָה לָהּ חֲבֶרְתָּהּ: חֲבֶרְתִּי, מַה שָּׁמַעְתְּ מֵאֲחוֹרֵי הַפַּרְגּוֹד? אָמְרָה לָהּ: שָׁמַעְתִּי שֶׁכָּל הַזּוֹרֵעַ בִּרְבִיעָה שְׁנִיָּה שִׁדָּפוֹן מַלְקֶה אוֹתוֹ. הָלַךְ וְזָרַע בִּרְבִיעָה רִאשׁוֹנָה, שֶׁל כָּל הָעוֹלָם כּוּלּוֹ נִשְׁדַּף וְשֶׁלּוֹ לֹא נִשְׁדַּף.",
+      "english": "The following year he went and slept in the cemetery and heard those two spirits speaking to one another. One said to her companion: “Come, let us roam through the world and hear from behind the curtain what calamity is coming upon the world.” She answered: “My friend, did I not tell you that I cannot, because I am buried in a mat of reeds? You go instead, and come and tell me what you hear.” She went, roamed, and returned. Her companion asked: “My friend, what did you hear from behind the curtain?” She answered: “I heard that blight will strike anyone who sows at the second rainfall.” He went and sowed at the first rainfall. Everyone else's crop was blighted; his was not."
+    },
+    {
+      "id": "p06",
+      "hebrew": "אָמְרָה לוֹ אִשְׁתּוֹ: מִפְּנֵי מָה אֶשְׁתָּקַד שֶׁל כָּל הָעוֹלָם כּוּלּוֹ לָקָה וְשֶׁלְּךָ לֹא לָקָה, וְעַכְשָׁיו שֶׁל כָּל הָעוֹלָם כּוּלּוֹ נִשְׁדַּף וְשֶׁלְּךָ לֹא נִשְׁדַּף? סָח לָהּ כָּל הַדְּבָרִים הַלָּלוּ. אָמְרוּ: לֹא הָיוּ יָמִים מוּעָטִים עַד שֶׁנָּפְלָה קְטָטָה בֵּין אִשְׁתּוֹ שֶׁל אוֹתוֹ חָסִיד וּבֵין אִמָּהּ שֶׁל אוֹתָהּ רִיבָה. אָמְרָה לָהּ: לְכִי וְאַרְאֵךְ בִּתֵּךְ שֶׁהִיא קְבוּרָה בְּמַחְצֶלֶת שֶׁל קָנִים.",
+      "english": "His wife said to him: “Why was everyone else's crop struck last year while yours was not, and now everyone else's crop is blighted while yours is not?” He related all these events to her. They said: Before many days had passed, a quarrel broke out between the pious man's wife and the mother of that young woman. She said to her: “Come, and I will show you your daughter, who is buried in a mat of reeds.”"
+    },
+    {
+      "id": "p07",
+      "hebrew": "לַשָּׁנָה הָאַחֶרֶת הָלַךְ וְלָן בְּבֵית הַקְּבָרוֹת וְשָׁמַע אוֹתָן רוּחוֹת שֶׁמְסַפְּרוֹת זוֹ עִם זוֹ. אָמְרָה לָהּ: חֲבֶרְתִּי, בּוֹאִי וְנָשׁוּט בָּעוֹלָם וְנִשְׁמַע מֵאֲחוֹרֵי הַפַּרְגּוֹד מַה פּוּרְעָנוּת בָּא לָעוֹלָם. אָמְרָה לָהּ: חֲבֶרְתִּי, הֲנִיחִינִי, דְּבָרִים שֶׁבֵּינִי לְבֵינֵךְ כְּבָר נִשְׁמְעוּ בֵּין הַחַיִּים. אַלְמָא יָדְעִי.",
+      "english": "The following year he went and slept in the cemetery and heard those spirits speaking to one another. One said: “My friend, come, let us roam through the world and hear from behind the curtain what calamity is coming upon the world.” She answered: “My friend, leave me alone. Matters between you and me have already been heard among the living.” Evidently, then, they know [what happens among the living]."
+    },
+    {
+      "id": "p08",
+      "hebrew": "דִּילְמָא אִינִישׁ אַחֲרִינָא שָׁכֵיב, וְאָזֵיל וְאָמַר לְהוּ.",
+      "english": "Perhaps another person died, went, and told them."
+    }
+  ],
+  "editorialNotes": [
+    "The cached Sefaria witness identifies its vocalized Aramaic as William Davidson Edition, CC-BY-NC. The ancient wording is reproduced here with that witness attributed; the English is newly translated, not copied from its modern translation."
+  ],
+  "limitations": [
+    "This selected argument does not settle the entire surrounding Talmudic discussion of the dead’s knowledge."
+  ],
+  "publicationAttribution": "Hebrew/Aramaic: William Davidson Edition - Vocalized Aramaic, via Sefaria; CC-BY-NC (license version not specified in the preserved metadata). This Hebrew reproduction and this source discussion’s new English translation are supplied for attributed noncommercial reuse under the same terms."
+}

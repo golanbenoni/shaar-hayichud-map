@@ -1,0 +1,35 @@
+{
+  "id": "middle-ab-1668",
+  "aliases": [],
+  "title": "The lines root in outward Keter remains differentiated",
+  "author": "rashab",
+  "authorName": "Rabbi Shalom Dovber Schneersohn (Rebbe Rashab)",
+  "workHebrew": "המשך תער״ב",
+  "workEnglish": "Hemshech Ayin Beis",
+  "locatorHebrew": "חלק שלישי / בס\"ד. המשך בכתב, שלא נאמר / א'תכד",
+  "locatorEnglish": "Part III, written continuation (not delivered orally), reader p.1424 (א'תכד)",
+  "url": "https://www.chabadlibrary.org/books/3601331668",
+  "status": "Checked in the Chabad Library Hebrew reader. The printed scan has not been collated.",
+  "scope": "Complete comparison of the two lines common Keter root with the singular middle-line source beyond differentiated origins. Carries the sentence across the page break and ends after its stated compassion conclusion, before the separate application to Jewish souls capacity.",
+  "relation": "Prevents the bare claim all lines come from Keter from erasing the outward/inward distinction crucial to the course comparison.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "והענין הוא דהנה הב' קוין ג\"כ שרשן בבחי' הכתר וידוע דהיינו בבחי' חיצוניות הכתר דשם שייך ג\"כ התחלקות קוין כו' (וכמ\"ש מזה בתו\"ח בדרוש וירא באורך, ועמשנת\"ל דגם ברצון שייך בחי' נחומים כו'), ובשרשו בבחי' אוא\"ס שלפני הצמצום הוא בבחי' עלות הרצון ששם בחי' שמות ל' רבים כו' כנ\"ל, והיינו דשיער בעצמו בכח כו' שזהו בבחי' עכ\"פ להיות בחי' התחלקות הספי' והתחלקות קוין בכלל לאחר הצמצום כו', וז\"ע חמשה הוא כו' דהוא היינו בחי' העלם והוא בשרש הקוין בבחי' הכתר רק שזהו בבחי' העלם השייך אל הגילוי כו'.",
+      "english": "The explanation is that the two lines also have their root in Keter, specifically outward Keter, where a division into lines still applies. See the lengthy discussion in Torat Chaim, Vayera, and the earlier explanation that even will admits reconsideration. At its root within the light of Ein Sof before tzimtzum, this is the arising of will, where there are names in the plural, as explained above. This is “He estimated within Himself potentially”: there is at least the potential for differentiated sefirot and, generally, differentiated lines after tzimtzum. Thus “five Hu” means concealment, the root of the lines in Keter, but concealment related to revelation."
+    },
+    {
+      "id": "p02",
+      "hebrew": "אבל אית לן חד הוא היינו בחי' העלם העצמי דא\"ס דבחי' ומדרי' זו אינו בגדר מקור למקור להתחלקות הקוין כו, וזהו בחי' הוא שלמעלה מעלה מבחי' ב\"ד, וכענין המופלא שבסנהדרין שהוא בבחי' הפלאה והבדלה כו', דמדת רחמיו לעולם דבאור פני מלך בחי' פנימיות ועצמות א\"ס הוא רק בחי' חיים כו', ומשם נמשך להיות גם מדה\"ד נהפך לחסד ורחמים כו'.",
+      "english": "“We have one Hu,” however, means the essential concealment of Ein Sof. This level is not in the category of even a source for a source of the lines' division. It is Hu far above the court, like the exceptional sage of the Sanhedrin, who is distinguished and separate. His attribute of compassion endures forever: “In the light of the King's face,” inward and essential Ein Sof, there is only life. From there comes the transformation of the attribute of judgment too into kindness and compassion."
+    }
+  ],
+  "editorialNotes": [
+    "Editorial paragraph alignment. Source markup removed, whitespace normalized, marked summaries excluded. Brackets mark supplied clarification."
+  ],
+  "limitations": [
+    "Names in the plural, potential differentiation, and concealment related to revelation are the outward frame here. Essential concealment is not identified with that frame.",
+    "The court analogy illustrates relative rank, not a physical or political composition of Divinity.",
+    "Official reader witness only. No print or manuscript collation claimed."
+  ]
+}

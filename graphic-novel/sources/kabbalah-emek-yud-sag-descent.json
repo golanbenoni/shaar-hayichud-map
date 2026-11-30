@@ -1,0 +1,30 @@
+{
+  "id": "kabbalah-emek-yud-sag-descent",
+  "aliases": [],
+  "title": "The yud of SAG descends into the primordial air",
+  "author": "classical",
+  "authorName": "Rabbi Naftali Hertz Bacharach",
+  "workHebrew": "עמק המלך",
+  "workEnglish": "Emek HaMelekh",
+  "locatorHebrew": "עמק המלך, השער השלישי, שער היו״ד של שם ס״ג, פרק א, יב ע״ב",
+  "locatorEnglish": "Gate 3, Gate of the Yud of the Name SAG, chapter 1, printed 12b; scan PDF 65",
+  "url": "https://www.ashlagbaroch.org/EmeckHaMelech/EmeckHaMelech.pdf#page=65",
+  "status": "Early printed primary text, transcribed from the retained scan",
+  "scope": "The entire first chapter of the explicitly titled Gate of the Yud of SAG: why the primordial air cannot sustain embodied worlds, why the less luminous yud descends, and why it returns with the obstructing trace. The next chapter begins a distinct explanation of the yud’s three thorns.",
+  "relation": "Original named source; the Mitteler Rebbe’s application and later Chabad explanations remain separately attributed.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "הנה ראתה חכמתו יתברך שאי אפשר לעולמות להתגלם באויר קדמון זה לסיבת גודל דקותו ורב אורו עם להיות שיש בתוך אויר קדמון נשמת רושם אור אין סוף ונשמת רושם אור המלבוש המעכב הגילוי הזה לכן רמז ליו״ד של ה״י אחרונה של שם ס״ג שהיא ברגלי השכינה לפי שאינה בהירה כל כך כאויר קדמון לפי שהאויר קדמון הוא רשם מהאותיות של חצי המלבוש עם אותן השמות הנותנים חיות להמלבוש והיו״ד אינה אלא אות אחת ממנה והיא מהמילוי אשר חשבנו אלהים שהוא דין לגרום חזרת ושבירת הכלים כמו שנפרש. וגם מכח אור הנודף היורד למטה באויר קדמון מהמלבוש הזה אשר הנייר אין סוף הנדבק בין שיטה לשיטה נדחק בסילוק העליון נעשה נובלות למטה באויר קדמון והשיג אויר קדמון אותיו׳ וכל מגמת אין סוף ברוך הוא היתה כדי להעלות למעלה מהכדור טהירו שנתגלם למטה נשמת רשם אור אין סוף ב״ה ונשמת רשם אור המלבוש המונע ההתגלות בתוך כדור טהירו ובפרט לשברי כלים כאשר תדע במקומו אם ירצה השם ברוך הוא לכן רמז להיו״ד הזאת של ה׳ אחרונה של שם ס״ג שהיא ברגלי השכינה לפי שאינו בהיר כל כך כאויר קדמון כמו שפרשנו שתרד ותאיר באויר קדמון ואח״כ תחזור למעלה באותו רשימו המעכב להתגלו׳ וכן עשתה:",
+      "english": "His blessed wisdom saw that worlds could not take embodied form within this primordial air because of its extreme subtlety and abundant light. Within the primordial air are the soul of the trace of the Infinite light and the soul of the trace of the garment’s light, which obstruct this disclosure. He therefore signaled to the yud of the final heh of the Name SAG, at the feet of the Shechinah. It is not as luminous as the primordial air: the primordial air is a trace from the letters of half the garment, together with those Names that give the garment life, whereas the yud is only one letter of it. It belongs to the filling that we calculated as Elohim, judgment, to bring about the return and breaking of the vessels, as we will explain.\n\nThere is also the power of the wafting light descending into the primordial air from this garment: the “paper” of Ein Sof adhering between line and line was pressed in the upper withdrawal and became fallen remnants below in the primordial air; the primordial air acquired letters. The entire aim of Ein Sof, blessed be He, was to raise from the sphere of tihiru that took embodied form below the soul of the trace of the Infinite light and the soul of the trace of the garment’s light, which prevents disclosure within the sphere of tihiru, especially for the broken vessels, as you will learn in its place, God willing.\n\nHe therefore signaled to this yud of the final heh of the Name SAG, at the feet of the Shechinah, since it is not as luminous as the primordial air, as we explained: it should descend and illuminate the primordial air, and afterward return upward with that trace that obstructs disclosure. It did so."
+    }
+  ],
+  "editorialNotes": [
+    "Both full-resolution scan pages 65–66 and the chapter 1 detail were actually viewed. The adjacent chapter 2 begins at the end of the right column; chapter 3 continues in the left column. This unit stops at chapter 1’s explicit conclusion.",
+    "The printed heading explicitly identifies gate 3 as the Gate of the Yud of SAG. A modern pointed Hebrew reader was consulted as a reading aid, but its English translation is not reused; transcription is based on the retained scan.",
+    "This chapter distinguishes the trace of the Infinite light, the trace of the garment, and the yud of the final heh of SAG. It should not be presented as identifying all these terms without qualification. The Mitteler Rebbe’s relation of these frames requires the separately preserved Chabad discussion."
+  ],
+  "limitations": [
+    "No critical-edition claim is made."
+  ]
+}

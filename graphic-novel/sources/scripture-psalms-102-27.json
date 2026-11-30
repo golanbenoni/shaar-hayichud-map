@@ -1,0 +1,28 @@
+{
+  "id": "scripture-psalms-102-27",
+  "aliases": [
+    "ch39-psalm102"
+  ],
+  "title": "Psalms 102:27",
+  "author": "scripture",
+  "authorName": "Tanakh · Hebrew Bible",
+  "workHebrew": "תהלים",
+  "workEnglish": "Psalms",
+  "locatorHebrew": "תהלים ק״ב:כ״ז",
+  "locatorEnglish": "Psalms 102:27",
+  "url": "https://www.sefaria.org/Psalms.102.27",
+  "status": "Biblical source; the later Chassidic interpretation retains its separate authorship.",
+  "scope": "Complete cited verse, with its clauses preserved. The verse is the source of the cited expression; the accompanying lesson explains the specific later use.",
+  "relation": "The Hebrew target was retrieved and read. Its wording confirms this source identification; the book’s interpretation is treated in its own context.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "הֵ֤מָּה ׀ יֹאבֵדוּ֮ וְאַתָּ֢ה תַ֫עֲמֹ֥ד וְ֭כֻלָּם כַּבֶּ֣גֶד יִבְל֑וּ כַּלְּב֖וּשׁ תַּחֲלִיפֵ֣ם וְֽיַחֲלֹֽפוּ׃",
+      "english": "They will perish, but You will endure. All of them will wear out like a garment; You will change them like clothing, and they will pass away."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew witness: Miqra according to the Masorah (MAM), accessed through Sefaria. The digital Hebrew edition is identified by Sefaria as CC BY-SA. The English here is newly translated for this study."
+  ],
+  "limitations": []
+}

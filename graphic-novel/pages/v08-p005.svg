@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536" role="img">
+<title>v08-p005 — What Holds Us</title>
+<style>@import url("../fonts.css");</style><rect width="1024" height="1536" fill="#fffefb"/>
+<g id="v08-s46-p001" data-panel-id="v08-s46-p001" data-lettering-box="26,20,972,244"><title>The same lamp glows on Noa’s screen in two shots, one underexposed until the surrounding room disappears. Eli looks at the image of his face.</title>
+<rect x="3" y="3" width="1018" height="1530" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg x="10.0" y="306" width="1004.0" height="653.5843137254902" viewBox="7 7 765 498" preserveAspectRatio="xMidYMid meet" overflow="hidden"><image href="../art/1c6ec74ff03f13461be5ac52.jpg" width="1536" height="1024"/>
+</svg>
+<g class="gn-native-lettering" data-panel-lettering="v08-s46-p001">
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="0" data-speaker="eli">
+<path d="M 106 28 H 918 Q 937 28 937 47 V 67.56 Q 937 86.56 918 86.56 H 838.886 L 832.886 98.56 L 826.886 86.56 H 106 Q 87 86.56 87 67.56 V 47 Q 87 28 106 28 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="99" y="71" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="99" y="67">It makes me look as if I am about to confess to something worse.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="1" data-speaker="noa">
+<path d="M 385.5 106.56 H 638.5 Q 657.5 106.56 657.5 125.56 V 146.12 Q 657.5 165.12 638.5 165.12 H 400.5 L 390.374 176.388 L 388.5 165.12 H 385.5 Q 366.5 165.12 366.5 146.12 V 125.56 Q 366.5 106.56 385.5 106.56 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="378.5" y="149.56" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="378.5" y="145.56">It is just the contrast.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="2" data-speaker="eli">
+<path d="M 249 185.12 H 775 Q 794 185.12 794 204.12 V 224.68 Q 794 243.68 775 243.68 H 772 L 769.312 255.214 L 760 243.68 H 249 Q 230 243.68 230 224.68 V 204.12 Q 230 185.12 249 185.12 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="242" y="228.12" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="242" y="224.12">I am going to need that word just to retire.</tspan>
+</text>
+</g>
+</g>
+</g>
+</svg>

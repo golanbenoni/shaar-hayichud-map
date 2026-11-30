@@ -1,0 +1,28 @@
+{
+  "id": "scripture-psalms-97-11",
+  "aliases": [
+    "ch36-light-righteous"
+  ],
+  "title": "Psalms 97:11",
+  "author": "scripture",
+  "authorName": "Tanakh · Hebrew Bible",
+  "workHebrew": "תהלים",
+  "workEnglish": "Psalms",
+  "locatorHebrew": "תהלים צ״ז:י״א",
+  "locatorEnglish": "Psalms 97:11",
+  "url": "https://www.sefaria.org/Psalms.97.11",
+  "status": "Biblical source; the later Chassidic interpretation retains its separate authorship.",
+  "scope": "Complete cited verse, with its clauses preserved. The verse is the source of the cited expression; the accompanying lesson explains the specific later use.",
+  "relation": "The complete Hebrew verse was retrieved and read; its wording confirms this source identification. The book’s later interpretive application remains distinct.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "א֭וֹר זָרֻ֣עַ לַצַּדִּ֑יק וּֽלְיִשְׁרֵי־לֵ֥ב שִׂמְחָֽה׃",
+      "english": "Light is sown for the righteous, and joy for the upright in heart."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew witness: Miqra according to the Masorah (MAM), accessed through Sefaria. The digital Hebrew edition is identified by Sefaria as CC BY-SA. The English here is newly translated for this study."
+  ],
+  "limitations": []
+}

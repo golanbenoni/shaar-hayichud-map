@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536" role="img">
+<title>v07-p032 — What Holds Us</title>
+<style>@import url("../fonts.css");</style><rect width="1024" height="1536" fill="#fffefb"/>
+<g id="v07-s43-p001" data-panel-id="v07-s43-p001" data-lettering-box="26,20,972,244"><title>Maya finds Noa’s large concept diagram beside a measured floor plan. Eli has accidentally laid an equipment list across both.</title>
+<rect x="3" y="3" width="1018" height="1530" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg x="10.000000000000057" y="306" width="1003.9999999999999" height="665.7824933687002" viewBox="7 7 754 500" preserveAspectRatio="xMidYMid meet" overflow="hidden"><image href="../art/92df513097ee7cb185aadec2.jpg" width="1536" height="1024"/>
+</svg>
+<g class="gn-native-lettering" data-panel-lettering="v07-s43-p001">
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="0" data-speaker="maya">
+<path d="M 256 28 H 768 Q 787 28 787 47 V 67.56 Q 787 86.56 768 86.56 H 338.239 L 332.239 98.56 L 326.239 86.56 H 256 Q 237 86.56 237 67.56 V 47 Q 237 28 256 28 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="249" y="71" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="249" y="67">Which sheet tells us where the cutter fits?</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="1" data-speaker="noa">
+<path d="M 389 106.56 H 635 Q 654 106.56 654 125.56 V 146.12 Q 654 165.12 635 165.12 H 535.31 L 529.31 177.12 L 523.31 165.12 H 389 Q 370 165.12 370 146.12 V 125.56 Q 370 106.56 389 106.56 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="382" y="149.56" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="382" y="145.56">The one with inches.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="2" data-speaker="maya">
+<path d="M 280.5 185.12 H 743.5 Q 762.5 185.12 762.5 204.12 V 224.68 Q 762.5 243.68 743.5 243.68 H 338.239 L 332.239 255.68 L 326.239 243.68 H 280.5 Q 261.5 243.68 261.5 224.68 V 204.12 Q 261.5 185.12 280.5 185.12 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="273.5" y="228.12" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="273.5" y="224.12">Excellent. Let us keep that distinction.</tspan>
+</text>
+</g>
+</g>
+</g>
+</svg>

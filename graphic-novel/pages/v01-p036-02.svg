@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536" role="img">
+<title>v01-p036-02 — What Holds Us</title>
+<style>@import url("../fonts.css");</style><rect width="1024" height="1536" fill="#fffefb"/>
+<g id="v01-s06-p022" data-panel-id="v01-s06-p022" data-lettering-box="26,20,972,210"><title>Noa works in the small room where she is sleeping. On the screen, the private kitchen image sits beneath her proposed title SAVE LEVIN BINDERY. Her mother’s unread message asks to see the edit first.</title>
+<rect x="3" y="3" width="1018" height="1530" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg x="10.000000000000057" y="272" width="1003.9999999999999" height="663.1193633952254" viewBox="7 519 754 498" preserveAspectRatio="xMidYMid meet" overflow="hidden"><image href="../art/ec712f003b7200b656d96eb9.jpg" width="1536" height="1024"/>
+<text x="386.0" y="714.0" font-family="GN Sans,Noto Sans,GN Hebrew,Noto Sans Hebrew,sans-serif" font-size="21.0" direction="ltr" text-anchor="start" fill="#20271f" style="unicode-bidi:plaintext">SAVE LEVIN BINDERY</text>
+<text x="651.0" y="760.0" font-family="GN Sans,Noto Sans,GN Hebrew,Noto Sans Hebrew,sans-serif" font-size="22.0" direction="ltr" text-anchor="start" fill="#20271f" style="unicode-bidi:plaintext">Maya</text>
+<text x="630.0" y="815.0" font-family="GN Sans,Noto Sans,GN Hebrew,Noto Sans Hebrew,sans-serif" font-size="20.0" direction="ltr" text-anchor="start" fill="#20271f" style="unicode-bidi:plaintext">Let me</text>
+<text x="630.0" y="839.0" font-family="GN Sans,Noto Sans,GN Hebrew,Noto Sans Hebrew,sans-serif" font-size="20.0" direction="ltr" text-anchor="start" fill="#20271f" style="unicode-bidi:plaintext">see the</text>
+<text x="630.0" y="863.0" font-family="GN Sans,Noto Sans,GN Hebrew,Noto Sans Hebrew,sans-serif" font-size="20.0" direction="ltr" text-anchor="start" fill="#20271f" style="unicode-bidi:plaintext">edit first.</text>
+</svg>
+<g class="gn-native-lettering" data-panel-lettering="v01-s06-p022">
+<g class="gn-lettering-block gn-caption" data-kind="caption" data-entry-indices="0">
+<rect x="34" y="28" width="956" height="101.12" fill="#fffdf7" stroke="#a8ad9f" stroke-width="1.2"/>
+<text class="gn-balloon-text" x="50" y="71" font-family="&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="50" y="71">She cut the beginning. It was too much explanation. She left Rivka’s</tspan>
+<tspan x="50" y="105.56">face, Yosef’s unfinished reach, the room that had held them.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="1" data-speaker="noa">
+<path d="M 379 143.12 H 645 Q 664 143.12 664 162.12 V 190.68 Q 664 209.68 645 209.68 H 394 L 381.434 219.724 L 382 209.68 H 379 Q 360 209.68 360 190.68 V 162.12 Q 360 143.12 379 143.12 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="376" y="186.12" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="376" y="186.12">They will understand.</tspan>
+</text>
+</g>
+</g>
+</g>
+</svg>

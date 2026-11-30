@@ -1,0 +1,41 @@
+{
+  "id": "chapter-moed-katan28a-mazal",
+  "aliases": [],
+  "title": "Life, children, and livelihood: the comparison of two sages",
+  "author": "classical",
+  "authorName": "Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, מועד קטן",
+  "workEnglish": "Babylonian Talmud, Moed Katan",
+  "locatorHebrew": "כח,א, בני חיי ומזוני",
+  "locatorEnglish": "28 a:13–16",
+  "url": "https://www.sefaria.org/Moed_Katan.28a",
+  "status": "Primary authorial text; the later Chassidic application remains separately attributed.",
+  "scope": "The complete consecutive mazal comparison and Rava’s three requests. The contrasts and the ungranted request are retained.",
+  "relation": "Provides the complete relevant primary argument for the cited expression. The Chassidic interpretation is distinguished from the source’s own wording.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "אָמַר רָבָא: חַיֵּי, בְּנֵי וּמְזוֹנֵי, לָא בִּזְכוּתָא תַּלְיָא מִילְּתָא, אֶלָּא בְּמַזָּלָא תַּלְיָא מִילְּתָא. דְּהָא רַבָּה וְרַב חִסְדָּא תַּרְוַיְיהוּ רַבָּנַן צַדִּיקֵי הֲווֹ, מָר מְצַלֵּי וְאָתֵי מִיטְרָא וּמָר מְצַלֵּי וְאָתֵי מִיטְרָא,",
+      "english": "Rava said: Life, children, and livelihood do not depend upon merit, but upon mazal. For Rabbah and Rav Chisda were both righteous rabbis: when one prayed, rain came, and when the other prayed, rain came."
+    },
+    {
+      "id": "p02",
+      "hebrew": "רַב חִסְדָּא חֲיָה תִּשְׁעִין וְתַרְתֵּין שְׁנִין, רַבָּה חֲיָה אַרְבְּעִין. בֵּי רַב חִסְדָּא שִׁיתִּין הִלּוּלֵי, בֵּי רַבָּה שִׁיתִּין תִּיכְלֵי.",
+      "english": "Rav Chisda lived ninety-two years; Rabbah lived forty. In Rav Chisda’s house there were sixty wedding celebrations; in Rabbah’s house, sixty bereavements."
+    },
+    {
+      "id": "p03",
+      "hebrew": "בֵּי רַב חִסְדָּא סְמִידָא לְכַלְבֵי וְלָא מִתְבְּעֵי, בֵּי רַבָּה נַהֲמָא דִשְׂעָרֵי לְאִינָשֵׁי וְלָא מִשְׁתְּכַח.",
+      "english": "In Rav Chisda’s house, fine flour was given to dogs and went unwanted; in Rabbah’s house, barley bread was sought for people and could not be found."
+    },
+    {
+      "id": "p04",
+      "hebrew": "וְאָמַר רָבָא: הָנֵי תְּלָת מִילֵּי בְּעַאי קַמֵּי שְׁמַיָּא, תַּרְתֵּי יְהַבוּ לִי, חֲדָא לָא יְהַבוּ לִי: חוּכְמְתֵיהּ דְּרַב הוּנָא, וְעוּתְרֵיהּ דְּרַב חִסְדָּא, וִיהַבוּ לִי. עִנְוְתָנוּתֵיהּ דְּרַבָּה בַּר רַב הוּנָא, לָא יְהַבוּ לִי.",
+      "english": "Rava also said: These three things I requested from Heaven. Two were given me, and one was not. Rav Huna’s wisdom and Rav Chisda’s wealth were given me; Rabbah son of Rav Huna’s humility was not given me."
+    }
+  ],
+  "editorialNotes": [
+    "Mazal is retained as the source’s technical term; this passage does not define it as the later Chassidic level. The comparison does not authorize judging a sufferer’s moral worth."
+  ],
+  "limitations": []
+}

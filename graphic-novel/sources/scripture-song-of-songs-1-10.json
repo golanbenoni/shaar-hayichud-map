@@ -1,0 +1,28 @@
+{
+  "id": "scripture-song-of-songs-1-10",
+  "aliases": [
+    "ch50-song1-neck"
+  ],
+  "title": "Song of Songs 1:10",
+  "author": "scripture",
+  "authorName": "Tanakh · Hebrew Bible",
+  "workHebrew": "שיר השירים",
+  "workEnglish": "Song of Songs",
+  "locatorHebrew": "שיר השירים א׳:י׳",
+  "locatorEnglish": "Song of Songs 1:10",
+  "url": "https://www.sefaria.org/Song_of_Songs.1.10",
+  "status": "Biblical source; the later Chassidic interpretation retains its separate authorship.",
+  "scope": "Complete cited verse, with its clauses preserved. The verse is the source of the cited expression; the accompanying lesson explains the specific later use.",
+  "relation": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "נָאו֤וּ לְחָיַ֙יִךְ֙ בַּתֹּרִ֔ים צַוָּארֵ֖ךְ בַּחֲרוּזִֽים׃",
+      "english": "Your cheeks are lovely with ornaments, your neck with strings of jewels."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew witness: Miqra according to the Masorah (MAM), accessed through Sefaria. The digital Hebrew edition is identified by Sefaria as CC BY-SA. The English here is newly translated for this study."
+  ],
+  "limitations": []
+}

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536" role="img">
+<title>v02-p022-03 — What Holds Us</title>
+<style>@import url("../fonts.css");</style><rect width="1024" height="1536" fill="#fffefb"/>
+<g id="v02-s11-p003" data-panel-id="v02-s11-p003" data-lettering-box="26,20,972,221"><title>The first card now reads Yachid / hidden ten. Under it, essential chesed, gevurah, netzach and tiferet are printed as relative descriptions, never as separate colored objects.</title>
+<rect x="3" y="3" width="1018" height="1530" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg id="diagram-scope-v02-s11-p003" x="10" y="271" width="1004" height="1255" preserveAspectRatio="xMidYMin meet" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 300" role="img" aria-labelledby="v02-s11-p003-title v02-s11-p003-desc">
+<title id="v02-s11-p003-title">Yachid · hidden ten</title><desc id="v02-s11-p003-desc">Named essential qualities remain words in one undivided field, without ten separate colored objects or a partition of Essence.</desc>
+
+<defs><marker id="v02-s11-p003-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#20262d" /></marker></defs>
+<style>#diagram-scope-v02-s11-p003 text{font-family:Arial,sans-serif;font-size:20px;fill:#20262d}#diagram-scope-v02-s11-p003 .head{font-family:Georgia,serif;font-size:23px}#diagram-scope-v02-s11-p003 .line{fill:none;stroke:#20262d;stroke-width:2}#diagram-scope-v02-s11-p003 .arrow{fill:none;stroke:#20262d;stroke-width:2;marker-end:url(#v02-s11-p003-arrow)}#diagram-scope-v02-s11-p003 .both{fill:none;stroke:#20262d;stroke-width:2;marker-start:url(#v02-s11-p003-arrow);marker-end:url(#v02-s11-p003-arrow)}</style>
+<text x="230.0" y="29" text-anchor="middle" style="font-size:22px;fill:#20262d;font-weight:600"><tspan x="230.0" dy="0">Yachid · hidden ten</tspan></text><text x="230" y="105" text-anchor="middle" style="font-size:22px;fill:#20262d"><tspan x="230" dy="0">essential chesed · gevurah</tspan></text><text x="230" y="155" text-anchor="middle" style="font-size:22px;fill:#20262d"><tspan x="230" dy="0">netzach · tiferet</tspan></text><text x="230" y="215" text-anchor="middle" style="font-size:20px;fill:#354d70"><tspan x="230" dy="0">relational descriptions</tspan></text><path d="M45 235L415 235" fill="none" stroke="#b18a43" stroke-width="3" /><text x="230" y="270" text-anchor="middle" style="font-size:20px;fill:#20262d"><tspan x="230" dy="0">no independently existing parts</tspan></text></svg>
+
+<g class="gn-native-lettering" data-panel-lettering="v02-s11-p003">
+<g class="gn-lettering-block gn-caption" data-kind="caption" data-entry-indices="0">
+<rect x="34" y="28" width="956" height="204.8" fill="#fffdf7" stroke="#a8ad9f" stroke-width="1.2"/>
+<text class="gn-balloon-text" x="50" y="71" font-family="&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="50" y="71">A revealed kind will includes ten powers; the author infers ten within</tspan>
+<tspan x="50" y="105.56">its essential source. Yet inclusion and unity are inadequate there,</tspan>
+<tspan x="50" y="140.12">because separate things have not first existed. Other essential qualities</tspan>
+<tspan x="50" y="174.68">are treated similarly. This is Yachid beyond simple Echad, not a larger</tspan>
+<tspan x="50" y="209.24">total produced by adding the ten.</tspan>
+</text>
+</g>
+</g>
+<a href="../index.html#read/v02/v02-s11-p003?sources=1" data-source-panel="v02-s11-p003" aria-label="Sources for Chapter 11 · panel 3"><text x="1004" y="260" text-anchor="end" font-size="16" font-family="GN Sans,Noto Sans,sans-serif" fill="#314b61">Chapter 11 · panel 3</text></a>
+</g>
+</svg>

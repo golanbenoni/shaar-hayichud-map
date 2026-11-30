@@ -1,0 +1,28 @@
+{
+  "id": "scripture-i-samuel-15-29",
+  "aliases": [
+    "ch35-yisrael-endurance"
+  ],
+  "title": "I Samuel 15:29",
+  "author": "scripture",
+  "authorName": "Tanakh · Hebrew Bible",
+  "workHebrew": "שמואל א",
+  "workEnglish": "I Samuel",
+  "locatorHebrew": "שמואל א ט״ו:כ״ט",
+  "locatorEnglish": "I Samuel 15:29",
+  "url": "https://www.sefaria.org/I_Samuel.15.29",
+  "status": "Biblical source; the later Chassidic interpretation retains its separate authorship.",
+  "scope": "Complete cited verse, with its clauses preserved. The verse is the source of the cited expression; the accompanying lesson explains the specific later use.",
+  "relation": "The complete Hebrew verse was retrieved and read; its wording confirms this source identification. The book’s later interpretive application remains distinct.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "וְגַם֙ נֵ֣צַח יִשְׂרָאֵ֔ל לֹ֥א יְשַׁקֵּ֖ר וְלֹ֣א יִנָּחֵ֑ם כִּ֣י לֹ֥א אָדָ֛ם ה֖וּא לְהִנָּחֵֽם׃",
+      "english": "Moreover, the Eternal One of Israel will neither lie nor reconsider, for He is not a human being who reconsiders."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew witness: Miqra according to the Masorah (MAM), accessed through Sefaria. The digital Hebrew edition is identified by Sefaria as CC BY-SA. The English here is newly translated for this study."
+  ],
+  "limitations": []
+}

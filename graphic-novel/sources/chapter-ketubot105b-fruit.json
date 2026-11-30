@@ -1,0 +1,31 @@
+{
+  "id": "chapter-ketubot105b-fruit",
+  "aliases": [],
+  "title": "How an unaccepted basket can incline a judge",
+  "author": "classical",
+  "authorName": "Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, כתובות",
+  "workEnglish": "Babylonian Talmud, Ketubot",
+  "locatorHebrew": "קה,ב, מעשה רבי ישמעאל ברבי יוסי",
+  "locatorEnglish": "105 b:11–12",
+  "url": "https://www.sefaria.org/Ketubot.105b",
+  "status": "Primary authorial text; the later Chassidic application remains separately attributed.",
+  "scope": "The complete fruit-basket episode, including refusal, recusal, involuntary favorable arguments, and the rabbi’s explicit inference.",
+  "relation": "Provides the complete relevant primary argument for the cited expression. The Chassidic interpretation is distinguished from the source’s own wording.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "רַבִּי יִשְׁמָעֵאל בְּרַבִּי יוֹסֵי הֲוָה רְגִיל אֲרִיסֵיהּ דַּהֲוָה מַיְיתֵי לֵיהּ כׇּל מַעֲלֵי שַׁבְּתָא כַּנְתָּא דְפֵירֵי. יוֹמָא חַד אַיְיתִי לֵיהּ בְּחַמְשָׁה בְּשַׁבְּתָא. אֲמַר לֵיהּ: מַאי שְׁנָא הָאִידָּנָא? אֲמַר לֵיהּ: דִּינָא אִית לִי, וְאָמֵינָא, אַגַּב אוֹרְחִי אַיְיתֵי לֵיהּ לְמָר. לָא קַבֵּיל מִינֵּיהּ. אֲמַר לֵיהּ: פְּסִילְנָא לָךְ לְדִינָא.",
+      "english": "Rabbi Yishmael son of Rabbi Yosei had a sharecropper who used to bring him a basket of fruit every Friday. Once he brought it on Thursday. Rabbi Yishmael asked: Why is it different now? He replied: I have a lawsuit, and I thought that on my way I would bring it to the master. He did not accept it from him. He said: I am disqualified from judging your case."
+    },
+    {
+      "id": "p02",
+      "hebrew": "אוֹתֵיב זוּזָא דְרַבָּנַן וְקָדָיְינִין לֵיהּ. בַּהֲדֵי דְּקָאָזֵיל וְאָתֵי אֲמַר: אִי בָּעֵי — טָעֵין הָכִי, וְאִי בָּעֵי — טָעֵין הָכִי. אָמַר: תִּיפַּח נַפְשָׁם שֶׁל מְקַבְּלֵי שׁוֹחַד! וּמָה אֲנִי שֶׁלֹּא נָטַלְתִּי, וְאִם נָטַלְתִּי — שֶׁלִּי נָטַלְתִּי, כָּךְ, מְקַבְּלֵי שׁוֹחַד — עַל אַחַת כַּמָּה וְכַמָּה.",
+      "english": "He appointed two rabbis to judge the case. As he walked back and forth, he thought: If the sharecropper wanted, he could make this argument; and if he wanted, he could make that argument. He said: May the lives of those who take bribes perish! I did not accept anything, and even had I accepted it, I would have accepted my own property. Yet this is how I am affected! How much more so those who accept bribes."
+    }
+  ],
+  "editorialNotes": [
+    "The fruit was normally the rabbi’s entitlement; the episode highlights the effect of its favorable timing, without claiming he actually accepted a bribe."
+  ],
+  "limitations": []
+}

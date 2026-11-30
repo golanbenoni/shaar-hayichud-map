@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536" role="img">
+<title>v01-p021 — What Holds Us</title>
+<style>@import url("../fonts.css");</style><rect width="1024" height="1536" fill="#fffefb"/>
+<g id="v01-s03-p015" data-panel-id="v01-s03-p015" data-lettering-box="26,20,972,353"><title>Eli takes the estimate and folds it along an existing crease. Maya reaches for it, then stops. Noa’s camera is on a shelf, pointed at nobody.</title>
+<rect x="3" y="3" width="1018" height="1530" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg x="10.000000000000057" y="415" width="1003.9999999999999" height="663.1193633952254" viewBox="7 7 754 498" preserveAspectRatio="xMidYMid meet" overflow="hidden"><image href="../art/be81fc6b7cd9532d35382724.jpg" width="1536" height="1024"/>
+</svg>
+<g class="gn-native-lettering" data-panel-lettering="v01-s03-p015">
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="0" data-speaker="eli">
+<path d="M 297 28 H 727 Q 746 28 746 47 V 67.56 Q 746 86.56 727 86.56 H 724 L 719.667 98.444 L 712 86.56 H 297 Q 278 86.56 278 67.56 V 47 Q 278 28 297 28 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="290" y="71" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="290" y="67">I will bring the numbers tomorrow.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="1" data-speaker="maya">
+<path d="M 446.5 106.56 H 577.5 Q 596.5 106.56 596.5 125.56 V 146.12 Q 596.5 165.12 577.5 165.12 H 461.5 L 455.056 177.112 L 449.5 165.12 H 446.5 Q 427.5 165.12 427.5 146.12 V 125.56 Q 427.5 106.56 446.5 106.56 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="439.5" y="149.56" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="439.5" y="145.56">All of them.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="2" data-speaker="eli">
+<path d="M 384 185.12 H 640 Q 659 185.12 659 204.12 V 224.68 Q 659 243.68 640 243.68 H 637 L 635.544 254.787 L 625 243.68 H 384 Q 365 243.68 365 224.68 V 204.12 Q 365 185.12 384 185.12 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="377" y="228.12" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="377" y="224.12">The ones that matter.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-caption" data-kind="caption" data-entry-indices="3">
+<rect x="34" y="263.68" width="956" height="101.12" fill="#fffdf7" stroke="#a8ad9f" stroke-width="1.2"/>
+<text class="gn-balloon-text" x="50" y="306.68" font-family="&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="50" y="306.68">Noa knew enough now to hear the difference. She did not yet ask which</tspan>
+<tspan x="50" y="341.24">ones he meant.</tspan>
+</text>
+</g>
+</g>
+</g>
+</svg>

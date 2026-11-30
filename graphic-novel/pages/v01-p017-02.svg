@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536" role="img">
+<title>v01-p017-02 — What Holds Us</title>
+<style>@import url("../fonts.css");</style><rect width="1024" height="1536" fill="#fffefb"/>
+<g id="v01-s03-p002" data-panel-id="v01-s03-p002" data-lettering-box="26,20,972,188"><title>At the study table that night Maya keeps the estimate folded beside her plate. Yosef begins a sentence, then notices her expression and leaves the paper where it is.</title>
+<rect x="3" y="3" width="1018" height="1530" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg x="10.000000000000057" y="250" width="1003.9999999999999" height="663.1193633952254" viewBox="775 7 754 498" preserveAspectRatio="xMidYMid meet" overflow="hidden"><image href="../art/768d612d2941061b80aac434.jpg" width="1536" height="1024"/>
+<text x="804.0" y="438.0" font-family="GN Sans,Noto Sans,GN Hebrew,Noto Sans Hebrew,sans-serif" font-size="20.0" direction="ltr" text-anchor="start" fill="#20271f" style="unicode-bidi:plaintext">Estimate</text>
+</svg>
+<g class="gn-native-lettering" data-panel-lettering="v01-s03-p002">
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="0" data-speaker="maya">
+<path d="M 132 28 H 892 Q 911 28 911 47 V 75.56 Q 911 94.56 892 94.56 H 205.082 L 199.082 106.56 L 193.082 94.56 H 132 Q 113 94.56 113 75.56 V 47 Q 113 28 132 28 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="129" y="71" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="129" y="71">I can sit for half an hour. Then we need to discuss the wiring.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="1" data-speaker="rivka">
+<path d="M 164.5 120.56 H 859.5 Q 878.5 120.56 878.5 139.56 V 168.12 Q 878.5 187.12 859.5 187.12 H 856.5 L 851.76 199.054 L 844.5 187.12 H 164.5 Q 145.5 187.12 145.5 168.12 V 139.56 Q 145.5 120.56 164.5 120.56 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="161.5" y="163.56" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="161.5" y="163.56">Then it will be half an hour. The wiring will still be there.</tspan>
+</text>
+</g>
+</g>
+</g>
+</svg>

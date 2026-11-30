@@ -1,0 +1,41 @@
+{
+  "id": "middle-ab-244",
+  "aliases": [],
+  "title": "Will movement and the opening of intellectual light",
+  "author": "rashab",
+  "authorName": "Rabbi Shalom Dovber Schneersohn (Rebbe Rashab)",
+  "workHebrew": "המשך תער״ב",
+  "workEnglish": "Hemshech Ayin Beis",
+  "locatorHebrew": "חלק ראשון / בס\"ד. ש\"פ עקב, תער\"ב / צא",
+  "locatorEnglish": "Part I, Shabbat Eikev 5672, reader p.91 (צא)",
+  "url": "https://www.chabadlibrary.org/books/3601330244",
+  "status": "Checked in the Chabad Library Hebrew reader. The printed scan has not been collated.",
+  "scope": "Complete movement-and-insight argument within section51: the question about living limbs, examples, distinction between movement power and governing will, and application to desired study versus intellectual exertion. Ends before section52 qualifies how the will radiance extends.",
+  "relation": "Explains willing as the condition governing particular faculty activity, while distinguishing movement itself from will and intellect refinement from the action of desire.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "וזהו ג\"כ הטעם מה שכללות תנועת האיברים הוא ע\"י הרצון דוקא, ומפני מה אין התנועה בהאיברים מצ\"ע, היינו מהחיות המלובש בהם שיש בהם ההטבעה לתנועה דכל חי מתנענע כו', ומ\"מ לא ינועו מעצמם ממזג החיות שבהם כ\"א ע\"י הרצון דוקא, דכאשר עולה ברצונו לנענע ידו ורגלו אז דוקא מתנענע (והתנועה עצמה היא מהכח המלובש בהאברים, אבל להיות התנועה הוא ע\"י הרצון דוקא כו'). וגם תנועה פתאומית שבאה בלי בחירה גם היא באה מן הרצון דוקא ונק' תנועה רצונית כו', גם בעת השינה התנועה היא רצונית ולא נפשיות כו', שזהו מצד הדמיון שנשאר בגידי הרצון גם בעת השינה כו', וההסכם בכל דבר שעושין קודם השינה פועל גם בעת השינה כו' (ולכן האדם מועד לעולם בין ער בין ישן, לפי שתנועתו היא רצונית כו'), ובלתי הרצון לא תהי' התנועה, וכידוע בחולי מאניע שהוא שמסתלק הרצון מן התנועה אז ינוח כאבן דומם בלי שום תנועה, הגם שיש בו כח התנועה החיונית כו'.",
+      "english": "This is also why the limbs' movement as a whole occurs specifically through will. Why do the limbs not move of themselves, from the vitality invested in them, which gives them a disposition toward movement, since every living thing moves? Nevertheless, they do not move of themselves from the character of their vitality, but specifically through will. When someone wills to move a hand or foot, it moves. The movement itself comes from the power invested within the limbs, but the movement's occurring specifically depends upon will. Even a sudden movement without choice comes specifically from will and is called voluntary movement. Even in sleep, movement is voluntary rather than [merely] vital. This comes from the imagery remaining within the channels of will even during sleep. A decision made before sleep acts during sleep too. Thus a person is always liable [for damage], awake or asleep, since his movement is voluntary. Without will there would be no movement. As is known concerning the illness designated here as מאניע, when will withdraws from movement, the person rests like an inanimate stone without movement, although possessing the power of vital movement."
+    },
+    {
+      "id": "p02",
+      "hebrew": "והענין הוא שענין התנועה הוא בדרך שליטה וממשלה על האיברים והכחות שיתפשטו או יתכווצו כו', והממשלה הזאת היא בכח הרצון דוקא, דהאור והחיות המתלבש בהאיברי' אין בהם הכח הזה להכריח את האברים להתנענע כ\"א הרצון, לפי שהוא כח עצמי שמובדל בערך מהכחות יש בו כח השליטה והממשלה על התנועה החיונית לפשוט או לכווץ כו'.",
+      "english": "The explanation is that movement involves mastery and rule over the limbs and faculties so that they extend or contract. This mastery belongs specifically to the power of will. The light and vitality invested within the limbs do not possess this power to compel them to move. Will alone does, since it is an essential power incomparably above the faculties. It possesses mastery and rule over vital movement, making it extend or contract."
+    },
+    {
+      "id": "p03",
+      "hebrew": "וגם מה שהרצון פועל גילוי הכחות גם גילוי אור השכל ה\"ז ג\"כ בדרך ממשלה כו', דמה שארז\"ל לעולם ילמוד אדם במקום שלבו חפץ הוא שהרצון גורם ממילא פתיחת אור השכל שישכיל ויתחכם בהענין, דמפני העילוי של הרצון על השכל ע\"כ בדבר שרצונו בו נמשך גילוי אור השכל ממילא כו', ואין זה כמו השכלה הבאה ע\"י יגיעה שזהו מה שהזדככות הכלי מביא וממשיך גילוי אור השכל ע\"י שנעשה כלי לזה כו', אבל הרצון פועל בדרך כח עליון להיות גילוי אור השכל כו'.",
+      "english": "Will's production of revealed faculties, including intellectual light, also operates through mastery. The sages' instruction that a person should always study where his heart desires means that will of itself opens intellectual light, allowing him to grasp and become wise in the subject. Because will is above intellect, the subject one desires draws forth intellectual light of itself. This differs from insight attained through exertion, where the vessel's refinement brings and draws forth intellectual light by becoming a vessel for it. Will, however, acts as a higher power to produce the revelation of intellectual light."
+    }
+  ],
+  "editorialNotes": [
+    "Editorial paragraph alignment. Source markup removed, whitespace normalized, marked summaries excluded. Brackets mark supplied clarification."
+  ],
+  "limitations": [
+    "The source term מאניע is retained in Hebrew rather than assigned an unverified current diagnosis.",
+    "The brain, bodily movement and sleep assertions are translated as the historical author's explanatory account, not contemporary medical guidance.",
+    "Section 52 qualifies the extension of essential will: the entire extension is only a radiance. See the discussion “Will acts upon faculties without being grasped by them,” Part I, Shabbat Eikev 5672, p. 92.",
+    "Official reader witness only. No print or manuscript collation claimed."
+  ]
+}

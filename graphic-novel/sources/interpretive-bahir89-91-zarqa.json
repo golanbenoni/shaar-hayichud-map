@@ -1,0 +1,42 @@
+{
+  "id": "interpretive-bahir89-91-zarqa",
+  "aliases": [],
+  "title": "Zarqa, the thrown object, and the ascending crown",
+  "author": "classical",
+  "authorName": "Sefer HaBahir, traditionally attributed to Rabbi Nechunya ben HaKanah",
+  "workHebrew": "ספר הבהיר",
+  "workEnglish": "Sefer HaBahir",
+  "locatorHebrew": "סעיפים פט–צא",
+  "locatorEnglish": "Sections 89–91",
+  "url": "https://www.sefaria.org/Sefer_HaBahir.89-91?lang=he",
+  "status": "Primary Hebrew digital witness, Torat Emet version; no manuscript or print-scan collation claimed.",
+  "scope": "[Complete linked questions on segol/zarqa and the crown’s ascent, §§89–91. The next paragraph begins a separate question about blue threads in tzitzit and thirty-two paths.]",
+  "relation": "[The Bahir’s explicit “thrown, like something thrown” wording locates Shaar Hayichud’s zarqa allusion. In Shaar Hayichud, the subsequent שהרי (“for”) introduces the explanation concerning the trace and detached force. The Bahir passage does not itself state that whole explanation.]",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "ישב רבי אמוראי ודרש מאי דכתיב סגול, אלא סגולה שמה כדאיתא לעיל, בתר זרקא, מ\"ט זרקא, כשמו כן הוא דהוא נזרק כגון דבר הנזרק ובתריה אתיא סגולת מלכים והמדינות:",
+      "english": "Rabbi Amorai sat and expounded: What is the meaning of what is written, segol? Rather, its name is segulah, as stated above, following zarqa. Why zarqa? As its name indicates: it is thrown, like a thing that is thrown; afterward comes “the treasure of kings and provinces.”"
+    },
+    {
+      "id": "p02",
+      "hebrew": "ומ\"ט זרקא, דכתיב (יחזקאל ג' מב) ברוך כבוד ה' ממקומו, מכלל דליכא דידע את מקומו, ואמרינן שם אתגא ואתיא לראש קונה, דכתיב (בראשית י\"ד יט) קונה שמים וארץ, וכד אזלא הוי כזרקא וסגולה אבתריה והוי בראש כל אותיות:",
+      "english": "And why zarqa? For it is written, “Blessed is the glory of the Lord from His place”—implying that no one knows His place. We say there: [it goes] to the crown and comes to the head of the Possessor, as it is written, “Possessor of heaven and earth.” When it goes, it is like zarqa; segulah follows it, and it is at the head of all the letters."
+    },
+    {
+      "id": "p03",
+      "hebrew": "ומאי טעמא היא בסוף התיבה ואינה בראשה, ללמדך שאותה תגא עולה עד למעלה למעלה, ומאי משמע דהאי תגא אבן יקרה היא מכוללת ומעוטרת דכתיב (תהלים קי\"ח כב) אבן מאסו הבונים היתה לראש פנה, ועולה עד המקום אשר נחצבה ממנו דכתיב (בראשית מ\"ט כד) משם רועה אבן ישראל.",
+      "english": "And why is it at the end of the word rather than at its beginning? To teach that this crown ascends higher and higher. What indicates that this crown is a precious stone, adorned and crowned? For it is written, “The stone that the builders rejected became the cornerstone.” It ascends to the place from which it was hewn, as it is written, “From there is the Shepherd, the Stone of Israel.”"
+    }
+  ],
+  "editorialNotes": [
+    "[Hebrew witness: Torat Emet Sefer HaBahir, supplied by Sefaria; its retained version metadata marks the Hebrew Public Domain. English is newly translated here.]",
+    "[Vocalization is not supplied. The isolated terminal מא in the digital witness is omitted as a section numeral, not translated as part of the argument. Segol and zarqa are names of cantillation signs; segulah means treasure or prized possession.]",
+    "[An additional complete primary-text transcription was read in the Grimoar witness (Windows-1255). Its §§89–91 agree in the throwing/crown/stone sequence, including its inherited verse locator. The witness prints Ezekiel 3:42; the quoted verse is Ezekiel 3:12. No independent print or manuscript collation of these sections is claimed.]"
+  ],
+  "limitations": [
+    "[The digital witness prints Ezekiel 3:42; the quoted words are Ezekiel 3:12. The inherited locator is retained in Hebrew rather than silently corrected.]",
+    "[The supplied words in square brackets translate the elliptical Aramaic clause; they do not establish a different Hebrew reading.]",
+    "[The throwing/zarqa allusion is located. Its application to a trace and the hand’s force is distinguished from the Bahir’s actual wording; no verbatim Bahir statement of that whole mechanism is claimed.]"
+  ]
+}

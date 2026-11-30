@@ -1,0 +1,28 @@
+{
+  "id": "scripture-ezekiel-1-28",
+  "aliases": [
+    "ch46-ezekiel1-rainbow"
+  ],
+  "title": "Ezekiel 1:28",
+  "author": "scripture",
+  "authorName": "Tanakh · Hebrew Bible",
+  "workHebrew": "יחזקאל",
+  "workEnglish": "Ezekiel",
+  "locatorHebrew": "יחזקאל א׳:כ״ח",
+  "locatorEnglish": "Ezekiel 1:28",
+  "url": "https://www.sefaria.org/Ezekiel.1.28",
+  "status": "Biblical source; the later Chassidic interpretation retains its separate authorship.",
+  "scope": "Complete cited verse, with its clauses preserved. The verse is the source of the cited expression; the accompanying lesson explains the specific later use.",
+  "relation": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "כְּמַרְאֵ֣ה הַקֶּ֡שֶׁת אֲשֶׁר֩ יִהְיֶ֨ה בֶעָנָ֜ן בְּי֣וֹם הַגֶּ֗שֶׁם כֵּ֣ן מַרְאֵ֤ה הַנֹּ֙גַהּ֙ סָבִ֔יב ה֕וּא מַרְאֵ֖ה דְּמ֣וּת כְּבוֹד־יְהֹוָ֑ה וָֽאֶרְאֶה֙ וָאֶפֹּ֣ל עַל־פָּנַ֔י וָאֶשְׁמַ֖ע ק֥וֹל מְדַבֵּֽר׃",
+      "english": "Like the appearance of the rainbow in a cloud on a rainy day, so was the appearance of the radiance all around. This was the appearance of the likeness of the Lord’s glory. When I saw it, I fell on my face and heard a voice speaking."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew witness: Miqra according to the Masorah (MAM), accessed through Sefaria. The digital Hebrew edition is identified by Sefaria as CC BY-SA. The English here is newly translated for this study."
+  ],
+  "limitations": []
+}

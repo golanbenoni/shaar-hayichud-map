@@ -1,0 +1,29 @@
+{
+  "id": "remaining-middle-pardes-peace-three-aspects",
+  "aliases": [],
+  "title": "Why Keter is called peace",
+  "author": "classical",
+  "authorName": "Rabbi Moshe Cordovero",
+  "workHebrew": "פרדס רמונים",
+  "workEnglish": "Pardes Rimonim",
+  "locatorHebrew": "שער כג, ערכי הכינויים, פרק כא, ערך שלום",
+  "locatorEnglish": "Gate 23, Names and Epithets, chapter 21, entire entry “Shalom”",
+  "url": "https://www.sefaria.org/Pardes_Rimmonim.23.21.43",
+  "status": "Primary Hebrew digital witness; English newly translated.",
+  "scope": "The entire independent dictionary entry Shalom. The following entry begins another epithet; no continuation of this explanation is omitted.",
+  "relation": "Direct evidence that Pardes attributes three aspects and mediation to Keter; it does not identify those aspects as exclusively external Keter or state that Keter-of-Keter is undivided.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "שלום נקרא הכתר בסוד ג' בחינות שבו שהם גדולה גבורה ת\"ת, חד\"ר. וע\"ש השלום המתווך בין הקצוות האלה נקרא שלום. וג\"כ יתיחס השם הזה ביסוד וביארו בזהר פ' מקץ (דף קצ\"ג ע\"ב) הטעם כי בהיות הברית מקבל הל\"ב נתיבות העליונים הנשפעים מלמעלה אל המלכות כנודע ובהיות המלכות מתלהטת בכח הדין אז הוא מקבל הנתיבות ההם ומשפיעם למלכות ומשקיט כח דינה אז נקרא שלום שמשלים הדין. ובתיקונים (תקונא כ\"א דף מד ע\"ב) פירש שהם ב' שלומים, שלום מצד הבינה ה' עלאה והוא הת\"ת, ושלום מצד המלכות ה' תתאה והוא היסוד. נמצאו שניהם היסוד והת\"ת נקראים שלום. ואפשר שהת\"ת נקרא שלום מן הטעם שפי' ביסוד כי כדרך היסוד אל המלכות כן דרך הת\"ת אל הבינה בסוד הדעת (ע' בעס\"ר):",
+      "english": "Keter is called “peace” [shalom] by virtue of its three aspects: Gedulah, Gevurah, and Tiferet—kindness, judgment, and mercy. It is called peace because of the peace that mediates between these extremes. This name also applies to Yesod. The Zohar, Miketz 193b, explains why: when the covenant receives the thirty-two higher paths flowing from above into Malchut, as is known, and Malchut is aflame with the power of judgment, it receives those paths, transmits them to Malchut, and stills the power of its judgment. It is then called peace, because it brings judgment to peace. Tikkun 21,44b, explains that there are two instances of peace: peace from Binah, the upper heh, which is Tiferet, and peace from Malchut, the lower heh, which is Yesod. Thus both Yesod and Tiferet are called peace. It is possible that Tiferet is called peace for the reason explained concerning Yesod: as Yesod relates to Malchut, so Tiferet relates to Binah through Daat. [See בעס״ר; the abbreviation is left unexpanded.]"
+    }
+  ],
+  "editorialNotes": [
+    "Abbreviations חד״ר are expanded as kindness, judgment, and mercy. The final cross-reference בעס״ר is retained without an unverified expansion."
+  ],
+  "limitations": [
+    "This digital witness has not been collated here against an early printed Pardes.",
+    "The concluding suggestion is explicitly tentative (ואפשר), not an established identification."
+  ]
+}

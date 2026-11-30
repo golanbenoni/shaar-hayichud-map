@@ -1,0 +1,29 @@
+{
+  "id": "resolution-chagigah-fire-water",
+  "aliases": [],
+  "title": "The heavens made from mixed fire and water",
+  "author": "classical",
+  "authorName": "Babylonian Talmud",
+  "workHebrew": "חגיגה",
+  "workEnglish": "חגיגה",
+  "locatorHebrew": "תלמוד בבלי, חגיגה יב ע״א; מאי שמים",
+  "locatorEnglish": "Babylonian Talmud, Chagigah 12a:19, the explanation of shamayim",
+  "url": "https://www.sefaria.org/Chagigah.12a.19",
+  "status": "primary text; digital witness, not a critical edition",
+  "scope": "The complete local question and two explanations of the word shamayim, concluding with the making of the firmament. The preceding argument asks which was created first, heaven or earth; the next paragraph opens Rabbi Yishmael’s separate question about את.",
+  "relation": "This is the direct verbal parallel for the base phrase about mixing fire and water. It complements, rather than replaces, Sefer Yetzirah’s balance-and-mediation argument. The Rashab’s later discussion distinguishes real interinclusion from a mere mixture.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "מאי שמים א\"ר יוסי בר חנינא ששם מים במתניתא תנא אש ומים מלמד שהביאן הקב\"ה וטרפן זה בזה ועשה מהן רקיע",
+      "english": "What is meant by shamayim, “heavens”? Rabbi Yose bar Hanina said: “For water is there” [sham mayim]. In a baraita it was taught: “Fire and water” [esh u-mayim]. This teaches that the Holy One, blessed be He, brought them and mixed them into one another, and made the firmament from them."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew/Aramaic transcription: Wikisource Talmud Bavli, supplied by Sefaria, explicitly licensed CC BY-SA in the retained primary response. Attribution to Wikisource contributors and Sefaria is retained. English is newly translated here and offered under the same CC BY-SA terms for this unit. The earlier vocalized response remains research evidence only."
+  ],
+  "limitations": [
+    "The Talmud says וטרפן זה בזה; it does not contain the full wording ובללן. Both the changed attribution and the residual wording difference should remain explicit."
+  ],
+  "publicationAttribution": "Hebrew/Aramaic: Wikisource Talmud Bavli, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

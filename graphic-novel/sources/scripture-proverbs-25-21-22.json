@@ -1,0 +1,33 @@
+{
+  "id": "scripture-proverbs-25-21-22",
+  "aliases": [
+    "ch22-enemy"
+  ],
+  "title": "Proverbs 25:21-22",
+  "author": "scripture",
+  "authorName": "Tanakh · Hebrew Bible",
+  "workHebrew": "משלי",
+  "workEnglish": "Proverbs",
+  "locatorHebrew": "משלי כ״ה:כ״א–כ״ב",
+  "locatorEnglish": "Proverbs 25:21-22",
+  "url": "https://www.sefaria.org/Proverbs.25.21-22",
+  "status": "Biblical source; the later Chassidic interpretation retains its separate authorship.",
+  "scope": "Complete cited verse range, with its clauses preserved. The verse is the source of the cited expression; the accompanying lesson explains the specific later use.",
+  "relation": "Both Hebrew verses were read: feeding a hungry enemy and the following burning-coals wording. Verification does not independently endorse the book’s particular judgment/benefit interpretation.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "אִם־רָעֵ֣ב שֹׂ֭נַאֲךָ הַאֲכִלֵ֣הוּ לָ֑חֶם וְאִם־צָ֝מֵ֗א הַשְׁקֵ֥הוּ מָֽיִם׃",
+      "english": "If your enemy is hungry, feed him bread; if he is thirsty, give him water."
+    },
+    {
+      "id": "p02",
+      "hebrew": "כִּ֤י גֶחָלִ֗ים אַ֭תָּה חֹתֶ֣ה עַל־רֹאשׁ֑וֹ וַ֝יהֹוָ֗ה יְשַׁלֶּם־לָֽךְ׃",
+      "english": "For you will heap burning coals upon his head, and the Lord will repay you."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew witness: Miqra according to the Masorah (MAM), accessed through Sefaria. The digital Hebrew edition is identified by Sefaria as CC BY-SA. The English here is newly translated for this study."
+  ],
+  "limitations": []
+}

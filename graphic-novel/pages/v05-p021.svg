@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536" role="img">
+<title>v05-p021 — What Holds Us</title>
+<style>@import url("../fonts.css");</style><rect width="1024" height="1536" fill="#fffefb"/>
+<g id="v05-s28-p001" data-panel-id="v05-s28-p001" data-lettering-box="26,20,972,244"><title>Maya lays two repair tickets side by side. Both say spine repair; one is completed, while the other book lies disassembled with hidden damage. Include eli, noa in the scene or place their dialogue clearly from the adjacent work area.</title>
+<rect x="3" y="3" width="1018" height="1530" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg x="10.0" y="306" width="1004.0" height="669.3333333333334" viewBox="0 0 768 512" preserveAspectRatio="xMidYMid meet" overflow="hidden"><image href="../art/a8d684fb15061d83351c29c1.jpg" width="1536" height="1024"/>
+<text x="305.0" y="435.0" font-family="GN Sans,Noto Sans,GN Hebrew,Noto Sans Hebrew,sans-serif" font-size="20.0" direction="ltr" text-anchor="start" fill="#20271f" style="unicode-bidi:plaintext">Spine</text>
+<text x="305.0" y="459.0" font-family="GN Sans,Noto Sans,GN Hebrew,Noto Sans Hebrew,sans-serif" font-size="20.0" direction="ltr" text-anchor="start" fill="#20271f" style="unicode-bidi:plaintext">repair</text>
+<text x="425.0" y="435.0" font-family="GN Sans,Noto Sans,GN Hebrew,Noto Sans Hebrew,sans-serif" font-size="20.0" direction="ltr" text-anchor="start" fill="#20271f" style="unicode-bidi:plaintext">Spine</text>
+<text x="425.0" y="459.0" font-family="GN Sans,Noto Sans,GN Hebrew,Noto Sans Hebrew,sans-serif" font-size="20.0" direction="ltr" text-anchor="start" fill="#20271f" style="unicode-bidi:plaintext">repair</text>
+</svg>
+<g class="gn-native-lettering" data-panel-lettering="v05-s28-p001">
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="0" data-speaker="maya">
+<path d="M 212 28 H 812 Q 831 28 831 47 V 67.56 Q 831 86.56 812 86.56 H 523.229 L 517.229 98.56 L 511.229 86.56 H 212 Q 193 86.56 193 67.56 V 47 Q 193 28 212 28 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="205" y="71" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="205" y="67">These can’t stay the same job on the price sheet.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="1" data-speaker="eli">
+<path d="M 351 106.56 H 673 Q 692 106.56 692 125.56 V 146.12 Q 692 165.12 673 165.12 H 670 L 667.902 176.468 L 658 165.12 H 351 Q 332 165.12 332 146.12 V 125.56 Q 332 106.56 351 106.56 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="344" y="149.56" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="344" y="145.56">They’re both spine repairs.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="2" data-speaker="noa">
+<path d="M 200 185.12 H 824 Q 843 185.12 843 204.12 V 224.68 Q 843 243.68 824 243.68 H 230.396 L 224.396 255.68 L 218.396 243.68 H 200 Q 181 243.68 181 224.68 V 204.12 Q 181 185.12 200 185.12 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="193" y="228.12" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="193" y="224.12">The phrase is doing an ambitious amount of work.</tspan>
+</text>
+</g>
+</g>
+</g>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536" role="img">
+<title>v03-p025-02 — What Holds Us</title>
+<style>@import url("../fonts.css");</style><rect width="1024" height="1536" fill="#fffefb"/>
+<g id="v03-s18-p015" data-panel-id="v03-s18-p015" data-lettering-box="26,20,972,303"><title>Eli returns from the stairs with the complete bank statement. He sets it in the center of the table and takes his hands away. The final panel is wide enough to include everyone’s different expression.</title>
+<rect x="3" y="3" width="1018" height="1530" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg x="10.000000000000057" y="365" width="1003.9999999999999" height="663.1193633952254" viewBox="7 519 754 498" preserveAspectRatio="xMidYMid meet" overflow="hidden"><image href="../art/679d58a0e8eb6b328c20db46.jpg" width="1536" height="1024"/>
+<text x="348.0" y="877.0" font-family="GN Sans,Noto Sans,GN Hebrew,Noto Sans Hebrew,sans-serif" font-size="20.0" direction="ltr" text-anchor="start" fill="#20271f" style="unicode-bidi:plaintext">Statement</text>
+</svg>
+<g class="gn-native-lettering" data-panel-lettering="v03-s18-p015">
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="0" data-speaker="eli">
+<path d="M 425.5 28 H 598.5 Q 617.5 28 617.5 47 V 75.56 Q 617.5 94.56 598.5 94.56 H 543.3 L 537.3 106.56 L 531.3 94.56 H 425.5 Q 406.5 94.56 406.5 75.56 V 47 Q 406.5 28 425.5 28 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="422.5" y="71" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="422.5" y="71">This is all of it.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="1" data-speaker="maya">
+<path d="M 429 120.56 H 595 Q 614 120.56 614 139.56 V 168.12 Q 614 187.12 595 187.12 H 592 L 591.031 198.014 L 580 187.12 H 429 Q 410 187.12 410 168.12 V 139.56 Q 410 120.56 429 120.56 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="426" y="163.56" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="426" y="163.56">Let us read it.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-caption" data-kind="caption" data-entry-indices="2">
+<rect x="34" y="213.12" width="956" height="101.12" fill="#fffdf7" stroke="#a8ad9f" stroke-width="1.2"/>
+<text class="gn-balloon-text" x="50" y="256.12" font-family="&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="50" y="256.12">Noa put the date at the top of a new page. This time, the first thing they</tspan>
+<tspan x="50" y="290.68">did was look together.</tspan>
+</text>
+</g>
+</g>
+</g>
+</svg>

@@ -1,0 +1,28 @@
+{
+  "id": "scripture-exodus-23-21",
+  "aliases": [
+    "ch52-exodus23"
+  ],
+  "title": "Exodus 23:21",
+  "author": "scripture",
+  "authorName": "Tanakh · Hebrew Bible",
+  "workHebrew": "שמות",
+  "workEnglish": "Exodus",
+  "locatorHebrew": "שמות כ״ג:כ״א",
+  "locatorEnglish": "Exodus 23:21",
+  "url": "https://www.sefaria.org/Exodus.23.21",
+  "status": "Biblical source; the later Chassidic interpretation retains its separate authorship.",
+  "scope": "Complete cited verse, with its clauses preserved. The verse is the source of the cited expression; the accompanying lesson explains the specific later use.",
+  "relation": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "הִשָּׁ֧מֶר מִפָּנָ֛יו וּשְׁמַ֥ע בְּקֹל֖וֹ אַל־תַּמֵּ֣ר בּ֑וֹ כִּ֣י לֹ֤א יִשָּׂא֙ לְפִשְׁעֲכֶ֔ם כִּ֥י שְׁמִ֖י בְּקִרְבּֽוֹ׃",
+      "english": "Be on your guard before him and listen to his voice. Do not defy him, for he will not pardon your transgression, because My name is within him."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew witness: Miqra according to the Masorah (MAM), accessed through Sefaria. The digital Hebrew edition is identified by Sefaria as CC BY-SA. The English here is newly translated for this study."
+  ],
+  "limitations": []
+}

@@ -1,0 +1,28 @@
+{
+  "id": "scripture-joshua-2-12",
+  "aliases": [
+    "ch35-truth-sign"
+  ],
+  "title": "Joshua 2:12",
+  "author": "scripture",
+  "authorName": "Tanakh · Hebrew Bible",
+  "workHebrew": "יהושע",
+  "workEnglish": "Joshua",
+  "locatorHebrew": "יהושע ב׳:י״ב",
+  "locatorEnglish": "Joshua 2:12",
+  "url": "https://www.sefaria.org/Joshua.2.12",
+  "status": "Biblical source; the later Chassidic interpretation retains its separate authorship.",
+  "scope": "Complete cited verse, with its clauses preserved. The verse is the source of the cited expression; the accompanying lesson explains the specific later use.",
+  "relation": "Partially checked only: the complete Hebrew Joshua 2:12 was read and confirms ונתתם לי אות אמת. The Zohar interpretation identifying the sign with vav was not independently checked, so the compound reference remains unresolved.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "וְעַתָּ֗ה הִשָּֽׁבְעוּ־נָ֥א לִי֙ בַּֽיהֹוָ֔ה כִּֽי־עָשִׂ֥יתִי עִמָּכֶ֖ם חָ֑סֶד וַעֲשִׂיתֶ֨ם גַּם־אַתֶּ֜ם עִם־בֵּ֤ית אָבִי֙ חֶ֔סֶד וּנְתַתֶּ֥ם לִ֖י א֥וֹת אֱמֶֽת׃",
+      "english": "Now, please swear to me by the Lord: since I have acted kindly toward you, you too will act kindly toward my father’s household, and give me a trustworthy sign."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew witness: Miqra according to the Masorah (MAM), accessed through Sefaria. The digital Hebrew edition is identified by Sefaria as CC BY-SA. The English here is newly translated for this study."
+  ],
+  "limitations": []
+}

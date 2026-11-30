@@ -1,0 +1,51 @@
+{
+  "id": "resolution-zohar-two-feminine-configurations",
+  "aliases": [],
+  "title": "The two feminine configurations distinguished by Solomon",
+  "author": "classical",
+  "authorName": "Zohar; traditionally attributed to Rabbi Shimon bar Yochai",
+  "workHebrew": "ספר הזהר",
+  "workEnglish": "Zohar",
+  "locatorHebrew": "אדרא זוטא, האזינו; ביאור בינה ותבונה ושתי הנוקבאות; פרק יט בפיסוק הדיגיטלי",
+  "locatorEnglish": "Idra Zuta, Haazinu, digital chapter 19:9–14, Binah, Tevunah and the two feminine configurations",
+  "url": "https://www.sefaria.org/Zohar,_Idra_Zuta.19",
+  "status": "primary text; digital witness, not a critical edition",
+  "scope": "Complete subargument on Binah/Tevunah and the two feminine configurations, from the holy-name framework through Solomon’s two descriptions and the explicit distinction of the two terms. The following paragraph develops father, mother, and son as Chochmah, Binah, and Daat, with their inheritance; the wider discourse continues.",
+  "relation": "Locates the underlying statement behind section 37’s shortened “Solomon explained two females.” The primary passage explicitly distinguishes the two hehs, the higher mother and lower bride, and their differing modes of union. The Leah/Rachel and thought/speech identifications are the base author’s explanatory mapping.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "כְּלָלָא דְּכֹלָּא, שְׁמָא קַדִּישָׁא. עַד הַשְׁתָּא רָמִיזְנָא, וְלָא אֲמֵינָא כָּל אִלֵּין יוֹמִין. וְהָאִידָּנָא מִתְגַּלְּפִין סִטְרִין, י', כָּלִיל בְּהַאי חָכְמָה. ה' דָּא אִימָּא, וְקָרֵינָן בִּינָה. ו\"ה, אִלֵּין תְּרֵין בְּנִין, דְּמִתְעַטְּרָן מֵאִימָּא. וְהָא תָּנֵינָן, דְּבִינָה אִתְכְּלִיל מִכֹּלָּא. יוֹ\"ד דְּמִתְחַבְּרָא בְּאִימָּא, וּמַפְּקִין בֵּ\"ן. וְהַיְינוּ בִּינָה, אָ\"ב וָאֵ\"ם דְּאִינּוּן י\"ה, בֵּן בְּגַוַּויְיהוּ.",
+      "english": "The all-embracing principle is the holy name. Until now, throughout these days, I hinted but did not state it. Today the aspects are being engraved: yud is included in this Chochmah; heh is Imma, whom we call Binah; vav–heh are the two children crowned by Imma. We learned that Binah includes everything: yud joins Imma and they bring forth a son. Thus Binah is father and mother, yud–heh, with a son within them."
+    },
+    {
+      "id": "p02",
+      "hebrew": "הַשְׁתָּא אִית לְאִסְתַּכְּלָא, בִּינָה, וְאִקְרֵי תְּבוּנָה, אֲמַאי אִקְרֵי תְּבוּנָה, וְלָא בִּינָה. אֶלָּא תְּבוּנָה אִקְרֵי, בְּשַׁעֲתָא דְּיַנְקָא לִתְרֵין בְּנִין, בֵּ\"ן וּבַ\"ת, דְּאִינּוּן ו\"ה, וְהַהִיא שַׁעֲתָא אִקְרֵי תְּבוּנָה. דְּכֹלָּא כָּלִיל בְּאִלֵין אַתְוָון, בֵּ\"ן וּבַ\"ת, אִינּוּן ו\"ה. וְכֹלָּא חַד כְּלָלָא, וְהַיְינוּ תְּבוּנָה.",
+      "english": "Now consider: it is Binah, yet is called Tevunah. Why Tevunah rather than Binah? It is called Tevunah when it nurses the two children, son [ben] and daughter [bat], vav–heh. At that time it is called Tevunah, for everything is included in these letters: son and daughter, vav–heh. All is one inclusive whole; this is Tevunah."
+    },
+    {
+      "id": "p03",
+      "hebrew": "בְּסִפְרָא דְּרַב הַמְנוּנָא סָבָא אָמַר, דִּשְׁלֹמֹה מַלְכָּא, תִּקּוּנָא קַדְמָאָה דְּגַלֵּי וְאָמַר, (שיר השירים א׳:ט״ו) הִנָּךְ יָפָה רַעְיָתִי מֵהַאי הוּא. וְתִקּוּנָא תִּנְיָינָא, אִקְרֵי כַּלָּה, דְּאִיהִי נוּקְבָּא דִּלְתַּתָּא. וְאִינּוּן דְּאַמְרֵי, דְּתַרְוַויְיהוּ לְהַאי נוּקְבָּא דִּלְתַּתָּא אִינּוּן, לָאו הָכִי. דְּהֵ\"א קַדְמָאָה לָא אִקְרֵי כַּלָּה. וְהֵ\"א בַּתְרָאָה, אִקְרֵי כַּלָּה, לְזִמְנִין (ידיען) יְדִיעִין (לזמנין סגיאין). דְּהָא זִמְנִין סַגִּיאִין אִינּוּן, דִּדְכוּרָא לָא אִתְחַבָּר עִמָּהּ, וְאִסְתַּלָּק מִינָּהּ. בְּהַהוּא זִמְנָא כְּתִיב, (ויקרא י״ח:י״ט) וְאֶל אִשָּׁה בְּנִדַּת טוּמְאָתָהּ לֹא תִקְרַב. בְּשַׁעֲתָא דְּאִתְדַכְּאַת נוּקְבָּא, וּדְכוּרָא בָּעֵי לְאִתְחַבְּרָא עִמָּהּ, כְּדֵין אִקְרֵי כַּלָּ\"ה. כְּכַלָּ\"ה מַמָּשׁ אַתְיָיא.",
+      "english": "In Rav Hamnuna Sava’s book it is said that the first configuration Solomon disclosed in “Behold, you are beautiful, my companion” derives from this. The second configuration is called “bride”: the lower feminine. Those who say both concern this lower feminine are mistaken. The first heh is not called bride; the final heh is called bride at certain times (another reading: many times). For often the male does not join her and withdraws from her. Of that time it is written, “Do not approach a woman in the impurity of her separation.” When the feminine is purified and the male wishes to join her, she is called bride: she comes as an actual bride."
+    },
+    {
+      "id": "p04",
+      "hebrew": "(אבל) הַאי אִימָּא, לָא אַפְסִיק רְעוּתָא דְּתַרְוַויְיהוּ לְעָלְמִין, בְּחַד נָפְקִין, בְּחַד שַׁרְיָין. לָא אַפְסִיק דָּא מִן דָּא, וְלָא אִסְתְּלַּק דָּא מִן דָּא. וּבְגִין כָּךְ כְּתִיב וְנָהָר יֹצֵא מֵעֵדֶן, יוֹצֵא תָּדִיר, וְלָא אַפְסִיק. הֲדָא הוּא דִכְתִיב, וּכְמוֹצָא מַיִם אֲשֶׁר לֹא יְכַזְּבוּ מֵימָיו. וּבְגִין כָּךְ כְּתִיב רַעְיָתִי, בִּרְעוּתָא דְּאַחְוָה שַׁרְיָין, בְּאַחֲדוּתָא שְׁלֵימוּתָא (שלימתא). אֲבָל הָכָא אִקְרֵי כַּלָּה, דְּכַד אָתָא דְּכוּרָא לְאִתְחַבְּרָא עִמָּהּ, הִיא כַּלָּה, כְּכַלָּה אִיהִי אַתְיָיא מַמָּשׁ.",
+      "english": "But with this mother, the will of the two never ceases. They emerge together and dwell together; one never separates or withdraws from the other. Therefore it says, “A river goes out from Eden”: it continually goes out, never ceasing, as in “Like a spring of water whose waters do not fail.” Therefore she is called “my companion”: they dwell in loving companionship, in complete unity. Here, however, she is called bride: when the male comes to join her, she is bride and comes as an actual bride."
+    },
+    {
+      "id": "p05",
+      "hebrew": "וּבְגִין כָּךְ, תְּרֵי (ויחי רמ\"ב) תִּקּוּנִין דְּנוּקְבֵי פָּרִישׁ שְׁלֹמֹה. תִּקּוּנָא דְּקַדְמֵיתָא סְתִימָא, בְּגִין דְּאִיהִי סְתִימָא. וְתִקּוּנָא תִּנְיָינָא פָּרִישׁ יַתִּיר, וְלָא סָתִים כּוּלֵי הַאי. וּלְבָתַר תַּלְיָא כָּל שְׁבָחָא בְּהַהִיא דִּלְעֵילָּא. דִּכְתִּיב, (שיר השירים ו׳:ט׳) אַחַת הִיא לְאִמָּהּ בָּרָה הִיא לְיוֹלַדְתָּהּ. וּבְגִין דְּאִיהִי אִימָּא מִתְעַטְּרָא בְּעִטְרָא דְּכַלָּה, וּרְעוּתָא דְּיוֹ\"ד לָא אַפְסִיק מִנָּהּ לְעָלְמִין, אִתְיְהִיב בִּרְשׁוּתָהּ כָּל חֵירוּ דְּעַבְדִין. כָּל חֵירוּ דְּכֹלָּא. כָּל חֵירוּ דְּחַיָיבַיָּא, לְדַכָּאָה לְכֹלָּא. דִּכְתִּיב, (ויקרא ט״ז:ל׳) כִּי בַיוֹם הַזֶּה יְכַפֵּר עֲלֵיכֶם. וּכְתִיב (ויקרא כ\"ה:י') וְקִדַּשְׁתֶּם אֵת שְׁנַת הַחֲמִשִּׁים שָׁנָה יוֹבֵל הִיא. מַאי יוֹבֵל. כְּמָה דְאַתְּ אָמֵר (ירמיהו י״ז:ח׳) וְעַל יוּבַל יְשַׁלַּח שָׁרָשָׁיו. מִשּׁוּם הַהוּא נָהָר דְּאָתֵי וְנָגִיד וְנָפִיק, וְאָתֵי תָּדִיר, וְלָא פָּסִיק.",
+      "english": "Therefore Solomon distinguished two configurations of the feminine. The first configuration is concealed, because she is concealed. He explained the second more fully; it is not so concealed. Afterward he made all praise depend upon the one above: “She is one to her mother, pure to her who bore her.” Since Imma is crowned with the bride’s crown and yud’s will never ceases from her, all freedom of slaves is placed under her authority—all freedom, including freedom for sinners, to purify everyone. As it says, “On this day he shall atone for you,” and “You shall sanctify the fiftieth year; it is Jubilee.” What is yovel, Jubilee? As in “By a stream [yuval] it sends out its roots”: because of that river which comes, flows and goes out continually without ceasing."
+    },
+    {
+      "id": "p06",
+      "hebrew": "כְּתִיב  (משלי ב׳:ג׳) כִּי אִם לַבִּינָה תִקְרָא לַתְּבוּנָה תִּתֵּן קוֹלֶךָ. כֵּיוָן דְּאָמַר כִּי אִם לַבִּינָה תִּקְרָא, אֲמַאי לַתְּבוּנָה. אֶלָּא כֹּלָּא כְּמָה דַּאֲמֵינָא. הֵי מִנַּיְיהוּ עִלָּאָה. בִּינָה עִלָּאָה מִתְּבוּנָה. בִּינָה אָב וָאֵם וּבֵן. י\"ה: אָב וָאֵם, וּבֵן בְּגַוַּויְיהוּ. תְּבוּנָה: כֹּלָּא כְּלָלָא דִּבְנִין, בֵּן וּבַת, ו\"ה. וְלָא אִשְׁתְּכַח אָב וָאֵם, אֶלָּא בּאִימָּא דּאִימָּא וַדַּאי (ס\"א בבינה. ובתבונה ודאי אימא) רְבִיעָא עָלַיְיהוּ, וְלָא אִתְגַּלְיָיא. אִשְׁתְּכַח דִּכְלָלָא דִּתְרֵין בְּנִין, אִקְרֵי תְּבוּנָה. וּכְלָלָא דְּאָב אֵם וּבֵן, אִקְרֵי בִּינָה. וְכַד בָּעֵי לְאַכְלְלָא כֹּלָּא, בְּהַאי אִתְכְּלִיל.",
+      "english": "It is written, “For if you call to Binah, give your voice to Tevunah.” Having said “if you call to Binah,” why mention Tevunah? Everything is as we have said. Which is higher? Binah is higher than Tevunah. Binah is father, mother and son: yud–heh are father and mother, with son within them. Tevunah includes the children, son and daughter, vav–heh. Father and mother are not present there, except in the mother: the mother certainly rests over them and is not revealed (another reading: “in Binah; and in Tevunah certainly the mother”). Thus the inclusion of the two children is called Tevunah, and that of father, mother and son is called Binah. When one wishes to include everything, it is included in this."
+    }
+  ],
+  "editorialNotes": [],
+  "limitations": [
+    "The primary wording is “two configurations of the feminine,” not the exact shortened phrase תרין נוקבין פריש שלמה. Its symbolic union/purity imagery is historical mystical language, not anatomy. The textual variants concerning Binah and Tevunah remain explicit."
+  ]
+}

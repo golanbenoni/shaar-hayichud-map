@@ -1,0 +1,31 @@
+{
+  "id": "resolution-zohar-binah-hod",
+  "aliases": [],
+  "title": "Binah’s spread through Hod and Yesod’s gathering of all fifty",
+  "author": "classical",
+  "authorName": "Zohar; traditionally attributed to Rabbi Shimon bar Yochai",
+  "workHebrew": "ספר הזהר",
+  "workEnglish": "Zohar",
+  "locatorHebrew": "חלק ג, פינחס, רעיא מהימנא, רכג ע״ב; למנצח על השמינית",
+  "locatorEnglish": "III, Pinchas, Ra’ya Mehemna, 223b, the question about the eighth and Hod",
+  "url": "https://www.sefaria.org/Zohar,_Pinchas.36.195-196",
+  "status": "primary text; digital witness, not a critical edition",
+  "scope": "The complete objection about Binah, Moses and Hod and its numerical explanation, ending with the explicit declaration that the question is settled. The next paragraph begins a separate exposition of למנצח and חשמל.",
+  "relation": "Locates the actual formula behind section 36 while preserving its crucial continuation: Yesod receives the fifty gates collectively after their differentiated extension through the five qualities ending in Hod. Thus “only as far as Hod” in the base account concerns a mode of extension, not an absolute absence of any relationship to Yesod.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "אָמַר לֵיהּ שַׁפִּיר קָאַמָרְת, אֲבָל (תהילים י״ב:א׳) לַמְנַצֵּחַ עַל הַשְּׁמִינִית, דְּלָא תָּזוּז נֶצַח מִן הוֹד, דְּאִיהִי סְפִירָה ח', אָמַר לַמְנַצֵּחַ עַל הַשְּׁמִינִית. אָמַר בּוּצִינָא קַדִּישָׁא, אִי הָכִי, בִּינָה דַּרְגָּא דִּילָךְ, וַאֲמַאי אוֹקְמוּהָ וְנִתָּן הַהוֹד לְמֹשֶׁה, שֶׁנֶּאֱמַר (במדבר כ״ז:כ׳) וְנָתַתָּה מֵהוֹדְךָ עָלָיו.",
+      "english": "He said to him: “You have spoken well. But ‘For the conductor, upon the eighth’ means that Netzach must not move away from Hod, the eighth sefirah. Therefore it says, ‘For the conductor, upon the eighth.’” The holy lamp said: “If so, Binah is your level. Why did they explain that Hod was given to Moses, as it says, ‘You shall place some of your hod upon him’?”"
+    },
+    {
+      "id": "p02",
+      "hebrew": "אָמַר לֵיהּ, שַׁפִּיר קָא שָׁאַלְתָּ. ה' סַלְּקָא בְּאָת י', חֲמֵשׁ זִמְנִין עֶשֶׂר, לְחַמְשִׁין תַּרְעִין דְּבִינָה, וְאִתְפַּשְּׁטוּתָא דִּלְהוֹן מֵחֶסֶד עַד הוֹד, הֵן חֲמֵשׁ עַשְׂרָה בְּכָל סְפִירָה, אִינּוּן חַמְשִׁין. וּבְגִין דָּא, מִבִּינָה עַד הוֹד, כֹּלָּא אִתְפַּשְּׁטוּתָא חֲדָא. לְבָתַר אָתָא צַדִּיק, וְנָטִיל כָּל חַמְשִׁין תַּרְעִין בִּלְחוֹדוֹי, לְמֶהֱוִי שָׁקִיל לְכָל חֲמֵשׁ, וְאִתְקְרֵי כָּל, דְּנָטִיל כָּל חַמְשִׁין תַּרְעִין. וְאוֹף הָכִי כַּלָּה, נְטִּילַת לְהוּ כֻּלְּהוּ. אָמַר, כְּעַן וַדַּאי אִתְיָישָׁב מִלָּה עַל בּוּרְיֵיהּ.",
+      "english": "He answered: “You have asked well. Heh rises with the letter yud: five times ten, for the fifty gates of Binah. Their extension is from Chesed through Hod—these are five, with ten in each sefirah, making fifty. Therefore, from Binah through Hod, all is one extension. Afterward the righteous one [tzaddik, Yesod] comes and takes all fifty gates by himself, to equal all five. He is called kol, ‘all,’ because he takes all fifty gates. Likewise the bride [kallah] receives them all.” He said: “Now the matter has certainly been properly settled.”"
+    }
+  ],
+  "editorialNotes": [],
+  "limitations": [
+    "The original explicitly includes Yesod and the bride after the Binah–Hod extension. The later qualification distinguishing direct extension from gathered reception is necessary; the shortened formula alone must not erase that continuation."
+  ]
+}

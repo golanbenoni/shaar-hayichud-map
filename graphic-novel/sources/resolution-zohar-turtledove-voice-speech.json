@@ -1,0 +1,51 @@
+{
+  "id": "resolution-zohar-turtledove-voice-speech",
+  "aliases": [],
+  "title": "The turtledove’s voice joins and completes speech",
+  "author": "classical",
+  "authorName": "Zohar; traditionally attributed to Rabbi Shimon bar Yochai",
+  "workHebrew": "ספר הזהר",
+  "workEnglish": "Zohar",
+  "locatorHebrew": "חלק א, וירא, צז ע״ב; רבי אלעזר פתח",
+  "locatorEnglish": "I, Vayera, 97b, Rabbi Elazar’s exposition of the turtledove’s voice",
+  "url": "https://www.sefaria.org/Zohar,_Vayera.1.7-12",
+  "status": "primary text; digital witness, not a critical edition",
+  "scope": "Rabbi Elazar’s complete local interpretation of the turtledove verse and the opening of Vayera, from circumcision’s change through the question about “to him” to the higher world illuminating the lower. The next paragraph begins Rabbi Abba’s alternative explanation.",
+  "relation": "Identifies the original voice/speech passage invoked by sections 41–42. The wording “divides a word for speaking” provides a real connection to articulation. The later Rashab discussion explicitly cites this folio while explaining mantzepach and distinguishes revealed thought-letters from their essential roots.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "רַבִּי אֶלְעָזָר פָּתַח הַאי קְרָא (בשעתא) בָּתַר דְּאִתְגְּזַר אַבְרָהָם. דְּעַד לָא אִתְגְּזַר לָא הֲוָה מַלִּיל עִמֵּיהּ אֶלָּא מִגּוֹ דַּרְגָּא תַּתָּאָה, וְדַרְגִּין עִלָּאִין לָא הֲווּ קָיְימֵי עַל הַהִיא דַּרְגָּא. כֵּיוָן דְּאִתְגְּזַר מִיָּד הַנִּצָנִים נִרְאוּ בָאָרֶץ אִלֵּין דַּרְגִּין תַּתָּאִין דְּאֲפִיקַת וְאַתְקִינַת הַאי דַּרְגָּא תַּתָּאָה.",
+      "english": "Rabbi Elazar interpreted this verse after Abraham was circumcised. Before his circumcision, He spoke with him only from the lower level, and the higher levels did not rest upon it. Once he was circumcised, immediately “the blossoms appeared in the land”: these are the lower levels that this lower level brought forth and established."
+    },
+    {
+      "id": "p02",
+      "hebrew": "עֵת הַזָּמִיר הִגִּיעַ אִלֵּין עַנְפּוֹי דְּעָרְלָה. וְקוֹל הַתּוֹר נִשְׁמַע בְאַרְצֵנוּ. דָּא קוֹל דְּנָפִיק מִגּוֹ הַהוּא פְּנִימָאָה דְּכֹלָּא וְהַהוּא קוֹל נִשְׁמַע וְדָא קוֹל דְּגָזַר מִלָּה לְמַלָּלָא וְעָבִיד לָהּ שְׁלִימוּ.",
+      "english": "“The time of pruning has arrived”: these are the branches of the foreskin. “The voice of the turtledove is heard in our land”: this is the voice emerging from the inwardness of everything. That voice is heard: it is the voice that divides a word for speaking and brings it to completion."
+    },
+    {
+      "id": "p03",
+      "hebrew": "תָּא חֲזֵי, דְּעַד לָא אִתְגְּזַר אַבְרָהָם לָא הֲוָה עֲלֵיהּ אֶלָּא הַאי דַרְגָּא (כח ב) כִּדְאֲמָרָן, כֵּיוָן (לבתר) דְּאִתְגְּזַר מַה כְּתִיב וַיֵּרָא אֵלָיו יְיָ. לְמַאן, דְּהָא לָא כְּתִיב וַיֵּרָא יְיָ אֶל אַבְרָם. דְּאִי לְאַבְרָם מַאי שְׁבָחָא הָכָא יַתִּיר מִבְּקַדְמִיתָא עַד לָא אִתְגְּזַר דִּכְתִיב וַיֵּרָא יְיָ אֶל אַבְרָם.",
+      "english": "Come and see: before Abraham was circumcised, only this level rested upon him, as we have said. After he was circumcised, what is written? “The Lord appeared to him.” To whom? It does not say, “The Lord appeared to Abram.” If it meant Abram, what additional praise would there be beyond the earlier, pre-circumcision verse, “The Lord appeared to Abram”?"
+    },
+    {
+      "id": "p04",
+      "hebrew": "אֶלָא רָזָא סְתִימָא אִיהוּ, וַיֵּרָא אֵלָיו יְיָ. לְהַהוּא דַרְגָא דְּמַלִּיל עִמֵּיהּ, מַה דְּלָא הֲוָה מִקַּדְמַת דְּנָא עַד דְּלָא אִתְגְּזַר. דְּהַשְׁתָּא אִתְגְּלִי קוֹל וְאִתְחַבַּר בְּדִבּוּר כַּד מַלִּיל עִמֵּיהּ.",
+      "english": "Rather, it is a concealed mystery: “The Lord appeared to him”—to that level which spoke with him, unlike what occurred before his circumcision. Now voice was revealed and joined speech as He spoke with him."
+    },
+    {
+      "id": "p05",
+      "hebrew": "וְהוּא יוֹשֵׁב פֶּתַח הָאֹהֶל. וְהוּא וְלא גָּלֵי מַאן. אֶלָּא הָכָא גָּלֵי חָכְמְתָא דְּכֻלְהוּ דַּרְגִּין שָׁרוּ עַל הַאי דַּרְגָּא תַּתָּאָה בָּתַר דְּאִתְגְּזַר אַבְרָהָם. תָּא חֲזֵי, וַיֵּרָא אֵלָיו יְיָ. דָּא הוּא רָזָא דְּקוֹל דְּאִשְׁתְּמַע דְּאִתְחַבַּר בְּדִבּוּר וְאִתְגְּלִי בֵּיהּ.",
+      "english": "“And he was sitting at the entrance of the tent”: “he,” without revealing who. Here wisdom is disclosed: all the levels rested upon this lower level after Abraham’s circumcision. Come and see: “The Lord appeared to him” is the mystery of audible voice joining speech and being revealed within it."
+    },
+    {
+      "id": "p06",
+      "hebrew": "וְהוּ\"א יוֹשֵׁב פֶּתַח הָאֹהֶל, דָּא עָלְמָא עִלָּאָה דְּקָאִים לְאַנְהָרָא עֲלֵיהּ. כְּחוֹם הַיּוֹם. דְּהָא אִתְנְהִיר יְמִינָא דַּרְגָּא דְאַבְרָהָם אִתְדָּבַּק בֵּיהּ. דָּבָר אַחֵר כְּחוֹם הַיּוֹם בְּשַׁעֲתָא דְּאִתְקְרִיב דַּרְגָּא לְדַרְגָּא בְּתִיאוּבְתָּא דְּדָא לָקֳבֵל דָּא,",
+      "english": "“And HE was sitting at the entrance of the tent”: this is the higher world standing to illuminate it. “In the heat of the day”: the right shone, the level of Abraham joining it. Another explanation: “in the heat of the day” is when level approaches level in the yearning of one toward the other."
+    }
+  ],
+  "editorialNotes": [],
+  "limitations": [
+    "The selected primary passage does not enumerate five organs of articulation or name mantzepach. Those details belong to the later interpretation; the relation is explicit in the Rashab, not a literal quotation of all those details from this Zohar paragraph."
+  ]
+}

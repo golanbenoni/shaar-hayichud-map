@@ -1,0 +1,34 @@
+{
+  "id": "interpretive-berakhot7a-mercy-prayer",
+  "aliases": [],
+  "title": "May Your mercy prevail: the prayer formula in its Talmudic setting",
+  "author": "classical",
+  "authorName": "Sages of the Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, ברכות",
+  "workEnglish": "Babylonian Talmud, Berakhot",
+  "locatorHebrew": "ז, א, תפלת הקב״ה וברכת רבי ישמעאל",
+  "locatorEnglish": "7a, Divine prayer and Rabbi Yishmael’s blessing",
+  "url": "https://www.sefaria.org/Berakhot.7a?lang=he",
+  "status": "Primary Talmudic Hebrew/Aramaic digital witness; no print-scan collation claimed.",
+  "scope": "[Complete initial linked unit: the verse establishing Divine prayer, its formula, Rabbi Yishmael’s matching blessing, and the explicit concluding lesson. The next dictum turns to not appeasing someone during anger.]",
+  "relation": "[Provides an actual rabbinic occurrence of יהי רצון מלפניך linked to mercy overcoming judgment. It does not contain the later interpretation “before the parsa.”]",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "א\"ר יוחנן משום ר' יוסי מנין שהקב\"ה מתפלל שנאמר (ישעיהו נו, ז) והביאותים אל הר קדשי ושמחתים בבית תפלתי תפלתם לא נאמר אלא תפלתי מכאן שהקב\"ה מתפלל. מאי מצלי אמר רב זוטרא בר טוביה אמר רב יה\"ר מלפני שיכבשו רחמי את כעסי ויגולו רחמי על מדותי ואתנהג עם בני במדת רחמים ואכנס להם לפנים משורת הדין.",
+      "english": "Rabbi Yochanan said in the name of Rabbi Yosei: From where do we know that the Holy One, blessed be He, prays? For it is stated (Isaiah 56:7), “I shall bring them to My holy mountain and make them joyful in My house of prayer.” It does not say “their prayer,” but “My prayer.” From here [we learn] that the Holy One, blessed be He, prays. What does He pray? Rav Zutra bar Toviyah said in the name of Rav: “May it be My will that My mercy conquer My anger, that My mercy prevail over My attributes, that I conduct Myself toward My children with the attribute of mercy, and that I act toward them beyond the strict line of justice.”"
+    },
+    {
+      "id": "p02",
+      "hebrew": "תניא א\"ר ישמעאל בן אלישע פעם אחת נכנסתי להקטיר קטורת לפני ולפנים וראיתי אכתריאל יה ה' צבאות שהוא יושב על כסא רם ונשא ואמר לי ישמעאל בני ברכני אמרתי לו יה\"ר מלפניך שיכבשו רחמיך את כעסך ויגולו רחמיך על מדותיך ותתנהג עם בניך במדת הרחמים ותכנס להם לפנים משורת הדין ונענע לי בראשו וקמ\"ל שלא תהא ברכת הדיוט קלה בעיניך",
+      "english": "It was taught: Rabbi Yishmael ben Elisha said: Once I entered the innermost chamber to offer incense, and I saw Akatriel Yah, the Lord of Hosts, seated on a high and exalted throne. He said to me, “Yishmael, My son, bless Me!” I said to Him, “May it be Your will that Your mercy conquer Your anger, that Your mercy prevail over Your attributes, that You conduct Yourself toward Your children with the attribute of mercy, and that You act toward them beyond the strict line of justice.” He nodded His head to me. This teaches us that the blessing of an ordinary person should not be insignificant in your eyes."
+    }
+  ],
+  "editorialNotes": [
+    "[Hebrew/Aramaic transcription: Wikisource Talmud Bavli, supplied by Sefaria, licensed CC BY-SA. Attribution to Wikisource contributors and Sefaria is retained; this edition uses unvocalized text. English is newly translated here and is offered under the same CC BY-SA terms for this unit.]"
+  ],
+  "limitations": [
+    "[This is a concrete occurrence of a widespread prayer formula, not identification of a unique prayer intended by Shaar Hayichud.]"
+  ],
+  "publicationAttribution": "Hebrew/Aramaic: Wikisource Talmud Bavli, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

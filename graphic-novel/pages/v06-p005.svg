@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536" role="img">
+<title>v06-p005 — What Holds Us</title>
+<style>@import url("../fonts.css");</style><rect width="1024" height="1536" fill="#fffefb"/>
+<g id="v06-s32-p014" data-panel-id="v06-s32-p014" data-lettering-box="26,20,972,244"><title>Eli stands beside Maya’s formal workshop plan. Yosef is still on the phone in the background.</title>
+<rect x="3" y="3" width="1018" height="1530" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg x="10.0" y="306" width="1004.0" height="669.3333333333334" viewBox="0 0 768 512" preserveAspectRatio="xMidYMid meet" overflow="hidden"><image href="../art/f290adda40d3e9a421258bd0.jpg" width="1536" height="1024"/>
+</svg>
+<g class="gn-native-lettering" data-panel-lettering="v06-s32-p014">
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="0" data-speaker="eli">
+<path d="M 121 28 H 903 Q 922 28 922 47 V 67.56 Q 922 86.56 903 86.56 H 695.792 L 689.792 98.56 L 683.792 86.56 H 121 Q 102 86.56 102 67.56 V 47 Q 102 28 121 28 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="114" y="71" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="114" y="67">It says where every machine goes. I still don’t know where I go.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="1" data-speaker="maya">
+<path d="M 374 106.56 H 650 Q 669 106.56 669 125.56 V 146.12 Q 669 165.12 650 165.12 H 465.708 L 459.708 177.12 L 453.708 165.12 H 374 Q 355 165.12 355 146.12 V 125.56 Q 355 106.56 374 106.56 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="367" y="149.56" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="367" y="145.56">Tell me what’s missing.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="2" data-speaker="eli">
+<path d="M 455 185.12 H 569 Q 588 185.12 588 204.12 V 224.68 Q 588 243.68 569 243.68 H 566 L 565.706 254.236 L 554 243.68 H 455 Q 436 243.68 436 224.68 V 204.12 Q 436 185.12 455 185.12 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="448" y="228.12" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="448" y="224.12">I’m trying.</tspan>
+</text>
+</g>
+</g>
+</g>
+</svg>

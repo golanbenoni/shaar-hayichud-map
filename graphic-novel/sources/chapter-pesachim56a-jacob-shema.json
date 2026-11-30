@@ -1,0 +1,31 @@
+{
+  "id": "chapter-pesachim56a-jacob-shema",
+  "aliases": [],
+  "title": "Jacob, his sons, and the whispered blessing",
+  "author": "classical",
+  "authorName": "Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, פסחים",
+  "workEnglish": "Babylonian Talmud, Pesachim",
+  "locatorHebrew": "נו,א, שמע ישראל וברוך שם",
+  "locatorEnglish": "56 a:7–8",
+  "url": "https://www.sefaria.org/Pesachim.56a",
+  "status": "Primary authorial text; the later Chassidic application remains separately attributed.",
+  "scope": "The complete Jacob-and-sons account and the resulting liturgical dilemma, institution, and princess comparison. Ends before the separate report about public recitation in response to sectarians.",
+  "relation": "Provides the complete relevant primary argument for the cited expression. The Chassidic interpretation is distinguished from the source’s own wording.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "דְּאָמַר רַבִּי שִׁמְעוֹן בֶּן לָקִישׁ: ״וַיִּקְרָא יַעֲקֹב אֶל בָּנָיו וַיֹּאמֶר הֵאָסְפוּ וְאַגִּידָה לָכֶם״. בִּיקֵּשׁ יַעֲקֹב לְגַלּוֹת לְבָנָיו קֵץ הַיָּמִין, וְנִסְתַּלְּקָה מִמֶּנּוּ שְׁכִינָה. אָמַר: שֶׁמָּא חַס וְשָׁלוֹם יֵשׁ בְּמִטָּתִי פְּסוּל, כְּאַבְרָהָם שֶׁיָּצָא מִמֶּנּוּ יִשְׁמָעֵאל, וְאָבִי יִצְחָק שֶׁיָּצָא מִמֶּנּוּ עֵשָׂו? אָמְרוּ לוֹ בָּנָיו: ״שְׁמַע יִשְׂרָאֵל, ה׳ אֱלֹהֵינוּ ה׳ אֶחָד״. אָמְרוּ: כְּשֵׁם שֶׁאֵין בְּלִבְּךָ אֶלָּא אֶחָד, כָּךְ אֵין בְּלִבֵּנוּ אֶלָּא אֶחָד. בְּאוֹתָהּ שָׁעָה פָּתַח יַעֲקֹב אָבִינוּ וְאָמַר: ״בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ לְעוֹלָם וָעֶד״.",
+      "english": "Rabbi Shimon ben Lakish said: “Jacob called his sons and said: Gather, and I will tell you.” Jacob sought to reveal the end of days to his sons, but the Divine Presence departed from him. He said: Could there, Heaven forbid, be a flaw among my offspring, like Abraham, from whom Ishmael emerged, and my father Isaac, from whom Esau emerged? His sons said to him: “Hear, Israel: the LORD our God, the LORD is one.” They said: Just as there is only the One in your heart, so there is only the One in our hearts. At that moment our father Jacob opened and said: “Blessed be the name of His glorious kingdom for ever and ever.”"
+    },
+    {
+      "id": "p02",
+      "hebrew": "אָמְרִי רַבָּנַן: הֵיכִי נַעֲבֵיד? נֵאמְרֵיהּ, לֹא אֲמָרוֹ מֹשֶׁה רַבֵּינוּ. לָא נֵאמְרֵיהּ, אֲמָרוֹ יַעֲקֹב. הִתְקִינוּ שֶׁיְּהוּ אוֹמְרִים אוֹתוֹ בַּחֲשַׁאי. אָמַר רַבִּי יִצְחָק, אָמְרִי דְּבֵי רַבִּי אַמֵּי: מָשָׁל לְבַת מֶלֶךְ שֶׁהֵרִיחָה צִיקֵי קְדֵירָה. אִם תֹּאמַר — יֵשׁ לָהּ גְּנַאי. לֹא תֹּאמַר — יֵשׁ לָהּ צַעַר. הִתְחִילוּ עֲבָדֶיהָ לְהָבִיא בַּחֲשַׁאי.",
+      "english": "The rabbis said: What should we do? If we say it, our teacher Moses did not say it. If we do not say it, Jacob said it. They instituted saying it in a whisper. Rabbi Yitzchak said that the school of Rabbi Ammi offered a comparison: A king’s daughter smelled the savory scrapings of a pot. If she asked for them, it would disgrace her; if she did not ask, it would distress her. Her servants began bringing them to her secretly."
+    }
+  ],
+  "editorialNotes": [
+    "“Israel” addresses Jacob in this narrative while retaining the wording of the Shema. The source does not itself spell out the later higher/lower-unity framework."
+  ],
+  "limitations": []
+}

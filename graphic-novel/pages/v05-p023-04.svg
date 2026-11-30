@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536" role="img">
+<title>v05-p023-04 — What Holds Us</title>
+<style>@import url("../fonts.css");</style><rect width="1024" height="1536" fill="#fffefb"/>
+<g id="v05-s28-p010" data-panel-id="v05-s28-p010" data-lettering-box="26,20,972,244"><title>Eli writes two descriptions instead of one on the job list. Noa reads them aloud to test whether an unfamiliar customer could understand the difference. Include maya in the scene or place their dialogue clearly from the adjacent work area.</title>
+<rect x="3" y="3" width="1018" height="1530" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg x="10.0" y="306" width="1004.0" height="669.3333333333334" viewBox="768 512 768 512" preserveAspectRatio="xMidYMid meet" overflow="hidden"><image href="../art/ca63617616a0e092d7b40833.jpg" width="1536" height="1024"/>
+</svg>
+<g class="gn-native-lettering" data-panel-lettering="v05-s28-p010">
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="0" data-speaker="noa">
+<path d="M 255 28 H 769 Q 788 28 788 47 V 67.56 Q 788 86.56 769 86.56 H 270 L 261.522 98.301 L 258 86.56 H 255 Q 236 86.56 236 67.56 V 47 Q 236 28 255 28 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="248" y="71" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="248" y="67">That says what you know after opening it.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="1" data-speaker="eli">
+<path d="M 176 106.56 H 848 Q 867 106.56 867 125.56 V 146.12 Q 867 165.12 848 165.12 H 519.307 L 513.307 177.12 L 507.307 165.12 H 176 Q 157 165.12 157 146.12 V 125.56 Q 157 106.56 176 106.56 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="169" y="149.56" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="169" y="145.56">Then the first price has to say what we don’t know yet.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="2" data-speaker="maya">
+<path d="M 283 185.12 H 741 Q 760 185.12 760 204.12 V 224.68 Q 760 243.68 741 243.68 H 738 L 737.462 254.365 L 726 243.68 H 283 Q 264 243.68 264 224.68 V 204.12 Q 264 185.12 283 185.12 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="276" y="228.12" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="276" y="224.12">And what happens when we find out.</tspan>
+</text>
+</g>
+</g>
+</g>
+</svg>

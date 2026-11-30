@@ -1,0 +1,34 @@
+{
+  "id": "resolution-pesachim-gabriel-furnaces",
+  "aliases": [],
+  "title": "Who rescued Abraham, and what Gabriel later did",
+  "author": "classical",
+  "authorName": "Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, פסחים",
+  "workEnglish": "Pesachim",
+  "locatorHebrew": "קיח ע״א–ע״ב; ואמת ה׳ לעולם",
+  "locatorEnglish": "118a:20–21 through 118b:1, the two furnace narratives",
+  "url": "https://www.sefaria.org/Pesachim.118a.20-118b.1",
+  "status": "primary text; digital witness, not a critical edition",
+  "scope": "The complete pair of explanations assigning the psalm’s declaration to Gabriel, from his proposed rescue of Abraham through the fulfilled rescue of Abraham’s three descendants. The next explanation assigns the same declaration to the fish in the sea.",
+  "relation": "Corrects the retrospective attribution in section 22: Gabriel is an angel of fire who cools the descendants’ furnace, while Abraham’s rescue is reserved to God Himself. The narrative does support the contrast between an angel’s characteristic and an opposite act, with this necessary identification correction.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "ויש אומרים ואמת ה' לעולם גבריאל אמרו בשעה שהפיל נמרוד הרשע את אברהם אבינו לתוך כבשן האש אמר גבריאל לפני הקדוש ברוך הוא רבש\"ע ארד ואצנן ואציל את הצדיק מכבשן האש אמר לו הקב\"ה אני יחיד בעולמי והוא יחיד בעולמו נאה ליחיד להציל את היחיד ולפי שהקב\"ה אינו מקפח שכר כל בריה אמר תזכה ותציל שלשה מבני בניו",
+      "english": "Some say that Gabriel said, “The truth of the Lord is forever.” When the wicked Nimrod threw our father Abraham into the fiery furnace, Gabriel said before the Holy One, blessed be He: “Master of the world, let me descend and cool it, and rescue the righteous man from the fiery furnace.” The Holy One, blessed be He, said to him: “I am unique in My world and he is unique in his world. It is fitting for the Unique One to rescue the unique one.” Since the Holy One, blessed be He, does not withhold any creature’s reward, He said: “You will merit to rescue three of his descendants.”"
+    },
+    {
+      "id": "p02",
+      "hebrew": "דרש ר\"ש השלוני בשעה שהפיל נבוכדנצר הרשע חנניה מישאל ועזריה לתוך כבשן האש עמד יורקמו שר הברד לפני הקב\"ה אמר לפניו רבש\"ע ארד ואצנן את הכבשן ואציל לצדיקים הללו מכבשן האש אמר לו גבריאל אין גבורתו של הקב\"ה בכך שאתה שר ברד והכל יודעין שהמים מכבין את האש אלא אני שר של אש ארד ואקרר מבפנים ואקדיח מבחוץ ואעשה נס בתוך נס אמר לו הקב\"ה רד באותה שעה פתח גבריאל ואמר ואמת ה' לעולם",
+      "english": "Rabbi Shimon the Shiloni expounded: When the wicked Nebuchadnezzar threw Hananiah, Mishael and Azariah into the fiery furnace, Yurkami, prince of hail, stood before the Holy One, blessed be He, and said: “Master of the world, let me descend and cool the furnace and rescue these righteous men from it.” Gabriel said to him: “The might of the Holy One, blessed be He, would not be shown in that: you are prince of hail, and everyone knows that water extinguishes fire. Rather, I, the prince of fire, will descend and cool it within and make it burn without, performing a miracle within a miracle.” The Holy One, blessed be He, said to him: “Descend!” At that moment Gabriel began and said, “The truth of the Lord is forever.”"
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew/Aramaic transcription: Wikisource Talmud Bavli, supplied by Sefaria, explicitly licensed CC BY-SA in the retained primary response. Attribution to Wikisource contributors and Sefaria is retained. English is newly translated here and offered under the same CC BY-SA terms for this unit. The earlier vocalized response remains research evidence only."
+  ],
+  "limitations": [
+    "The base book says Gabriel saved Abraham. This witness explicitly says otherwise. Do not silently substitute Abraham’s descendants in the base text or claim that this talmudic text supports that exact name."
+  ],
+  "publicationAttribution": "Hebrew/Aramaic: Wikisource Talmud Bavli, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

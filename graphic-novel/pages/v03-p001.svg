@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536" role="img">
+<title>v03-p001 — What Holds Us</title>
+<style>@import url("../fonts.css");</style><rect width="1024" height="1536" fill="#fffefb"/>
+<g id="v03-s13-p001" data-panel-id="v03-s13-p001" data-lettering-box="26,20,972,319"><title>Boxes of damaged records stand in a borrowed drying room. Maya clears a table for the ledger while Eli keeps it under his arm. Rivka sets down her own notebook beside the empty space.</title>
+<rect x="3" y="3" width="1018" height="1530" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg x="10.000000000000057" y="381" width="1003.9999999999999" height="663.1193633952254" viewBox="7 7 754 498" preserveAspectRatio="xMidYMid meet" overflow="hidden"><image href="../art/db241e3c61f675a5506a06c9.jpg" width="1536" height="1024"/>
+</svg>
+<g class="gn-native-lettering" data-panel-lettering="v03-s13-p001">
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="0" data-speaker="maya">
+<path d="M 269 28 H 755 Q 774 28 774 47 V 67.56 Q 774 86.56 755 86.56 H 498.027 L 492.027 98.56 L 486.027 86.56 H 269 Q 250 86.56 250 67.56 V 47 Q 250 28 269 28 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="262" y="71" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="262" y="67">I am not reading it through your elbow.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="1" data-speaker="eli">
+<path d="M 448.5 106.56 H 575.5 Q 594.5 106.56 594.5 125.56 V 146.12 Q 594.5 165.12 575.5 165.12 H 572.5 L 568.483 176.955 L 560.5 165.12 H 448.5 Q 429.5 165.12 429.5 146.12 V 125.56 Q 429.5 106.56 448.5 106.56 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="441.5" y="149.56" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="441.5" y="145.56">It is fragile.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="2" data-speaker="rivka">
+<path d="M 321.5 185.12 H 702.5 Q 721.5 185.12 721.5 204.12 V 224.68 Q 721.5 243.68 702.5 243.68 H 699.5 L 698.661 254.513 L 687.5 243.68 H 321.5 Q 302.5 243.68 302.5 224.68 V 204.12 Q 302.5 185.12 321.5 185.12 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="314.5" y="228.12" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="314.5" y="224.12">So was the money. Put it down.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-caption" data-kind="caption" data-entry-indices="3">
+<rect x="34" y="263.68" width="956" height="66.56" fill="#fffdf7" stroke="#a8ad9f" stroke-width="1.2"/>
+<text class="gn-balloon-text" x="50" y="306.68" font-family="&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="50" y="306.68">He held it for another moment.</tspan>
+</text>
+</g>
+</g>
+</g>
+</svg>

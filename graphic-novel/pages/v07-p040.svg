@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536" role="img">
+<title>v07-p040 — What Holds Us</title>
+<style>@import url("../fonts.css");</style><rect width="1024" height="1536" fill="#fffefb"/>
+<g id="v07-s44-p009" data-panel-id="v07-s44-p009" data-lettering-box="26,20,972,227"><title>A conceptual field shows knowledge of an object holding its particulars together, without a literal ring trapping the object in space.</title>
+<rect x="3" y="3" width="1018" height="1530" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg id="diagram-scope-v07-s44-p009" x="10" y="277" width="1004" height="1249" preserveAspectRatio="xMidYMin meet" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 390" role="img" aria-labelledby="v07-s44-p009-title v07-s44-p009-desc"><title id="v07-s44-p009-title">Encompassing without spatiality</title><desc id="v07-s44-p009-desc">A conceptual field shows knowledge of an object holding its particulars together, without a literal ring trapping the object in space.</desc><defs><marker id="v07-s44-p009-review-arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="none" stroke="#354d70" stroke-width="1.6" /></marker></defs><style>#diagram-scope-v07-s44-p009 text{font-family:Arial,sans-serif;fill:#20262d;font-size:20px}#diagram-scope-v07-s44-p009 .title{font-size:22px;font-weight:600}#diagram-scope-v07-s44-p009 .node{fill:#f7f8fa;stroke:#354d70;stroke-width:2}#diagram-scope-v07-s44-p009 .indigo{stroke:#354d70;fill:none;stroke-width:2.4}</style><text class="title" x="230" y="28" text-anchor="middle">Encompassing without spatiality</text><rect class="node" x="44" y="60" width="372" height="60" rx="7"/><text x="230" y="98" text-anchor="middle">Knowledge retains every particular</text><path class="indigo" d="M230 130 L230 155 L70 155 M230 155 L391 155"/><path class="indigo" d="M70 155 L70 180" marker-end="url(#v07-s44-p009-review-arrow)"/><rect class="node" x="21" y="190" width="98" height="90" rx="6"/><text x="70" y="242" text-anchor="middle">Identity</text><path class="indigo" d="M177 155 L177 180" marker-end="url(#v07-s44-p009-review-arrow)"/><rect class="node" x="128" y="190" width="98" height="90" rx="6"/><text x="177" y="242" text-anchor="middle">Quality</text><path class="indigo" d="M284 155 L284 180" marker-end="url(#v07-s44-p009-review-arrow)"/><rect class="node" x="235" y="190" width="98" height="90" rx="6"/><text x="284" y="242" text-anchor="middle">Relation</text><path class="indigo" d="M391 155 L391 180" marker-end="url(#v07-s44-p009-review-arrow)"/><rect class="node" x="342" y="190" width="98" height="90" rx="6"/><text x="391" y="242" text-anchor="middle">Detail</text><text x="230" y="347" text-anchor="middle">Encompassing: knowledge, not location</text></svg>
+<g class="gn-native-lettering" data-panel-lettering="v07-s44-p009">
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="0" data-speaker="rivka">
+<rect x="36" y="28" width="952" height="210.8" fill="#fffdf7" stroke="#a8ad9f" stroke-width="1.2"/>
+<text x="52" y="71" font-family="GN Sans,Noto Sans,sans-serif" font-size="27" font-weight="700">Rivka</text>
+<text class="gn-balloon-text" x="52" y="71" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="52" y="111.56">Encompassing knowledge is not physically surrounding something. The</tspan>
+<tspan x="52" y="146.12">Tanya connection concerns knowing created beings without missing</tspan>
+<tspan x="52" y="180.68">their particulars. The firmament above Ezekiel’s chayot is another image,</tspan>
+<tspan x="52" y="215.24">leading toward chashmal, the protective luminous garment.</tspan>
+</text>
+</g>
+</g>
+<a href="../index.html#read/v07/v07-s44-p009?sources=1" data-source-panel="v07-s44-p009" aria-label="Sources for Chapter 44 · panel 10"><text x="1004" y="266" text-anchor="end" font-size="16" font-family="GN Sans,Noto Sans,sans-serif" fill="#314b61">Chapter 44 · panel 10</text></a>
+</g>
+</svg>

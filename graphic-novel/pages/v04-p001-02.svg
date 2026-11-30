@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536" role="img">
+<title>v04-p001-02 — What Holds Us</title>
+<style>@import url("../fonts.css");</style><rect width="1024" height="1536" fill="#fffefb"/>
+<g id="v04-s19-p002" data-panel-id="v04-s19-p002" data-lettering-box="26,20,972,222"><title>The whole family gathers at the folding table. Eli slides the loan statement into the middle, leaving his ink-stained hand beside it rather than over it. Include maya in the scene or place their dialogue clearly from the adjacent work area.</title>
+<rect x="3" y="3" width="1018" height="1530" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg x="10.000000000000057" y="284" width="1003.9999999999999" height="661.787798408488" viewBox="775 7 754 497" preserveAspectRatio="xMidYMid meet" overflow="hidden"><image href="../art/77853a93c40468c68ae9bc2a.jpg" width="1536" height="1024"/>
+<text x="1090.0" y="415.0" font-family="GN Sans,Noto Sans,GN Hebrew,Noto Sans Hebrew,sans-serif" font-size="25.0" direction="ltr" text-anchor="start" fill="#20271f" style="unicode-bidi:plaintext">Loan</text>
+</svg>
+<g class="gn-native-lettering" data-panel-lettering="v04-s19-p002">
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="0" data-speaker="eli">
+<path d="M 76 28 H 948 Q 967 28 967 47 V 110.12 Q 967 129.12 948 129.12 H 877.523 L 871.523 141.12 L 865.523 129.12 H 76 Q 57 129.12 57 110.12 V 47 Q 57 28 76 28 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="73" y="71" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="73" y="71">That is the whole balance. Not the version I thought I could fix before</tspan>
+<tspan x="73" y="105.56">anyone noticed.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="1" data-speaker="maya">
+<path d="M 124.5 155.12 H 899.5 Q 918.5 155.12 918.5 174.12 V 202.68 Q 918.5 221.68 899.5 221.68 H 288.971 L 282.971 233.68 L 276.971 221.68 H 124.5 Q 105.5 221.68 105.5 202.68 V 174.12 Q 105.5 155.12 124.5 155.12 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="121.5" y="198.12" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="121.5" y="198.12">I’ll read it. Then we plan with the number that’s actually there.</tspan>
+</text>
+</g>
+</g>
+</g>
+</svg>

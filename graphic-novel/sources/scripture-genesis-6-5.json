@@ -1,0 +1,26 @@
+{
+  "id": "scripture-genesis-6-5",
+  "aliases": [],
+  "title": "Genesis 6:5",
+  "author": "scripture",
+  "authorName": "Tanakh · Hebrew Bible",
+  "workHebrew": "בראשית",
+  "workEnglish": "Genesis",
+  "locatorHebrew": "בראשית ו׳:ה׳",
+  "locatorEnglish": "Genesis 6:5",
+  "url": "https://www.sefaria.org/Genesis.6.5",
+  "status": "Biblical source; the later Chassidic interpretation retains its separate authorship.",
+  "scope": "Complete cited verse, with its clauses preserved. The verse is the source of the cited expression; the accompanying lesson explains the specific later use.",
+  "relation": "Provides the biblical wording cited in the explanatory edition. The application belongs to the Chassidic author.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "וַיַּ֣רְא יְהֹוָ֔ה כִּ֥י רַבָּ֛ה רָעַ֥ת הָאָדָ֖ם בָּאָ֑רֶץ וְכׇל־יֵ֙צֶר֙ מַחְשְׁבֹ֣ת לִבּ֔וֹ רַ֥ק רַ֖ע כׇּל־הַיּֽוֹם׃",
+      "english": "The Lord saw that human wickedness was great upon the earth, and that every formation of the thoughts of the human heart was only evil all day long."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew witness: Miqra according to the Masorah (MAM), accessed through Sefaria. The digital Hebrew edition is identified by Sefaria as CC BY-SA. The English here is newly translated for this study."
+  ],
+  "limitations": []
+}

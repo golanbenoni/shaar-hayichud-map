@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536" role="img">
+<title>v08-p023 — What Holds Us</title>
+<style>@import url("../fonts.css");</style><rect width="1024" height="1536" fill="#fffefb"/>
+<g id="v08-s49-p014" data-panel-id="v08-s49-p014" data-lettering-box="26,20,972,303"><title>Noa looks at the still-unchecked task list. She writes called only after Eli returns and nods.</title>
+<rect x="3" y="3" width="1018" height="1530" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg x="10.000000000000057" y="365" width="1003.9999999999999" height="663.1193633952254" viewBox="7 7 754 498" preserveAspectRatio="xMidYMid meet" overflow="hidden"><image href="../art/2345672fa08f22fcfcb74e26.jpg" width="1536" height="1024"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 18" width="33.0" height="18.0" id="prop-v08-s49-p014-0" x="330.0" y="390.0" preserveAspectRatio="xMidYMid meet" overflow="hidden"><path d="M7 8 L12 11 L24 5" fill="none" stroke="#23252d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+<text x="368.0" y="405.0" font-family="GN Sans,Noto Sans,GN Hebrew,Noto Sans Hebrew,sans-serif" font-size="20.0" direction="ltr" text-anchor="start" fill="#20271f" style="unicode-bidi:plaintext">Called</text>
+</svg>
+<g class="gn-native-lettering" data-panel-lettering="v08-s49-p014">
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="0" data-speaker="noa">
+<path d="M 441.5 28 H 582.5 Q 601.5 28 601.5 47 V 75.56 Q 601.5 94.56 582.5 94.56 H 456.5 L 447.595 106.203 L 444.5 94.56 H 441.5 Q 422.5 94.56 422.5 75.56 V 47 Q 422.5 28 441.5 28 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="438.5" y="71" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="438.5" y="71">That is one.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="1" data-speaker="eli">
+<path d="M 456.5 120.56 H 567.5 Q 586.5 120.56 586.5 139.56 V 168.12 Q 586.5 187.12 567.5 187.12 H 564.5 L 562.637 198.384 L 552.5 187.12 H 456.5 Q 437.5 187.12 437.5 168.12 V 139.56 Q 437.5 120.56 456.5 120.56 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="453.5" y="163.56" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="453.5" y="163.56">Yes. One.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-caption" data-kind="caption" data-entry-indices="2,3">
+<rect x="34" y="213.12" width="956" height="101.12" fill="#fffdf7" stroke="#a8ad9f" stroke-width="1.2"/>
+<text class="gn-balloon-text" x="50" y="256.12" font-family="&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="50" y="256.12">The meeting is over. The work has not been done by having described</tspan>
+<tspan x="50" y="290.68">it.</tspan>
+</text>
+</g>
+</g>
+</g>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536" role="img">
+<title>v08-p027-03 — What Holds Us</title>
+<style>@import url("../fonts.css");</style><rect width="1024" height="1536" fill="#fffefb"/>
+<g id="v08-s50-p013" data-panel-id="v08-s50-p013" data-lettering-box="26,20,972,279"><title>Maya’s laptop chimes. She reads the buyer’s message twice before turning the screen for everyone.</title>
+<rect x="3" y="3" width="1018" height="1530" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg x="10.000000000000057" y="341" width="1003.9999999999999" height="663.1193633952254" viewBox="7 519 754 498" preserveAspectRatio="xMidYMid meet" overflow="hidden"><image href="../art/0897bc1b93d6e63337738115.jpg" width="1536" height="1024"/>
+<text x="293.0" y="828.0" font-family="GN Sans,Noto Sans,GN Hebrew,Noto Sans Hebrew,sans-serif" font-size="20.0" direction="ltr" text-anchor="start" fill="#20271f" style="unicode-bidi:plaintext">Limited lease</text>
+<text x="293.0" y="854.0" font-family="GN Sans,Noto Sans,GN Hebrew,Noto Sans Hebrew,sans-serif" font-size="20.0" direction="ltr" text-anchor="start" fill="#20271f" style="unicode-bidi:plaintext">No ownership</text>
+<text x="293.0" y="880.0" font-family="GN Sans,Noto Sans,GN Hebrew,Noto Sans Hebrew,sans-serif" font-size="20.0" direction="ltr" text-anchor="start" fill="#20271f" style="unicode-bidi:plaintext">Removal: our duty</text>
+<text x="293.0" y="906.0" font-family="GN Sans,Noto Sans,GN Hebrew,Noto Sans Hebrew,sans-serif" font-size="20.0" direction="ltr" text-anchor="start" fill="#20271f" style="unicode-bidi:plaintext">Unsigned</text>
+</svg>
+<g class="gn-native-lettering" data-panel-lettering="v08-s50-p013">
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="0" data-speaker="maya">
+<path d="M 123 28 H 901 Q 920 28 920 47 V 102.12 Q 920 121.12 901 121.12 H 355.549 L 349.549 133.12 L 343.549 121.12 H 123 Q 104 121.12 104 102.12 V 47 Q 104 28 123 28 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="116" y="71" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="116" y="67">A workshop lease. Limited term. No ownership of the building.</tspan>
+<tspan x="116" y="101.56">Equipment removal remains our responsibility.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="1" data-speaker="eli">
+<path d="M 308.5 141.12 H 715.5 Q 734.5 141.12 734.5 160.12 V 180.68 Q 734.5 199.68 715.5 199.68 H 712.5 L 708.579 211.499 L 700.5 199.68 H 308.5 Q 289.5 199.68 289.5 180.68 V 160.12 Q 289.5 141.12 308.5 141.12 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="301.5" y="184.12" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="301.5" y="180.12">But they accepted the workshop?</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="2" data-speaker="maya">
+<path d="M 176.5 219.68 H 847.5 Q 866.5 219.68 866.5 238.68 V 259.24 Q 866.5 278.24 847.5 278.24 H 355.549 L 349.549 290.24 L 343.549 278.24 H 176.5 Q 157.5 278.24 157.5 259.24 V 238.68 Q 157.5 219.68 176.5 219.68 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="169.5" y="262.68" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="169.5" y="258.68">They accepted these terms. We have not signed them.</tspan>
+</text>
+</g>
+</g>
+</g>
+</svg>

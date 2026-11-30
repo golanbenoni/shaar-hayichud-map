@@ -1,0 +1,28 @@
+{
+  "id": "scripture-deuteronomy-12-23",
+  "aliases": [
+    "ch27-blood-soul"
+  ],
+  "title": "Deuteronomy 12:23",
+  "author": "scripture",
+  "authorName": "Tanakh · Hebrew Bible",
+  "workHebrew": "דברים",
+  "workEnglish": "Deuteronomy",
+  "locatorHebrew": "דברים י״ב:כ״ג",
+  "locatorEnglish": "Deuteronomy 12:23",
+  "url": "https://www.sefaria.org/Deuteronomy.12.23",
+  "status": "Biblical source; the later Chassidic interpretation retains its separate authorship.",
+  "scope": "Complete cited verse, with its clauses preserved. The verse is the source of the cited expression; the accompanying lesson explains the specific later use.",
+  "relation": "The full Hebrew target was retrieved and read. Its wording confirms the source identification; the book’s interpretive application remains attributed to the book.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "רַ֣ק חֲזַ֗ק לְבִלְתִּי֙ אֲכֹ֣ל הַדָּ֔ם כִּ֥י הַדָּ֖ם ה֣וּא הַנָּ֑פֶשׁ וְלֹא־תֹאכַ֥ל הַנֶּ֖פֶשׁ עִם־הַבָּשָֽׂר׃",
+      "english": "Only be steadfast in not eating the blood, for the blood is the life, and you must not eat the life together with the flesh."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew witness: Miqra according to the Masorah (MAM), accessed through Sefaria. The digital Hebrew edition is identified by Sefaria as CC BY-SA. The English here is newly translated for this study."
+  ],
+  "limitations": []
+}

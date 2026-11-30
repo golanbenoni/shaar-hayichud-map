@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536" role="img">
+<title>v01-p008 — What Holds Us</title>
+<style>@import url("../fonts.css");</style><rect width="1024" height="1536" fill="#fffefb"/>
+<g id="v01-s01-p012" data-panel-id="v01-s01-p012" data-lettering-box="26,20,972,187"><title>The spring appears in section: narrow visible droplets above concealed channels. Three unobtrusive labels say hidden root, first emergence, developed river.</title>
+<rect x="3" y="3" width="1018" height="1530" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg id="diagram-scope-v01-s01-p012" x="10" y="237" width="1004" height="1289" preserveAspectRatio="xMidYMin meet" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 300" role="img" aria-labelledby="v01-s01-p012-title v01-s01-p012-desc">
+<title id="v01-s01-p012-title">Emergence and hidden channels</title><desc id="v01-s01-p012-desc">The spring’s first visible emergence does not disclose its concealed channels; developed river and hidden root are distinct.</desc>
+
+<defs><marker id="v01-s01-p012-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#20262d" /></marker></defs>
+<style>#diagram-scope-v01-s01-p012 text{font-family:Arial,sans-serif;font-size:20px;fill:#20262d}#diagram-scope-v01-s01-p012 .head{font-family:Georgia,serif;font-size:23px}#diagram-scope-v01-s01-p012 .line{fill:none;stroke:#20262d;stroke-width:2}#diagram-scope-v01-s01-p012 .arrow{fill:none;stroke:#20262d;stroke-width:2;marker-end:url(#v01-s01-p012-arrow)}#diagram-scope-v01-s01-p012 .both{fill:none;stroke:#20262d;stroke-width:2;marker-start:url(#v01-s01-p012-arrow);marker-end:url(#v01-s01-p012-arrow)}</style>
+<text x="230.0" y="29" text-anchor="middle" style="font-size:22px;fill:#20262d;font-weight:600"><tspan x="230.0" dy="0">An emergence is not its root</tspan></text><path d="M20 181H440" stroke="#20262d" fill="none" stroke-width="2" /><path d="M35 240Q100 207 151 234Q205 251 221 177Q228 111 262 104" stroke="#354d70" stroke-width="5" fill="none" stroke-dasharray="8 5" /><path d="M262 104Q308 104 319 145Q345 180 431 164" stroke="#354d70" stroke-width="6" fill="none" /><text x="103" y="275" text-anchor="middle" style="font-size:20px;fill:#20262d"><tspan x="103" dy="0">Hidden channels</tspan></text><text x="267" y="76" text-anchor="middle" style="font-size:20px;fill:#20262d"><tspan x="267" dy="0">First emergence</tspan></text><text x="361" y="210" text-anchor="middle" style="font-size:20px;fill:#20262d"><tspan x="361" dy="0">River</tspan></text></svg>
+
+<g class="gn-native-lettering" data-panel-lettering="v01-s01-p012">
+<g class="gn-lettering-block gn-caption" data-kind="caption" data-entry-indices="0">
+<rect x="34" y="28" width="956" height="170.24" fill="#fffdf7" stroke="#a8ad9f" stroke-width="1.2"/>
+<text class="gn-balloon-text" x="50" y="71" font-family="&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="50" y="71">The spring itself also has depth, length and breadth. Its first visible</tspan>
+<tspan x="50" y="105.56">drops do not show the hidden channels from which it rises. So the flash</tspan>
+<tspan x="50" y="140.12">of a new insight is not its deepest source. The phrase wisdom found</tspan>
+<tspan x="50" y="174.68">from ayin directs attention to that concealed root.</tspan>
+</text>
+</g>
+</g>
+<a href="../index.html#read/v01/v01-s01-p012?sources=1" data-source-panel="v01-s01-p012" aria-label="Sources for Chapter 1 · panel 13"><text x="1004" y="226" text-anchor="end" font-size="16" font-family="GN Sans,Noto Sans,sans-serif" fill="#314b61">Chapter 1 · panel 13</text></a>
+</g>
+</svg>

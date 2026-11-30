@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536" role="img">
+<title>v02-p006-03 — What Holds Us</title>
+<style>@import url("../fonts.css");</style><rect width="1024" height="1536" fill="#fffefb"/>
+<g id="v02-s07-p019" data-panel-id="v02-s07-p019" data-lettering-box="26,20,972,313"><title>Maya opens an email about a buyer’s visit. Yosef is reflected in the dark window behind the screen; the room’s familiar shelves surround both.</title>
+<rect x="3" y="3" width="1018" height="1530" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg x="10.000000000000057" y="375" width="1003.9999999999999" height="663.1193633952254" viewBox="7 519 754 498" preserveAspectRatio="xMidYMid meet" overflow="hidden"><image href="../art/f754cf75ba9474952245ceb7.jpg" width="1536" height="1024"/>
+<text x="444.0" y="837.0" font-family="GN Sans,Noto Sans,GN Hebrew,Noto Sans Hebrew,sans-serif" font-size="20.0" direction="ltr" text-anchor="start" fill="#20271f" style="unicode-bidi:plaintext">Buyer visit</text>
+</svg>
+<g class="gn-native-lettering" data-panel-lettering="v02-s07-p019">
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="0" data-speaker="maya">
+<path d="M 75 28 H 949 Q 968 28 968 47 V 102.12 Q 968 121.12 949 121.12 H 458.08 L 452.08 133.12 L 446.08 121.12 H 75 Q 56 121.12 56 102.12 V 47 Q 56 28 75 28 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="68" y="71" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="68" y="67">They will hold the offer until the twelfth week. They want to inspect on</tspan>
+<tspan x="68" y="101.56">Thursday.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="1" data-speaker="yosef">
+<path d="M 322.5 141.12 H 701.5 Q 720.5 141.12 720.5 160.12 V 180.68 Q 720.5 199.68 701.5 199.68 H 632.515 L 626.515 211.68 L 620.515 199.68 H 322.5 Q 303.5 199.68 303.5 180.68 V 160.12 Q 303.5 141.12 322.5 141.12 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="315.5" y="184.12" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="315.5" y="180.12">We have been here forty years.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="2" data-speaker="rivka">
+<path d="M 61.5 219.68 H 962.5 Q 981.5 219.68 981.5 238.68 V 293.8 Q 981.5 312.8 962.5 312.8 H 755.019 L 749.019 324.8 L 743.019 312.8 H 61.5 Q 42.5 312.8 42.5 293.8 V 238.68 Q 42.5 219.68 61.5 219.68 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="54.5" y="262.68" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="54.5" y="258.68">Then forty years will have to be part of the conversation. They cannot be</tspan>
+<tspan x="54.5" y="293.24">the whole answer.</tspan>
+</text>
+</g>
+</g>
+</g>
+</svg>

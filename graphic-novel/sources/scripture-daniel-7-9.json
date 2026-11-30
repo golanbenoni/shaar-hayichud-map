@@ -1,0 +1,28 @@
+{
+  "id": "scripture-daniel-7-9",
+  "aliases": [
+    "ch24-daniel"
+  ],
+  "title": "Daniel 7:9",
+  "author": "scripture",
+  "authorName": "Tanakh · Hebrew Bible",
+  "workHebrew": "דניאל",
+  "workEnglish": "Daniel",
+  "locatorHebrew": "דניאל ז׳:ט׳",
+  "locatorEnglish": "Daniel 7:9",
+  "url": "https://www.sefaria.org/Daniel.7.9",
+  "status": "Biblical source; the later Chassidic interpretation retains its separate authorship.",
+  "scope": "Complete cited verse, with its clauses preserved. The verse is the source of the cited expression; the accompanying lesson explains the specific later use.",
+  "relation": "The full Aramaic verse was read and contains ועתיק יומין יתב. Verification identifies the verse without treating the book’s interpretation of eternity as the verse’s only meaning.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "חָזֵ֣ה הֲוֵ֗ית עַ֣ד דִּ֤י כׇרְסָוָן֙ רְמִ֔יו וְעַתִּ֥יק יוֹמִ֖ין יְתִ֑ב לְבוּשֵׁ֣הּ ׀ כִּתְלַ֣ג חִוָּ֗ר וּשְׂעַ֤ר רֵאשֵׁהּ֙ כַּעֲמַ֣ר נְקֵ֔א כׇּרְסְיֵהּ֙ שְׁבִבִ֣ין דִּי־נ֔וּר גַּלְגִּלּ֖וֹהִי נ֥וּר דָּלִֽק׃",
+      "english": "I kept watching until thrones were set in place and the Ancient of Days sat down. His garment was white as snow, and the hair of His head was like pure wool. His throne was flames of fire; its wheels were burning fire."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew witness: Miqra according to the Masorah (MAM), accessed through Sefaria. The digital Hebrew edition is identified by Sefaria as CC BY-SA. The English here is newly translated for this study."
+  ],
+  "limitations": []
+}

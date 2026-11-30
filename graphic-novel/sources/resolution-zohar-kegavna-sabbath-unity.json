@@ -1,0 +1,51 @@
+{
+  "id": "resolution-zohar-kegavna-sabbath-unity",
+  "aliases": [],
+  "title": "As above, so below: Sabbath unity and its prayer",
+  "author": "classical",
+  "authorName": "Zohar; traditionally attributed to Rabbi Shimon bar Yochai",
+  "workHebrew": "ספר הזהר",
+  "workEnglish": "Zohar",
+  "locatorHebrew": "חלק ב, תרומה, קלה ע״א–ע״ב; כגוונא, מאמר שלם",
+  "locatorEnglish": "II, Terumah, 135a–b, the complete Kegavna exposition",
+  "url": "https://www.sefaria.org/Zohar,_Terumah.14",
+  "status": "primary text; digital witness, not a critical edition",
+  "scope": "The complete Kegavna exposition, from corresponding upper/lower unity through the Sabbath prayer and the final general principle of awakening below and above. The next section begins a different exposition.",
+  "relation": "Directly identifies section 51’s Kegavna citation and retains its actual Sabbath-liturgical setting. The base author applies upper and lower unity to Ze’ir Anpin/Nukva and Malchut in Beriah; those specific mappings must remain attributed to that explanatory frame.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "כְּגַוְונָא דְּאִינּוּן מִתְיַיחֲדִין לְעֵילָּא בְּאֶחָד, אוּף הָכִי אִיהִי, אִתְיַחֲדַת לְתַתָּא בְּרָזָא דְּאֶחָד, לְמֶהוֵי עִמְּהוֹן לְעֵילָּא חַד לָקֳבֵל חַד, קוּדְשָׁא בְּרִיךְ הוּא אֶחָד לְעֵילָּא, לָא יָתִיב עַל כּוּרְסְיָיא דִּיקָרֵיהּ, עַד דְּאִיהִי אִתְעֲבִידַת בְּרָזָא דְּאֶחָד כְּגַוְונָא דִּילֵיהּ, לְמֶהֱוֵי אֶחָד בְּאֶחָד. וְהָא (קל\"ד ע\"א) אוֹקִימְנָא רָזָא דַּיְיָ' אֶחָד וּשְׁמוֹ אֶחָד.",
+      "english": "Just as they unite above in One, so too she unites below in the mystery of One, to be with them above, one corresponding to one. The Holy One, blessed be He, is One above; He does not sit upon His throne of glory until she is made in the mystery of One in His likeness, so that One may be in one. We have explained the mystery of “The Lord is One and His name One.”"
+    },
+    {
+      "id": "p02",
+      "hebrew": "רָזָא דְּשַׁבָּת, אִיהִי שַׁבָּת, דְּאִתְאַחֲדָא בְּרָזָא דְּאֶחָ\"ד, לְמִשְׁרֵי עֲלָהּ רָזָא דְּאֶחָד. צְלוֹתָא דְּמַעֲלֵי שַׁבְּתָא, דְּהָא אִתְאַחֲדַת כּוּרְסְיָיא יַקִּירָא קַדִּישָׁא, בְּרָזָא דְּאֶחָ\"ד, וְאִתְתַּקָּנַת לְמִשְׁרֵי עֲלָהּ מַלְכָּא קַדִּישָׁא עִלָּאָה.",
+      "english": "The mystery of Sabbath: she is Sabbath, unified in the mystery of One so that the mystery of One may rest upon her. The prayer on Sabbath eve is because the precious holy throne has become unified in the mystery of One and prepared for the supernal holy King to rest upon it."
+    },
+    {
+      "id": "p03",
+      "hebrew": "כַּד עַיֵיל שַׁבְּתָא, אִיהִי אִתְיַחֲדַת וְאִתְפַּרְשַׁת מִסִּטְרָא אַחֲרָא, וְכָל דִּינִין מִתְעַבְּרִין מִינָהּ, וְאִיהִי אִשְׁתְּאָרַת בְּיִחוּדָא דִּנְהִירוּ קַדִּישָׁא, וְאִתְעַטְּרַת בְּכַמָּה עִטְרִין לְגַבֵּי מַלְכָּא קַדִּישָׁא, וְכָל שׁוּלְטָנִי רוּגְזִין וּמָארֵי דְּדִינָא כֻּלְּהוּ עַרְקִין, (נ\"א ואתעברו מינה) וְלֵית שׁוּלְטָנוּ אַחֲרָא בְּכֻלְּהוּ עָלְמִין.",
+      "english": "When Sabbath enters, she becomes unified and separated from the other side. All judgments depart from her, and she remains in the unity of holy radiance, crowned with many crowns toward the holy King. All dominions of wrath and masters of judgment flee (another reading: are removed from her), and no other dominion remains in all the worlds."
+    },
+    {
+      "id": "p04",
+      "hebrew": "וְאַנְפָּהָא נְהִירִין בִּנְהִירוּ עִלָּאָה, וְאִתְעַטְּרַת לְתַתָּא בְּעַמָּא קַדִּישָׁא, וְכֻלְּהוּ מִתְעַטְּרִן בְּנִשְׁמָתִין חַדְתִּין. כְּדֵין שֵׁירוּתָא דִּצְלוֹתָא, לְבָרְכָא לָהּ בְּחֶדְוָה, בִּנְהִירוּ דְּאַנְפִּין, וְלוֹמַר בָּרְכוּ אֶת יְיָ' הַמְבוֹרָךְ. אֶת יְיָ' דַּיְיקָא, בְּגִין לְמִפְתַּח לְגַבָּהּ בִּבְרָכָה.",
+      "english": "Her face shines with supernal radiance; below, she is crowned through the holy people, all of whom are crowned with new souls. Then prayer begins: to bless her joyfully, with a radiant face, and say, “Bless the Lord, who is blessed.” Specifically et the Lord, in order to open toward her with blessing."
+    },
+    {
+      "id": "p05",
+      "hebrew": "וְאָסִיר לְעַמָּא קַדִישָׁא לְמִפְתַּח לְגַבָּהּ בִּפְסוּקָא דְּדִינָא, כְּגוֹן וְהוּא רַחוּם וְגוֹ', בְּגִין דְּהָא אִתְפַּרְשַׁת מֵרָזָא דְּסִטְרָא אַחֲרָא, וְכָל מָארֵי דְּדִינִין אִתְפָּרְשׁוּ וְאִתְעַבְּרוּ מִינָהּ. וּמַאן דְּאִתְּעַר הַאי לְתַתָּא, גָּרִים לְאַתְעֲרָא הָכִי לְעֵילָּא. וְכֻרְסְיָיא קַדִישָׁא לָא יָכְלָא לְאִתְעַטְּרָא בַּעֲטָרָא דִּקְדוּשָּׁה, דְּכָל זִמְנָא דְּמִתְעָרֵי לְתַתָּא אִינּוּן מָארֵיהוֹן דְּדִינָא, דַּהֲווֹ מִתְעַבְּרִן וַהֲווּ אַזְלֵי כֻּלְּהוּ לְאִתְטַמְּרָא גּוֹ נוּקְבָּא דְּעַפְרָא דִּתְהוֹמָא רַבָּא, כֻּלְּהוּ תַּיְיבִין לְאַשְׁרָאָה בְּדוּכְתַיְיהוּ וְאִתְרָחֲקַת (ואתדחקת) בְּהוּ אֲתָר קַדִישָׁא דְּבָעָאת נַיְיחָא.",
+      "english": "The holy people are forbidden to open toward her with a verse of judgment, such as “He, being merciful…” For she has been separated from the mystery of the other side, and all masters of judgment have separated and departed from her. Whoever arouses this below causes the same to be aroused above. The holy throne cannot be crowned with the crown of holiness: whenever those masters of judgment are aroused below—those who had passed away and gone to hide within the cleft of dust of the great abyss—they all return to dwell in their places, and the holy place that sought rest is driven away (another reading: pressed) by them."
+    },
+    {
+      "id": "p06",
+      "hebrew": "וְלָא תֵּימָא דְּדָא אִיהוּ בִּלְחוֹדוֹי, אֶלָּא לֵית אִתְעָרוּתָא לְעֵילָּא לְאַתְעֲרָא, עַד דְּיִשְׂרָאֵל מִתְעָרֵי לְתַתָּא, כְּמָה דְּאוּקִימְנָא, דִּכְתִּיב, (תהילים פ״א:ד׳) בַּכֶּסֶה לְיוֹם חַגֵּנוּ. לְיוֹם חַג לָא כְּתִיב, אֶלָּא לְיוֹם חַגֵּנוּ. וְעַל דָּא אָסִיר לְעַמָּא קַדִישָׁא, דְּקָא מִתְעַטְּרִן בְּעִטְרִין קַדִּישִׁין דְּנִשְׁמָתִין, בְּגִין לְאַתְעֲרָא נַיְיחָא, דְּאִינּוּן יִתְעָרוּן דִּינָא, אֶלָּא כֻּלְּהוּ בִּרְעוּ וּרְחִימוּ סַגִי, דְּיִתְעָרוּן בִּרְכָּאן עֵילָּא וְתַתָּא כַּחֲדָא.",
+      "english": "Do not say that this alone is the case. Rather, no awakening is aroused above until Israel awaken below, as we have explained: “At the concealed moon, for the day of our festival.” It does not say “the day of a festival,” but “our festival.” Therefore the holy people, who are crowned with holy crowns of souls to awaken rest, are forbidden to arouse judgment. Instead, all should act with willingness and abundant love, to awaken blessings above and below together."
+    }
+  ],
+  "editorialNotes": [],
+  "limitations": [
+    "The lower figure is designated “she” in this passage; its particular placement in the base author’s scheme is an interpretation. The liturgical discussion is translated as the source’s argument, not a replacement for practical prayer guidance."
+  ]
+}

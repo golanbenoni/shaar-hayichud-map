@@ -1,0 +1,31 @@
+{
+  "id": "resolution-zohar-father-founds-daughter",
+  "aliases": [],
+  "title": "Father founds daughter, mother establishes son",
+  "author": "classical",
+  "authorName": "Zohar; traditionally attributed to Rabbi Shimon bar Yochai",
+  "workHebrew": "ספר הזהר",
+  "workEnglish": "Zohar",
+  "locatorHebrew": "פינחס, רעיא מהימנא; שמע ישראל, ע״ד ואשמח; פרק קכה בפיסוק הדיגיטלי",
+  "locatorEnglish": "Pinchas, Ra’ya Mehemna; digital chapter 125, the Shema exposition of witness and crowns",
+  "url": "https://www.sefaria.org/Zohar,_Pinchas.125",
+  "status": "primary text; digital witness, not a critical edition",
+  "scope": "The complete short Shema unit: the witness letters and rejoicing, followed by the parallel crowns of father/daughter and mother/son. Ends at the world-to-come conclusion before the next distinct section.",
+  "relation": "Establishes the explicit Abba-founded-the-daughter formula and its actual biblical source, Proverbs 3:19. Section 42’s power of combining letters is a Chassidic explanation of the father/daughter relation; the companion Rebbe discussion explicitly distinguishes the coming into being of letters from their revelation through the emotions.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "וְעוֹד, (דברים ו) שְׁמַע יִשְׂרָאֵל, שֵׁם ע' רַבָּתִי, ד' מִן אֶחָ\"ד רַבָּתִי, הַיְינוּ עֵ\"ד, בֵּין שֵׁ\"ם מִן שְׁמַע, א\"ח מִן אֶחָ\"ד. (שמואל א י״ב:ה׳) עֵד יְיָ בָּכֶם. וְעַל כָּל אֶחָד וְאֶחָד דִּמְיַחֵד אוֹתוֹ בָּעוֹלָם. וְעַל כֵּן אָמַר דָּוִד, (תהילים ק״ד:ל״ד-ל״ה) אָנֹכִי אֶשְׂמַח בַּיְיָ, (עיין לעיל רל\"ו ע\"ב) ש\"מ מִן שְׁמַע, א\"ח מִן אֶחָ\"ד, הֲרֵי אֶשְׂמַח.",
+      "english": "Furthermore, “Hear, Israel”: in Shema the ayin is enlarged, and in ehad the dalet is enlarged. These make ED, “witness,” between SH–M of Shema and A–H of ehad: “The Lord is witness among you,” and concerning each person who unifies Him in the world. Therefore David said, “I will rejoice [esmah] in the Lord”: SH–M from Shema and A–H from ehad form esmah."
+    },
+    {
+      "id": "p02",
+      "hebrew": "וְעוֹד. ד' רַבָּתִי, ד' בָּתֵּי תְּפִילִּין, דְּמָנַח לְהוֹן א\"ח, וְאִתְעֲטָּר בְּהוּ, וְאִינּוּן פְּאֵר עַל רֵישֵׁיהּ. וְאִינּוּן יהו\"ה (ס\"א יהה\"ו), י' עֲטָרָא עַל ה', דְּאִיהִי בְּרַתָּא, וְהַיְינוּ (משלי ג׳:י״ט) יְדוָֹ\"ד בְּחָכְמָה יָסַד אָרֶץ, אַבָּא יָסַד בְּרַתָּא. ה', אִמָּא עִלָּאָה, עֲטָרָה עַל ו', דְּאִיהוּ בְּרָא, וְהַיְינוּ (משלי ג׳:י״ט) כּוֹנֵן שָׁמַיִם בִּתְבוּנָה. בְּאִמָּא כּוֹנֵן בְּרָא. וְהַאי אִיהוּ דְּעוֹלָם הַבָּא אֵין בּוֹ לֹא אֲכִילָה וְלֹא שְׁתִיָּה, אֶלָּא צַדִּיקִים יוֹשְׁבִים וְעַטְרוֹתֵיהֶם בְּרָאשֵׁיהֶם.",
+      "english": "Furthermore, the enlarged dalet signifies the four compartments of tefillin, which A–H puts on and with which it is crowned; they are splendor upon its head. They are Y–H–V–H (another reading: Y–H–H–V): yud is a crown over heh, who is the daughter. This is “The Lord founded the earth through wisdom”: Abba founded the daughter. Heh, the supernal mother, is a crown over vav, who is the son. This is “He established the heavens through understanding”: through Imma He established the son. This is the meaning of “In the world to come there is neither eating nor drinking, but the righteous sit with their crowns upon their heads.”"
+    }
+  ],
+  "editorialNotes": [],
+  "limitations": [
+    "This witness is located by its stable digital chapter and whole argument; a printed-folio collation has not been performed. The biblical verse quoted is Proverbs 3:19; this saying is located here in the Pinchas exposition."
+  ]
+}

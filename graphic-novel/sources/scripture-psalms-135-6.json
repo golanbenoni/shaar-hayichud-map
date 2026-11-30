@@ -1,0 +1,31 @@
+{
+  "id": "scripture-psalms-135-6",
+  "aliases": [
+    "ch33-all-will",
+    "ch38-psalm135",
+    "ch50-psalm135",
+    "ch53-psalm135"
+  ],
+  "title": "Psalms 135:6",
+  "author": "scripture",
+  "authorName": "Tanakh · Hebrew Bible",
+  "workHebrew": "תהלים",
+  "workEnglish": "Psalms",
+  "locatorHebrew": "תהלים קל״ה:ו׳",
+  "locatorEnglish": "Psalms 135:6",
+  "url": "https://www.sefaria.org/Psalms.135.6",
+  "status": "Biblical source; the later Chassidic interpretation retains its separate authorship.",
+  "scope": "Complete cited verse, with its clauses preserved. The verse is the source of the cited expression; the accompanying lesson explains the specific later use.",
+  "relation": "The full Hebrew target was retrieved and read. Its wording confirms the source identification; the book’s interpretive application remains attributed to the book. The Hebrew target was retrieved and read. Its wording confirms this source identification; the book’s interpretation is treated in its own context. The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "כֹּ֤ל אֲשֶׁר־חָפֵ֥ץ יְהֹוָ֗ה עָ֫שָׂ֥ה בַּשָּׁמַ֥יִם וּבָאָ֑רֶץ בַּ֝יַּמִּ֗ים וְכׇל־תְּהֹמֽוֹת׃",
+      "english": "Whatever the Lord desires, He does, in heaven and on earth, in the seas and all the depths."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew witness: Miqra according to the Masorah (MAM), accessed through Sefaria. The digital Hebrew edition is identified by Sefaria as CC BY-SA. The English here is newly translated for this study."
+  ],
+  "limitations": []
+}

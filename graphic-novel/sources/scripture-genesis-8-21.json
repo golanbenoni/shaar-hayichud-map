@@ -1,0 +1,29 @@
+{
+  "id": "scripture-genesis-8-21",
+  "aliases": [
+    "ch32-divine-heart",
+    "ch37-genesis8"
+  ],
+  "title": "Genesis 8:21",
+  "author": "scripture",
+  "authorName": "Tanakh · Hebrew Bible",
+  "workHebrew": "בראשית",
+  "workEnglish": "Genesis",
+  "locatorHebrew": "בראשית ח׳:כ״א",
+  "locatorEnglish": "Genesis 8:21",
+  "url": "https://www.sefaria.org/Genesis.8.21",
+  "status": "Biblical source; the later Chassidic interpretation retains its separate authorship.",
+  "scope": "Complete cited verse, with its clauses preserved. The verse is the source of the cited expression; the accompanying lesson explains the specific later use.",
+  "relation": "Both complete Hebrew verses were read, confirming ויתעצב אל לבו and ויאמר ה׳ אל לבו. This checks both components of the reference. The Hebrew target was retrieved and read. Its wording confirms this source identification; the book’s interpretation is treated in its own context.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "וַיָּ֣רַח יְהֹוָה֮ אֶת־רֵ֣יחַ הַנִּיחֹ֒חַ֒ וַיֹּ֨אמֶר יְהֹוָ֜ה אֶל־לִבּ֗וֹ לֹֽא־אֹ֠סִ֠ף לְקַלֵּ֨ל ע֤וֹד אֶת־הָֽאֲדָמָה֙ בַּעֲב֣וּר הָֽאָדָ֔ם כִּ֠י יֵ֣צֶר לֵ֧ב הָאָדָ֛ם רַ֖ע מִנְּעֻרָ֑יו וְלֹֽא־אֹסִ֥ף ע֛וֹד לְהַכּ֥וֹת אֶת־כׇּל־חַ֖י כַּֽאֲשֶׁ֥ר עָשִֽׂיתִי׃",
+      "english": "The Lord smelled the pleasing aroma, and the Lord said in His heart: I will not again curse the ground on account of the human being, for the formation of the human heart is evil from youth; nor will I again strike every living thing as I have done."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew witness: Miqra according to the Masorah (MAM), accessed through Sefaria. The digital Hebrew edition is identified by Sefaria as CC BY-SA. The English here is newly translated for this study."
+  ],
+  "limitations": []
+}

@@ -1,0 +1,47 @@
+{
+  "id": "chapter-bava-batra156a-paternal-estate",
+  "aliases": [],
+  "title": "The age for selling inherited paternal property",
+  "author": "classical",
+  "authorName": "Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, בבא בתרא",
+  "workEnglish": "Babylonian Talmud, Bava Batra",
+  "locatorHebrew": "קנו,א, בדיקה ומכירה בנכסי אביו",
+  "locatorEnglish": "156 a:3–7",
+  "url": "https://www.sefaria.org/Bava_Batra.156a",
+  "status": "Primary authorial text; the later Chassidic application remains separately attributed.",
+  "scope": "The complete statement distinguishing legal examinations from the twenty-year threshold for paternal property, followed by the explanation of each category. The eighteen/twenty dispute introduced on 155 a is explicitly resolved here in the twenty-year formulation. Ends before the separate list of rulings referring back to additional cases.",
+  "relation": "Provides the complete relevant primary argument for the cited expression. The Chassidic interpretation is distinguished from the source’s own wording.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "אָמַר רַב נַחְמָן אָמַר שְׁמוּאֵל: בּוֹדְקִין לְקִדּוּשִׁין, לְגֵרוּשִׁין, וְלַחֲלִיצָה, וּלְמֵיאוּנִין. וְלִמְכּוֹר בְּנִכְסֵי אָבִיו – עַד שֶׁיְּהֵא בֶּן עֶשְׂרִים.",
+      "english": "Rav Nachman said in Shmuel’s name: We examine for signs of maturity for betrothal, divorce, chalitzah, and refusal of a minor’s marriage. But to sell his father’s property, he must be twenty years old."
+    },
+    {
+      "id": "p02",
+      "hebrew": "וְכֵיוָן דִּבְדַקְנָא לְקִדּוּשִׁין, לְגֵרוּשִׁין לְמָה לִי? לֹא נִצְרְכָא אֶלָּא לְיִבּוּם – דִּתְנַן: בֶּן תֵּשַׁע שָׁנִים וְיוֹם אֶחָד שֶׁבָּא עַל יְבִמְתּוֹ – קְנָאָהּ. וְאֵין נוֹתֵן גֵּט עַד שֶׁיִּגְדַּל.",
+      "english": "Once we have examined him for betrothal, why is an examination for divorce needed? It is needed only for levirate marriage, as we learned: A boy nine years and one day old who has intercourse with his deceased brother’s widow acquires her as his wife, but he cannot give a bill of divorce until he grows up."
+    },
+    {
+      "id": "p03",
+      "hebrew": "לַחֲלִיצָה – לְאַפּוֹקֵי מִדְּרַבִּי יוֹסֵי, דְּאָמַר: ״אִישׁ״ כָּתוּב בַּפָּרָשָׁה, אֲבָל אִשָּׁה – בֵּין גְּדוֹלָה וּבֵין קְטַנָּה; קָא מַשְׁמַע לַן דְּמַקְּשִׁינַן אִשָּׁה לְאִישׁ, דְּלָא כְּרַבִּי יוֹסֵי.",
+      "english": "For chalitzah: this excludes Rabbi Yosei’s view. He says that “a man” is written in the passage, but a woman may be either an adult or a minor. The statement teaches that we compare the woman to the man, contrary to Rabbi Yosei."
+    },
+    {
+      "id": "p04",
+      "hebrew": "וּלְמֵיאוּנִין – לְאַפּוֹקֵי מִדְּרַבִּי יְהוּדָה, דְּאָמַר: עַד שֶׁיִּרְבֶּה שָׁחוֹר; קָא מַשְׁמַע לַן דְּלָא כְּרַבִּי יְהוּדָה.",
+      "english": "For refusal: this excludes Rabbi Yehudah’s view, which permits it until the dark pubic hair has grown abundant. It teaches that the law is not as Rabbi Yehudah says."
+    },
+    {
+      "id": "p05",
+      "hebrew": "וְלִמְכּוֹר בְּנִכְסֵי אָבִיו עַד שֶׁיְּהֵא בֶּן עֶשְׂרִים – לְאַפּוֹקֵי מִמַּאן דְּאָמַר בֶּן שְׁמֹנֶה עֶשְׂרֵה.",
+      "english": "To sell his father’s property, he must be twenty: this excludes the opinion that eighteen years is sufficient."
+    }
+  ],
+  "editorialNotes": [
+    "This is the legal source for the competence example. It does not itself define the Chassidic intellectual levels. The chapter cites both the 155 a dispute and this 156 a statement; this unit supplies the complete later formulation, not a claim that the two folios are one uninterrupted excerpt.",
+    "Chalitzah releases a deceased brother’s widow from levirate obligation; refusal is the distinct rabbinic mechanism for ending a minor girl’s marriage."
+  ],
+  "limitations": []
+}

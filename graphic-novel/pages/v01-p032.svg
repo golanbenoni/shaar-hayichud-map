@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536" role="img">
+<title>v01-p032 — What Holds Us</title>
+<style>@import url("../fonts.css");</style><rect width="1024" height="1536" fill="#fffefb"/>
+<g id="v01-s06-p005" data-panel-id="v01-s06-p005" data-lettering-box="26,20,972,221"><title>Pleasure / Chochmah and joy / Binah stand in two related boxes. Shabbat and festival are small contextual labels beneath them. A larger question asks Why rejoice in what is limited?</title>
+<rect x="3" y="3" width="1018" height="1530" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg id="diagram-scope-v01-s06-p005" x="10" y="271" width="1004" height="1255" preserveAspectRatio="xMidYMin meet" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 300" role="img" aria-labelledby="v01-s06-p005-title v01-s06-p005-desc">
+<title id="v01-s06-p005-title">Why rejoice in what is limited?</title><desc id="v01-s06-p005-desc">Why rejoice in what is limited?. Each row retains its contextual relation.</desc>
+
+<defs><marker id="v01-s06-p005-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#20262d" /></marker></defs>
+<style>#diagram-scope-v01-s06-p005 text{font-family:Arial,sans-serif;font-size:20px;fill:#20262d}#diagram-scope-v01-s06-p005 .head{font-family:Georgia,serif;font-size:23px}#diagram-scope-v01-s06-p005 .line{fill:none;stroke:#20262d;stroke-width:2}#diagram-scope-v01-s06-p005 .arrow{fill:none;stroke:#20262d;stroke-width:2;marker-end:url(#v01-s06-p005-arrow)}#diagram-scope-v01-s06-p005 .both{fill:none;stroke:#20262d;stroke-width:2;marker-start:url(#v01-s06-p005-arrow);marker-end:url(#v01-s06-p005-arrow)}</style>
+<text x="230.0" y="29" text-anchor="middle" style="font-size:22px;fill:#20262d;font-weight:600"><tspan x="230.0" dy="0">Why rejoice in what is limited?</tspan></text><rect x="18" y="71" width="202.4" height="54" rx="5" fill="#f1f4f8" stroke="#354d70" stroke-width="2" /><text x="119.2" y="93.2" text-anchor="middle" style="font-size:20px;fill:#20262d"><tspan x="119.2" dy="0">Pleasure ·</tspan><tspan x="119.2" dy="23.599999999999998">Chochmah</tspan></text><path d="M216.2 98L243.8 98" fill="none" stroke="#20262d" stroke-width="2" marker-end="url(#v01-s06-p005-arrow)" /><rect x="248.4" y="71" width="202.4" height="54" rx="5" fill="#f1f4f8" stroke="#99533f" stroke-width="2" /><text x="349.6" y="105.0" text-anchor="middle" style="font-size:20px;fill:#20262d"><tspan x="349.6" dy="0">Shabbat · bittul</tspan></text><rect x="18" y="141" width="202.4" height="54" rx="5" fill="#f1f4f8" stroke="#354d70" stroke-width="2" /><text x="119.2" y="175.0" text-anchor="middle" style="font-size:20px;fill:#20262d"><tspan x="119.2" dy="0">Joy · Binah</tspan></text><path d="M216.2 168L243.8 168" fill="none" stroke="#20262d" stroke-width="2" marker-end="url(#v01-s06-p005-arrow)" /><rect x="248.4" y="141" width="202.4" height="54" rx="5" fill="#f1f4f8" stroke="#99533f" stroke-width="2" /><text x="349.6" y="163.2" text-anchor="middle" style="font-size:20px;fill:#20262d"><tspan x="349.6" dy="0">Festival ·</tspan><tspan x="349.6" dy="23.599999999999998">comprehension</tspan></text><text x="230.0" y="292" text-anchor="middle" style="font-size:20px;fill:#20262d"><tspan x="230.0" dy="0">The question concerns “in You”</tspan></text></svg>
+
+<g class="gn-native-lettering" data-panel-lettering="v01-s06-p005">
+<g class="gn-lettering-block gn-caption" data-kind="caption" data-entry-indices="0">
+<rect x="34" y="28" width="956" height="204.8" fill="#fffdf7" stroke="#a8ad9f" stroke-width="1.2"/>
+<text class="gn-balloon-text" x="50" y="71" font-family="&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="50" y="71">Pleasure is associated with Chochmah, joy with Binah, as in the text’s</tspan>
+<tspan x="50" y="105.56">distinction between Shabbat and festival. Comprehension makes the</tspan>
+<tspan x="50" y="140.12">soul rejoice. But that raises the problem: if comprehension grasps only</tspan>
+<tspan x="50" y="174.68">contracted manifestation, why should its joy be rejoicing in You? Why is</tspan>
+<tspan x="50" y="209.24">Chochmah instead marked by bittul?</tspan>
+</text>
+</g>
+</g>
+<a href="../index.html#read/v01/v01-s06-p005?sources=1" data-source-panel="v01-s06-p005" aria-label="Sources for Chapter 6 · panel 5"><text x="1004" y="260" text-anchor="end" font-size="16" font-family="GN Sans,Noto Sans,sans-serif" fill="#314b61">Chapter 6 · panel 5</text></a>
+</g>
+</svg>

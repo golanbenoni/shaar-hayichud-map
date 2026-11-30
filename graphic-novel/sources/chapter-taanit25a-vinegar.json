@@ -1,0 +1,26 @@
+{
+  "id": "chapter-taanit25a-vinegar",
+  "aliases": [],
+  "title": "Oil and vinegar: the complete Sabbath-lamp episode",
+  "author": "classical",
+  "authorName": "Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, תענית",
+  "workEnglish": "Babylonian Talmud, Taanit",
+  "locatorHebrew": "כה,א, חומץ ושמן",
+  "locatorEnglish": "25 a:5",
+  "url": "https://www.sefaria.org/Taanit.25a",
+  "status": "Primary authorial text; the later Chassidic application remains separately attributed.",
+  "scope": "The complete Sabbath-lamp episode: the daughter’s concern, her father’s answer, and the reported duration through Havdalah. The bracketed name identifies the continuing protagonist of the preceding narrative.",
+  "relation": "Provides the complete relevant primary argument for the cited expression. The Chassidic interpretation is distinguished from the source’s own wording.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "חַד בֵּי שִׁמְשֵׁי חַזְיַיהּ לְבַרְתֵּיהּ דַּהֲווֹת עֲצִיבָא, אֲמַר לַהּ: בִּתִּי אַמַּאי עֲצִיבַתְּ? אֲמַרָה לֵיהּ: כְּלִי שֶׁל חוֹמֶץ נִתְחַלֵּף לִי בִּכְלִי שֶׁל שֶׁמֶן וְהִדְלַקְתִּי מִמֶּנּוּ אוּר לְשַׁבָּת. אֲמַר לַהּ: בִּתִּי, מַאי אִכְפַּת לִךְ? מִי שֶׁאָמַר לַשֶּׁמֶן וְיִדְלוֹק, הוּא יֹאמַר לַחוֹמֶץ וְיִדְלוֹק. תָּנָא: הָיָה דּוֹלֵק וְהוֹלֵךְ כׇּל הַיּוֹם כּוּלּוֹ, עַד שֶׁהֵבִיאוּ מִמֶּנּוּ אוּר לְהַבְדָּלָה.",
+      "english": "One Sabbath eve, he [Rabbi Chanina ben Dosa] saw that his daughter was sad. He asked her: My daughter, why are you sad? She said: I mistook a vessel of vinegar for a vessel of oil and lit the Sabbath lamp from it. He said to her: My daughter, why should you care? The One who told oil to burn will tell vinegar to burn. It was taught: It continued burning throughout the entire day, until they took a flame from it for Havdalah."
+    }
+  ],
+  "editorialNotes": [
+    "The source reports a miracle; it does not offer practical instructions to use vinegar as lamp fuel."
+  ],
+  "limitations": []
+}

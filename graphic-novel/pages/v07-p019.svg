@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536" role="img">
+<title>v07-p019 — What Holds Us</title>
+<style>@import url("../fonts.css");</style><rect width="1024" height="1536" fill="#fffefb"/>
+<g id="v07-s39-p012" data-panel-id="v07-s39-p012" data-lettering-box="26,20,972,353"><title>Yosef crosses out our children’s promise in his own hand. He replaces it with my hope, then gives the page to Maya.</title>
+<rect x="3" y="3" width="1018" height="1530" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg x="10.0" y="415" width="1004.0" height="669.3333333333334" viewBox="0 0 768 512" preserveAspectRatio="xMidYMid meet" overflow="hidden"><image href="../art/e7f3cabfb154f8c0cfec84d8.jpg" width="1536" height="1024"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 164 49" id="prop-v07-s39-p012-0" x="267.0" y="364.0" width="164.0" height="49.0" preserveAspectRatio="xMidYMid meet" overflow="hidden"><title>Two lines cancel the complete earlier phrase</title><desc>Both lines of our children’s promise are struck; the separate replacement my hope remains unstruck.</desc><g fill="none" stroke="#4d493f" stroke-width="1.6" stroke-linecap="round"><path d="M0.5 13.60 H129.29" /><path d="M0.5 37.60 H79.98" /></g></svg>
+<text x="268.0" y="384.0" font-family="GN Sans,Noto Sans,GN Hebrew,Noto Sans Hebrew,sans-serif" font-size="20.0" direction="ltr" text-anchor="start" fill="#20271f" style="unicode-bidi:plaintext">our children’s</text>
+<text x="268.0" y="408.0" font-family="GN Sans,Noto Sans,GN Hebrew,Noto Sans Hebrew,sans-serif" font-size="20.0" direction="ltr" text-anchor="start" fill="#20271f" style="unicode-bidi:plaintext">promise</text>
+<text x="286.0" y="441.0" font-family="GN Sans,Noto Sans,GN Hebrew,Noto Sans Hebrew,sans-serif" font-size="20.0" direction="ltr" text-anchor="start" fill="#20271f" style="unicode-bidi:plaintext">my hope</text>
+</svg>
+<g class="gn-native-lettering" data-panel-lettering="v07-s39-p012">
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="0" data-speaker="yosef">
+<path d="M 410.5 28 H 613.5 Q 632.5 28 632.5 47 V 67.56 Q 632.5 86.56 613.5 86.56 H 425.5 L 417.142 98.326 L 413.5 86.56 H 410.5 Q 391.5 86.56 391.5 67.56 V 47 Q 391.5 28 410.5 28 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="403.5" y="71" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="403.5" y="67">This part is mine.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="1" data-speaker="maya">
+<path d="M 423 106.56 H 601 Q 620 106.56 620 125.56 V 146.12 Q 620 165.12 601 165.12 H 598 L 593.077 177.072 L 586 165.12 H 423 Q 404 165.12 404 146.12 V 125.56 Q 404 106.56 423 106.56 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="416" y="149.56" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="416" y="145.56">I can read that.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="2" data-speaker="eli">
+<path d="M 76.5 185.12 H 947.5 Q 966.5 185.12 966.5 204.12 V 259.24 Q 966.5 278.24 947.5 278.24 H 898.422 L 892.422 290.24 L 886.422 278.24 H 76.5 Q 57.5 278.24 57.5 259.24 V 204.12 Q 57.5 185.12 76.5 185.12 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="69.5" y="228.12" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="69.5" y="224.12">And I need a sentence saying the current business debt stays with the</tspan>
+<tspan x="69.5" y="258.68">current business.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-caption" data-kind="caption" data-entry-indices="3">
+<rect x="34" y="298.24" width="956" height="66.56" fill="#fffdf7" stroke="#a8ad9f" stroke-width="1.2"/>
+<text class="gn-balloon-text" x="50" y="341.24" font-family="&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="50" y="341.24">The fourth letter becomes a fifth.</tspan>
+</text>
+</g>
+</g>
+</g>
+</svg>

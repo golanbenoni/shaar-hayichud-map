@@ -1,0 +1,32 @@
+{
+  "id": "resolution-yoma-gabriel-coals",
+  "aliases": [],
+  "title": "The coals cooled in Gabriel’s hands",
+  "author": "classical",
+  "authorName": "Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, יומא",
+  "workEnglish": "Yoma",
+  "locatorHebrew": "עז ע״א; גחלי הכרוב וגבריאל",
+  "locatorEnglish": "77a:2–3, the cherub’s coals and Gabriel",
+  "url": "https://www.sefaria.org/Yoma.77a.2-3",
+  "status": "primary text; digital witness, not a critical edition",
+  "scope": "The complete command-and-mitigation argument, from Michael’s plea and the fiery judgment to the explanatory statement that cooling preserved Israel. The next paragraph begins Gabriel’s separate punishment for failing to carry out the command exactly.",
+  "relation": "Direct narrative support for the second example in section 22. The coals’ cooling mitigates judgment. Unlike the furnace story, this passage does not itself call Gabriel prince of fire; that identification is supplied by the companion Pesachim narrative.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "אמר לו הקב\"ה למיכאל מיכאל סרחה אומתך אמר לפניו רבונו של עולם דיו לטובים שבהם אמר לו אני שורף אותם ולטובים שבהם מיד (יחזקאל י, ב) ויאמר (לאיש) לבוש הבדים ויאמר בוא אל בינות לגלגל אל תחת לכרוב ומלא חפניך גחלי אש מבינות לכרובים וזרוק על העיר ויבא לעיני מיד (יחזקאל י, ז) וישלח הכרוב את ידו מבינות לכרובים אל האש אשר בינות הכרובים וישא ויתן אל חפני לבוש הבדים ויקח ויצא",
+      "english": "The Holy One, blessed be He, said to Michael: “Michael, your nation has become corrupt.” He answered before Him: “Master of the world, let the good among them suffice!” He said to him: “I will burn them and the good among them.” Immediately: “He said to the man clothed in linen: Go between the wheels, beneath the cherub, fill your hands with fiery coals from between the cherubim, and scatter them over the city; and he went in before my eyes.” Immediately: “The cherub stretched out his hand from between the cherubim to the fire between the cherubim, took some, and placed it in the hands of the one clothed in linen; he took it and went out.”"
+    },
+    {
+      "id": "p02",
+      "hebrew": "אמר רב חנא בר ביזנא אמר ר' שמעון חסידא אילמלא לא נצטננו גחלים מידו של כרוב לידו של גבריאל לא נשתיירו משונאיהן של ישראל שריד ופליט",
+      "english": "Rav Hana bar Bizna said in the name of Rabbi Shimon Hasida: Had the coals not cooled between the cherub’s hand and Gabriel’s hand, no remnant or survivor would have remained of “the enemies of Israel” [a euphemism referring to Israel itself]."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew/Aramaic transcription: Wikisource Talmud Bavli, supplied by Sefaria, explicitly licensed CC BY-SA in the retained primary response. Attribution to Wikisource contributors and Sefaria is retained. English is newly translated here and offered under the same CC BY-SA terms for this unit. The earlier vocalized response remains research evidence only."
+  ],
+  "limitations": [],
+  "publicationAttribution": "Hebrew/Aramaic: Wikisource Talmud Bavli, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

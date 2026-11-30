@@ -1,0 +1,35 @@
+{
+  "id": "middle-ab-384",
+  "aliases": [],
+  "title": "The middle line connects its highest and lowest extremes",
+  "author": "rashab",
+  "authorName": "Rabbi Shalom Dovber Schneersohn (Rebbe Rashab)",
+  "workHebrew": "המשך תער״ב",
+  "workEnglish": "Hemshech Ayin Beis",
+  "locatorHebrew": "חלק ראשון / בס\"ד. ש\"פ וישב, כ' כסלו, תער\"ג / רכא",
+  "locatorEnglish": "Part I, Shabbat Vayeshev,20 Kislev 5673, reader p.221 (רכא)",
+  "url": "https://www.chabadlibrary.org/books/3601330384",
+  "status": "Checked in the Chabad Library Hebrew reader. The printed scan has not been collated.",
+  "scope": "Complete two-part comparison of the middle line with right and left: its higher root and lower reach, its unchanged drawing forth, and the stated dependence between these two claims. Begins after the source identifies Yaakov with Tiferet and ends before the application to the matzevah.",
+  "relation": "Direct later explanation of Daat–Tiferet–Yesod continuity and its relation to inward Keter.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "וידוע דקו האמצעי חלוק מב' הקוין דימין ושמאל בב' דברים, הא' שמבריח מן קצה העליון ביותר למע' מב' הקוין דשרשן ג\"כ בכתר אך רק בבחי' חיצוני' הכתר, אבל קו האמצעי שרש המשכתו מבחי' פנימי' הכתר כו', ומבריח עד קצה התחתון ביותר דהיינו בחי' המל' סוכ\"ד דאצי', דהנה חו\"ב הרי בינה רק עד הוד אתפשטת, ויסוד אבא ארוך שנמשך עד יסוד ז\"א, אבל קו האמצעי מבריח עד בחי' המל' סדכ\"ד דאצי' ובבחי' האחרונו' שבה כו'.",
+      "english": "It is known that the middle line differs from the right and left lines in two respects. First, it runs from the highest extreme, above the two [other] lines. Their root too is in Keter, but only in its outward aspect, whereas the middle line's drawing forth is rooted in inward Keter. It runs to the very lowest extreme, Malchut, the conclusion of all the levels of Atzilut. Binah extends only as far as Hod, while the Yesod of Abba is long and extends to the Yesod of Ze'ir Anpin. The middle line, however, runs to Malchut, the conclusion of all the levels of Atzilut, including its lowest aspects."
+    },
+    {
+      "id": "p02",
+      "hebrew": "והב' דאופן ההמשכה הוא דכללו' הקו היא כמהות א' ממש, ולא כמו הב' קוין כמו חח\"ן מימין הרי החסד הוא מהות אחר מבחי' החכ' וכן בג\"ה משמאל כו', משא\"כ דת\"י כולם הם מהות א' ממש כו' וכמ\"ש במ\"א באורך, והיינו שהדעת ממשיך מבחי' פנימי' הכתר ואותה ההמשכה ממש הוא שנמשך בבחי' ת\"ת ויסוד כו', וב' הדברי' הא בהא תליא דלפי שההמשכה היא מבחי' פנימי' הכתר דוקא ע\"כ אינה משתנית ונמשך בחי' המהות ממש בכל המדרי' כו'.",
+      "english": "Second, the manner of its drawing forth is such that the whole line is actually like one substance. This differs from the other two lines. In Chochmah–Chesed–Netzach on the right, Chesed is a different substance from Chochmah, and the same applies to Binah–Gevurah–Hod on the left. Daat–Tiferet–Yesod, by contrast, are all actually one substance, as explained at length elsewhere. Daat draws from inward Keter, and that very same drawing forth extends into Tiferet and Yesod. These two matters depend upon one another. Precisely because the drawing forth is from inward Keter, it does not change, and the actual substance extends throughout all the levels."
+    }
+  ],
+  "editorialNotes": [
+    "Editorial paragraph alignment. Source markup removed, whitespace normalized, marked summaries excluded. Brackets mark supplied clarification."
+  ],
+  "limitations": [
+    "The source locates the cited reach within Atzilut. Subsequent applications to Divine revelation below do not make every level identical.",
+    "The preceding context identifies Yaakov with Tiferet, which rises to inward Keter. The later practical Torah/mitzvah application lies outside this bounded comparison.",
+    "Official reader witness only. No print or manuscript collation claimed."
+  ]
+}

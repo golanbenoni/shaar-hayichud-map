@@ -1,0 +1,41 @@
+{
+  "id": "resolution-zohar-refining-thought",
+  "aliases": [],
+  "title": "Purifying thought: sparks, dross, joy and grief",
+  "author": "classical",
+  "authorName": "Zohar; traditionally attributed to Rabbi Shimon bar Yochai",
+  "workHebrew": "ספר הזהר",
+  "workEnglish": "Zohar",
+  "locatorHebrew": "חלק ב, פקודי, רנד ע״ב; רבי עקיבא ומחשבה",
+  "locatorEnglish": "II, Pekudei, 254b, Rabbi Akiva and the purification of thought",
+  "url": "https://www.sefaria.org/Zohar,_Pekudei.51.671-674",
+  "status": "primary text; digital witness, not a critical edition",
+  "scope": "The complete closing explanation moving from the question about righteous martyrs through souls/bodies and sacrifice to the analogy of thought’s purification and its concluding joy/grief contrast. The next palace section is not included.",
+  "relation": "This is the traditional cited Zohar context behind “through wisdom they are clarified”: it actually speaks of purification within thought. Tanya’s companion letter explicitly identifies the clarifying level as supernal Chochmah and the concealed intellect of Arich Anpin.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "תָּא חֲזֵי, בְּגִין דְּרִבִּי עֲקִיבָא סָלִיק לְעֵילָּא כְּדְקָא יֵאוֹת, עָאל בִּשְׁלָם וְנָפַק בִּשְׁלָם. דָּוִד שָׁאִיל שְׁאֶלְתָּא, וְלָא אִתְפְּרַשׁ, דִּכְתִיב (תהילים י״ז:י״ד) מִמְתִים יָדְךָ יְיָ' מִמְתִים מֵחֶלֶד חֶלְקָם בַּחַיִּים. (ס\"א תוהא) עַל מַה דָּא אִלֵּין דְּאִתְקְטָלוּ בְּקָטוּלֵי עָלְמָא צַדִיקַיָּיא, זַכָּאִין דְּלָא חָאבוּ חוֹבָה בְּגִין דְּיִתְעָנְשׁוּן. תָּא חֲזֵי, מִמְתִים יָדְךָ יְיָ', מִמְתִים מֵחֶלֶד חֶלְקָם בַּחַיִּים, הָכָא אִיהוּ תְּרֵי סִטְרֵי, יָדְךָ יְיָ'. וְחֶלֶד. יָדְךָ יְיָ', דָּא קוּדְשָׁא בְּרִיךְ הוּא, דְּנִשְׁמְתָא אִתְכְּנִישׁ לְגַבֵּיהּ. מִמְתִים מֵחֶלֶד, דָּא סִטְרָא אַחֲרָא, דְּגוּפָא אִיהוּ שַׁלְטָא עֲלוֹי, דִּכְתִיב (ישעיהו ל״ח:י״א) לא אַבִּיט אָדָם עוֹד עִם יוֹשְבֵי חָדֶל.",
+      "english": "Come and see: because Rabbi Akiva ascended properly, he entered in peace and departed in peace. David asked a question that was not explained: “From the dead by Your hand, Lord, from the dead of the world, whose portion is in life.” Why are these righteous ones, who did not sin so as to deserve punishment, killed by the world’s executions? Come and see: “From the dead by Your hand, Lord, from the dead of the world, whose portion is in life”—there are two aspects here: “Your hand, Lord,” and “the world.” “Your hand, Lord,” is the Holy One, blessed be He, to whom the soul is gathered. “From the dead of the world” is the other side, which rules over the body, as it says, “I shall no longer see man with the inhabitants of the world.”"
+    },
+    {
+      "id": "p02",
+      "hebrew": "תָּא חֲזֵי, נִשְׁמְתָא דְּאִלֵּין, לְאַשְׁלָמוּתָא דְּרוּחָא קַדִישָׁא, דִּלְהוֹן עֲשָׂרָה רוּחִין מִתַּתָא כְּדְקָא יֵאוֹת, וְגוּפָא דִּלְהוֹן יִתְמְסָר לְמַלְכוּ חַיָּיבָא. כָּל חַד נָטִיל חוּלָקֵיהּ, בְּרָזָא דְּקָרְבְּנִין.",
+      "english": "Come and see: their souls complete the holy spirit through their ten spirits from below, as fitting, while their bodies are delivered to the wicked kingdom. Each takes its share, in the mystery of sacrifices."
+    },
+    {
+      "id": "p03",
+      "hebrew": "וְתָא חֲזֵי, רֵישָׁא שֵׁירוּתָא דִּמְהֵימְנוּתָא, גּוֹ מַחֲשָׁבָה, בָּטַשׁ בּוּצִינָא דְּקַרְדִינוּתָא, וְסָלִיק גּוֹ מַחֲשָׁבָה, (ס\"א ואפיק) נִצוֹצִין, נְצִיצִין זָרִיק (ויקרא רצ\"ב ע\"ב) לִתְלַת מֵאָה וְעֶשְׂרִין עֵיבָר, וּבָרִיר פְּסוֹלֶת מִגּוֹ מַחֲשָׁבָה, וְאִתְבְּרִיר.",
+      "english": "Come and see: at the head, the beginning of faith, within thought, the dark lamp strikes, rises within thought, and (another reading: brings forth) sparks. It casts glittering sparks to 320 directions, separates dross from within thought, and it is purified."
+    },
+    {
+      "id": "p04",
+      "hebrew": "אוּף הָכִי, כְּגַוְונָא דָּא סָלִיק בְּמַחֲשָׁבָה, כְּמָה דְּאִתְבְּרַר בֵּיהּ פְּסוֹלֶת, (ס\"א ויתבריר אוף הכי, אלין בהו אשתלים מאן דאצטריך, ודאי כך סליק במחשבה וכלא) וְיִתְבְּרִיר אִלֵּין, בְּהוּ אִשְׁתְּלִים מַאן דְּאִצְטְרִיךְ, ודָאי כַּד סָלִיק, בְּמַחֲשָׁבָה סָלִיק וְכֹלָּא כְּמָה דְּאִצְטְרִיךְ. חִידוּ מִסִּטְרָא דָּא, וַעֲצִיבוּ מִסִּטְרָא דָּא.",
+      "english": "Likewise, in this manner it arose in thought: just as dross was purified within it (another reading: “and will be purified; likewise through these is completed what requires completion; certainly thus it arose in thought, and everything…”), these are purified, and through them what requires completion is completed. Certainly, when it arose, it arose in thought, and everything is as required: joy on this side and grief on that side."
+    }
+  ],
+  "editorialNotes": [],
+  "limitations": [
+    "The exact words בחכמה אתברירו do not occur in this inspected passage. It is a conceptual and exegetical source, not a verbatim match. Its account of martyrdom is the historical mystical argument and is not a justification for harming anyone."
+  ]
+}

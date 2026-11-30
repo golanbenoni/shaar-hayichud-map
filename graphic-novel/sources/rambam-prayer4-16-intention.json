@@ -1,0 +1,26 @@
+{
+  "id": "rambam-prayer4-16-intention",
+  "aliases": [],
+  "title": "Maimonides on intention in prayer",
+  "author": "classical",
+  "authorName": "Maimonides",
+  "workHebrew": "משנה תורה, הלכות תפלה וברכת כהנים",
+  "workEnglish": "Mishneh Torah, Prayer and the Priestly Blessing",
+  "locatorHebrew": "פרק ד, הלכה טז",
+  "locatorEnglish": "4:16",
+  "url": "https://www.sefaria.org/Mishneh_Torah,_Prayer_and_the_Priestly_Blessing.4.16?lang=he",
+  "status": "Classical primary text; later interpretations retain their own attribution.",
+  "scope": "The complete law defining intention and its preparation before and after prayer.",
+  "relation": "Rambam explicitly describes intention as clearing thoughts and envisioning oneself standing before the Shekhinah. Read together with Tur98; this alone does not prove mutually exclusive halakhic positions.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "כֵּיצַד הִיא הַכַּוָּנָה. שֶׁיְּפַנֶּה אֶת לִבּוֹ מִכָּל הַמַּחֲשָׁבוֹת וְיִרְאֶה עַצְמוֹ כְּאִלּוּ הוּא עוֹמֵד לִפְנֵי הַשְּׁכִינָה. לְפִיכָךְ צָרִיךְ לֵישֵׁב מְעַט קֹדֶם הַתְּפִלָּה כְּדֵי לְכַוֵּן אֶת לִבּוֹ וְאַחַר כָּךְ יִתְפַּלֵּל בְּנַחַת וּבְתַחֲנוּנִים וְלֹא יַעֲשֶׂה תְּפִלָּתוֹ כְּמִי שֶׁהָיָה נוֹשֵׂא מַשּׂאוֹי וּמַשְׁלִיכוֹ וְהוֹלֵךְ לוֹ. לְפִיכָךְ צָרִיךְ לֵישֵׁב מְעַט אַחַר הַתְּפִלָּה וְאַחַר כָּךְ יִפָּטֵר. חֲסִידִים הָרִאשׁוֹנִים הָיוּ שׁוֹהִין שָׁעָה אַחַת קֹדֶם תְּפִלָּה וְשָׁעָה אַחַת לְאַחַר תְּפִלָּה וּמַאֲרִיכִין בִּתְפִלָּה שָׁעָה:",
+      "english": "What is intention [kavanah, כוונה]? One clears the heart of all thoughts and sees oneself as though standing before the Shekhinah. Therefore one should sit briefly before prayer in order to direct the heart, and then pray calmly and with supplication. One should not make prayer resemble someone carrying a burden who throws it down and goes away. Therefore one should sit briefly after prayer and only then depart. The early pious ones would pause for an hour before prayer and an hour after prayer, and extend their prayer for an hour."
+    }
+  ],
+  "editorialNotes": [
+    "Read with Tur, Orach Chaim 98. The two sources do not establish mutually exclusive kinds of intention; Tur itself includes both attention to words and awareness of standing before the Shekhinah."
+  ],
+  "limitations": []
+}

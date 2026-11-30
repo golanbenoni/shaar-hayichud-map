@@ -1,0 +1,68 @@
+{
+  "id": "scripture-genesis-36-31-39",
+  "aliases": [
+    "ch20-kings"
+  ],
+  "title": "Genesis 36:31-39",
+  "author": "scripture",
+  "authorName": "Tanakh · Hebrew Bible",
+  "workHebrew": "בראשית",
+  "workEnglish": "Genesis",
+  "locatorHebrew": "בראשית ל״ו:ל״א–ל״ט",
+  "locatorEnglish": "Genesis 36:31-39",
+  "url": "https://www.sefaria.org/Genesis.36.31-39",
+  "status": "Biblical source; the later Chassidic interpretation retains its separate authorship.",
+  "scope": "Complete cited verse range, with its clauses preserved. The verse is the source of the cited expression; the accompanying lesson explains the specific later use.",
+  "relation": "All nine Hebrew verses were read, including the repeated deaths and succession of kings. This verifies the biblical source of the formula, not the Kabbalistic interpretation of Tohu.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "וְאֵ֙לֶּה֙ הַמְּלָכִ֔ים אֲשֶׁ֥ר מָלְכ֖וּ בְּאֶ֣רֶץ אֱד֑וֹם לִפְנֵ֥י מְלׇךְ־מֶ֖לֶךְ לִבְנֵ֥י יִשְׂרָאֵֽל׃",
+      "english": "These are the kings who reigned in the land of Edom before a king reigned over the children of Israel."
+    },
+    {
+      "id": "p02",
+      "hebrew": "וַיִּמְלֹ֣ךְ בֶּאֱד֔וֹם בֶּ֖לַע בֶּן־בְּע֑וֹר וְשֵׁ֥ם עִיר֖וֹ דִּנְהָֽבָה׃",
+      "english": "Bela son of Beor reigned in Edom, and the name of his city was Dinhabah."
+    },
+    {
+      "id": "p03",
+      "hebrew": "וַיָּ֖מׇת בָּ֑לַע וַיִּמְלֹ֣ךְ תַּחְתָּ֔יו יוֹבָ֥ב בֶּן־זֶ֖רַח מִבׇּצְרָֽה׃",
+      "english": "Bela died, and Jobab son of Zerah from Bozrah reigned in his place."
+    },
+    {
+      "id": "p04",
+      "hebrew": "וַיָּ֖מׇת יוֹבָ֑ב וַיִּמְלֹ֣ךְ תַּחְתָּ֔יו חֻשָׁ֖ם מֵאֶ֥רֶץ הַתֵּימָנִֽי׃",
+      "english": "Jobab died, and Husham from the land of the Temanites reigned in his place."
+    },
+    {
+      "id": "p05",
+      "hebrew": "וַיָּ֖מׇת חֻשָׁ֑ם וַיִּמְלֹ֨ךְ תַּחְתָּ֜יו הֲדַ֣ד בֶּן־בְּדַ֗ד הַמַּכֶּ֤ה אֶת־מִדְיָן֙ בִּשְׂדֵ֣ה מוֹאָ֔ב וְשֵׁ֥ם עִיר֖וֹ עֲוִֽית׃",
+      "english": "Husham died, and Hadad son of Bedad, who struck Midian in the field of Moab, reigned in his place; the name of his city was Avith."
+    },
+    {
+      "id": "p06",
+      "hebrew": "וַיָּ֖מׇת הֲדָ֑ד וַיִּמְלֹ֣ךְ תַּחְתָּ֔יו שַׂמְלָ֖ה מִמַּשְׂרֵקָֽה׃",
+      "english": "Hadad died, and Samlah from Masrekah reigned in his place."
+    },
+    {
+      "id": "p07",
+      "hebrew": "וַיָּ֖מׇת שַׂמְלָ֑ה וַיִּמְלֹ֣ךְ תַּחְתָּ֔יו שָׁא֖וּל מֵרְחֹב֥וֹת הַנָּהָֽר׃",
+      "english": "Samlah died, and Shaul from Rehovot by the river reigned in his place."
+    },
+    {
+      "id": "p08",
+      "hebrew": "וַיָּ֖מׇת שָׁא֑וּל וַיִּמְלֹ֣ךְ תַּחְתָּ֔יו בַּ֥עַל חָנָ֖ן בֶּן־עַכְבּֽוֹר׃",
+      "english": "Shaul died, and Baal-hanan son of Achbor reigned in his place."
+    },
+    {
+      "id": "p09",
+      "hebrew": "וַיָּ֘מׇת֮ בַּ֣עַל חָנָ֣ן בֶּן־עַכְבּוֹר֒ וַיִּמְלֹ֤ךְ תַּחְתָּיו֙ הֲדַ֔ר וְשֵׁ֥ם עִיר֖וֹ פָּ֑עוּ וְשֵׁ֨ם אִשְׁתּ֤וֹ מְהֵֽיטַבְאֵל֙ בַּת־מַטְרֵ֔ד בַּ֖ת מֵ֥י זָהָֽב׃",
+      "english": "Baal-hanan son of Achbor died, and Hadar reigned in his place. The name of his city was Pau, and his wife’s name was Mehetabel, daughter of Matred, daughter of Me-zahab."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew witness: Miqra according to the Masorah (MAM), accessed through Sefaria. The digital Hebrew edition is identified by Sefaria as CC BY-SA. The English here is newly translated for this study."
+  ],
+  "limitations": []
+}

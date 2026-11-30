@@ -1,0 +1,28 @@
+{
+  "id": "scripture-isaiah-55-11",
+  "aliases": [
+    "ch37-isaiah55"
+  ],
+  "title": "Isaiah 55:11",
+  "author": "scripture",
+  "authorName": "Tanakh · Hebrew Bible",
+  "workHebrew": "ישעיהו",
+  "workEnglish": "Isaiah",
+  "locatorHebrew": "ישעיהו נ״ה:י״א",
+  "locatorEnglish": "Isaiah 55:11",
+  "url": "https://www.sefaria.org/Isaiah.55.11",
+  "status": "Biblical source; the later Chassidic interpretation retains its separate authorship.",
+  "scope": "Complete cited verse, with its clauses preserved. The verse is the source of the cited expression; the accompanying lesson explains the specific later use.",
+  "relation": "The Hebrew target was retrieved and read. Its wording confirms this source identification; the book’s interpretation is treated in its own context.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "כֵּ֣ן יִהְיֶ֤ה דְבָרִי֙ אֲשֶׁ֣ר יֵצֵ֣א מִפִּ֔י לֹא־יָשׁ֥וּב אֵלַ֖י רֵיקָ֑ם כִּ֤י אִם־עָשָׂה֙ אֶת־אֲשֶׁ֣ר חָפַ֔צְתִּי וְהִצְלִ֖יחַ אֲשֶׁ֥ר שְׁלַחְתִּֽיו׃",
+      "english": "So shall My word be that goes forth from My mouth: it shall not return to Me empty, but shall accomplish what I desire and succeed in that for which I sent it."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew witness: Miqra according to the Masorah (MAM), accessed through Sefaria. The digital Hebrew edition is identified by Sefaria as CC BY-SA. The English here is newly translated for this study."
+  ],
+  "limitations": []
+}

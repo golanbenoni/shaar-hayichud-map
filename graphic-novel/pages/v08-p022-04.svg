@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536" role="img">
+<title>v08-p022-04 — What Holds Us</title>
+<style>@import url("../fonts.css");</style><rect width="1024" height="1536" fill="#fffefb"/>
+<g id="v08-s49-p013" data-panel-id="v08-s49-p013" data-lettering-box="26,20,972,210"><title>Eli makes the customer call in the front room. Maya stays at the workbench, giving him privacy but hearing his first plain apology.</title>
+<rect x="3" y="3" width="1018" height="1530" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg x="10.000000000000057" y="272" width="1003.9999999999999" height="663.1193633952254" viewBox="775 519 754 498" preserveAspectRatio="xMidYMid meet" overflow="hidden"><image href="../art/aac5f2064593c81a93b80c7c.jpg" width="1536" height="1024"/>
+</svg>
+<g class="gn-native-lettering" data-panel-lettering="v08-s49-p013">
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="0" data-speaker="eli">
+<path d="M 75 28 H 949 Q 968 28 968 47 V 110.12 Q 968 129.12 949 129.12 H 693.767 L 687.767 141.12 L 681.767 129.12 H 75 Q 56 129.12 56 110.12 V 47 Q 56 28 75 28 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="72" y="71" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="72" y="71">I have your book here. I can tell you what is repaired, what is not, and</tspan>
+<tspan x="72" y="105.56">when I can return it.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-caption" data-kind="caption" data-entry-indices="1">
+<rect x="34" y="155.12" width="956" height="66.56" fill="#fffdf7" stroke="#a8ad9f" stroke-width="1.2"/>
+<text class="gn-balloon-text" x="50" y="198.12" font-family="&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="50" y="198.12">No one records the call.</tspan>
+</text>
+</g>
+</g>
+</g>
+</svg>

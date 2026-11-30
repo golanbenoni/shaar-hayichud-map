@@ -1,0 +1,29 @@
+{
+  "id": "remaining-middle-berakhot60b-morning-will",
+  "aliases": [],
+  "title": "May it be Your will in the morning blessing",
+  "author": "classical",
+  "authorName": "The Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, ברכות",
+  "workEnglish": "Babylonian Talmud, Berakhot",
+  "locatorHebrew": "ברכות ס ע״ב, כי משי אפיה עד גומל חסדים טובים לעמו ישראל",
+  "locatorEnglish": "Berakhot 60b, the entire face-washing morning blessing",
+  "url": "https://he.wikisource.org/wiki/ברכות_ס_ב",
+  "status": "Primary Hebrew digital witness; English newly translated.",
+  "scope": "The entire instruction and blessing for washing the face, ending with its formal concluding blessing. Before it are instructions for other morning actions; afterward the Talmud resumes the Mishnah’s duty to bless for evil as for good.",
+  "relation": "Directly fits the official Shaar Hayichud note’s identification “in the morning blessings, and elsewhere.” It locates the prayer formula; it does not make the Talmud teach the subsequent Chassidic interpretation “before the parsa.”",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "כי משי אפיה לימא ברוך המעביר חבלי שינה מעיני ותנומה מעפעפי ויהי רצון מלפניך ה' אלהי שתרגילני בתורתך ודבקני במצותיך ואל תביאני לא לידי חטא ולא לידי עון ולא לידי נסיון ולא לידי בזיון וכוף את יצרי להשתעבד לך ורחקני מאדם רע ומחבר רע ודבקני ביצר טוב ובחבר טוב בעולמך ותנני היום ובכל יום לחן ולחסד ולרחמים בעיניך ובעיני כל רואי ותגמלני חסדים טובים ברוך אתה ה' גומל חסדים טובים לעמו ישראל:",
+      "english": "When one washes one’s face, one should say: “Blessed [are You, Lord our God, King of the universe], who removes the bonds of sleep from my eyes and slumber from my eyelids. May it be Your will [יהי רצון מלפניך, literally, “May there be will before You”], Lord my God, to accustom me to Your Torah and attach me to Your commandments. Do not bring me into sin, wrongdoing, trial, or disgrace. Bend my inclination to serve You. Keep me far from an evil person and an evil companion, and attach me to a good inclination and a good companion in Your world. Grant me today and every day favor, kindness, and mercy in Your eyes and in the eyes of all who see me, and bestow good kindnesses upon me. Blessed are You, Lord, who bestows good kindnesses upon His people Israel.”"
+    }
+  ],
+  "editorialNotes": [
+    "The opening standard blessing formula, abbreviated in the transmitted text, is supplied in brackets. The word ויהי is retained; Shaar Hayichud cites the familiar formula without the connective."
+  ],
+  "limitations": [
+    "The formula occurs in more than one prayer. This is a positively identified example matching the official apparatus, not proof of a unique intended prayer."
+  ],
+  "publicationAttribution": "Hebrew/Aramaic: Wikisource Talmud Bavli, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536" role="img">
+<title>v02-p024-02 — What Holds Us</title>
+<style>@import url("../fonts.css");</style><rect width="1024" height="1536" fill="#fffefb"/>
+<g id="v02-s11-p009" data-panel-id="v02-s11-p009" data-lettering-box="26,20,972,353"><title>Noa shows Maya an unfinished set of film consent forms on the laptop. Only the heading has been completed. Maya looks at the blank spaces, then back at her daughter.</title>
+<rect x="3" y="3" width="1018" height="1530" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg x="10.000000000000057" y="415" width="1003.9999999999999" height="663.1193633952254" viewBox="775 7 754 498" preserveAspectRatio="xMidYMid meet" overflow="hidden"><image href="../art/3556008f0768da108fff1d28.jpg" width="1536" height="1024"/>
+<text x="1062.0" y="288.0" font-family="GN Sans,Noto Sans,GN Hebrew,Noto Sans Hebrew,sans-serif" font-size="24.0" direction="ltr" text-anchor="start" fill="#20271f" style="unicode-bidi:plaintext">Film consent</text>
+</svg>
+<g class="gn-native-lettering" data-panel-lettering="v02-s11-p009">
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="0" data-speaker="noa">
+<path d="M 203 28 H 821 Q 840 28 840 47 V 67.56 Q 840 86.56 821 86.56 H 272.992 L 266.992 98.56 L 260.992 86.56 H 203 Q 184 86.56 184 67.56 V 47 Q 184 28 203 28 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="196" y="71" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="196" y="67">I was going to do this before anyone saw the film.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="1" data-speaker="maya">
+<path d="M 207 106.56 H 817 Q 836 106.56 836 125.56 V 146.12 Q 836 165.12 817 165.12 H 814 L 808.405 177.113 L 802 165.12 H 207 Q 188 165.12 188 146.12 V 125.56 Q 188 106.56 207 106.56 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="200" y="149.56" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="200" y="145.56">You are showing me something you meant to do.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="2" data-speaker="noa">
+<path d="M 471 185.12 H 553 Q 572 185.12 572 204.12 V 224.68 Q 572 243.68 553 243.68 H 486 L 474.492 254.341 L 474 243.68 H 471 Q 452 243.68 452 224.68 V 204.12 Q 452 185.12 471 185.12 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="464" y="228.12" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="464" y="224.12">I know.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-caption" data-kind="caption" data-entry-indices="3">
+<rect x="34" y="263.68" width="956" height="101.12" fill="#fffdf7" stroke="#a8ad9f" stroke-width="1.2"/>
+<text class="gn-balloon-text" x="50" y="306.68" font-family="&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="50" y="306.68">It was possible to have the next step perfectly clear and still have</tspan>
+<tspan x="50" y="341.24">missed it.</tspan>
+</text>
+</g>
+</g>
+</g>
+</svg>

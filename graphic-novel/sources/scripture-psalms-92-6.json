@@ -1,0 +1,29 @@
+{
+  "id": "scripture-psalms-92-6",
+  "aliases": [
+    "ch41-psalm92",
+    "ch43-psalm92"
+  ],
+  "title": "Psalms 92:6",
+  "author": "scripture",
+  "authorName": "Tanakh · Hebrew Bible",
+  "workHebrew": "תהלים",
+  "workEnglish": "Psalms",
+  "locatorHebrew": "תהלים צ״ב:ו׳",
+  "locatorEnglish": "Psalms 92:6",
+  "url": "https://www.sefaria.org/Psalms.92.6",
+  "status": "Biblical source; the later Chassidic interpretation retains its separate authorship.",
+  "scope": "Complete cited verse, with its clauses preserved. The verse is the source of the cited expression; the accompanying lesson explains the specific later use.",
+  "relation": "The Hebrew target was retrieved and read. Its wording confirms this source identification; the book’s interpretation is treated in its own context. Psalm 92:6 was read in full. The book condenses wording from the verse around מאד עמקו מחשבותיך rather than reproducing its opening phrase verbatim.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "מַה־גָּדְל֣וּ מַעֲשֶׂ֣יךָ יְהֹוָ֑ה מְ֝אֹ֗ד עָמְק֥וּ מַחְשְׁבֹתֶֽיךָ׃",
+      "english": "How great are Your works, Lord! Your thoughts are exceedingly deep."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew witness: Miqra according to the Masorah (MAM), accessed through Sefaria. The digital Hebrew edition is identified by Sefaria as CC BY-SA. The English here is newly translated for this study."
+  ],
+  "limitations": []
+}

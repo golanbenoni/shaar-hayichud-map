@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536" role="img">
+<title>v01-p008-02 — What Holds Us</title>
+<style>@import url("../fonts.css");</style><rect width="1024" height="1536" fill="#fffefb"/>
+<g id="v01-s01-p013" data-panel-id="v01-s01-p013" data-lettering-box="26,20,972,279"><title>Rivka draws two small boxes in Noa’s notebook: concentration within an understood argument; the source of an insight before it is understood. A blank space separates them.</title>
+<rect x="3" y="3" width="1018" height="1530" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg x="10.000000000000057" y="341" width="1003.9999999999999" height="663.1193633952254" viewBox="775 7 754 498" preserveAspectRatio="xMidYMid meet" overflow="hidden"><image href="../art/6fa21c421af373acbb294155.jpg" width="1536" height="1024"/>
+<text x="906.0" y="399.7749003984064" font-family="GN Sans,Noto Sans,GN Hebrew,Noto Sans Hebrew,sans-serif" font-size="18.774900398406377" direction="ltr" text-anchor="start" fill="#20271f" style="unicode-bidi:plaintext">Concentration within an</text>
+<text x="906.0" y="422.304780876494" font-family="GN Sans,Noto Sans,GN Hebrew,Noto Sans Hebrew,sans-serif" font-size="18.774900398406377" direction="ltr" text-anchor="start" fill="#20271f" style="unicode-bidi:plaintext">understood argument</text>
+<text x="1220.0" y="400.75" font-family="GN Sans,Noto Sans,GN Hebrew,Noto Sans Hebrew,sans-serif" font-size="19.75" direction="ltr" text-anchor="start" fill="#20271f" style="unicode-bidi:plaintext">Source of an insight</text>
+<text x="1220.0" y="424.45" font-family="GN Sans,Noto Sans,GN Hebrew,Noto Sans Hebrew,sans-serif" font-size="19.75" direction="ltr" text-anchor="start" fill="#20271f" style="unicode-bidi:plaintext">before it is understood</text>
+</svg>
+<g class="gn-native-lettering" data-panel-lettering="v01-s01-p013">
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="0" data-speaker="rivka">
+<path d="M 213 28 H 811 Q 830 28 830 47 V 75.56 Q 830 94.56 811 94.56 H 704.419 L 698.419 106.56 L 692.419 94.56 H 213 Q 194 94.56 194 75.56 V 47 Q 194 28 213 28 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="210" y="71" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="210" y="71">Do not give both the same label and stop there.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-caption" data-kind="caption" data-entry-indices="1">
+<rect x="34" y="120.56" width="956" height="170.24" fill="#fffdf7" stroke="#a8ad9f" stroke-width="1.2"/>
+<text class="gn-balloon-text" x="50" y="163.56" font-family="&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="50" y="163.56">Binah’s depth remains the inward point of a comprehensible</tspan>
+<tspan x="50" y="198.12">subject—the ayin of that yesh. Chochmah’s ayin precedes even this</tspan>
+<tspan x="50" y="232.68">comprehension. The two are not the same simply because both are</tspan>
+<tspan x="50" y="267.24">hidden relative to something else.</tspan>
+</text>
+</g>
+</g>
+<a href="../index.html#read/v01/v01-s01-p013?sources=1" data-source-panel="v01-s01-p013" aria-label="Sources for Chapter 1 · panel 14"><text x="1004" y="318" text-anchor="end" font-size="16" font-family="GN Sans,Noto Sans,sans-serif" fill="#314b61">Chapter 1 · panel 14</text></a>
+</g>
+</svg>

@@ -1,0 +1,67 @@
+{
+  "id": "resolution-tanya23-mitzvah-limbs",
+  "aliases": [],
+  "title": "Why mitzvot are called the King’s limbs",
+  "author": "classical",
+  "authorName": "Rabbi Shneur Zalman of Liadi, the Alter Rebbe",
+  "workHebrew": "תניא",
+  "workEnglish": "תניא",
+  "locatorHebrew": "לקוטי אמרים, פרק כג; מתחילת הפרק עד כפיקודין",
+  "locatorEnglish": "Likkutei Amarim, chapter 23, opening argument through the contrast with Torah",
+  "url": "https://www.sefaria.org/Tanya,_Part_I;_Likkutei_Amarim.23",
+  "status": "primary text; digital witness, not a critical edition",
+  "scope": "The complete initial contrast between mitzvah-deeds as limbs/chariot and Torah as a closer unity, from the stated two sayings through the explanation and explicit conclusion. The next paragraph develops the consequence of this unity with Ein Sof, before cautioning that the learner cannot consciously apprehend its full character.",
+  "relation": "A direct pre-existing Chassidic explanation of the 248-limb formula. It defines “limbs” expressly as an analogy of a body’s obedience and nullification to the soul’s will; its Torah/mitzvot distinction prevents flattening all relationships into one.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "וְעִם כָּל הַנִּזְכָּר לְעֵיל, יוּבַן וִיבוֹאַר הֵיטֵב בְּתוֹסֶפֶת בֵּיאוּר מַה שֶּׁאָמְרוּ בַּזֹּהַר דְּ״אוֹרַיְיתָא וְקוּדְשָׁא־בְּרִיךְ־הוּא כּוּלָּא חַד״, וּבַתִּיקוּנִים פֵּירְשׁוּ דְּ״רַמַ״ח פִּיקּוּדִין אִינּוּן רַמַ״ח אֵבָרִין דְּמַלְכָּא״.",
+      "english": "With all that has been explained above, we can understand and elucidate more fully the Zohar’s saying that “Torah and the Holy One, blessed be He, are entirely one,” while Tikkunim explains that “the 248 commandments are the 248 limbs of the King.”"
+    },
+    {
+      "id": "p02",
+      "hebrew": "לְפִי שֶׁהַמִּצְוֹת הֵן פְּנִימִיּוּת רָצוֹן הָעֶלְיוֹן וְחֶפְצוֹ הָאֲמִיתִּי, הַמְלוּבָּשׁ בְּכָל הָעוֹלָמוֹת הָעֶלְיוֹנִים וְתַחְתּוֹנִים לְהַחֲיוֹתָם, כִּי כָּל חַיּוּתָם וְשִׁפְעָם תָּלוּי בְּמַעֲשֵׂה הַמִּצְוֹת שֶׁל הַתַּחְתּוֹנִים, כַּנּוֹדָע.",
+      "english": "For the commandments are the inwardness of the supernal will and His true desire, clothed in all higher and lower worlds to give them life: all their vitality and influence depend upon the lower beings’ performance of commandments, as is known."
+    },
+    {
+      "id": "p03",
+      "hebrew": "וְנִמְצָא שֶׁמַּעֲשֵׂה הַמִּצְוֹת וְקִיּוּמָן הוּא לְבוּשׁ הַפְּנִימִי לִפְנִימִית רָצוֹן הָעֶלְיוֹן, שֶׁמִּמַּעֲשֶׂה זֶה נִמְשָׁךְ אוֹר וְחַיּוּת רָצוֹן הָעֶלְיוֹן לְהִתְלַבֵּשׁ בָּעוֹלָמוֹת.",
+      "english": "Thus the deed and fulfillment of commandments are the inward garment of the inwardness of the supernal will. From this deed, the light and vitality of the supernal will are drawn to clothe themselves within the worlds."
+    },
+    {
+      "id": "p04",
+      "hebrew": "וְלָכֵן נִקְרָאִים ״אֵבְרֵי דְמַלְכָּא״, דֶּרֶךְ מָשָׁל; כְּמוֹ שֶׁאֵבְרֵי גּוּף הָאָדָם הֵם לְבוּשׁ לְנַפְשׁוֹ וּבְטֵלִים לְגַמְרֵי אֵלֶיהָ מִכֹּל וָכֹל, כִּי מִיָּד שֶׁעוֹלֶה בִּרְצוֹנוֹ שֶׁל אָדָם לִפְשׁוֹט יָדוֹ אוֹ רַגְלוֹ, הֵן נִשְׁמָעוֹת לִרְצוֹנוֹ תֵּכֶף וּמִיָּד בְּלִי שׁוּם צִוּוּי וַאֲמִירָה לָהֶן, וּבְלִי שׁוּם שְׁהִיָּיה כְּלָל, אֶלָּא כְּרֶגַע מַמָּשׁ כְּשֶׁעָלָה בִּרְצוֹנוֹ, כָּךְ דֶּרֶךְ מָשָׁל, הַחַיּוּת שֶׁל מַעֲשֵׂה הַמִּצְוֹת וְקִיּוּמָן, הוּא בָּטֵל לְגַמְרֵי לְגַבֵּי רָצוֹן הָעֶלְיוֹן הַמְלוּבָּשׁ בּוֹ, וְנַעֲשֶׂה לוֹ מַמָּשׁ כְּגוּף לִנְשָׁמָה.",
+      "english": "They are therefore called “the King’s limbs” by analogy. A person’s bodily limbs are garments for the soul and utterly nullified to it. As soon as one wishes to extend a hand or foot, they obey the will immediately, without command or speech to them, without any delay, at the very instant the wish arises. Likewise, by analogy, the vitality of the deed and fulfillment of commandments is utterly nullified to the supernal will clothed within it, becoming actually like a body to a soul."
+    },
+    {
+      "id": "p05",
+      "hebrew": "וְכֵן הַלְּבוּשׁ הַחִיצוֹן שֶׁל נֶפֶשׁ הָאֱלֹהִית שֶׁבָּאָדָם הַמְקַיֵּם וְעוֹשֶׂה הַמִּצְוָה, שֶׁהוּא כֹּחַ וּבְחִינַת הַמַּעֲשֶׂה שֶׁלָּהּ, הוּא מִתְלַבֵּשׁ בַּחַיּוּת שֶׁל מַעֲשֵׂה הַמִּצְוָה, וְנַעֲשֶׂה גַּם כֵּן כְּגוּף לִנְשָׁמָה לָרָצוֹן הָעֶלְיוֹן וּבָטֵל אֵלָיו לְגַמְרֵי.",
+      "english": "Similarly, the outward garment of the Divine soul in the person performing the commandment—its power and faculty of action—is clothed in the vitality of that deed. It too becomes like a body to a soul in relation to the supernal will, utterly nullified to it."
+    },
+    {
+      "id": "p06",
+      "hebrew": "וְעַל כֵּן, גַּם אֵבְרֵי גּוּף הָאָדָם הַמְקַיְּימִים הַמִּצְוָה, שֶׁכֹּחַ וּבְחִינַת הַמַּעֲשֶׂה שֶׁל נֶפֶשׁ הָאֱלֹהִית מְלוּבָּשׁ בָּהֶם בִּשְׁעַת מַעֲשֵׂה וְקִיּוּם הַמִּצְוָה, הֵם נַעֲשׂוּ מֶרְכָּבָה מַמָּשׁ לָרָצוֹן הָעֶלְיוֹן, כְּגוֹן: הַיָּד הַמְחַלֶּקֶת צְדָקָה לַעֲנִיִּים, אוֹ עוֹשָׂה מִצְוָה אַחֶרֶת, וְרַגְלַיִם הַמְהַלְּכוֹת לִדְבַר מִצְוָה, וְכֵן הַפֶּה וְלָשׁוֹן שֶׁמְּדַבְּרִים דִּבְרֵי תוֹרָה, וְהַמּוֹחַ שֶׁמְּהַרְהֵר בְּדִבְרֵי תוֹרָה וְיִרְאַת שָׁמַיִם וּבִגְדוּלַּת ה׳ בָּרוּךְ־הוּא.",
+      "english": "Consequently the bodily limbs performing the commandment, in which the Divine soul’s power of action is clothed during its performance, become an actual chariot for the supernal will: the hand distributing charity to the poor or performing another commandment, the feet walking to a commandment, the mouth and tongue speaking words of Torah, and the brain contemplating Torah, awe of Heaven and the greatness of the blessed Lord."
+    },
+    {
+      "id": "p07",
+      "hebrew": "וְזֶהוּ שֶׁאָמְרוּ רַבּוֹתֵינוּ־זִכְרוֹנָם־לִבְרָכָה: ״הָאָבוֹת הֵן הֵן הַמֶּרְכָּבָה״, שֶׁכָּל אֵבְרֵיהֶם כּוּלָּם הָיוּ קְדוֹשִׁים וּמוּבְדָּלִים מֵעִנְיְינֵי עוֹלָם הַזֶּה, וְלֹא נַעֲשׂוּ מֶרְכָּבָה, רַק לָרָצוֹן הָעֶלְיוֹן לְבַדּוֹ כָּל יְמֵיהֶם:",
+      "english": "This is our sages’ statement, “The patriarchs themselves are the chariot”: all their limbs were holy and separated from worldly matters, becoming a chariot only for the supernal will throughout their lives."
+    },
+    {
+      "id": "p08",
+      "hebrew": "אַךְ הַמַּחֲשָׁבָה וְהַהִרְהוּר בְּדִבְרֵי תוֹרָה שֶׁבַּמּוֹחַ, וְכֹחַ הַדִּבּוּר בְּדִבְרֵי תוֹרָה שֶׁבַּפֶּה, שֶׁהֵם לְבוּשִׁים הַפְּנִימִים שֶׁל נֶפֶשׁ הָאֱלֹהִית, וְכָל שֶׁכֵּן נֶפֶשׁ הָאֱלֹהִית עַצְמָהּ הַמְלוּבֶּשֶׁת בָּהֶם, כּוּלָּם מְיוּחָדִים מַמָּשׁ בְּיִחוּד גָּמוּר בָּרָצוֹן הָעֶלְיוֹן, וְלֹא מֶרְכָּבָה לְבַד, כִּי רָצוֹן הָעֶלְיוֹן הוּא הוּא הַדְּבַר הֲלָכָה עַצְמָהּ שֶׁמְּהַרְהֵר וּמְדַבֵּר בָּהּ, שֶׁכָּל הַהֲלָכוֹת הֵן פְּרָטֵי הַמְשָׁכוֹת פְּנִימִיּוּת רָצוֹן הָעֶלְיוֹן עַצְמוֹ, שֶׁכָּךְ עָלָה בִּרְצוֹנוֹ יִתְבָּרֵךְ, שֶׁדָּבָר זֶה מוּתָּר אוֹ כָּשֵׁר אוֹ פָּטוּר אוֹ זַכַּאי אוֹ לְהֵפֶךְ; וְכֵן כָּל צֵרוּפֵי אוֹתִיּוֹת תּוֹרָה־נְבִיאִים־כְּתוּבִים הֵן הַמְשָׁכַת רְצוֹנוֹ וְחָכְמָתוֹ הַמְיוּחָדוֹת בְּאֵין־סוֹף בָּרוּךְ־הוּא בְּתַכְלִית הַיִּחוּד, שֶׁהוּא הַיּוֹדֵעַ וְהוּא הַמַּדָּע כוּ׳.",
+      "english": "The thought and contemplation of Torah in the brain, however, and the power of speech expressing Torah in the mouth—the Divine soul’s inward garments—and certainly the Divine soul itself clothed within them, are truly united in complete unity with the supernal will, rather than only being a chariot. The supernal will is itself the particular law one thinks and speaks: all laws are particular extensions of the inwardness of that will, which desires that a thing be permitted, fit, exempt or innocent, or the reverse. All combinations of letters in Torah, Prophets and Writings likewise extend His will and wisdom, united with the blessed Ein Sof in absolute unity: He is the Knower and the Knowledge, and so forth."
+    },
+    {
+      "id": "p09",
+      "hebrew": "וְזֶהוּ שֶׁכָּתוּב דְּ״אוֹרַיְיתָא וְקוּדְשָׁא בְּרִיךְ הוּא – כּוּלָּא חַד״, וְלֹא ״אֵבָרִין דְּמַלְכָּא״ לְחוּד כְּפִיקּוּדִין.",
+      "english": "This is why it says, “Torah and the Holy One, blessed be He, are entirely one,” rather than only “the King’s limbs,” as with commandments."
+    }
+  ],
+  "editorialNotes": [],
+  "limitations": [
+    "This is an explanation by the Alter Rebbe, not by the Mitteler Rebbe or Rashab. The symbolic likeness expressly excludes a literal Divine body."
+  ],
+  "publicationAttribution": "Hebrew/Aramaic: Kehot Publication Society, via Sefaria; CC-BY-NC (license version not specified in the preserved metadata). This Hebrew reproduction and this source discussion’s new English translation are supplied for attributed noncommercial reuse under the same terms."
+}

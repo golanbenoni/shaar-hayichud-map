@@ -1,0 +1,27 @@
+{
+  "id": "chapter-genesis-rabbah20-12-light",
+  "aliases": [],
+  "title": "Rabbi Meir’s garments of light",
+  "author": "classical",
+  "authorName": "Genesis Rabbah",
+  "workHebrew": "בראשית רבה",
+  "workEnglish": "Genesis Rabbah",
+  "locatorHebrew": "כ:יב, דרשת כתנות אור",
+  "locatorEnglish": "20:12, opening garments-of-light interpretation",
+  "url": "https://www.sefaria.org/Genesis_Rabbah.20.12",
+  "status": "Primary authorial text; the later Chassidic application remains separately attributed.",
+  "scope": "The complete opening interpretation of garments of light and the descriptions attached to it. Ends before the next independent interpretation, “garments of skin—because they adhere to the skin,” and the subsequent alternative material identifications.",
+  "relation": "Provides the complete relevant primary argument for the cited expression. The Chassidic interpretation is distinguished from the source’s own wording.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "וַיַּעַשׂ ה' אֱלֹהִים לְאָדָם וּלְאִשְׁתּוֹ כָּתְנוֹת עוֹר וַיַּלְבִּשֵּׁם (בראשית ג, כא), בְּתוֹרָתוֹ שֶׁל רַבִּי מֵאִיר מָצְאוּ כָּתוּב כָּתְנוֹת אוֹר, אֵלּוּ בִּגְדֵי אָדָם הָרִאשׁוֹן שֶׁהֵן דּוֹמִים לְפִיגָם, רְחָבִים מִלְּמַטָּה וְצָרִין מִלְּמַעְלָה, רַבִּי יִצְחָק רַבְיָא אוֹמֵר חֲלָקִים הָיוּ כְּצִפֹּרֶן וְנָאִים כְּמַרְגָלִיּוֹת. אָמַר רַבִּי יִצְחָק כִּכְלֵי פִּשְׁתָּן הַדַּקִּים הַבָּאִים מִבֵּית שְׁאָן.",
+      "english": "“The LORD God made garments of skin for Adam and his wife, and clothed them.” In Rabbi Meir’s Torah they found written “garments of light.” These are the first Adam’s garments, resembling pigam [a plant], broad below and narrow above. Rabbi Yitzchak Ravyah says: They were smooth like a fingernail and beautiful like pearls. Rabbi Yitzchak said: Like the fine linen garments that come from Beit She’an."
+    }
+  ],
+  "editorialNotes": [
+    "The midrash reports a reading in RabbiMeir’s Torah. This preserves the distinction between אור, light, and the biblical עור, skin; it does not rewrite the standard biblical witness.",
+    "Pigam is retained as the source’s plant name; the later Chassidic interpretation of light/skin is not supplied by this material description alone."
+  ],
+  "limitations": []
+}

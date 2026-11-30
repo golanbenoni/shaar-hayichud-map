@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536" role="img">
+<title>v02-p026-03 — What Holds Us</title>
+<style>@import url("../fonts.css");</style><rect width="1024" height="1536" fill="#fffefb"/>
+<g id="v02-s12-r901" data-panel-id="v02-s12-r901" data-lettering-box="26,20,972,152"><title>The King-who-alone-is-exalted phrase is placed on a source-labelled pre-contraction card, above Adam Kadmon’s days-of-old relation. A margin notes this is the present context, not a universal substitution of names.</title>
+<rect x="3" y="3" width="1018" height="1530" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg id="diagram-scope-v02-s12-r901" x="10" y="202" width="1004" height="1324" preserveAspectRatio="xMidYMin meet" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" role="img" aria-labelledby="v02-s12-r901-title v02-s12-r901-desc">
+<title id="v02-s12-r901-title">The phrase has a specified scale</title><desc id="v02-s12-r901-desc">The pre-contraction Malchut Ein Sof relation is above the specified Adam Kadmon relation, with the contextual reading named.</desc>
+
+<defs><marker id="v02-s12-r901-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#20262d" /></marker></defs>
+<style>#diagram-scope-v02-s12-r901 text{font-family:Arial,sans-serif;font-size:20px;fill:#20262d}#diagram-scope-v02-s12-r901 .head{font-family:Georgia,serif;font-size:23px}#diagram-scope-v02-s12-r901 .line{fill:none;stroke:#20262d;stroke-width:2}#diagram-scope-v02-s12-r901 .arrow{fill:none;stroke:#20262d;stroke-width:2;marker-end:url(#v02-s12-r901-arrow)}#diagram-scope-v02-s12-r901 .both{fill:none;stroke:#20262d;stroke-width:2;marker-start:url(#v02-s12-r901-arrow);marker-end:url(#v02-s12-r901-arrow)}</style>
+<text x="380.0" y="29" text-anchor="middle" style="font-size:22px;fill:#20262d;font-weight:600"><tspan x="380.0" dy="0">The phrase has a specified scale</tspan></text><text x="380" y="75" text-anchor="middle" style="font-size:22px;fill:#354d70"><tspan x="380" dy="0">The King who alone is exalted</tspan></text><rect x="165" y="110" width="430" height="75" rx="5" fill="#f1f4f8" stroke="#354d70" stroke-width="2" /><text x="380.0" y="142.7" text-anchor="middle" style="font-size:20px;fill:#20262d"><tspan x="380.0" dy="0">Malchut of Ein Sof</tspan><tspan x="380.0" dy="23.599999999999998">before contraction</tspan></text><path d="M380 191L380 227" fill="none" stroke="#20262d" stroke-width="2" marker-end="url(#v02-s12-r901-arrow)" /><rect x="165" y="235" width="430" height="70" rx="5" fill="#f1f4f8" stroke="#99533f" stroke-width="2" /><text x="380.0" y="277.0" text-anchor="middle" style="font-size:20px;fill:#20262d"><tspan x="380.0" dy="0">Adam Kadmon’s days of old</tspan></text><text x="380" y="353" text-anchor="middle" style="font-size:20px;fill:#20262d"><tspan x="380" dy="0">This passage’s scale · not a universal substitution of names</tspan></text></svg>
+
+<g class="gn-native-lettering" data-panel-lettering="v02-s12-r901">
+<g class="gn-lettering-block gn-caption" data-kind="caption" data-entry-indices="0">
+<rect x="34" y="28" width="956" height="135.68" fill="#fffdf7" stroke="#a8ad9f" stroke-width="1.2"/>
+<text class="gn-balloon-text" x="50" y="71" font-family="&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="50" y="71">The King who alone is exalted here means Malchut of Ein Sof before</tspan>
+<tspan x="50" y="105.56">contraction, above even Adam Kadmon’s days of old. The same prayer</tspan>
+<tspan x="50" y="140.12">language can be applied at other scales; this passage specifies its own.</tspan>
+</text>
+</g>
+</g>
+<a href="../index.html#read/v02/v02-s12-r901?sources=1" data-source-panel="v02-s12-r901" aria-label="Sources for Chapter 12 · panel 4"><text x="1004" y="191" text-anchor="end" font-size="16" font-family="GN Sans,Noto Sans,sans-serif" fill="#314b61">Chapter 12 · panel 4</text></a>
+</g>
+</svg>

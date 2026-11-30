@@ -1,0 +1,36 @@
+{
+  "id": "final-two-strashelye-intro7-8-warning-inference",
+  "aliases": [],
+  "title": "An explicit early Chassidic inference from the original limits",
+  "author": "classical",
+  "authorName": "Rabbi Aharon HaLevi Horowitz of Strashelye",
+  "workHebrew": "שערי היחוד והאמונה",
+  "workEnglish": "Shaarei HaYichud VeHaEmunah",
+  "locatorHebrew": "הקדמה, קטעי ובעץ חיים–לכן מכתר דאדם קדמון; חלוקת הקורא פסקאות ז–ח",
+  "locatorEnglish": "Introduction, paragraphs beginning “In Etz Chaim” through “Therefore, from Keter of Adam Kadmon upward”; reader paragraphs 7–8. Digital Hebrew identifies Jerusalem 1990 as its edition; work first published Shklov 1820 according to the retained catalogue metadata.",
+  "url": "https://www.sefaria.org/Sha'arei_HaYichud_VeEmunah,_Introduction.7-8?lang=he",
+  "status": "Primary authorial exposition in a public-domain digital Hebrew witness; no printed collation claimed.",
+  "scope": "Two complete consecutive paragraphs assembling named Etz Chaim passages and drawing the explicit “therefore” conclusion about Keter of Adam Kadmon and above. Ends before a new quotation from Adam Yashar.",
+  "relation": "Documents the inference from several original restrictions to a general upper boundary. It is an early Chassidic explanatory comparison, not evidence that the Mitteler Rebbe copied this author or that Etz Chaim literally states the Malchut-of-Ein-Sof formulation.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "ובעץ חיים בשער עגולים ויושר בסופו המתחיל דע כי בזה החלל נמצא אדם קדמון לכל הקדומים עד והנה נמצא על ידי הצמצומים הנזכרים לעיל כאשר נעשה האדם הנזכר לעיל היה בו בחינות עצמיות וכלים וכו' ואין לנו רשות לדבר במקום גבוה כזה וכו': ואמנם אינו כלי ממש אלא שבערך האור וכו': והנה האדם קדמון הזה מבריח מן הקצה אל הקצה אבל בבחינת פנימיות ועצמותו של האדם קדמון הזה אין אנו רשאין לדבר בו ולהתעסק בו כלל ובשער אוזן חוטם פה מבואר כבר ידעת כי אין בנו כח להתעסק קודם אצילות ולא לדמות שום דמיון וצורה כלל חס ושלום כי אם לשכך את האוזן אנו צריכים לדבר דרך משל ודמיון וכו':",
+      "english": "In Etz Chaim, at the end of the Gate of Circles and Uprightness, beginning ‘Know that within this empty space there exists Adam Kadmon, preceding all the primordial beings,’ [the discussion continues] until ‘Through the contractions mentioned above, when this Adam came into being, it contained aspects of inner substance and vessels,’ and so forth: ‘We have no permission to speak at so exalted a place,’ and so forth. ‘It is not actually a vessel, however, but [is called one] relative to the light,’ and so forth. ‘This Adam Kadmon extends from one end to the other. But concerning the inwardness and substance of this Adam Kadmon, we are not permitted to speak about it or occupy ourselves with it at all.’ In the Gate of Ear, Nose and Mouth it is explained: ‘You already know that we lack the power to occupy ourselves with what precedes Atzilut, or to imagine any likeness or form whatsoever, Heaven forbid. Only to accommodate the ear must we speak by analogy and likeness,’ and so forth."
+    },
+    {
+      "id": "p02",
+      "hebrew": "והנה נתחיל ונאמר כי הלא אין סוף ברוך הוא אין בו שום ציור כלל חס ושלום ואמנם כשעלה במחשבה לברוא את העולם לעשר מדרגות האציל והמשיך ממנו התפשטות אורות רבים להיותם שרשי אצילות אחר כך ובסוף הפרק כתב אבל דוגמת נשמה הנקרא יחידה אין למטה דוגמתה ולקמן כתב שמהעיניים דאדם קדמון ולמטה שם אפשר לדבר בדרך השאלה לשכך האזן אבל גולגלתא דאדם קדמון הנקרא יחידה אין אנו רשאין לדבר בו כלל: לכן מכתר דאדם קדמון ולמעלה אין אנו רשאין לדבר כלל וכו':",
+      "english": "‘We shall begin and say: Ein Sof, blessed be He, has no form whatsoever, Heaven forbid. When it arose in thought to create the world in ten grades, He emanated and drew forth from Himself an extension of many lights, to become roots of Atzilut afterward.’ At the end of the chapter he writes: ‘But there is no corresponding [lower aspect] analogous to the soul called Yechidah.’ Later he writes that from the eyes of Adam Kadmon downward one may speak by borrowed terminology, to accommodate the ear; but concerning the cranium of Adam Kadmon, called Yechidah, we are not permitted to speak at all. Therefore, from Keter of Adam Kadmon upward we are not permitted to speak at all, and so forth."
+    }
+  ],
+  "editorialNotes": [
+    "The Hebrew’s abbreviated quotations and “and so forth” are the author’s own. They are preserved as abbreviated quotations, not presented as a continuous verbatim passage from Etz Chaim.",
+    "The word “therefore” marks the inference explicitly. The author’s reported eyes/cranium contrast must be distinguished from the ears/Sag threshold in the independently retained original Etz Chaim passage.",
+    "This witness is by Rabbi Aharon of Strashelye. It is not a discourse by the Mitteler Rebbe, Rashab, or Rebbe Menachem Mendel Schneerson, and no dependence between the two authors is established here."
+  ],
+  "limitations": [
+    "The phrase Malchut of Ein Sof does not occur in these two paragraphs. The witness establishes an inferential method and threshold, not the exact wording of the Mitteler Rebbe’s Etz Chaim attribution.",
+    "No historical printed copy of this particular passage has been collated in this investigation."
+  ]
+}

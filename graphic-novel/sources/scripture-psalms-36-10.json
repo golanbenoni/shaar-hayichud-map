@@ -1,0 +1,30 @@
+{
+  "id": "scripture-psalms-36-10",
+  "aliases": [
+    "ch13-reference-light",
+    "ch24-source-life",
+    "ch51-psalm36"
+  ],
+  "title": "Psalms 36:10",
+  "author": "scripture",
+  "authorName": "Tanakh · Hebrew Bible",
+  "workHebrew": "תהלים",
+  "workEnglish": "Psalms",
+  "locatorHebrew": "תהלים ל״ו:י׳",
+  "locatorEnglish": "Psalms 36:10",
+  "url": "https://www.sefaria.org/Psalms.36.10",
+  "status": "Biblical source; the later Chassidic interpretation retains its separate authorship.",
+  "scope": "Complete cited verse, with its clauses preserved. The verse is the source of the cited expression; the accompanying lesson explains the specific later use.",
+  "relation": "Psalm 36:10 was read in full and says באורך נראה אור. The book inserts העצמי as its explanatory qualification; that word is not presented as part of the biblical verse. The full Hebrew target was retrieved and read. Its wording confirms the source identification; the book’s interpretive application remains attributed to the book. The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "כִּֽי־עִ֭מְּךָ מְק֣וֹר חַיִּ֑ים בְּ֝אוֹרְךָ֗ נִרְאֶה־אֽוֹר׃",
+      "english": "For with You is the source of life; in Your light we see light."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew witness: Miqra according to the Masorah (MAM), accessed through Sefaria. The digital Hebrew edition is identified by Sefaria as CC BY-SA. The English here is newly translated for this study."
+  ],
+  "limitations": []
+}

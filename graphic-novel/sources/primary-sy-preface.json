@@ -1,0 +1,50 @@
+{
+  "id": "primary-sy-preface",
+  "title": "Preface to Part Two",
+  "author": "mitteler-rebbe",
+  "authorName": "Rabbi Dovber of Lubavitch, the Mitteler Rebbe",
+  "workHebrew": "שער היחוד",
+  "workEnglish": "Shaar Hayichud",
+  "locatorHebrew": "הקדמה לחלק שני · עמוד 216 בדפוס / עמוד 222 בסריקה",
+  "locatorEnglish": "Separate preface, scan page 222. Kehot / Otzar HaChassidim, corrected tenth edition, Brooklyn 2003.",
+  "url": "https://media.col.org.il/files/uploads/original/2019/03/5c9cc0d177eb2_1553776849.pdf#page=222",
+  "status": "Primary Hebrew with the reviewed primary English translation; source witnesses and edition limits are stated with this text.",
+  "scope": "The complete separately transcribed preface, as presented with the work in the selected edition.",
+  "relation": "The primary argument adapted in this part of the story. Later source discussions are separately attributed entries; no fictional dialogue is presented as a direct quotation.",
+  "paragraphs": [
+    {
+      "id": "sy-intro-part-two-en-001",
+      "hebrew": "מהות הקונטרס הלז מדבר בענין היחוד אלקות בכל פרט ופרט בסדר ההשתלשלות דע״ס דאבי״ע והוא קיצור מכל אשר יוכל איש לקרב אל השכל בהשגה מלובשת ונתפסת במוח ולב בכל פרטי סדר ההשתלשלות מצמצום הראשון עד סוף עולם העשיה",
+      "english": "The substance of this treatise concerns Divine unity in every particular within the ordered descent of the ten sefirot of Atzilut, Beriah, Yetzirah, and Asiyah. It is an abridgment of everything a person can bring within the mind’s reach, in an understanding clothed in forms that can be grasped by mind and heart: all the particulars of the ordered descent, from the first tzimtzum to the end of the world of Asiyah."
+    },
+    {
+      "id": "sy-intro-part-two-en-002",
+      "hebrew": " והוא הנקרא בשם קונטרס ההתבוננות שרבים משתוקקים שיובא בדפוס כי רבו בו הטעות מאד בהעתקות שונות",
+      "english": "This is the work called Kuntres HaHitbonenut, the Treatise on Contemplation. Many long to see it printed, because errors have multiplied greatly in its various manuscript copies."
+    },
+    {
+      "id": "sy-intro-part-two-en-003",
+      "hebrew": " ומובטחני מאד שיקובל לרצון לפני ה׳ כונתי הרצויה לטובת כל איש דורש אלקים באמת ובתמים וידונוני לזכות בכל אשר לא יוכשר בעיני חכמים וכמ״ש שגיאות כו׳.",
+      "english": "I am very confident that my well-intended purpose will be favorably accepted before God: to benefit every person who seeks God in truth and sincerity. May they judge me favorably concerning anything that does not meet with the approval of the wise, as it is written, “Errors,” and so forth."
+    },
+    {
+      "id": "sy-intro-part-two-en-004",
+      "hebrew": " וה׳ ירים קרן ישראל ויאיר עיניהם באור ה׳ אור עולם בחן וחסד ורחמים בחיי הנשמה וחיי הגוף וינטלם וינשאם כל ימי עולם עד ביאת הגואל:",
+      "english": "May God raise the strength of Israel and illuminate their eyes with the light of God, the light of the world, with grace, kindness, and compassion, in the life of the soul and the life of the body. May He lift them and carry them all the days of the world, until the coming of the Redeemer."
+    }
+  ],
+  "editorialNotes": [
+    "This unsigned first-person preface is attributed contextually by its placement with the Mitteler Rebbe’s work and authorial voice, rather than by a signature on the page.",
+    "Three publisher editorial callouts in the preface remain unresolved in the online core apparatus; they are not part of the authorial text."
+  ],
+  "limitations": [
+    "The online reader and 2003 scan do not share every page boundary. The reader edition has not been established from publisher metadata; this is not a claim of a new word-for-word edition collation.",
+    "Publisher apparatus and later explanations must be distinguished from the primary author. Bracketed interpretation does not change the Hebrew source."
+  ],
+  "sourceParagraphIds": [
+    "sy-intro-part-two-en-001",
+    "sy-intro-part-two-en-002",
+    "sy-intro-part-two-en-003",
+    "sy-intro-part-two-en-004"
+  ]
+}

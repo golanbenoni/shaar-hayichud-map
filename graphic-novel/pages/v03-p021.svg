@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536" role="img">
+<title>v03-p021 — What Holds Us</title>
+<style>@import url("../fonts.css");</style><rect width="1024" height="1536" fill="#fffefb"/>
+<g id="v03-s17-p016" data-panel-id="v03-s17-p016" data-lettering-box="26,20,972,319"><title>Eli holds Noa’s old film outline, which she has left among the papers. He gives it back without reading beyond the title. Maya waits by the door.</title>
+<rect x="3" y="3" width="1018" height="1530" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg x="10.000000000000057" y="381" width="1003.9999999999999" height="663.1193633952254" viewBox="7 7 754 498" preserveAspectRatio="xMidYMid meet" overflow="hidden"><image href="../art/55168fbd16a03dcd9987198b.jpg" width="1536" height="1024"/>
+<text x="335.0" y="345.0" font-family="GN Sans,Noto Sans,GN Hebrew,Noto Sans Hebrew,sans-serif" font-size="19.0" direction="ltr" text-anchor="start" fill="#20271f" style="unicode-bidi:plaintext">Film</text>
+<text x="335.0" y="367.8" font-family="GN Sans,Noto Sans,GN Hebrew,Noto Sans Hebrew,sans-serif" font-size="19.0" direction="ltr" text-anchor="start" fill="#20271f" style="unicode-bidi:plaintext">outline</text>
+</svg>
+<g class="gn-native-lettering" data-panel-lettering="v03-s17-p016">
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="0" data-speaker="eli">
+<path d="M 290.5 28 H 733.5 Q 752.5 28 752.5 47 V 67.56 Q 752.5 86.56 733.5 86.56 H 716.403 L 710.403 98.56 L 704.403 86.56 H 290.5 Q 271.5 86.56 271.5 67.56 V 47 Q 271.5 28 290.5 28 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="283.5" y="71" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="283.5" y="67">You were going to save us with this?</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="1" data-speaker="noa">
+<path d="M 235 106.56 H 789 Q 808 106.56 808 125.56 V 146.12 Q 808 165.12 789 165.12 H 261.008 L 255.008 177.12 L 249.008 165.12 H 235 Q 216 165.12 216 146.12 V 125.56 Q 216 106.56 235 106.56 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="228" y="149.56" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="228" y="145.56">I was going to show people why they should.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="2" data-speaker="eli">
+<path d="M 266 185.12 H 758 Q 777 185.12 777 204.12 V 224.68 Q 777 243.68 758 243.68 H 716.403 L 710.403 255.68 L 704.403 243.68 H 266 Q 247 243.68 247 224.68 V 204.12 Q 247 185.12 266 185.12 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="259" y="228.12" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="259" y="224.12">I told myself the loan was saving us too.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-caption" data-kind="caption" data-entry-indices="3">
+<rect x="34" y="263.68" width="956" height="66.56" fill="#fffdf7" stroke="#a8ad9f" stroke-width="1.2"/>
+<text class="gn-balloon-text" x="50" y="306.68" font-family="&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="50" y="306.68">For the first time, he had used the past tense.</tspan>
+</text>
+</g>
+</g>
+</g>
+</svg>

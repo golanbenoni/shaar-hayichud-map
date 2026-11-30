@@ -1,0 +1,26 @@
+{
+  "id": "chapter-berakhot7a-blessing",
+  "aliases": [],
+  "title": "“Yishmael, My son, bless Me”",
+  "author": "classical",
+  "authorName": "Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, ברכות",
+  "workEnglish": "Babylonian Talmud, Berakhot",
+  "locatorHebrew": "ז,א, ברכת רבי ישמעאל",
+  "locatorEnglish": "7 a:4",
+  "url": "https://www.sefaria.org/Berakhot.7a",
+  "status": "Primary authorial text; the later Chassidic application remains separately attributed.",
+  "scope": "The complete sanctuary vision, request, blessing, acknowledgment, and explicit practical inference.",
+  "relation": "Provides the complete relevant primary argument for the cited expression. The Chassidic interpretation is distinguished from the source’s own wording.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "תַּנְיָא, אָמַר רַבִּי יִשְׁמָעֵאל בֶּן אֱלִישָׁע: פַּעַם אַחַת, נִכְנַסְתִּי לְהַקְטִיר קְטוֹרֶת לִפְנַי וְלִפְנִים, וְרָאִיתִי אַכְתְּרִיאֵל יָהּ ה׳ צְבָאוֹת, שֶׁהוּא יוֹשֵׁב עַל כִּסֵּא רָם וְנִשָּׂא, וְאָמַר לִי: ״יִשְׁמָעֵאל בְּנִי, בָּרְכֵנִי!״ אָמַרְתִּי לוֹ: ״יְהִי רָצוֹן מִלְּפָנֶיךָ, שֶׁיִּכְבְּשׁוּ רַחֲמֶיךָ אֶת כַּעַסְךָ, וְיִגּוֹלּוּ רַחֲמֶיךָ עַל מִדּוֹתֶיךָ, וְתִתְנַהֵג עִם בָּנֶיךָ בְּמִדַּת הָרַחֲמִים, וְתִכָּנֵס לָהֶם לִפְנִים מִשּׁוּרַת הַדִּין״. וְנִעְנַע לִי בְּרֹאשׁוֹ. וְקָמַשְׁמַע לַן, שֶׁלֹּא תְּהֵא בִּרְכַּת הֶדְיוֹט קַלָּה בְּעֵינֶיךָ.",
+      "english": "It was taught: Rabbi Yishmael son of Elisha said: Once I entered the innermost sanctuary to burn incense, and I saw Akatriel Yah, the LORD of Hosts, seated upon a high and exalted throne. He said to me: “Yishmael, My son, bless Me.” I said to Him: “May it be Your will that Your mercy subdue Your anger, that Your mercy prevail over Your attributes, that You deal with Your children by the attribute of mercy, and that You go beyond the strict line of judgment for them.” He nodded His head to me. This teaches us that the blessing of an ordinary person should not be insignificant in your eyes."
+    }
+  ],
+  "editorialNotes": [
+    "The source’s visionary language is preserved as a narrated vision. The later interpretation of a human blessing’s supernal effect remains separately attributed."
+  ],
+  "limitations": []
+}

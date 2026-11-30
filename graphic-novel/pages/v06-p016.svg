@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536" role="img">
+<title>v06-p016 — What Holds Us</title>
+<style>@import url("../fonts.css");</style><rect width="1024" height="1536" fill="#fffefb"/>
+<g id="v06-s35-p001" data-panel-id="v06-s35-p001" data-lettering-box="26,20,972,188"><title>On Noa’s editing screen, the private clip is selected. Maya stands outside the pool of screen light, waiting until invited closer.</title>
+<rect x="3" y="3" width="1018" height="1530" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg x="10.0" y="250" width="1004.0" height="692.8645833333334" viewBox="0 0 768 530" preserveAspectRatio="xMidYMid meet" overflow="hidden"><image href="../art/51a0da0c6f4c83b6cb567470.jpg" width="1536" height="1024"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="118.0" height="28.0" viewBox="0 0 118 28" id="prop-v06-s35-p001-0" x="565.0" y="326.0" preserveAspectRatio="xMidYMid meet" overflow="hidden"><rect x="1" y="1" width="116" height="26" fill="#bec0c9" stroke="#e8c856" stroke-width="2" /></svg>
+<text x="571.0" y="347.1235059760956" font-family="GN Sans,Noto Sans,GN Hebrew,Noto Sans Hebrew,sans-serif" font-size="19.123505976095615" direction="ltr" text-anchor="start" fill="#20271f" style="unicode-bidi:plaintext">Private clip</text>
+</svg>
+<g class="gn-native-lettering" data-panel-lettering="v06-s35-p001">
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="0" data-speaker="noa">
+<path d="M 185.5 28 H 838.5 Q 857.5 28 857.5 47 V 75.56 Q 857.5 94.56 838.5 94.56 H 315.37 L 309.37 106.56 L 303.37 94.56 H 185.5 Q 166.5 94.56 166.5 75.56 V 47 Q 166.5 28 185.5 28 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="182.5" y="71" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="182.5" y="71">If I remove it, the film doesn’t explain itself so easily.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="1" data-speaker="maya">
+<path d="M 299 120.56 H 725 Q 744 120.56 744 139.56 V 168.12 Q 744 187.12 725 187.12 H 507.542 L 501.542 199.12 L 495.542 187.12 H 299 Q 280 187.12 280 168.12 V 139.56 Q 280 120.56 299 120.56 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="296" y="163.56" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="296" y="163.56">It didn’t explain us so easily either.</tspan>
+</text>
+</g>
+</g>
+</g>
+</svg>

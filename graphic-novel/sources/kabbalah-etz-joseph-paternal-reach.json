@@ -1,0 +1,30 @@
+{
+  "id": "kabbalah-etz-joseph-paternal-reach",
+  "aliases": [],
+  "title": "Joseph and the different reach of Abba and Imma",
+  "author": "classical",
+  "authorName": "Rabbi Chaim Vital; transmitted in the compiled Etz Chaim",
+  "workHebrew": "עץ חיים",
+  "workEnglish": "Etz Chaim",
+  "locatorHebrew": "שער הצלם, שער כו, פרק ג, מן וזה סוד גם כן ויוסף עד על ידי יסוד אבא",
+  "locatorEnglish": "Gate of the Tzelem, gate 26, chapter 3, Joseph and the reach of the two Yesods",
+  "url": "https://www.sefaria.org/Sefer_Etz_Chaim.26.3",
+  "status": "Primary Kabbalistic text in a digital Hebrew witness",
+  "scope": "The continuous Joseph/tzelem explanation followed by the complete anatomical comparison of the reach of the two Yesods. The preceding discussion treats the upper and lower straits and the names El/Elohim; the following sentence begins the descent of the five gevurot and Nukva’s construction.",
+  "relation": "Original named source; the Mitteler Rebbe’s application and later Chabad explanations remain separately attributed.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "וז\"ס ג\"כ ויוסף הורד מצרימה כי יוסף גימטריא ה\"פ אל הנ\"ל ויוסף הוא סוד היסוד דבינה שבז\"א ונאמר ביוסף \"יפה \"תואר \"ויפה \"מראה ר\"ת יתום כמבואר אצלינו ונקרא יפ\"ת כנודע כי הסריס אין לו זקן כי זה תלוי בזה ולכן יוסף סוד היסוד יש לו הדרת פנים עליונים שהם ש\"ע נהורין כנודע וכן בבינה עצמה כי מן ס\"ג יוצא שם ייא\"י שהוא א\"ל כי ז\"ס אך בצלם יתהלך איש כי איש שהוא ז\"א הוא בסוד צלם הבינה הנקרא אהי\"ה גימטריא א\"ך ואהי\"ה זו במילוי יודי\"ן גימטריא צלם עם הכולל וזהו אך בצלם יתהלך איש וזהו כי בצלם אלקים. ואמנם כבר ידעת כי המוחין דז\"א הם כפולים שהם נה\"י דאבא תוך נה\"י דאמא והנה יסוד דאמא מגיע עד שליש ת\"ת דז\"א ויסוד אבא מגיע עד סוף יסוד דז\"א נמצא כי כל קו ימין ושמאל נעשה מנ\"ה דאמא ומנ\"ה דאבא אך הקו האמצעי אינו נעשה בז\"א מיסוד דאמא רק עד שליש העליון דת\"ת שלו ושאר ב\"ש הת\"ת וכן היסוד שלו לא נעשו רק ע\"י יסוד אבא (א).",
+      "english": "This is also the mystery of “Joseph was brought down to Egypt,” for Yosef has the numerical value of five times El, mentioned above. Joseph is the mystery of Yesod of Binah within Zeir Anpin. Concerning Joseph it says, “Beautiful in form and beautiful in appearance,” whose initial letters spell yatom [“orphan”: יפה תואר ויפה מראה], as explained in our teaching. He is called yefat, as is known, for a eunuch has no beard, since one depends on the other. Therefore Joseph, the mystery of Yesod, possesses the splendor of the supernal face, the 370 lights, as is known. So too within Binah herself: from SAG issues the name ייא״י, which is El. This is the mystery of “Only through a tzelem does a man walk.” The man, Zeir Anpin, is in the mystery of the tzelem of Binah, called Ehyeh, whose numerical value is ach [“only,”21]. This Ehyeh filled with yuds has the numerical value of tzelem, counting the word itself. Thus, “Only through a tzelem does a man walk,” and “For in the tzelem of Elohim.”\n\nYou already know that Zeir Anpin’s intellectual faculties are doubled: Netzach–Hod–Yesod of Abba are within Netzach–Hod–Yesod of Imma. Yesod of Imma reaches to one-third of Zeir Anpin’s Tiferet, while Yesod of Abba reaches to the end of Zeir Anpin’s Yesod. Thus the entire right and left columns are constituted from Netzach and Hod of Imma and Netzach and Hod of Abba. The middle column within Zeir Anpin, however, is constituted from Yesod of Imma only as far as the upper third of its Tiferet. The remaining two-thirds of Tiferet, and likewise its Yesod, are constituted only through Yesod of Abba. [Note marker in the witness.]"
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the Sefaria digital witness, Hebrew version “Sefer Etz Chaim,” sourced there to Hebrew Grimoar. No printed-edition collation is claimed. The English is a new translation of this Hebrew, not Sefaria’s English translation.",
+    "Body, gender, location, union, and generation are the technical symbolic language of this text; they do not describe Divine corporeality.",
+    "The witness explicitly supplies the acronym yatom and the unequal reach of Abba and Imma. It does not literally state “motherless but not fatherless.” That formulation is the Mitteler Rebbe’s interpretive articulation, not a verbatim sentence of this chapter. The text’s statement that Yosef equals five times El is retained; no numerical reconciliation is inserted into the translation."
+  ],
+  "limitations": [
+    "The compiled witness includes transmitting voices and editorial interventions. First-person uncertainty is retained rather than attributed indiscriminately to the Ari."
+  ]
+}

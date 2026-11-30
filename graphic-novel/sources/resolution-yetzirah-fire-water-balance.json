@@ -1,0 +1,41 @@
+{
+  "id": "resolution-yetzirah-fire-water-balance",
+  "aliases": [],
+  "title": "Fire, water, and the mediating air",
+  "author": "classical",
+  "authorName": "Sefer Yetzirah; historical anonymous mystical text",
+  "workHebrew": "ספר יצירה",
+  "workEnglish": "Sefer Yetzirah",
+  "locatorHebrew": "פרק ג, משניות א–ד, נוסח העד הדיגיטלי",
+  "locatorEnglish": "Chapter 3:1–4, the digital witness’s recension",
+  "url": "https://www.sefaria.org/Sefer_Yetzirah.3.1-4",
+  "status": "primary text; digital witness, not a critical edition",
+  "scope": "The complete opening statement of the three mothers and their balancing function in world, year and person; the next paragraph begins a new account of engraving, hewing and combining them.",
+  "relation": "Provides the Sefer Yetzirah basis for opposed elements joined through a mediating factor. The base book’s “mixed fire and water” wording is closer to the companion Chagigah account than to the wording of this recension.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "שלש אמות אמ\"ש יסודן כף חובה וכף זכות ולשון חק מכריע בינתים:",
+      "english": "The three mothers, alef–mem–shin [AMSh]: their foundation is a scale of liability, a scale of merit, and the tongue of a decree deciding between them."
+    },
+    {
+      "id": "p02",
+      "hebrew": "שלש אמות אמ\"ש סוד גדול מופלא ומכוסה וחתום בשש טבעות וממנו יוצאים אש ומים מתחלקים זכר ונקבה: שלש אמות אמ\"ש יסודן ומהן נולדו אבות שמהם נברא הכל:",
+      "english": "The three mothers AMSh are a great, wondrous, covered and sealed mystery, sealed with six rings. From it emerge fire and water, divided into male and female. The three mothers AMSh are a foundation; from them were born fathers, from which everything was created."
+    },
+    {
+      "id": "p03",
+      "hebrew": "שלש אמות אמ\"ש בעולם אויר מים אש שמים נבראו תחלה מאש וארץ נבראת ממים והאויר מכריע בין האש ובין המים:",
+      "english": "The three mothers AMSh in the world are air, water and fire. The heavens were first created from fire, the earth was created from water, and air decides between fire and water."
+    },
+    {
+      "id": "p04",
+      "hebrew": "שלש אמות אמ\"ש בשנה אש ומים ורוח חום נברא מאש קור ממים ורויה מרוח מכריע בינתים. שלש אמות אמ\"ש בנפש אש ומים ורוח ראש נברא מאש ובטן נברא ממים וגויה נברא מרוח מכריע בינתים:",
+      "english": "The three mothers AMSh in the year are fire, water and air: heat was created from fire, cold from water, and temperateness from air, deciding between them. The three mothers AMSh in the person are fire, water and air: the head was created from fire, the belly from water, and the torso from air, deciding between them."
+    }
+  ],
+  "editorialNotes": [],
+  "limitations": [
+    "This recension does not contain the exact formula טרף אש ומים ובללן. The Gra recension was also inspected: it preserves the balancing scheme, not that complete wording. Do not relabel the Talmud’s formulation as a verbatim Sefer Yetzirah passage."
+  ]
+}

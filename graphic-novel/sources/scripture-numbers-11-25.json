@@ -1,0 +1,30 @@
+{
+  "id": "scripture-numbers-11-25",
+  "aliases": [
+    "ch05-reference-moses",
+    "ch19-moses-spirit"
+  ],
+  "title": "Numbers 11:25",
+  "author": "scripture",
+  "authorName": "Tanakh · Hebrew Bible",
+  "workHebrew": "במדבר",
+  "workEnglish": "Numbers",
+  "locatorHebrew": "במדבר י״א:כ״ה",
+  "locatorEnglish": "Numbers 11:25",
+  "url": "https://www.sefaria.org/Numbers.11.25",
+  "status": "Biblical source; the later Chassidic interpretation retains its separate authorship.",
+  "scope": "Complete cited verse, with its clauses preserved. The verse is the source of the cited expression; the accompanying lesson explains the specific later use.",
+  "relation": "The Hebrew verse was read: it describes emanating from the spirit upon Moses and giving it to the elders. This confirms the verse identification; the metaphysical use remains the book’s interpretation. The full Hebrew target was retrieved and read. Its wording confirms the source identification; the book’s interpretive application remains attributed to the book.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "וַיֵּ֨רֶד יְהֹוָ֥ה ׀ בֶּעָנָן֮ וַיְדַבֵּ֣ר אֵלָיו֒ וַיָּ֗אצֶל מִן־הָר֙וּחַ֙ אֲשֶׁ֣ר עָלָ֔יו וַיִּתֵּ֕ן עַל־שִׁבְעִ֥ים אִ֖ישׁ הַזְּקֵנִ֑ים וַיְהִ֗י כְּנ֤וֹחַ עֲלֵיהֶם֙ הָר֔וּחַ וַיִּֽתְנַבְּא֖וּ וְלֹ֥א יָסָֽפוּ׃",
+      "english": "The Lord descended in the cloud and spoke to him. He drew from the spirit that was upon him and placed it upon the seventy elders. When the spirit rested upon them, they prophesied, and did not do so again."
+    }
+  ],
+  "editorialNotes": [
+    "The final Hebrew words ולא יספו have more than one traditional interpretation. This translation follows the reading “they did not do so again”; the cited Chassidic discussion must be assessed in its own context.",
+    "Hebrew witness: Miqra according to the Masorah (MAM), accessed through Sefaria. The digital Hebrew edition is identified by Sefaria as CC BY-SA. The English here is newly translated for this study."
+  ],
+  "limitations": []
+}

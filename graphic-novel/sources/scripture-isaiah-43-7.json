@@ -1,0 +1,29 @@
+{
+  "id": "scripture-isaiah-43-7",
+  "aliases": [
+    "ch33-created-formed-made",
+    "ch52-isaiah43"
+  ],
+  "title": "Isaiah 43:7",
+  "author": "scripture",
+  "authorName": "Tanakh · Hebrew Bible",
+  "workHebrew": "ישעיהו",
+  "workEnglish": "Isaiah",
+  "locatorHebrew": "ישעיהו מ״ג:ז׳",
+  "locatorEnglish": "Isaiah 43:7",
+  "url": "https://www.sefaria.org/Isaiah.43.7",
+  "status": "Biblical source; the later Chassidic interpretation retains its separate authorship.",
+  "scope": "Complete cited verse, with its clauses preserved. The verse is the source of the cited expression; the accompanying lesson explains the specific later use.",
+  "relation": "The complete Hebrew verse was read. It contains ולכבודי בראתיו יצרתיו אף עשיתיו. The book’s application to a general BIYA hierarchy is its own interpretation, not a literal identification supplied by this verse alone. The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "כֹּ֚ל הַנִּקְרָ֣א בִשְׁמִ֔י וְלִכְבוֹדִ֖י בְּרָאתִ֑יו יְצַרְתִּ֖יו אַף־עֲשִׂיתִֽיו׃",
+      "english": "Everyone called by My name, whom I created for My glory, whom I formed, indeed whom I made."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew witness: Miqra according to the Masorah (MAM), accessed through Sefaria. The digital Hebrew edition is identified by Sefaria as CC BY-SA. The English here is newly translated for this study."
+  ],
+  "limitations": []
+}

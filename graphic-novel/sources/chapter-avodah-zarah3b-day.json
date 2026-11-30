@@ -1,0 +1,63 @@
+{
+  "id": "chapter-avodah-zarah3b-day",
+  "aliases": [],
+  "title": "The twelve-hour day and the distinction about laughter",
+  "author": "classical",
+  "authorName": "Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, עבודה זרה",
+  "workEnglish": "Babylonian Talmud, Avodah Zarah",
+  "locatorHebrew": "ג,ב, י״ב שעות, חורבן הבית והלילה",
+  "locatorEnglish": "3b:6–13, day, the Temple’s destruction, and night",
+  "url": "https://www.sefaria.org/Avodah_Zarah.3b",
+  "status": "Primary authorial text; the later Chassidic application remains separately attributed.",
+  "scope": "The complete connected day/night activity argument: the twelve-hour timetable, laughter distinction, post-Temple qualification, replacement fourth-quarter activity and its earlier teacher, and all three answers about nighttime. Ends before Rabbi Levi’s new dictum on interrupting Torah study.",
+  "relation": "Provides the complete relevant primary argument for the cited expression. The Chassidic interpretation is distinguished from the source’s own wording.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "אָמַר רַבִּי יִצְחָק: אֵין לוֹ לְהַקָּדוֹשׁ בָּרוּךְ הוּא שְׂחוֹק אֶלָּא אוֹתוֹ הַיּוֹם בִּלְבַד.",
+      "english": "Rabbi Yitzchak said: The Holy One, blessed be He, has no laughter except on that day alone."
+    },
+    {
+      "id": "p02",
+      "hebrew": "אִינִי? וְהָא אָמַר רַב יְהוּדָה אָמַר רַב: שְׁתֵּים עֶשְׂרֵה שָׁעוֹת הָוֵי הַיּוֹם, שָׁלֹשׁ הָרִאשׁוֹנוֹת — הַקָּדוֹשׁ בָּרוּךְ הוּא יוֹשֵׁב וְעוֹסֵק בַּתּוֹרָה, שְׁנִיּוֹת — יוֹשֵׁב וְדָן אֶת כָּל הָעוֹלָם כּוּלּוֹ, כֵּיוָן שֶׁרוֹאֶה שֶׁנִּתְחַיֵּיב עוֹלָם כְּלָיָיה — עוֹמֵד מִכִּסֵּא הַדִּין וְיוֹשֵׁב עַל כִּסֵּא רַחֲמִים,",
+      "english": "Is that so? Rav Yehudah said in Rav’s name: The day has twelve hours. In the first three the Holy One, blessed be He, sits and occupies Himself with Torah. In the second three He sits and judges the whole world. When He sees that the world has become liable to destruction, He rises from the throne of judgment and sits on the throne of mercy."
+    },
+    {
+      "id": "p03",
+      "hebrew": "שְׁלִישִׁיּוֹת — יוֹשֵׁב וְזָן אֶת כָּל הָעוֹלָם כּוּלּוֹ מִקַּרְנֵי רֵאמִים עַד בֵּיצֵי כִנִּים, רְבִיעִיּוֹת — יוֹשֵׁב וּמְשַׂחֵק עִם לִוְיָתָן, שֶׁנֶּאֱמַר: ״לִוְיָתָן זֶה יָצַרְתָּ לְשַׂחֶק בּוֹ״, אָמַר רַב נַחְמָן בַּר יִצְחָק: עִם בְּרִיּוֹתָיו מְשַׂחֵק, וְעַל בְּרִיּוֹתָיו אֵינוֹ מְשַׂחֵק אֶלָּא אוֹתוֹ הַיּוֹם בִּלְבַד.",
+      "english": "In the third three He sits and feeds the whole world, from the horns of wild oxen down to the eggs of lice. In the fourth three He sits and plays with Leviathan, as it says: “This Leviathan You formed to play with.” Rav Nachman bar Yitzchak said: He plays with His creatures; He laughs at His creatures only on that day alone."
+    },
+    {
+      "id": "p04",
+      "hebrew": "אֲמַר לֵיהּ רַב אַחָא לְרַב נַחְמָן בַּר יִצְחָק: מִיּוֹם שֶׁחָרַב בֵּית הַמִּקְדָּשׁ אֵין שְׂחוֹק לְהַקָּדוֹשׁ בָּרוּךְ הוּא. וּמְנָלַן דְּלֵיכָּא שְׂחוֹק? אִילֵּימָא מִדִּכְתִיב: ״וַיִּקְרָא ה׳ אֱלֹהִים צְבָאוֹת בַּיּוֹם הַהוּא לִבְכִי וּלְמִסְפֵּד וּלְקׇרְחָה וְגוֹ׳״, דִּלְמָא הָהוּא יוֹמָא וְתוּ לָא!",
+      "english": "Rav Acha said to Rav Nachman bar Yitzchak: From the day the Temple was destroyed, the Holy One, blessed be He, has had no laughter. How do we know there is no laughter? If from the verse, “On that day the Lord GOD of Hosts called to weeping, mourning, and baldness,” and so forth—perhaps that was only that day, and no more!"
+    },
+    {
+      "id": "p05",
+      "hebrew": "אֶלָּא דִּכְתִיב: ״אִם אֶשְׁכָּחֵךְ יְרוּשָׁלִָם תִּשְׁכַּח יְמִינִי תִּדְבַּק לְשׁוֹנִי לְחִכִּי אִם לֹא אֶזְכְּרֵכִי״, דִּלְמָא שִׁכְחָה הוּא דְּלֵיכָּא, אֲבָל שְׂחוֹק מִיהָא אִיכָּא! אֶלָּא מֵהָא: ״הֶחֱשֵׁיתִי מֵעוֹלָם אַחֲרִישׁ אֶתְאַפָּק וְגוֹ׳״.",
+      "english": "Rather, from the verse: “If I forget you, Jerusalem, let my right hand forget; let my tongue cleave to my palate if I do not remember you.” But perhaps there is no forgetting, yet there is still laughter! Rather, it is from this: “I have long kept silent; I am still and restrain Myself,” and so forth."
+    },
+    {
+      "id": "p06",
+      "hebrew": "בִּרְבִיעִיּוֹת מַאי עָבֵיד? יוֹשֵׁב וּמְלַמֵּד תִּינוֹקוֹת שֶׁל בֵּית רַבָּן תּוֹרָה, שֶׁנֶּאֱמַר: ״אֶת מִי יוֹרֶה דֵעָה וְאֶת מִי יָבִין שְׁמוּעָה גְּמוּלֵי מֵחָלָב עַתִּיקֵי מִשָּׁדָיִם״. לְמִי יוֹרֶה דֵּעָה וּלְמִי יָבִין שְׁמוּעָה? לִגְמוּלֵי מֵחָלָב וּלְעַתִּיקֵי מִשָּׁדַיִם.",
+      "english": "What does He do in the fourth three hours? He sits and teaches Torah to schoolchildren, as it says: “Whom shall He teach knowledge, and whom shall He make understand a report? Those weaned from milk, those removed from the breasts.” Whom shall He teach knowledge and make understand a report? Those weaned from milk and removed from the breasts."
+    },
+    {
+      "id": "p07",
+      "hebrew": "וּמֵעִיקָּרָא מַאן הֲוָה מַיגְמַר לְהוּ? אִיבָּעֵית אֵימָא: מֶיטַטְרוֹן, וְאִיבָּעֵית אֵימָא: הָא וְהָא עָבֵיד.",
+      "english": "And who taught them originally? If you wish, say: Metatron. If you wish, say: He did both this and that."
+    },
+    {
+      "id": "p08",
+      "hebrew": "וּבְלֵילְיָא מַאי עָבֵיד? אִיבָּעֵית אֵימָא: מֵעֵין יְמָמָא, וְאִיבָּעֵית אֵימָא: רוֹכֵב עַל כְּרוּב קַל שֶׁלּוֹ וְשָׁט בִּשְׁמוֹנָה עָשָׂר אֶלֶף עוֹלָמוֹת, שֶׁנֶּאֱמַר: ״רֶכֶב אֱלֹהִים רִבֹּתַיִם אַלְפֵי שִׁנְאָן״, אַל תִּקְרֵי ״שִׁנְאָן״ אֶלָּא ״שֶׁאֵינָן״, וְאִיבָּעֵית אֵימָא: יוֹשֵׁב וְשׁוֹמֵעַ שִׁירָה מִפִּי חַיּוֹת, שֶׁנֶּאֱמַר: ״יוֹמָם יְצַוֶּה ה׳ חַסְדּוֹ וּבַלַּיְלָה שִׁירֹה עִמִּי״.",
+      "english": "And what does He do at night? If you wish, say: Similarly to the daytime. If you wish, say: He rides upon His swift cherub and travels through eighteen thousand worlds, as it says: “God’s chariots are twice ten thousand, thousands of shin’an.” Do not read shin’an but she-einan, “that are not” [two thousand fewer]. If you wish, say: He sits and hears song from the mouths of the living creatures, as it says: “By day the LORD commands His kindness, and at night His song is with me.”"
+    }
+  ],
+  "editorialNotes": [
+    "The narrative timetable is retained as the source states it. Its later Chassidic interpretation does not require assigning changing human bodily states to God.",
+    "The translation distinguishes the two uses of שחוק that the concluding answer contrasts.",
+    "The post-Temple qualification changes the fourth-quarter description; the earlier timetable must not be quoted as though the subsequent qualification were absent. The shin’an/she-einan wordplay explains eighteen thousand as twenty thousand less two thousand."
+  ],
+  "limitations": []
+}

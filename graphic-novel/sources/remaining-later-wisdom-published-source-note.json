@@ -1,0 +1,28 @@
+{
+  "id": "remaining-later-wisdom-published-source-note",
+  "aliases": [],
+  "title": "The published source chain for clarification through wisdom",
+  "author": "published-source-notes",
+  "authorName": "Published source notes to a teaching of Rabbi Menachem Mendel Schneerson",
+  "workHebrew": "תורת מנחם — הערות ומראי מקומות",
+  "workEnglish": "Torat Menachem — published source notes",
+  "locatorHebrew": "תורת מנחם לו, ד״ה פקודא, ש״פ משפטים תשכ״ג, עמ׳ קע, הערה לה",
+  "locatorEnglish": "Torat Menachem 36, “Pekuda,” Shabbat Mishpatim, Parashat Shekalim, 5723, note 35; p. 170",
+  "url": "https://www.chabadlibrary.org/books/1402680038",
+  "status": "Published source apparatus in the official Hebrew reader; the note’s authorship is not separately established.",
+  "scope": "[The complete published source note, rather than a selection from the discourse’s main text. Its role here is to identify the transmitted citation chain.]",
+  "relation": "[The note supplies the precise earlier source chain named in the source clarification. The complete conceptual arguments remain in the separately attributed Hebrew and English discussions.]",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "תניא אגה״ק סכ״ח בשם הזהר (ראה זח״ב רנד, ב). וראה ע״ח שער יח (שער רפ״ח ניצוצין) פ״ה. שער לט (שער מ״ן ומ״ד) דרוש א.",
+      "english": "Tanya, Iggeret HaKodesh, epistle 28, in the name of the Zohar (see Zohar II, 254b). See also Etz Chaim, Gate 18 (Gate of the 288 Sparks), chapter 5; Gate 39 (Gate of Feminine and Masculine Waters), exposition 1."
+    }
+  ],
+  "editorialNotes": [
+    "[This is a bibliographic source note printed with the teaching. Its wording is not presented as a verbatim record of the Rebbe’s spoken explanation.]"
+  ],
+  "limitations": [
+    "[This note documents the published attribution chain; it does not independently establish the wording of an earlier witness that has not been located.]"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "scripture-ezekiel-1-22",
+  "aliases": [
+    "ch44-ezekiel1"
+  ],
+  "title": "Ezekiel 1:22",
+  "author": "scripture",
+  "authorName": "Tanakh · Hebrew Bible",
+  "workHebrew": "יחזקאל",
+  "workEnglish": "Ezekiel",
+  "locatorHebrew": "יחזקאל א׳:כ״ב",
+  "locatorEnglish": "Ezekiel 1:22",
+  "url": "https://www.sefaria.org/Ezekiel.1.22",
+  "status": "Biblical source; the later Chassidic interpretation retains its separate authorship.",
+  "scope": "Complete cited verse, with its clauses preserved. The verse is the source of the cited expression; the accompanying lesson explains the specific later use.",
+  "relation": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "וּדְמ֞וּת עַל־רָאשֵׁ֤י הַחַיָּה֙ רָקִ֔יעַ כְּעֵ֖ין הַקֶּ֣רַח הַנּוֹרָ֑א נָט֥וּי עַל־רָאשֵׁיהֶ֖ם מִלְמָֽעְלָה׃",
+      "english": "Above the heads of the living creatures was the likeness of an expanse, like the appearance of awe-inspiring ice, stretched out above their heads."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew witness: Miqra according to the Masorah (MAM), accessed through Sefaria. The digital Hebrew edition is identified by Sefaria as CC BY-SA. The English here is newly translated for this study."
+  ],
+  "limitations": []
+}

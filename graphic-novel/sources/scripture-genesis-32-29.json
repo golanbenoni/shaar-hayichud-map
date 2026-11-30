@@ -1,0 +1,28 @@
+{
+  "id": "scripture-genesis-32-29",
+  "aliases": [
+    "ch34-yisrael-name"
+  ],
+  "title": "Genesis 32:29",
+  "author": "scripture",
+  "authorName": "Tanakh · Hebrew Bible",
+  "workHebrew": "בראשית",
+  "workEnglish": "Genesis",
+  "locatorHebrew": "בראשית ל״ב:כ״ט",
+  "locatorEnglish": "Genesis 32:29",
+  "url": "https://www.sefaria.org/Genesis.32.29",
+  "status": "Biblical source; the later Chassidic interpretation retains its separate authorship.",
+  "scope": "Complete cited verse, with its clauses preserved. The verse is the source of the cited expression; the accompanying lesson explains the specific later use.",
+  "relation": "The complete Hebrew verse was retrieved and read; its wording confirms this source identification. The book’s later interpretive application remains distinct.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "וַיֹּ֗אמֶר לֹ֤א יַעֲקֹב֙ יֵאָמֵ֥ר עוֹד֙ שִׁמְךָ֔ כִּ֖י אִם־יִשְׂרָאֵ֑ל כִּֽי־שָׂרִ֧יתָ עִם־אֱלֹהִ֛ים וְעִם־אֲנָשִׁ֖ים וַתּוּכָֽל׃",
+      "english": "He said, “Your name shall no longer be called Jacob, but Israel, for you have contended with divine beings and with people, and have prevailed.”"
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew witness: Miqra according to the Masorah (MAM), accessed through Sefaria. The digital Hebrew edition is identified by Sefaria as CC BY-SA. The English here is newly translated for this study."
+  ],
+  "limitations": []
+}

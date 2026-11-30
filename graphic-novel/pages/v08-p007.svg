@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536" role="img">
+<title>v08-p007 — What Holds Us</title>
+<style>@import url("../fonts.css");</style><rect width="1024" height="1536" fill="#fffefb"/>
+<g id="v08-s46-p007" data-panel-id="v08-s46-p007" data-lettering-box="26,20,972,262"><title>A separate conceptual panel shows refined cloud/rainbow and clear jewel material revealing distinguishable colours. Its label says partial refinement and visible particulars.</title>
+<rect x="3" y="3" width="1018" height="1530" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg id="diagram-scope-v08-s46-p007" x="10" y="312" width="1004" height="1214" preserveAspectRatio="xMidYMin meet" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 305" role="img" aria-labelledby="v08-s46-p007-title v08-s46-p007-desc"><title id="v08-s46-p007-title">Refinement makes particulars visible</title><desc id="v08-s46-p007-desc">A separate conceptual panel shows refined cloud/rainbow and clear jewel material revealing distinguishable colours. Its label says partial refinement and visible particulars.</desc><defs><marker id="v08-s46-p007-arr" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="none" stroke="#354d70" stroke-width="1.5" /></marker></defs><g font-family="Arial, sans-serif"><text x="230" y="28" text-anchor="middle" fill="#20262d" font-size="22" font-weight="600"><tspan x="230" dy="0">Refinement makes particulars visible</tspan></text><text x="113" y="65" text-anchor="middle" fill="#20262d" font-size="20" font-weight="400"><tspan x="113" dy="0">Cloud water / rainbow</tspan></text><text x="348" y="65" text-anchor="middle" fill="#20262d" font-size="20" font-weight="400"><tspan x="348" dy="0">Clear jewel setting</tspan></text><path d="M38 204 A75 75 0 0 1 188 204" fill="none" stroke="#354d70" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" /><path d="M52 204 A61 61 0 0 1 174 204" fill="none" stroke="#99533f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" /><path d="M66 204 A47 47 0 0 1 160 204" fill="none" stroke="#b18a43" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" /><path d="M77 108 Q65 128 77 132 Q89 128 77 108 Z" fill="none" stroke="#354d70" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /><path d="M113 94 Q101 114 113 118 Q125 114 113 94 Z" fill="none" stroke="#354d70" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /><path d="M149 109 Q137 129 149 133 Q161 129 149 109 Z" fill="none" stroke="#354d70" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /><path d="M282 136 L310 96 L385 96 L414 136 L348 218 Z M282 136 L414 136 M310 96 L326 136 L348 218 M385 96 L371 136 L348 218 M326 136 L348 96 L371 136" fill="none" stroke="#354d70" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /><text x="230" y="270" text-anchor="middle" fill="#20262d" font-size="20" font-weight="400"><tspan x="230" dy="0">Partial refinement: particulars discernible</tspan></text></g></svg>
+
+<g class="gn-native-lettering" data-panel-lettering="v08-s46-p007">
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="0,1" data-speaker="yosef">
+<rect x="35.5" y="28" width="953" height="245.36" fill="#fffdf7" stroke="#a8ad9f" stroke-width="1.2"/>
+<text x="51.5" y="71" font-family="GN Sans,Noto Sans,sans-serif" font-size="27" font-weight="700">Yosef</text>
+<text class="gn-balloon-text" x="51.5" y="71" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="51.5" y="111.56">He then describes clearer material: sunlight discernible in a cloud’s</tspan>
+<tspan x="51.5" y="146.12">water-particles, the rainbow’s colours, a jewel’s light disclosed in a clear</tspan>
+<tspan x="51.5" y="180.68">setting. This illustrates the light’s particulars becoming recognizable. It is</tspan>
+<tspan x="51.5" y="215.24">not the earlier rule that coarser darkness itself makes something seem</tspan>
+<tspan x="51.5" y="249.8">brighter.</tspan>
+</text>
+</g>
+</g>
+<a href="../index.html#read/v08/v08-s46-p007?sources=1" data-source-panel="v08-s46-p007" aria-label="Sources for Chapter 46 · panel 8"><text x="1004" y="301" text-anchor="end" font-size="16" font-family="GN Sans,Noto Sans,sans-serif" fill="#314b61">Chapter 46 · panel 8</text></a>
+</g>
+</svg>

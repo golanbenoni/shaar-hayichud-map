@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536" role="img">
+<title>v02-p002 — What Holds Us</title>
+<style>@import url("../fonts.css");</style><rect width="1024" height="1536" fill="#fffefb"/>
+<g id="v02-s07-p004" data-panel-id="v02-s07-p004" data-lettering-box="26,20,972,221"><title>A labeled chain runs from Malchut of Ein Sof after first tzimtzum to Malchut within Malchut of Asiyah. Above its first link is a deliberately unpictured margin labeled beyond first and last, to be explained.</title>
+<rect x="3" y="3" width="1018" height="762" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg id="diagram-scope-v02-s07-p004" x="10" y="271" width="1004" height="487" preserveAspectRatio="xMidYMin meet" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 300" role="img" aria-labelledby="v02-s07-p004-title v02-s07-p004-desc">
+<title id="v02-s07-p004-title">First and last remain bound</title><desc id="v02-s07-p004-desc">A dependent chain has named first and last members; return arrows mark reciprocal embedding across the intermediaries.</desc>
+
+<defs><marker id="v02-s07-p004-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#20262d" /></marker></defs>
+<style>#diagram-scope-v02-s07-p004 text{font-family:Arial,sans-serif;font-size:20px;fill:#20262d}#diagram-scope-v02-s07-p004 .head{font-family:Georgia,serif;font-size:23px}#diagram-scope-v02-s07-p004 .line{fill:none;stroke:#20262d;stroke-width:2}#diagram-scope-v02-s07-p004 .arrow{fill:none;stroke:#20262d;stroke-width:2;marker-end:url(#v02-s07-p004-arrow)}#diagram-scope-v02-s07-p004 .both{fill:none;stroke:#20262d;stroke-width:2;marker-start:url(#v02-s07-p004-arrow);marker-end:url(#v02-s07-p004-arrow)}</style>
+<text x="230.0" y="29" text-anchor="middle" style="font-size:22px;fill:#20262d;font-weight:600"><tspan x="230.0" dy="0">First and last remain bound</tspan></text><text x="230" y="65" text-anchor="middle" style="font-size:20px;fill:#99533f"><tspan x="230" dy="0">BEYOND FIRST / LAST · UNPICTURED</tspan></text><rect x="40" y="90" width="380" height="60" rx="5" fill="#f1f4f8" stroke="#354d70" stroke-width="2" /><text x="230.0" y="115.2" text-anchor="middle" style="font-size:20px;fill:#20262d"><tspan x="230.0" dy="0">Malchut of Ein Sof</tspan><tspan x="230.0" dy="23.599999999999998">source of the post-tzimtzum order</tspan></text><rect x="40" y="208" width="380" height="60" rx="5" fill="#f1f4f8" stroke="#354d70" stroke-width="2" /><text x="230.0" y="233.2" text-anchor="middle" style="font-size:20px;fill:#20262d"><tspan x="230.0" dy="0">Malchut within Malchut</tspan><tspan x="230.0" dy="23.599999999999998">of Asiyah</tspan></text><path d="M230 154L230 204" fill="none" stroke="#20262d" stroke-width="2" marker-end="url(#v02-s07-p004-arrow)" /><text x="242" y="183" text-anchor="start" style="font-size:20px;fill:#20262d"><tspan x="242" dy="0">intermediaries</tspan></text><path d="M38 120Q7 180 38 240M422 240Q452 180 422 120" class="arrow" /></svg>
+
+<g class="gn-native-lettering" data-panel-lettering="v02-s07-p004">
+<g class="gn-lettering-block gn-caption" data-kind="caption" data-entry-indices="0">
+<rect x="34" y="28" width="956" height="204.8" fill="#fffdf7" stroke="#a8ad9f" stroke-width="1.2"/>
+<text class="gn-balloon-text" x="50" y="71" font-family="&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="50" y="71">First here names the Cause of all causes: Malchut of Ein Sof in relation</tspan>
+<tspan x="50" y="105.56">to the order after tzimtzum; last means Malchut within Malchut of</tspan>
+<tspan x="50" y="140.12">Asiyah, source of this lowest world. Beginning and end remain bound:</tspan>
+<tspan x="50" y="174.68">the first is embedded in the last, the last in the first. Their unity is not</tspan>
+<tspan x="50" y="209.24">altered by the many intermediaries.</tspan>
+</text>
+</g>
+</g>
+<a href="../index.html#read/v02/v02-s07-p004?sources=1" data-source-panel="v02-s07-p004" aria-label="Sources for Chapter 7 · panel 4"><text x="1004" y="260" text-anchor="end" font-size="16" font-family="GN Sans,Noto Sans,sans-serif" fill="#314b61">Chapter 7 · panel 4</text></a>
+</g>
+<g id="v02-s07-p005" data-panel-id="v02-s07-p005" data-lettering-box="26,788,972,221"><title>Noa traces the chain’s return without erasing any link. Maya’s hands remain still beside the repair estimates at the far side of the table.</title>
+<rect x="3" y="771" width="1018" height="762" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg x="143.32730923694783" y="1039.0" width="737.3453815261043" height="487.0" viewBox="775 7 754 498" preserveAspectRatio="xMidYMid meet" overflow="hidden"><image href="../art/50c166c49754cec4d85fa6b8.jpg" width="1536" height="1024"/>
+</svg>
+<g class="gn-native-lettering" data-panel-lettering="v02-s07-p005">
+<g class="gn-lettering-block gn-caption" data-kind="caption" data-entry-indices="0">
+<rect x="34" y="796" width="956" height="204.8" fill="#fffdf7" stroke="#a8ad9f" stroke-width="1.2"/>
+<text class="gn-balloon-text" x="50" y="839" font-family="&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="50" y="839">The task is therefore to draw every examined particular toward the</tspan>
+<tspan x="50" y="873.56">general simple Oneness. I have not changed names that unity, not the</tspan>
+<tspan x="50" y="908.12">abolition of particulars. Counting an enormous number of links can</tspan>
+<tspan x="50" y="942.68">leave the central question unanswered: how are all these details</tspan>
+<tspan x="50" y="977.24">connected to their source?</tspan>
+</text>
+</g>
+</g>
+<a href="../index.html#read/v02/v02-s07-p005?sources=1" data-source-panel="v02-s07-p005" aria-label="Sources for Chapter 7 · panel 5"><text x="1004" y="1028" text-anchor="end" font-size="16" font-family="GN Sans,Noto Sans,sans-serif" fill="#314b61">Chapter 7 · panel 5</text></a>
+</g>
+</svg>

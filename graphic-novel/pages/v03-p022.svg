@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536" role="img">
+<title>v03-p022 — What Holds Us</title>
+<style>@import url("../fonts.css");</style><rect width="1024" height="1536" fill="#fffefb"/>
+<g id="v03-s18-p001" data-panel-id="v03-s18-p001" data-lettering-box="26,20,972,323"><title>The small workshop is empty again. Maya stands inside with the folded plan. Eli remains in the doorway. Noa sits on the low step, waiting instead of recording.</title>
+<rect x="3" y="3" width="1018" height="1530" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg x="10.000000000000057" y="385" width="1003.9999999999999" height="663.1193633952254" viewBox="7 7 754 498" preserveAspectRatio="xMidYMid meet" overflow="hidden"><image href="../art/788aa95ff815ddd3693c77f0.jpg" width="1536" height="1024"/>
+</svg>
+<g class="gn-native-lettering" data-panel-lettering="v03-s18-p001">
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="0" data-speaker="eli">
+<path d="M 397.5 28 H 626.5 Q 645.5 28 645.5 47 V 67.56 Q 645.5 86.56 626.5 86.56 H 623.5 L 623.363 97.03 L 611.5 86.56 H 397.5 Q 378.5 86.56 378.5 67.56 V 47 Q 378.5 28 397.5 28 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="390.5" y="71" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="390.5" y="67">I want to want this.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="1" data-speaker="maya">
+<path d="M 197 106.56 H 827 Q 846 106.56 846 125.56 V 146.12 Q 846 165.12 827 165.12 H 451.422 L 445.422 177.12 L 439.422 165.12 H 197 Q 178 165.12 178 146.12 V 125.56 Q 178 106.56 197 106.56 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="190" y="149.56" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="190" y="145.56">That is more useful than telling me you already do.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="2" data-speaker="eli">
+<path d="M 262.5 185.12 H 761.5 Q 780.5 185.12 780.5 204.12 V 224.68 Q 780.5 243.68 761.5 243.68 H 758.5 L 756.743 254.905 L 746.5 243.68 H 262.5 Q 243.5 243.68 243.5 224.68 V 204.12 Q 243.5 185.12 262.5 185.12 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="255.5" y="228.12" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="255.5" y="224.12">It does not get a press through the door.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="3" data-speaker="maya">
+<path d="M 183.5 263.68 H 840.5 Q 859.5 263.68 859.5 282.68 V 303.24 Q 859.5 322.24 840.5 322.24 H 451.422 L 445.422 334.24 L 439.422 322.24 H 183.5 Q 164.5 322.24 164.5 303.24 V 282.68 Q 164.5 263.68 183.5 263.68 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="176.5" y="306.68" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="176.5" y="302.68">No. It tells us who has to be in the next conversation.</tspan>
+</text>
+</g>
+</g>
+</g>
+</svg>

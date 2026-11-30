@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536" role="img">
+<title>v03-p004 — What Holds Us</title>
+<style>@import url("../fonts.css");</style><rect width="1024" height="1536" fill="#fffefb"/>
+<g id="v03-s13-x001" data-panel-id="v03-s13-x001" data-lettering-box="26,20,972,256"><title>An inset to the traditional celestial-motion comparison distinguishes Malchut within Malchut / relatively separate cast power from Malchut / direct proximate power. The nine outer vessels remain explicitly labeled as the text’s terminology.</title>
+<rect x="3" y="3" width="1018" height="1530" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg id="diagram-scope-v03-s13-x001" x="10" y="306" width="1004" height="1220" preserveAspectRatio="xMidYMin meet" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" role="img" aria-labelledby="v03-s13-x001-title v03-s13-x001-desc">
+<title id="v03-s13-x001-title">Similar names mark different relations</title><desc id="v03-s13-x001-desc">The source’s nine-outer-vessels terminology frames two distinct names for cast and proximate power, without a modern planetary mechanism.</desc>
+
+<defs><marker id="v03-s13-x001-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#20262d" /></marker></defs>
+<style>#diagram-scope-v03-s13-x001 text{font-family:Arial,sans-serif;font-size:20px;fill:#20262d}#diagram-scope-v03-s13-x001 .head{font-family:Georgia,serif;font-size:23px}#diagram-scope-v03-s13-x001 .line{fill:none;stroke:#20262d;stroke-width:2}#diagram-scope-v03-s13-x001 .arrow{fill:none;stroke:#20262d;stroke-width:2;marker-end:url(#v03-s13-x001-arrow)}#diagram-scope-v03-s13-x001 .both{fill:none;stroke:#20262d;stroke-width:2;marker-start:url(#v03-s13-x001-arrow);marker-end:url(#v03-s13-x001-arrow)}</style>
+<text x="460.0" y="29" text-anchor="middle" style="font-size:22px;fill:#20262d;font-weight:600"><tspan x="460.0" dy="0">Similar names mark different relations</tspan></text><text x="460" y="70" text-anchor="middle" style="font-size:20px;fill:#20262d"><tspan x="460" dy="0">Traditional celestial example · nine outer vessels of Malchut of Asiyah</tspan></text><rect x="20" y="115" width="390" height="76" rx="5" fill="#f1f4f8" stroke="#354d70" stroke-width="2" /><text x="215.0" y="160.0" text-anchor="middle" style="font-size:20px;fill:#20262d"><tspan x="215.0" dy="0">Malchut within Malchut</tspan></text><rect x="510" y="115" width="390" height="76" rx="5" fill="#f1f4f8" stroke="#99533f" stroke-width="2" /><text x="705.0" y="160.0" text-anchor="middle" style="font-size:20px;fill:#20262d"><tspan x="705.0" dy="0">Malchut</tspan></text><path d="M215 196L215 240" fill="none" stroke="#20262d" stroke-width="2" marker-end="url(#v03-s13-x001-arrow)" /><path d="M705 196L705 240" fill="none" stroke="#20262d" stroke-width="2" marker-end="url(#v03-s13-x001-arrow)" /><rect x="20" y="247" width="390" height="76" rx="5" fill="#f1f4f8" stroke="#354d70" stroke-width="2" /><text x="215.0" y="280.2" text-anchor="middle" style="font-size:20px;fill:#20262d"><tspan x="215.0" dy="0">relatively separate</tspan><tspan x="215.0" dy="23.599999999999998">cast power</tspan></text><rect x="510" y="247" width="390" height="76" rx="5" fill="#f1f4f8" stroke="#99533f" stroke-width="2" /><text x="705.0" y="280.2" text-anchor="middle" style="font-size:20px;fill:#20262d"><tspan x="705.0" dy="0">direct proximate</tspan><tspan x="705.0" dy="23.599999999999998">power</tspan></text><text x="460" y="371" text-anchor="middle" style="font-size:20px;fill:#99533f"><tspan x="460" dy="0">These names are contextual · they cannot be exchanged here</tspan></text></svg>
+
+<a href="../index.html#read/v03/v03-p004-plate" data-study-plate="v03-p004-plate"><text x="24" y="1516" font-family="GN Sans,Noto Sans,sans-serif" font-size="25">Read the full-size study plate</text></a>
+<g class="gn-native-lettering" data-panel-lettering="v03-s13-x001">
+<g class="gn-lettering-block gn-caption" data-kind="caption" data-entry-indices="0">
+<rect x="34" y="28" width="956" height="239.36" fill="#fffdf7" stroke="#a8ad9f" stroke-width="1.2"/>
+<text class="gn-balloon-text" x="50" y="71" font-family="&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="50" y="71">In that example the source names the nine outer vessels of Malchut of</tspan>
+<tspan x="50" y="105.56">Asiyah. The relatively separate power is called Malchut within Malchut;</tspan>
+<tspan x="50" y="140.12">the direct hand-power in proximity is called Malchut. The similar</tspan>
+<tspan x="50" y="174.68">names mark different relations here. Exchanging them would erase the</tspan>
+<tspan x="50" y="209.24">very distance/proximity distinction the comparison was meant to</tspan>
+<tspan x="50" y="243.8">explain.</tspan>
+</text>
+</g>
+</g>
+<a href="../index.html#read/v03/v03-s13-x001?sources=1" data-source-panel="v03-s13-x001" aria-label="Sources for Chapter 13 · panel 12"><text x="1004" y="295" text-anchor="end" font-size="16" font-family="GN Sans,Noto Sans,sans-serif" fill="#314b61">Chapter 13 · panel 12</text></a>
+</g>
+</svg>

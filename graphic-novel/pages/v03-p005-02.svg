@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536" role="img">
+<title>v03-p005-02 — What Holds Us</title>
+<style>@import url("../fonts.css");</style><rect width="1024" height="1536" fill="#fffefb"/>
+<g id="v03-s13-p014" data-panel-id="v03-s13-p014" data-lettering-box="26,20,972,221"><title>A point is labeled concealment relative to above and source of revelation below. Its extension becomes a native-text vav with yud head; the whole comparison remains in one ruled field.</title>
+<rect x="3" y="3" width="1018" height="1530" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg id="diagram-scope-v03-s13-p014" x="10" y="271" width="1004" height="1255" preserveAspectRatio="xMidYMin meet" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 410" role="img" aria-labelledby="v03-s13-p014-title v03-s13-p014-desc">
+<title id="v03-s13-p014-title">The point has two relations</title><desc id="v03-s13-p014-desc">The source-point both conceals above and sources disclosure below; an editable vav with its head annotated indicates the textual comparison.</desc>
+
+<defs><marker id="v03-s13-p014-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#20262d" /></marker></defs>
+<style>#diagram-scope-v03-s13-p014 text{font-family:Arial,sans-serif;font-size:20px;fill:#20262d}#diagram-scope-v03-s13-p014 .head{font-family:Georgia,serif;font-size:23px}#diagram-scope-v03-s13-p014 .line{fill:none;stroke:#20262d;stroke-width:2}#diagram-scope-v03-s13-p014 .arrow{fill:none;stroke:#20262d;stroke-width:2;marker-end:url(#v03-s13-p014-arrow)}#diagram-scope-v03-s13-p014 .both{fill:none;stroke:#20262d;stroke-width:2;marker-start:url(#v03-s13-p014-arrow);marker-end:url(#v03-s13-p014-arrow)}</style>
+<text x="380.0" y="29" text-anchor="middle" style="font-size:22px;fill:#20262d;font-weight:600"><tspan x="380.0" dy="0">The point has two relations</tspan></text><text x="190" y="80" text-anchor="middle" style="font-size:20px;fill:#20262d"><tspan x="190" dy="0">concealment relative</tspan><tspan x="190" dy="23.599999999999998">to what exceeds it</tspan></text><ellipse cx="190" cy="171" rx="7" ry="7" fill="#354d70" stroke="#354d70" stroke-width="2" /><path d="M190 120L190 155" fill="none" stroke="#99533f" stroke-width="2" stroke-dasharray="6 5" /><path d="M190 189L190 238" fill="none" stroke="#20262d" stroke-width="2" marker-end="url(#v03-s13-p014-arrow)" /><text x="190" y="275" text-anchor="middle" style="font-size:20px;fill:#20262d"><tspan x="190" dy="0">source of revelation below</tspan></text><text x="560" y="252" text-anchor="middle" style="font-family:Times New Roman,serif;font-size:160px;fill:#20262d" direction="rtl" unicode-bidi="plaintext"><tspan x="560" dy="0">ו</tspan></text><text x="666" y="135" text-anchor="middle" style="font-size:20px;fill:#20262d"><tspan x="666" dy="0">yud-shaped</tspan><tspan x="666" dy="23.599999999999998">head</tspan></text><path d="M620 159L585 174" fill="none" stroke="#20262d" stroke-width="2" marker-end="url(#v03-s13-p014-arrow)" /><text x="570" y="310" text-anchor="middle" style="font-size:20px;fill:#20262d"><tspan x="570" dy="0">kav · vav line</tspan></text><text x="380" y="344" text-anchor="middle" style="font-size:20px;fill:#20262d"><tspan x="380" dy="0">In Your light / we see light: essential source / resulting kav</tspan></text><text x="380" y="382" text-anchor="middle" style="font-size:20px;fill:#99533f"><tspan x="380" dy="0">Letter shape is a comparison, not a physical shape of Divine light</tspan></text></svg>
+
+<g class="gn-native-lettering" data-panel-lettering="v03-s13-p014">
+<g class="gn-lettering-block gn-caption" data-kind="caption" data-entry-indices="0">
+<rect x="34" y="28" width="956" height="204.8" fill="#fffdf7" stroke="#a8ad9f" stroke-width="1.2"/>
+<text class="gn-balloon-text" x="50" y="71" font-family="&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="50" y="71">The point therefore has two contrary relations: concealing what</tspan>
+<tspan x="50" y="105.56">incomparably exceeds it, yet sourcing every revelation to recipients.</tspan>
+<tspan x="50" y="140.12">The kav extends like a vav with a yud at its head. Tzimtzum, trace and</tspan>
+<tspan x="50" y="174.68">line are thus limitation for revelation. In Your light we see light</tspan>
+<tspan x="50" y="209.24">distinguishes essential source-light from the resulting kav.</tspan>
+</text>
+</g>
+</g>
+<a href="../index.html#read/v03/v03-s13-p014?sources=1" data-source-panel="v03-s13-p014" aria-label="Sources for Chapter 13 · panel 17"><text x="1004" y="260" text-anchor="end" font-size="16" font-family="GN Sans,Noto Sans,sans-serif" fill="#314b61">Chapter 13 · panel 17</text></a>
+</g>
+</svg>

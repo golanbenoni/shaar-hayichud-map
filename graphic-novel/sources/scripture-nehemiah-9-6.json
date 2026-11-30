@@ -1,0 +1,29 @@
+{
+  "id": "scripture-nehemiah-9-6",
+  "aliases": [
+    "ch53-nehemiah9"
+  ],
+  "title": "Nehemiah 9:6",
+  "author": "scripture",
+  "authorName": "Tanakh · Hebrew Bible",
+  "workHebrew": "נחמיה",
+  "workEnglish": "Nehemiah",
+  "locatorHebrew": "נחמיה ט׳:ו׳",
+  "locatorEnglish": "Nehemiah 9:6",
+  "url": "https://www.sefaria.org/Nehemiah.9.6",
+  "status": "Biblical source; the later Chassidic interpretation retains its separate authorship.",
+  "scope": "Complete cited verse, with its clauses preserved. The verse is the source of the cited expression; the accompanying lesson explains the specific later use.",
+  "relation": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "אַתָּה־ה֣וּא יְהֹוָה֮ לְבַדֶּ֒ךָ֒ (את) [אַתָּ֣ה] עָשִׂ֡יתָ אֶֽת־הַשָּׁמַ֩יִם֩ שְׁמֵ֨י הַשָּׁמַ֜יִם וְכׇל־צְבָאָ֗ם הָאָ֜רֶץ וְכׇל־אֲשֶׁ֤ר עָלֶ֙יהָ֙ הַיַּמִּים֙ וְכׇל־אֲשֶׁ֣ר בָּהֶ֔ם וְאַתָּ֖ה מְחַיֶּ֣ה אֶת־כֻּלָּ֑ם וּצְבָ֥א הַשָּׁמַ֖יִם לְךָ֥ מִשְׁתַּחֲוִֽים׃",
+      "english": "You alone are the Lord. You made the heavens, the heavens of heavens and all their host, the earth and everything upon it, the seas and everything in them. You give life to them all, and the host of heaven bows to You."
+    }
+  ],
+  "editorialNotes": [
+    "The Hebrew witness displays the written and read forms where they differ. The English follows the read form; the displayed Hebrew has not silently replaced the written form.",
+    "Hebrew witness: Miqra according to the Masorah (MAM), accessed through Sefaria. The digital Hebrew edition is identified by Sefaria as CC BY-SA. The English here is newly translated for this study."
+  ],
+  "limitations": []
+}

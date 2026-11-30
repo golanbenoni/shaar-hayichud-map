@@ -1,0 +1,43 @@
+{
+  "id": "chapter-additional-yoma21a-21b-ark",
+  "aliases": [],
+  "title": "Why the Ark’s unmeasured place is not counted among the ten miracles",
+  "author": "classical",
+  "authorName": "Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, יומא",
+  "workEnglish": "Babylonian Talmud, Yoma",
+  "locatorHebrew": "כא,א–כא,ב, מקום ארון וניסים קבועים",
+  "locatorEnglish": "21a:8–9 through 21b:1–3",
+  "url": "https://www.sefaria.org/Yoma.21a",
+  "status": "Primary authorial text; the later Chassidic application remains separately attributed.",
+  "scope": "The complete Ark/cherubim omission question and both answers within the ten-miracle count: inside/outside, its showbread objection and explanation across the folio, the golden-fruit objection, and the permanent-miracle resolution. Ends before the new discussion of smoke from the altar fire.",
+  "relation": "Provides the complete relevant primary argument for the cited expression. The Chassidic interpretation is distinguished from the source’s own wording.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "וְתוּ לֵיכָּא? וְהָאָמַר רַבִּי לֵוִי: דָּבָר זֶה מָסוֹרֶת בְּיָדֵינוּ מֵאֲבוֹתֵינוּ: מְקוֹם אָרוֹן — אֵינוֹ מִן הַמִּדָּה. וְאָמַר רַבְנַאי אָמַר שְׁמוּאֵל: כְּרוּבִים — בְּנֵס הָיוּ עוֹמְדִין!",
+      "english": "Are there no more [Temple miracles]? Rabbi Levi said: We have this tradition from our ancestors: The Ark’s place does not count toward the measurement. And Ravnai said in Shmuel’s name: The cherubim stood by a miracle!"
+    },
+    {
+      "id": "p02",
+      "hebrew": "נִיסֵּי דְבָרַאי — קָא חָשֵׁיב, נִיסֵּי דְגַוַּאי — לָא קָא חָשֵׁיב. אִי הָכִי, לֶחֶם הַפָּנִים נָמֵי נִיסֵּי דְגַוַּאי הוּא! לֶחֶם הַפָּנִים נִיסֵּי דְבָרַאי הוּא, דְּאָמַר רֵישׁ לָקִישׁ: מַאי דִּכְתִיב ״עַל הַשֻּׁלְחָן הַטָּהוֹר״, טָהוֹר — מִכְּלָל שֶׁהוּא טָמֵא, כְּלִי עֵץ הֶעָשׂוּי לְנַחַת הוּא, וְכׇל כְּלִי [עֵץ] הֶעָשׂוּי לְנַחַת אֵינוֹ מְקַבֵּל טוּמְאָה, וְחוֹצֵץ בִּפְנֵי טוּמְאָה. אֶלָּא מְלַמֵּד שֶׁמַּגְבִּיהִין אוֹתוֹ לְעוֹלֵי רְגָלִים, וְאוֹמְרִים לָהֶם: רְאוּ חִיבַּתְכֶם לִפְנֵי הַמָּקוֹם, שֶׁסִּילּוּקוֹ כְּסִדּוּרוֹ, שֶׁנֶּאֱמַר: ״לָשׂוּם לֶחֶם חוֹם בְּיוֹם הִלָּקְחוֹ״.",
+      "english": "The list counts miracles outside, but not miracles inside. If so, the showbread too is an inside miracle! The showbread is an outside miracle. For Reish Lakish said: What is meant by “upon the pure table”? “Pure” implies that it can become impure. But it is a wooden utensil made to remain in place, and any wooden utensil made to remain in place does not receive impurity and forms a barrier against impurity! Rather, this teaches that they lifted it for the festival pilgrims and said: See how beloved you are before the Omnipresent: its removal is like its arrangement, as it says, “to place hot bread on the day it is taken away.”"
+    },
+    {
+      "id": "p03",
+      "hebrew": "וְתוּ לֵיכָּא? וְהָאָמַר רַב אוֹשַׁעְיָא: בְּשָׁעָה שֶׁבָּנָה שְׁלֹמֹה בֵּית הַמִּקְדָּשׁ, נָטַע בּוֹ כׇּל מִינֵי מְגָדִים שֶׁל זָהָב, וְהָיוּ מוֹצִיאִין פֵּירוֹתֵיהֶן בִּזְמַנָּן, וּכְשֶׁהָרוּחַ מְנַשֶּׁבֶת בָּהֶן נוֹשְׁרִין, שֶׁנֶּאֱמַר: ״יִרְעַשׁ כַּלְּבָנוֹן פִּרְיוֹ״. וּכְשֶׁנִּכְנְסוּ גּוֹיִם לַהֵיכָל יָבַשׁ, שֶׁנֶּאֱמַר: ״וּפֶרַח לְבָנוֹן אוּמְלָל״, וְעָתִיד הַקָּדוֹשׁ בָּרוּךְ הוּא לְהַחֲזִירָן, שֶׁנֶּאֱמַר: ״פָּרוֹחַ תִּפְרַח וְתָגֵל אַף גִּילַת וְרַנֵּן כְּבוֹד הַלְּבָנוֹן נִתַּן לָהּ״.",
+      "english": "Are there no more? Rav Oshaya said: When Solomon built the Temple, he planted in it all kinds of golden delicacies, which produced their fruit in season. When the wind blew upon them, the fruit fell, as it says, “Its fruit shall rustle like Lebanon.” When gentiles entered the Sanctuary, it withered, as it says, “The blossom of Lebanon languishes.” The Holy One, blessed be He, will restore them in the future, as it says, “It shall blossom abundantly and rejoice, even with joy and song; the glory of Lebanon shall be given to it.”"
+    },
+    {
+      "id": "p04",
+      "hebrew": "נִיסֵּי דִּקְבִיעִי לָא קָא חָשֵׁיב. הַשְׁתָּא דְּאָתֵית לְהָכִי: אָרוֹן וּכְרוּבִים נָמֵי, נִיסֵּי דִּקְבִיעִי נִינְהוּ.",
+      "english": "The list does not count permanent miracles. Now that you have arrived at this answer, the Ark and cherubim too are permanent miracles."
+    }
+  ],
+  "editorialNotes": [
+    "The quoted Ark maxim occurs on21a, not21b. The chapter’s candidate folio is corrected in routing metadata without changing the accepted base edition.",
+    "The showbread’s removal being like its arrangement refers in context to its remaining hot; the preceding response retains that explanation. “Permanent” distinguishes standing wonders from recurring events in the counted list, not independence from God."
+  ],
+  "limitations": [],
+  "publicationAttribution": "Hebrew/Aramaic: William Davidson Edition - Vocalized Aramaic, via Sefaria; CC-BY-NC (license version not specified in the preserved metadata). This Hebrew reproduction and this source discussion’s new English translation are supplied for attributed noncommercial reuse under the same terms."
+}

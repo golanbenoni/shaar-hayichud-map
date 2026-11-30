@@ -1,0 +1,28 @@
+{
+  "id": "scripture-i-chronicles-29-11",
+  "aliases": [
+    "ch36-all-heaven-earth"
+  ],
+  "title": "I Chronicles 29:11",
+  "author": "scripture",
+  "authorName": "Tanakh · Hebrew Bible",
+  "workHebrew": "דברי הימים א",
+  "workEnglish": "I Chronicles",
+  "locatorHebrew": "דברי הימים א כ״ט:י״א",
+  "locatorEnglish": "I Chronicles 29:11",
+  "url": "https://www.sefaria.org/I_Chronicles.29.11",
+  "status": "Biblical source; the later Chassidic interpretation retains its separate authorship.",
+  "scope": "Complete cited verse, with its clauses preserved. The verse is the source of the cited expression; the accompanying lesson explains the specific later use.",
+  "relation": "The complete Hebrew verse was read and confirms כי כל בשמים ובארץ. This verifies the record’s biblical target; the Aramaic rendering and associated Zohar parallel are not independently checked here.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "לְךָ֣ יְ֠הֹוָ֠ה הַגְּדֻלָּ֨ה וְהַגְּבוּרָ֤ה וְהַתִּפְאֶ֙רֶת֙ וְהַנֵּ֣צַח וְהַה֔וֹד כִּי־כֹ֖ל בַּשָּׁמַ֣יִם וּבָאָ֑רֶץ לְךָ֤ יְהֹוָה֙ הַמַּמְלָכָ֔ה וְהַמִּתְנַשֵּׂ֖א לְכֹ֥ל ׀ לְרֹֽאשׁ׃",
+      "english": "Yours, Lord, are greatness, might, beauty, victory, and majesty, for all that is in heaven and earth is Yours. Yours, Lord, is kingship, and You are exalted as head over all."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew witness: Miqra according to the Masorah (MAM), accessed through Sefaria. The digital Hebrew edition is identified by Sefaria as CC BY-SA. The English here is newly translated for this study."
+  ],
+  "limitations": []
+}

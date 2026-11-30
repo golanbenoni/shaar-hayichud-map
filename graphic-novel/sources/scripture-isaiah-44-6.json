@@ -1,0 +1,29 @@
+{
+  "id": "scripture-isaiah-44-6",
+  "aliases": [
+    "ch07-reference-first-last",
+    "ch48-isaiah44"
+  ],
+  "title": "Isaiah 44:6",
+  "author": "scripture",
+  "authorName": "Tanakh · Hebrew Bible",
+  "workHebrew": "ישעיהו",
+  "workEnglish": "Isaiah",
+  "locatorHebrew": "ישעיהו מ״ד:ו׳",
+  "locatorEnglish": "Isaiah 44:6",
+  "url": "https://www.sefaria.org/Isaiah.44.6",
+  "status": "Biblical source; the later Chassidic interpretation retains its separate authorship.",
+  "scope": "Complete cited verse, with its clauses preserved. The verse is the source of the cited expression; the accompanying lesson explains the specific later use.",
+  "relation": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "כֹּה־אָמַ֨ר יְהֹוָ֧ה מֶלֶךְ־יִשְׂרָאֵ֛ל וְגֹאֲל֖וֹ יְהֹוָ֣ה צְבָא֑וֹת אֲנִ֤י רִאשׁוֹן֙ וַאֲנִ֣י אַחֲר֔וֹן וּמִבַּלְעָדַ֖י אֵ֥ין אֱלֹהִֽים׃",
+      "english": "Thus says the Lord, King of Israel, and his Redeemer, the Lord of Hosts: I am first and I am last; apart from Me there is no God."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew witness: Miqra according to the Masorah (MAM), accessed through Sefaria. The digital Hebrew edition is identified by Sefaria as CC BY-SA. The English here is newly translated for this study."
+  ],
+  "limitations": []
+}

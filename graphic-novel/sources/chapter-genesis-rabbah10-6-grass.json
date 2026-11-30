@@ -1,0 +1,26 @@
+{
+  "id": "chapter-genesis-rabbah10-6-grass",
+  "aliases": [],
+  "title": "Every plant and its heavenly mazal",
+  "author": "classical",
+  "authorName": "Genesis Rabbah",
+  "workHebrew": "בראשית רבה",
+  "workEnglish": "Genesis Rabbah",
+  "locatorHebrew": "י:ו",
+  "locatorEnglish": "10:6",
+  "url": "https://www.sefaria.org/Genesis_Rabbah.10.6",
+  "status": "Primary authorial text; the later Chassidic application remains separately attributed.",
+  "scope": "The complete numbered midrash: medicinal herbs, the heavenly directive to each plant, scriptural proofs, and the concluding constellation/fruit interpretations.",
+  "relation": "Provides the complete relevant primary argument for the cited expression. The Chassidic interpretation is distinguished from the source’s own wording.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "בַּר סִירָא אָמַר, אֱלוֹהַּ הֶעֱלָה סַמִּים מִן הָאָרֶץ, בָּהֶם הָרוֹפֵא מְרַפֵּא אֶת הַמַּכָּה, וּבָהֶם הָרוֹקֵחַ מְרַקֵּחַ אֶת הַמִּרְקַחַת. אָמַר רַבִּי סִימוֹן אֵין לְךָ כָּל עֵשֶׂב וְעֵשֶׂב, שֶׁאֵין לוֹ מַזָּל בָּרָקִיעַ שֶׁמַּכֶּה אוֹתוֹ, וְאוֹמֵר לוֹ גְּדַל, הֲדָא הוּא דִּכְתִיב (איוב לח, לג): הֲיָדַעְתָּ חֻקּוֹת שָׁמָיִם אִם תָּשִׂים מִשְׁטָרוֹ בָאָרֶץ וגו', לָשׁוֹן שׁוֹטֵר (איוב לח, לא): הַתְקַשֵּׁר מַעֲדַנּוֹת כִּימָה אוֹ משְׁכוֹת כְּסִיל תְּפַתֵּחַ, רַבִּי חֲנִינָא בַּר פָּפָּא וְרַבִּי סִימוֹן אָמַר, כִּימָה מְעַדֶּנֶת אֶת הַפֵּרוֹת, וּכְסִיל מוֹשֵׁךְ בֵּין קֶשֶׁר לְקֶשֶׁר. הֲדָא הוּא דִכְתִיב (איוב לח, לב): הֲתֹצִיא מַזָּרוֹת בְּעִתּוֹ וְעַיִּשׁ עַל בָּנֶיהָ תַנְחֵם, רַבִּי תַּנְחוּם בַּר חִיָּא וְרַבִּי סִימוֹן אָמְרוּ, מַזָּל הוּא שֶׁהוּא מְמַזֵּר אֶת הַפֵּרוֹת.",
+      "english": "Ben Sira said: God brought up medicinal herbs from the earth; with them the physician heals the wound, and with them the apothecary compounds the mixture. Rabbi Simon said: There is no single blade of grass that does not have a mazal in the firmament striking it and telling it, “Grow!” This is what is written: “Do you know the laws of heaven; can you establish its rule on earth?”—an expression of an officer’s rule. “Can you bind the delights of Kimah, or loosen the cords of Kesil?” Rabbi Chanina bar Pappa and Rabbi Simon said: Kimah makes the fruit pleasant, and Kesil draws it from one joint to another. This is what is written: “Can you bring out the constellations in their season, and guide Ayish with her children?” Rabbi Tanchum bar Chiyya and Rabbi Simon said: It is a mazal that scatters the fruit."
+    }
+  ],
+  "editorialNotes": [
+    "Mazal, Kimah, Kesil, and Ayish retain the source’s celestial terminology. The passage’s account of mediated growth does not identify the intermediary as independent of God."
+  ],
+  "limitations": []
+}

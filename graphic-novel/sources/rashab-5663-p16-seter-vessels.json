@@ -1,0 +1,31 @@
+{
+  "id": "rashab-5663-p16-seter-vessels",
+  "aliases": [],
+  "title": "Three grades of vessels and the fourth grade of invested light",
+  "author": "rashab",
+  "authorName": "Rabbi Shalom Dovber Schneersohn, the Rebbe Rashab",
+  "workHebrew": "ספר המאמרים תרס״ג, חלק א",
+  "workEnglish": "Sefer HaMaamarim5663, Vol.1",
+  "locatorHebrew": "ספר המאמרים תרס״ג, וכל מאמינים, שבת תשובה תרס״ג, עמ׳ טו–טז",
+  "locatorEnglish": "VeChol Maaminim, Shabbat Shuvah5663, printed p.16; PDFp25",
+  "url": "https://media.col.org.il/files/uploads/original/2019/03/5ca06c5a41830_1554017370.pdf#page=25",
+  "status": "authorial text",
+  "scope": "Complete three-vessels/fourth-light classification from the end of printed15 through the initial paragraph of printed16; stops before והענין introduces the separate proof concerning daat’s inclusion in the count.",
+  "relation": "Explicitly explains seter as the initials sof–tokh–rosh, reversing the normal rosh–tokh–sof order. Context discusses the three kinds of internal, intermediate and external vessels and their relation to head/body/feet. The fourth level is discussed as light invested in the vessels. Confirms chapter30’s wordplay; it does not resolve the separate terse liver phrase.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "והנה נודע דאצי׳ יש ג״כ אבי״ע והכלים דע״ס דאצי׳ הן בחי׳ בי״ע שבאצי׳, וידוע דהכלים נחלקים בד״כ לג׳ מדרי׳ והן חב״ד חג״ת נה״י וכמו גוף האדם שנחלק בד״כ רק לג׳ מדרי׳ ראש גוף ורגל, דהראש הוא משכן לחב״ד והגוף לחג״ת והרגלים לנה״י, וכן בהיד יש ג׳ פרקין והיינו חב״ד חג״ת נה״י שבחסד שהפרק העליון שבו האצבעות הן חב״ד כנודע. וכן ברגל ג׳ פרקין והן ג׳ מיני כלים פנימיים ואמצעים וחיצון. וז״ש אתה סתר לי ר״ת סתר הוא סוף תוך ראש, וז״ע ג׳ בחי׳ בראתיו יצרתיו אף עשיתיו כו׳, והבחי׳ הרביעית שהו״ע אצי׳ שבאצי׳ היינו האורות המתלבשים בהכלים כו׳. אך זהו בחי׳ פנימיות האורות והוא מה שנמשך בהכלים ע״י בחי׳ הדעת שהוא בחי׳ נשמה דאצי׳ וכנודע שהדעת הוא בחי׳ נשמה דז״א בפרט ונשמה דאצי׳ בכלל. ובפרטיות המדריגות הוא בחי׳ נשמה לנשמה כו׳. דג׳ מיני הכלים הנ״ל כוללים גם בחי׳ האורות השייכים אל הכלים והיינו ג׳ בחי׳ נר״נ. ובחי׳ הדעת הוא בחי׳ פנימיות האור שהוא בחי׳ נשמה לנשמה כו׳.",
+      "english": "As is known, Atzilut itself contains Atzilut, Beriah, Yetzirah and Asiyah. The vessels of Atzilut's ten sefirot are Beriah, Yetzirah and Asiyah within Atzilut. Generally, vessels divide into three grades: Chochmah–Binah–Daat, Chesed–Gevurah–Tiferet, and Netzach–Hod–Yesod. The human body similarly divides generally into head, torso and legs. The head houses the intellectual faculties; the torso, the emotional faculties; and the legs, Netzach–Hod–Yesod. The hand likewise has three joints, the intellectual, emotional and operative grades within Chesed; its upper joint, the fingers, is the intellectual grade, as is known. The leg too has three joints. These are three kinds of vessels: inward, intermediate and outward. Hence “You are a hiding place for me”: seter is the initials sof–tokh–rosh, end–middle–head, corresponding to “I created it, formed it, indeed made it.” The fourth grade, Atzilut within Atzilut, is the lights invested within vessels. More precisely, this is the lights' inwardness, drawn into vessels through daat, Atzilut's neshamah. Daat is known as the neshamah of Zeir Anpin in particular and of Atzilut generally. In the particular grading, however, it is neshamah-to-neshamah. The preceding three kinds of vessels include the lights proportionate to those vessels: nefesh, ruach and neshamah. Daat is the inwardness of light, neshamah-to-neshamah."
+    }
+  ],
+  "editorialNotes": [
+    "Primary scan main text transcribed and visually checked; footnotes and separately labeled summaries excluded. Editorial paragraph alignment; brackets identify supplied clarification."
+  ],
+  "limitations": [
+    "The acronym is only סתר, not the whole phrase אתה סתר.",
+    "The fourth grade is inward light relative to the three vessel-associated lights, rather than a fourth bodily compartment.",
+    "The unusual anatomical ordering of the fingers as upper is retained as the source’s schematic terminology.",
+    "Publisher scan witness; no manuscript or independent critical-edition claim."
+  ]
+}

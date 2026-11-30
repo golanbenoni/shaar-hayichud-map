@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536" role="img">
+<title>v02-p005-02 — What Holds Us</title>
+<style>@import url("../fonts.css");</style><rect width="1024" height="1536" fill="#fffefb"/>
+<g id="v02-s07-p016" data-panel-id="v02-s07-p016" data-lettering-box="26,20,972,221"><title>Two explicitly symbolic charts share a ruled frame: yosher as continuous mutual inclusion; circles as successive distinguishable orders. The text’s upright-man verse is printed separately, without a human silhouette.</title>
+<rect x="3" y="3" width="1018" height="1530" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg id="diagram-scope-v02-s07-p016" x="10" y="271" width="1004" height="1255" preserveAspectRatio="xMidYMin meet" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" role="img" aria-labelledby="v02-s07-p016-title v02-s07-p016-desc">
+<title id="v02-s07-p016-title">Two relations of order</title><desc id="v02-s07-p016-desc">Overlapping relations and distinguishable concentric orders are drawn without a Divine body or a moral ranking of the circle mode.</desc>
+
+<defs><marker id="v02-s07-p016-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#20262d" /></marker></defs>
+<style>#diagram-scope-v02-s07-p016 text{font-family:Arial,sans-serif;font-size:20px;fill:#20262d}#diagram-scope-v02-s07-p016 .head{font-family:Georgia,serif;font-size:23px}#diagram-scope-v02-s07-p016 .line{fill:none;stroke:#20262d;stroke-width:2}#diagram-scope-v02-s07-p016 .arrow{fill:none;stroke:#20262d;stroke-width:2;marker-end:url(#v02-s07-p016-arrow)}#diagram-scope-v02-s07-p016 .both{fill:none;stroke:#20262d;stroke-width:2;marker-start:url(#v02-s07-p016-arrow);marker-end:url(#v02-s07-p016-arrow)}</style>
+<text x="380.0" y="29" text-anchor="middle" style="font-size:22px;fill:#20262d;font-weight:600"><tspan x="380.0" dy="0">Two relations of order</tspan></text><text x="190" y="75" text-anchor="middle" style="font-size:22px;fill:#354d70"><tspan x="190" dy="0">YOSHER</tspan></text><text x="570" y="75" text-anchor="middle" style="font-size:22px;fill:#99533f"><tspan x="570" dy="0">CIRCLES</tspan></text><ellipse cx="190" cy="125" rx="74" ry="42" fill="none" stroke="#354d70" stroke-width="2" /><text x="190" y="132" text-anchor="middle" style="font-size:20px;fill:#20262d"><tspan x="190" dy="0">included</tspan></text><ellipse cx="190" cy="185" rx="74" ry="42" fill="none" stroke="#354d70" stroke-width="2" /><text x="190" y="192" text-anchor="middle" style="font-size:20px;fill:#20262d"><tspan x="190" dy="0">included</tspan></text><ellipse cx="190" cy="245" rx="74" ry="42" fill="none" stroke="#354d70" stroke-width="2" /><text x="190" y="252" text-anchor="middle" style="font-size:20px;fill:#20262d"><tspan x="190" dy="0">included</tspan></text><path d="M145 97L145 274" fill="none" stroke="#354d70" stroke-width="3" /><ellipse cx="570" cy="190" rx="146" ry="100" fill="none" stroke="#99533f" stroke-width="2" /><ellipse cx="570" cy="190" rx="108" ry="75" fill="none" stroke="#99533f" stroke-width="2" /><ellipse cx="570" cy="190" rx="70" ry="50" fill="none" stroke="#99533f" stroke-width="2" /><text x="190" y="307" text-anchor="middle" style="font-size:20px;fill:#20262d"><tspan x="190" dy="0">continuous mutual inclusion</tspan></text><text x="570" y="307" text-anchor="middle" style="font-size:20px;fill:#20262d"><tspan x="570" dy="0">distinguishable orders</tspan></text><text x="380" y="354" text-anchor="middle" style="font-size:20px;fill:#20262d"><tspan x="380" dy="0">Uprightness is a technical verse-reading · no bodily silhouette</tspan></text></svg>
+
+<g class="gn-native-lettering" data-panel-lettering="v02-s07-p016">
+<g class="gn-lettering-block gn-caption" data-kind="caption" data-entry-indices="0">
+<rect x="34" y="28" width="956" height="204.8" fill="#fffdf7" stroke="#a8ad9f" stroke-width="1.2"/>
+<text class="gn-balloon-text" x="50" y="71" font-family="&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="50" y="71">An aside reads uprightness through the primordial Adam of the kav:</tspan>
+<tspan x="50" y="105.56">mutual inclusion from head to heel, ending in Asiyah. Many reckonings</tspan>
+<tspan x="50" y="140.12">is read through separated circles, one above another. The language is a</tspan>
+<tspan x="50" y="174.68">conceptual account; a Divine person with limbs is not being offered for</tspan>
+<tspan x="50" y="209.24">illustration.</tspan>
+</text>
+</g>
+</g>
+<a href="../index.html#read/v02/v02-s07-p016?sources=1" data-source-panel="v02-s07-p016" aria-label="Sources for Chapter 7 · panel 17"><text x="1004" y="260" text-anchor="end" font-size="16" font-family="GN Sans,Noto Sans,sans-serif" fill="#314b61">Chapter 7 · panel 17</text></a>
+</g>
+</svg>

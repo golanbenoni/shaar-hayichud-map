@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536" role="img">
+<title>v02-p010-03 — What Holds Us</title>
+<style>@import url("../fonts.css");</style><rect width="1024" height="1536" fill="#fffefb"/>
+<g id="v02-s08-p013" data-panel-id="v02-s08-p013" data-lettering-box="26,20,972,337"><title>Noa writes PLACE in large letters, then draws a rectangle around it. Rivka taps the rectangle, asking her to erase it.</title>
+<rect x="3" y="3" width="1018" height="1530" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg x="10.000000000000057" y="399" width="1003.9999999999999" height="663.1193633952254" viewBox="7 519 754 498" preserveAspectRatio="xMidYMid meet" overflow="hidden"><image href="../art/f27cca1499607f832f59f312.jpg" width="1536" height="1024"/>
+<text x="279.0" y="965.0" font-family="GN Sans,Noto Sans,GN Hebrew,Noto Sans Hebrew,sans-serif" font-size="32.0" direction="ltr" text-anchor="start" fill="#20271f" style="unicode-bidi:plaintext">PLACE</text>
+</svg>
+<g class="gn-native-lettering" data-panel-lettering="v02-s08-p013">
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="0" data-speaker="noa">
+<path d="M 82.5 28 H 941.5 Q 960.5 28 960.5 47 V 75.56 Q 960.5 94.56 941.5 94.56 H 392.833 L 386.833 106.56 L 380.833 94.56 H 82.5 Q 63.5 94.56 63.5 75.56 V 47 Q 63.5 28 82.5 28 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="79.5" y="71" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="79.5" y="71">He is the place of the world. Do I draw something around the world?</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="1" data-speaker="rivka">
+<path d="M 311 120.56 H 713 Q 732 120.56 732 139.56 V 168.12 Q 732 187.12 713 187.12 H 710 L 707.07 198.721 L 698 187.12 H 311 Q 292 187.12 292 168.12 V 139.56 Q 292 120.56 311 120.56 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="308" y="163.56" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="308" y="163.56">That would make another place.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-caption" data-kind="caption" data-entry-indices="2">
+<rect x="34" y="213.12" width="956" height="135.68" fill="#fffdf7" stroke="#a8ad9f" stroke-width="1.2"/>
+<text class="gn-balloon-text" x="50" y="256.12" font-family="&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="50" y="256.12">The cited saying denies that the world is His container. He grasps every</tspan>
+<tspan x="50" y="290.68">world; even primordial thought and will do not grasp Him. Place here</tspan>
+<tspan x="50" y="325.24">cannot mean an address.</tspan>
+</text>
+</g>
+</g>
+<a href="../index.html#read/v02/v02-s08-p013?sources=1" data-source-panel="v02-s08-p013" aria-label="Sources for Chapter 8 · panel 14"><text x="1004" y="376" text-anchor="end" font-size="16" font-family="GN Sans,Noto Sans,sans-serif" fill="#314b61">Chapter 8 · panel 14</text></a>
+</g>
+</svg>

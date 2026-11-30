@@ -1,0 +1,43 @@
+{
+  "id": "chapter-additional-yevamot78b-saul",
+  "aliases": [],
+  "title": "Judgment for Saul and judgment against Saul",
+  "author": "classical",
+  "authorName": "Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, יבמות",
+  "workEnglish": "Babylonian Talmud, Yevamot",
+  "locatorHebrew": "עח,ב, אל שאול ואל בית הדמים",
+  "locatorEnglish": "78b:17–20",
+  "url": "https://www.sefaria.org/Yevamot.78b",
+  "status": "Primary authorial text; the later Chassidic application remains separately attributed.",
+  "scope": "The complete inquiry and paired-judgment exposition: how David inquires, the two charges, the Gibeonite provision explanation, and the explicit objection and affirmative answer. Ends before David’s next practical decision, which continues across the next folio.",
+  "relation": "Provides the complete relevant primary argument for the cited expression. The Chassidic interpretation is distinguished from the source’s own wording.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "אָמַר: אֵין הַדָּבָר תָּלוּי אֶלָּא בִּי, מִיָּד: ״וַיְבַקֵּשׁ דָּוִד אֶת פְּנֵי ה׳״. מַאי הִיא? אָמַר רֵישׁ לָקִישׁ: שֶׁשָּׁאַל בְּאוּרִים וְתוּמִּים.",
+      "english": "He [David] said: The matter depends only on me. Immediately: “David sought the face of the LORD.” What does this mean? Reish Lakish said: He inquired through the Urim and Tummim."
+    },
+    {
+      "id": "p02",
+      "hebrew": "מַאי מַשְׁמַע? אָמַר רַבִּי אֶלְעָזָר: אָתְיָא ״פְּנֵי״ ״פְּנֵי״. כְּתִיב הָכָא: ״וַיְבַקֵּשׁ דָּוִד אֶת פְּנֵי ה׳״, וּכְתִיב הָתָם: ״וְשָׁאַל לוֹ בְּמִשְׁפַּט הָאוּרִים לִפְנֵי ה׳״.",
+      "english": "What indicates this? Rabbi Elazar said: The word “face” is derived from the word “face.” Here it is written: “David sought the face of the LORD,” and there: “He shall inquire for him by the judgment of the Urim before the LORD.”"
+    },
+    {
+      "id": "p03",
+      "hebrew": "״וַיֹּאמֶר ה׳ אֶל שָׁאוּל וְאֶל בֵּית הַדָּמִים עַל אֲשֶׁר הֵמִית הַגִּבְעוֹנִים״. ״אֶל שָׁאוּל״ — שֶׁלֹּא נִסְפַּד כַּהֲלָכָה, ״וְאֶל בֵּית הַדָּמִים״ — ״עַל אֲשֶׁר הֵמִית הַגִּבְעוֹנִים״. וְכִי הֵיכָן מָצִינוּ בְּשָׁאוּל שֶׁהֵמִית הַגִּבְעוֹנִים? אֶלָּא מִתּוֹךְ שֶׁהָרַג נוֹב עִיר הַכֹּהֲנִים שֶׁהָיוּ מַסְפִּיקִין לָהֶם מַיִם וּמָזוֹן, מַעֲלֶה עָלָיו הַכָּתוּב כְּאִילּוּ הֲרָגָן.",
+      "english": "“The LORD said: It is because of Saul and the house of blood, because he put the Gibeonites to death.” “Because of Saul”—because he was not eulogized properly. “And the house of blood”—“because he put the Gibeonites to death.” Where do we find that Saul put the Gibeonites to death? Rather, because he killed Nob, the city of priests, who supplied them with water and food, Scripture counts it against him as though he had killed them."
+    },
+    {
+      "id": "p04",
+      "hebrew": "קָא תָבַע אֶל שָׁאוּל שֶׁלֹּא נִסְפַּד כַּהֲלָכָה, וְקָא תָבַע עַל אֲשֶׁר הֵמִית הַגִּבְעוֹנִים?! אִין, דְּאָמַר רֵישׁ לָקִישׁ: מַאי דִּכְתִיב: ״בַּקְּשׁוּ אֶת ה׳ כׇּל עַנְוֵי אֶרֶץ אֲשֶׁר מִשְׁפָּטוֹ פָּעָלוּ״, בַּאֲשֶׁר מִשְׁפָּטוֹ — שָׁם פׇּעֳלוֹ.",
+      "english": "Does He demand redress for Saul’s not being properly eulogized while also demanding redress because he put the Gibeonites to death? Yes. Reish Lakish said: What does the verse mean, “Seek the LORD, all the humble of the earth, who have carried out His judgment”? Where His judgment is, there His deed is [also]."
+    }
+  ],
+  "editorialNotes": [
+    "The opening “matter” refers to the famine and David’s preceding investigation, retained in the primary response. The selected inquiry begins a new step in that narrative.",
+    "The concluding phrase is deliberately paradoxical in the source: divine judgment concerning Saul’s wrongdoing and redress for the failure to honor Saul coexist. It should not be translated as though one charge cancels the other."
+  ],
+  "limitations": [],
+  "publicationAttribution": "Hebrew/Aramaic: William Davidson Edition - Vocalized Aramaic, via Sefaria; CC-BY-NC (license version not specified in the preserved metadata). This Hebrew reproduction and this source discussion’s new English translation are supplied for attributed noncommercial reuse under the same terms."
+}

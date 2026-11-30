@@ -1,0 +1,28 @@
+{
+  "id": "scripture-genesis-37-2",
+  "aliases": [
+    "ch36-offspring"
+  ],
+  "title": "Genesis 37:2",
+  "author": "scripture",
+  "authorName": "Tanakh · Hebrew Bible",
+  "workHebrew": "בראשית",
+  "workEnglish": "Genesis",
+  "locatorHebrew": "בראשית ל״ז:ב׳",
+  "locatorEnglish": "Genesis 37:2",
+  "url": "https://www.sefaria.org/Genesis.37.2",
+  "status": "Biblical source; the later Chassidic interpretation retains its separate authorship.",
+  "scope": "Complete cited verse, with its clauses preserved. The verse is the source of the cited expression; the accompanying lesson explains the specific later use.",
+  "relation": "The complete Hebrew verse was retrieved and read; its wording confirms this source identification. The book’s later interpretive application remains distinct.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "אֵ֣לֶּה ׀ תֹּלְד֣וֹת יַעֲקֹ֗ב יוֹסֵ֞ף בֶּן־שְׁבַֽע־עֶשְׂרֵ֤ה שָׁנָה֙ הָיָ֨ה רֹעֶ֤ה אֶת־אֶחָיו֙ בַּצֹּ֔אן וְה֣וּא נַ֗עַר אֶת־בְּנֵ֥י בִלְהָ֛ה וְאֶת־בְּנֵ֥י זִלְפָּ֖ה נְשֵׁ֣י אָבִ֑יו וַיָּבֵ֥א יוֹסֵ֛ף אֶת־דִּבָּתָ֥ם רָעָ֖ה אֶל־אֲבִיהֶֽם׃",
+      "english": "These are the generations of Jacob: Joseph, at seventeen years of age, was tending the flock with his brothers. He was a youth with the sons of Bilhah and the sons of Zilpah, his father’s wives. Joseph brought their father a bad report about them."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew witness: Miqra according to the Masorah (MAM), accessed through Sefaria. The digital Hebrew edition is identified by Sefaria as CC BY-SA. The English here is newly translated for this study."
+  ],
+  "limitations": []
+}

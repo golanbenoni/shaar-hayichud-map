@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536" role="img">
+<title>v08-p003 — What Holds Us</title>
+<style>@import url("../fonts.css");</style><rect width="1024" height="1536" fill="#fffefb"/>
+<g id="v08-s45-p008" data-panel-id="v08-s45-p008" data-lettering-box="26,20,972,291"><title>Eli holds up a repaired sample spine. Noa photographs only his hands after a visible nod.</title>
+<rect x="3" y="3" width="1018" height="1530" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg x="9.999999999999943" y="353" width="1004.0000000000001" height="662.2410596026491" viewBox="7 7 755 498" preserveAspectRatio="xMidYMid meet" overflow="hidden"><image href="../art/a44bce902ce38acd8978e87c.jpg" width="1536" height="1024"/>
+</svg>
+<g class="gn-native-lettering" data-panel-lettering="v08-s45-p008">
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="0" data-speaker="noa">
+<path d="M 102.5 28 H 921.5 Q 940.5 28 940.5 47 V 110.12 Q 940.5 129.12 921.5 129.12 H 309.886 L 303.886 141.12 L 297.886 129.12 H 102.5 Q 83.5 129.12 83.5 110.12 V 47 Q 83.5 28 102.5 28 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="99.5" y="71" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="99.5" y="71">You use this sample to explain a repair nobody can see inside the</tspan>
+<tspan x="99.5" y="105.56">finished book.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="1" data-speaker="yosef">
+<path d="M 80 155.12 H 944 Q 963 155.12 963 174.12 V 271.8 Q 963 290.8 944 290.8 H 500.048 L 494.048 302.8 L 488.048 290.8 H 80 Q 61 290.8 61 271.8 V 174.12 Q 61 155.12 80 155.12 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="77" y="198.12" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="77" y="198.12">A fitting mashal, an analogy, can disclose a depth a long direct</tspan>
+<tspan x="77" y="232.68">explanation misses. But fitting it precisely requires understanding its</tspan>
+<tspan x="77" y="267.24">subject deeply enough to know what corresponds.</tspan>
+</text>
+</g>
+</g>
+<a href="../index.html#read/v08/v08-s45-p008?sources=1" data-source-panel="v08-s45-p008" aria-label="Sources for Chapter 45 · panel 9"><text x="1004" y="330" text-anchor="end" font-size="16" font-family="GN Sans,Noto Sans,sans-serif" fill="#314b61">Chapter 45 · panel 9</text></a>
+</g>
+</svg>

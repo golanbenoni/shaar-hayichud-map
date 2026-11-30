@@ -1,0 +1,28 @@
+{
+  "id": "scripture-i-kings-5-13",
+  "aliases": [
+    "ch25-solomon-trees"
+  ],
+  "title": "I Kings 5:13",
+  "author": "scripture",
+  "authorName": "Tanakh · Hebrew Bible",
+  "workHebrew": "מלכים א",
+  "workEnglish": "I Kings",
+  "locatorHebrew": "מלכים א ה׳:י״ג",
+  "locatorEnglish": "I Kings 5:13",
+  "url": "https://www.sefaria.org/I_Kings.5.13",
+  "status": "Biblical source; the later Chassidic interpretation retains its separate authorship.",
+  "scope": "Complete cited verse, with its clauses preserved. The verse is the source of the cited expression; the accompanying lesson explains the specific later use.",
+  "relation": "The full Hebrew verse was read. It says וידבר על העצים מן הארז...ועד האזוב; the book uses an abbreviated formulation. The source identification is confirmed, while the omission is preserved as a wording qualification.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "וַיְדַבֵּר֮ עַל־הָעֵצִים֒ מִן־הָאֶ֙רֶז֙ אֲשֶׁ֣ר בַּלְּבָנ֔וֹן וְעַד֙ הָאֵז֔וֹב אֲשֶׁ֥ר יֹצֵ֖א בַּקִּ֑יר וַיְדַבֵּר֙ עַל־הַבְּהֵמָ֣ה וְעַל־הָע֔וֹף וְעַל־הָרֶ֖מֶשׂ וְעַל־הַדָּגִֽים׃",
+      "english": "He spoke about the trees, from the cedar in Lebanon to the hyssop growing out of the wall; he also spoke about animals, birds, creeping things, and fish."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew witness: Miqra according to the Masorah (MAM), accessed through Sefaria. The digital Hebrew edition is identified by Sefaria as CC BY-SA. The English here is newly translated for this study."
+  ],
+  "limitations": []
+}

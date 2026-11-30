@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536" role="img">
+<title>v05-p020 — What Holds Us</title>
+<style>@import url("../fonts.css");</style><rect width="1024" height="1536" fill="#fffefb"/>
+<g id="v05-s27-p017" data-panel-id="v05-s27-p017" data-lettering-box="26,20,972,244"><title>Eli places the unfinished job in a tray marked tomorrow and records its actual hours. Maya does not reach for the work herself. Include noa in the scene or place their dialogue clearly from the adjacent work area.</title>
+<rect x="3" y="3" width="1018" height="1530" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg x="10.0" y="306" width="1004.0" height="670.640625" viewBox="0 0 768 513" preserveAspectRatio="xMidYMid meet" overflow="hidden"><image href="../art/15a2f9d3149959f54aa4c3ec.jpg" width="1536" height="1024"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="109.0" height="30.0" viewBox="0 0 109 30" id="prop-v05-s27-p017-0" x="340.0" y="414.0" preserveAspectRatio="xMidYMid meet" overflow="hidden"><rect x="1" y="1" width="107" height="28" rx="1" fill="#fffaf0" stroke="#3c352c" stroke-width="1.2" /></svg>
+<text x="346.0" y="435.1235059760956" font-family="GN Sans,Noto Sans,GN Hebrew,Noto Sans Hebrew,sans-serif" font-size="19.123505976095615" direction="ltr" text-anchor="start" fill="#20271f" style="unicode-bidi:plaintext">Tomorrow</text>
+</svg>
+<g class="gn-native-lettering" data-panel-lettering="v05-s27-p017">
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="0" data-speaker="eli">
+<path d="M 366 28 H 658 Q 677 28 677 47 V 67.56 Q 677 86.56 658 86.56 H 655 L 650.462 98.471 L 643 86.56 H 366 Q 347 86.56 347 67.56 V 47 Q 347 28 366 28 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="359" y="71" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="359" y="67">It will cost another hour.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="1" data-speaker="maya">
+<path d="M 260.5 106.56 H 763.5 Q 782.5 106.56 782.5 125.56 V 146.12 Q 782.5 165.12 763.5 165.12 H 404.266 L 398.266 177.12 L 392.266 165.12 H 260.5 Q 241.5 165.12 241.5 146.12 V 125.56 Q 241.5 106.56 260.5 106.56 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="253.5" y="149.56" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="253.5" y="145.56">Then the price sheet needs to know that.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="2" data-speaker="noa">
+<path d="M 278.5 185.12 H 745.5 Q 764.5 185.12 764.5 204.12 V 224.68 Q 764.5 243.68 745.5 243.68 H 293.5 L 283.803 255.096 L 281.5 243.68 H 278.5 Q 259.5 243.68 259.5 224.68 V 204.12 Q 259.5 185.12 278.5 185.12 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="271.5" y="228.12" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="271.5" y="224.12">And your hand gets to remain a hand.</tspan>
+</text>
+</g>
+</g>
+</g>
+</svg>

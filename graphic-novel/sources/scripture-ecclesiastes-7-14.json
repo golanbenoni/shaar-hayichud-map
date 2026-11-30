@@ -1,0 +1,28 @@
+{
+  "id": "scripture-ecclesiastes-7-14",
+  "aliases": [
+    "ch54-ecclesiastes7"
+  ],
+  "title": "Ecclesiastes 7:14",
+  "author": "scripture",
+  "authorName": "Tanakh · Hebrew Bible",
+  "workHebrew": "קהלת",
+  "workEnglish": "Ecclesiastes",
+  "locatorHebrew": "קהלת ז׳:י״ד",
+  "locatorEnglish": "Ecclesiastes 7:14",
+  "url": "https://www.sefaria.org/Ecclesiastes.7.14",
+  "status": "Biblical source; the later Chassidic interpretation retains its separate authorship.",
+  "scope": "Complete cited verse, with its clauses preserved. The verse is the source of the cited expression; the accompanying lesson explains the specific later use.",
+  "relation": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "בְּי֤וֹם טוֹבָה֙ הֱיֵ֣ה בְט֔וֹב וּבְי֥וֹם רָעָ֖ה רְאֵ֑ה גַּ֣ם אֶת־זֶ֤ה לְעֻמַּת־זֶה֙ עָשָׂ֣ה הָֽאֱלֹהִ֔ים עַל־דִּבְרַ֗ת שֶׁלֹּ֨א יִמְצָ֧א הָֽאָדָ֛ם אַחֲרָ֖יו מְאֽוּמָה׃",
+      "english": "On a day of good fortune, enjoy the good; on a day of adversity, consider: God has made this alongside that, so that a person cannot discover anything of what comes afterward."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew witness: Miqra according to the Masorah (MAM), accessed through Sefaria. The digital Hebrew edition is identified by Sefaria as CC BY-SA. The English here is newly translated for this study."
+  ],
+  "limitations": []
+}

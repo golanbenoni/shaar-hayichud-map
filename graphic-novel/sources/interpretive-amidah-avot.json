@@ -1,0 +1,31 @@
+{
+  "id": "interpretive-amidah-avot",
+  "aliases": [],
+  "title": "The opening Amidah blessing: kindness and the ancestors",
+  "author": "liturgy",
+  "authorName": "Traditional Jewish liturgy",
+  "workHebrew": "סידור אשכנז — תפלת העמידה, אבות",
+  "workEnglish": "סידור אשכנז — תפלת העמידה, אבות",
+  "locatorHebrew": "Weekday Shacharit, Amidah, first blessing (Avot)",
+  "locatorEnglish": "Weekday Shacharit, Amidah, first blessing (Avot)",
+  "url": "https://www.sefaria.org/Siddur_Ashkenaz,_Weekday,_Shacharit,_Amidah,_Patriarchs",
+  "status": "Traditional liturgical text; the identified digital recension is specified rather than treated as the author’s own prayer book.",
+  "scope": "[Complete standard first blessing. The preceding preparatory verse, instructional rubrics, and optional Ten Days insertion are not part of this selected ordinary-day text.]",
+  "relation": "[The prayer witness establishes the wording interpreted in Shaar Hayichud; its mystical interpretation belongs to the author’s exposition.]",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "בָּרוּךְ אַתָּה יְהֹוָה אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ אֱלֹהֵי אַבְרָהָם אֱלֹהֵי יִצְחָק וֵאלֹהֵי יַעֲקֹב הָאֵל הַגָּדוֹל הַגִּבּוֹר וְהַנּוֹרָא אֵל עֶלְיוֹן גּוֹמֵל חֲסָדִים טוֹבִים וְקוֹנֵה הַכֹּל וְזוֹכֵר חַסְדֵי אָבוֹת וּמֵבִיא גוֹאֵל לִבְנֵי בְנֵיהֶם לְמַֽעַן שְׁמוֹ בְּאַהֲבָה:\n\nמֶֽלֶךְ עוֹזֵר וּמוֹשִֽׁיעַ וּמָגֵן: בָּרוּךְ אַתָּה יְהֹוָה מָגֵן אַבְרָהָם:",
+      "english": "Blessed are You, Lord our God and God of our ancestors, God of Abraham, God of Isaac, and God of Jacob; the great, mighty, and awesome God, God Most High, who bestows good kindnesses and acquires all, remembers the kindnesses of the ancestors, and brings a redeemer to their children’s children for His name’s sake, with love.\n\nKing who helps, saves, and shields. Blessed are You, Lord, Shield of Abraham."
+    }
+  ],
+  "editorialNotes": [
+    "[Hebrew follows the identified Ashkenaz witness, with vowel points retained. Rubrics and optional seasonal additions outside the selected standard prayer are excluded.]",
+    "[Chabad comparison: the official Kehot/Chabad Rosh Hashanah Companion, printed pp. 21 (PDF pp. 25), was individually inspected. It confirms the quoted clauses and their surrounding sequence. The base transcription here remains the explicitly identified Ashkenaz Metsudah witness; agreement of these clauses does not establish identity of all prayer-book recensions.]",
+    "[Hebrew digital transcription: Sefaria, סידור אשכנז — תפלת העמידה, אבות, Metsudah edition, Hebrew licensed CC BY as recorded in the retained primary response; attribution is retained here. English is newly translated here.]"
+  ],
+  "limitations": [
+    "[The prayer’s formula is verified. Its interpretation as the ascent of inward Abba and generative transmission is a Chassidic explanation, not the literal wording of this blessing.]"
+  ],
+  "publicationAttribution": "Opening Hebrew paragraph: The Metsudah siddur, 1981, via Sefaria; CC-BY (license version not specified in the retained response). The concluding King/helper/savior/shield and closing blessing follow the separately preserved Kehot Rosh Hashanah companion, reproduced under the user-confirmed Kehot permission. English newly translated for this project; attribution applies to the actual component supplied by each witness."
+}

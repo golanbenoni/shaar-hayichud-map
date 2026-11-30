@@ -1,0 +1,30 @@
+{
+  "id": "kabbalah-etz-thickening-akudim",
+  "aliases": [],
+  "title": "How the thicker light remains as a vessel",
+  "author": "classical",
+  "authorName": "Rabbi Chaim Vital; transmitted in the compiled Etz Chaim",
+  "workHebrew": "עץ חיים",
+  "workEnglish": "Etz Chaim",
+  "locatorHebrew": "שער העקודים, שער ו, פרק ג, הפסקה הראשונה",
+  "locatorEnglish": "Gate of Akudim, gate 6, chapter 3, opening argument",
+  "url": "https://www.sefaria.org/Sefer_Etz_Chaim.6.3",
+  "status": "Primary Kabbalistic text in a digital Hebrew witness",
+  "scope": "The complete first argument of chapter 3, from the unfinished emergence of Akudim through the objection that returning light should dissolve the vessel and the answer that only the lower nine lights return. The next paragraph begins the distinct sequence of nefesh-level emergence.",
+  "relation": "Original named source; the Mitteler Rebbe’s application and later Chabad explanations remain separately attributed.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "והנה נתבאר ג' בחי' הטעמים אמנם גם ג' בחי' הנקודות ותגין ואותיות כלולים בהם אלא שאינם נגלים כלל כאן עד למטה באורות עינים כמ\"ש במקומו בע\"ה ונבאר יציאת אורות אלו הנקרא עקודים. דע כי בעת שיצאו לא יצאו שלימים וכמ\"ש בע\"ה וטעם הדבר הוא כי כוונת המאציל היה לעשות עתה התחלת הויות הכלים (נ\"א בתחלה הויות הכלי) להלביש האור לצורך המקבלים שיוכלו לקבל ולכן בהיות שיצאו בלתי שלימים וגמורים חזרו לעלות לשורשן להתתקן ולהשתלם ועי\"כ נעשה כלי כמ\"ש. והענין הוא כי בודאי שבחי' הכלים היה בכח אף כי לא היה בפועל בתוך האור כי היה בבחי' האור היותר עב וגס רק שהיה בו מחובר בעצם היטב ולכן לא נגלה בחינתו כי (נ\"א חבל) כאשר יצא האור דרך הפה ולחוץ יצא הכל מעורב יחד וכשחזרו לעלות ולהשתלם כנ\"ל אז ודאי ע\"י יציאת האור חוץ לפה הנה אותו אור בחי' הכלים שהוא יותר עב קנה עתה עביות יותר ועי\"כ לא יוכל לחזור גם הוא למקורו כבראשונה ונתפשט האור הזך ממנו ועלה למקורו כנ\"ל ואז נתוסף באור עב כנ\"ל עביות יותר על עוביו ואז נגמר ונשאר בחי' כלי. וא\"ת כאשר יחזור האור הזך לירד ולהתפשט בכלי יחזור ויזדכך הכלי כבראשונה ויתבטל מלהיות בחי' כלי (נ\"א ויתבטלו מלהיות בחי' כלים) התשובה בזה הוא כמ\"ש במ\"א כי לא חזרו כל הי\"ס שנתעלו למקורם לחזור ולירד כולם. אמנם הט' תחתונים לבדם ירדו והעליונה שהוא הכתר נשארה תמיד עם המאציל ובזה נמצא שאור החכמה הוא שחזר להתלבש בכלי הכתר וכן כל שאר הספירות ויכולין הכלים לקבל האור הממועט ממנו עתה ממה שהיה להם בתחלה:",
+      "english": "The three aspects of cantillation marks have now been explained. The three aspects of vowel points, crowns, and letters are also included within them, but are not revealed here at all until below, in the eye-lights, as will be explained in its place, God willing. We will explain the emergence of these lights, called Akudim. Know that when they emerged, they did not emerge complete, as will be explained. The Emanator intended now to begin bringing vessels into being [variant: first the vessel], to clothe the light for the recipients’ sake so that they could receive. Therefore, since they emerged unfinished and incomplete, they returned upward to their root to be rectified and completed. Through this a vessel came into being, as will be explained.\n\nThe aspect of vessels certainly existed potentially, although not actually, within the light: it was the thicker, coarser aspect of the light. But it was thoroughly joined to it in substance, so its character was not revealed. When the light emerged outward through the mouth, everything emerged intermingled. When they returned upward to be completed, the light’s emergence outside the mouth had certainly caused that light which is the aspect of vessels, the thicker [light], to acquire further thickness. Consequently it too could not return to its source as before. The refined light separated from it and ascended to its source; further thickness was added to that thick light’s existing thickness. It was then completed and remained as a vessel.\n\nYou might ask: when the refined light descends again and spreads within the vessel, will the vessel not again become refined as before and cease being a vessel [variant: will they not cease being vessels]? The answer is as explained elsewhere: not all ten sefirot that ascended to their source returned and descended. Only the lower nine descended; the highest, Keter, remained always with the Emanator. Thus it was the light of Chochmah that returned to be clothed in the vessel of Keter, and similarly with all the other sefirot. The vessels can receive the light, which is now diminished relative to what they possessed initially."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the Sefaria digital witness, Hebrew version “Sefer Etz Chaim,” sourced there to Hebrew Grimoar. No printed-edition collation is claimed. The English is a new translation of this Hebrew, not Sefaria’s English translation.",
+    "Body, gender, location, union, and generation are the technical symbolic language of this text; they do not describe Divine corporeality.",
+    "The witness inserts the unclear variant נ״א חבל after כי. It is retained in Hebrew but not assigned a confident English meaning; this variant remains unresolved."
+  ],
+  "limitations": [
+    "The compiled witness includes transmitting voices and editorial interventions. First-person uncertainty is retained rather than attributed indiscriminately to the Ari."
+  ]
+}

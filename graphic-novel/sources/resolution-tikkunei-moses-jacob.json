@@ -1,0 +1,42 @@
+{
+  "id": "resolution-tikkunei-moses-jacob",
+  "aliases": [],
+  "title": "Jacob outside and Moses within",
+  "author": "classical",
+  "authorName": "Tikkunei Zohar; traditionally attributed to Rabbi Shimon bar Yochai",
+  "workHebrew": "תקוני הזהר",
+  "workEnglish": "Tikkunei Zohar",
+  "locatorHebrew": "תקון יג, כט ע״א; ויבא יעקב שלם",
+  "locatorEnglish": "Tikkun 13, 29a, the exposition of Jacob arriving whole",
+  "url": "https://www.sefaria.org/Tikkunei_Zohar.29a.6-9",
+  "status": "primary text; digital witness, not a critical edition",
+  "scope": "Begins with Jacob’s damaged thigh and concludes the repair through union with the Shekhinah and the complete sukkah. Includes the body/soul contrast that explains inward Moses and outward Jacob. The subsequent passage turns to another numerical exposition.",
+  "relation": "Directly identifies the contrast cited in section 35. It distinguishes two aspects of the middle pillar; the base author subsequently explains them through Daat and Tiferet.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "ויעקב בההיא (נ\"א בהאי) ירכא אתמר ביה והוא צולע על ירכו דפרח מניה י' ואשתאר עקב. ורזא דמלה הוא ישופך ראש ואתה תשופנו עקב.",
+      "english": "Of Jacob, in that thigh, it is said, “He was limping upon his thigh,” for the yud flew away from him and akev [“heel”] remained. The mystery of the matter is: “He shall strike you at the head, and you shall strike him at the heel.”"
+    },
+    {
+      "id": "p02",
+      "hebrew": "כד אשתלימ' סוכה בירך דילה אתמר ביעקב ויבא יעקב שלם ויעקב ודאי איהו דיוקנא דעמודא דאמצעיתא מסטרא דלבר. והא משה תמן הוה אלא מסטרא דלגאו הוה. דא מגופא ודא מנשמתא. ובגין דא תרין ירכין דעמודא דאמצעיתא שלים אינון נצח והוד.",
+      "english": "When the sukkah is made complete in its thigh, it is said of Jacob: “Jacob arrived whole.” Jacob is certainly the image of the middle pillar from the outward side. But was Moses not there? He was, but from within. This one is from the body, and that one from the soul. Therefore the two thighs of the complete middle pillar are Netzach and Hod."
+    },
+    {
+      "id": "p03",
+      "hebrew": "ומתי יהיה עמודא דאמצעיתא שלים כד אתחבר בשכינתא. הה\"ד ויעקב נסע סכתה ויבן לו בית הה\"ד ויבן יי' אלקים את הצלע.",
+      "english": "When will the middle pillar be complete? When it joins the Shekhinah. This is what is written: “Jacob traveled to Sukkot and built himself a house,” corresponding to “The Lord God built the side.”"
+    },
+    {
+      "id": "p04",
+      "hebrew": "בההוא זמנא דאתחבר עמה ויבא יעקב שלם. בההוא זמנא תהא סוכה שלימתא. כ\"ו ה\"ס יאקדונק\"י",
+      "english": "At the time that it joins her, “Jacob arrived whole.” At that time the sukkah will be complete: twenty-six [the numerical value of Havayah] and sixty-five [that of Adonai], interwoven as יאקדונק״י."
+    }
+  ],
+  "editorialNotes": [],
+  "limitations": [
+    "The concise formulation “Moses within, Jacob outside” summarizes the explicit dialogue. The Zoharic body/soul and union imagery is symbolic, not a claim about anatomical Divine parts."
+  ],
+  "publicationAttribution": "Hebrew/Aramaic: Constantinople, 1740, via Sefaria; CC-BY-NC (license version not specified in the preserved metadata). This Hebrew reproduction and this source discussion’s new English translation are supplied for attributed noncommercial reuse under the same terms."
+}

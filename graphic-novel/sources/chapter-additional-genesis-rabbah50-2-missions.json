@@ -1,0 +1,28 @@
+{
+  "id": "chapter-additional-genesis-rabbah50-2-missions",
+  "aliases": [],
+  "title": "Separate angelic missions in Abraham’s and Lot’s narrative",
+  "author": "classical",
+  "authorName": "Genesis Rabbah",
+  "workHebrew": "בראשית רבה",
+  "workEnglish": "Genesis Rabbah",
+  "locatorHebrew": "נ:ב, תחילת דרשת השליחויות",
+  "locatorEnglish": "50:2, complete opening mission argument",
+  "url": "https://www.sefaria.org/Genesis_Rabbah.50.2",
+  "status": "Primary authorial text; the later Chassidic application remains separately attributed.",
+  "scope": "The complete opening one/two-missions dictum, the apparent two-angels objection, and the division of named missions. Ends before the separate question about why the visitors are called angels here but men earlier.",
+  "relation": "Provides the complete relevant primary argument for the cited expression. The Chassidic interpretation is distinguished from the source’s own wording.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "וְהוּא בְאֶחָד וּמִי יְשִׁיבֶנּוּ וְנַפְשׁוֹ אִוְּתָה וַיָּעַשׂ (איוב כג, יג), תָּנָא אֵין מַלְאָךְ אֶחָד עוֹשֶׂה שְׁתֵּי שְׁלִיחוֹת, וְלֹא שְׁנֵי מַלְאָכִים עוֹשִׂים שְׁלִיחוּת אֶחָת, וְאַתְּ אֲמַרְתְּ שְׁנֵי, אֶלָּא מִיכָאֵל אָמַר בְּשׂוֹרָתוֹ וְנִסְתַּלֵּק, גַּבְרִיאֵל נִשְׁתַּלַּח לַהֲפֹךְ אֶת סְדוֹם, וּרְפָאֵל לְהַצִּיל אֶת לוֹט.",
+      "english": "“He is one, and who can turn Him back? What His soul desires, He does.” It was taught: One angel does not carry out two missions, nor do two angels carry out one mission. Yet you said two! Rather, Michael delivered his announcement and departed; Gabriel was sent to overturn Sodom, and Raphael to save Lot."
+    }
+  ],
+  "editorialNotes": [
+    "The objection “you said two” concerns the two angels arriving at Sodom, the biblical heading under discussion. The chapter’s word “opposed” qualifies its use of this maxim; the retained midrashic sentence itself does not contain that word.",
+    "This unit does not identify the chapter’s different Gabriel/Abraham/coals episodes; those require separate witnesses."
+  ],
+  "limitations": [],
+  "publicationAttribution": "Hebrew/Aramaic: Midrash Rabbah -- TE, via Sefaria; CC-BY-NC (license version not specified in the preserved metadata). This Hebrew reproduction and this source discussion’s new English translation are supplied for attributed noncommercial reuse under the same terms."
+}

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536" role="img">
+<title>v07-p026-04 — What Holds Us</title>
+<style>@import url("../fonts.css");</style><rect width="1024" height="1536" fill="#fffefb"/>
+<g id="v07-s41-p011" data-panel-id="v07-s41-p011" data-lettering-box="26,20,972,291"><title>Noa draws a line from Maya’s full question to her answer, then another from Noa’s replacement question. The mismatch is plain.</title>
+<rect x="3" y="3" width="1018" height="1530" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg x="10.0" y="353" width="1004.0" height="670.640625" viewBox="768 511 768 513" preserveAspectRatio="xMidYMid meet" overflow="hidden"><image href="../art/b2f64ffa8b7671413d341117.jpg" width="1536" height="1024"/>
+<text x="1051.0" y="796.0" font-family="GN Sans,Noto Sans,GN Hebrew,Noto Sans Hebrew,sans-serif" font-size="20.0" direction="ltr" text-anchor="start" fill="#20271f" style="unicode-bidi:plaintext">Original Q.</text>
+<text x="1037.0" y="873.0" font-family="GN Sans,Noto Sans,GN Hebrew,Noto Sans Hebrew,sans-serif" font-size="20.0" direction="ltr" text-anchor="start" fill="#20271f" style="unicode-bidi:plaintext">New Q.</text>
+<text x="1285.0" y="833.0" font-family="GN Sans,Noto Sans,GN Hebrew,Noto Sans Hebrew,sans-serif" font-size="20.0" direction="ltr" text-anchor="start" fill="#20271f" style="unicode-bidi:plaintext">Maya’s</text>
+<text x="1285.0" y="857.0" font-family="GN Sans,Noto Sans,GN Hebrew,Noto Sans Hebrew,sans-serif" font-size="20.0" direction="ltr" text-anchor="start" fill="#20271f" style="unicode-bidi:plaintext">answer</text>
+</svg>
+<g class="gn-native-lettering" data-panel-lettering="v07-s41-p011">
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="0" data-speaker="noa">
+<path d="M 141.5 28 H 882.5 Q 901.5 28 901.5 47 V 75.56 Q 901.5 94.56 882.5 94.56 H 252.62 L 246.62 106.56 L 240.62 94.56 H 141.5 Q 122.5 94.56 122.5 75.56 V 47 Q 122.5 28 141.5 28 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="138.5" y="71" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="138.5" y="71">I followed what she said, but I used it to carry my question.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="1" data-speaker="rivka">
+<path d="M 58 120.56 H 966 Q 985 120.56 985 139.56 V 271.8 Q 985 290.8 966 290.8 H 853.974 L 847.974 302.8 L 841.974 290.8 H 58 Q 39 290.8 39 271.8 V 139.56 Q 39 120.56 58 120.56 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="55" y="163.56" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="55" y="163.56">True thought within thought concerns the intended meaning that</tspan>
+<tspan x="55" y="198.12">determines the combinations. The source contrasts thinking about a</tspan>
+<tspan x="55" y="232.68">transaction with thinking about lordship: different intellectual intentions</tspan>
+<tspan x="55" y="267.24">call forth different arrangements.</tspan>
+</text>
+</g>
+</g>
+<a href="../index.html#read/v07/v07-s41-p011?sources=1" data-source-panel="v07-s41-p011" aria-label="Sources for Chapter 41 · panel 12"><text x="1004" y="330" text-anchor="end" font-size="16" font-family="GN Sans,Noto Sans,sans-serif" fill="#314b61">Chapter 41 · panel 12</text></a>
+</g>
+</svg>

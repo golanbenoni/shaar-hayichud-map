@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536" role="img">
+<title>v07-p031 — What Holds Us</title>
+<style>@import url("../fonts.css");</style><rect width="1024" height="1536" fill="#fffefb"/>
+<g id="v07-s42-p011" data-panel-id="v07-s42-p011" data-lettering-box="26,20,972,279"><title>Eli offers the tape to Noa; she puts it in a box marked family, not film.</title>
+<rect x="3" y="3" width="1018" height="1530" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg x="10.000000000000057" y="341" width="1003.9999999999999" height="664.4509283819629" viewBox="7 7 754 499" preserveAspectRatio="xMidYMid meet" overflow="hidden"><image href="../art/ca5826731e917db8ff0d43e5.jpg" width="1536" height="1024"/>
+<text x="342.0" y="470.0" font-family="GN Sans,Noto Sans,GN Hebrew,Noto Sans Hebrew,sans-serif" font-size="22.0" direction="ltr" text-anchor="start" fill="#20271f" style="unicode-bidi:plaintext">Family</text>
+</svg>
+<g class="gn-native-lettering" data-panel-lettering="v07-s42-p011">
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="0" data-speaker="noa">
+<path d="M 56 28 H 968 Q 987 28 987 47 V 102.12 Q 987 121.12 968 121.12 H 328.918 L 322.918 133.12 L 316.918 121.12 H 56 Q 37 121.12 37 102.12 V 47 Q 37 28 56 28 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="49" y="71" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="49" y="67">I do not want a clever answer to become a finished answer just because I</tspan>
+<tspan x="49" y="101.56">like it.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="1" data-speaker="eli">
+<path d="M 322.5 141.12 H 701.5 Q 720.5 141.12 720.5 160.12 V 180.68 Q 720.5 199.68 701.5 199.68 H 698.5 L 695.983 211.163 L 686.5 199.68 H 322.5 Q 303.5 199.68 303.5 180.68 V 160.12 Q 303.5 141.12 322.5 141.12 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="315.5" y="184.12" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="315.5" y="180.12">Are we talking about the book?</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="2" data-speaker="noa">
+<path d="M 370.5 219.68 H 653.5 Q 672.5 219.68 672.5 238.68 V 259.24 Q 672.5 278.24 653.5 278.24 H 385.5 L 377.164 290.01 L 373.5 278.24 H 370.5 Q 351.5 278.24 351.5 259.24 V 238.68 Q 351.5 219.68 370.5 219.68 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="363.5" y="262.68" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="363.5" y="258.68">Also the proposed rent.</tspan>
+</text>
+</g>
+</g>
+</g>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536" role="img">
+<title>v06-p024-02 — What Holds Us</title>
+<style>@import url("../fonts.css");</style><rect width="1024" height="1536" fill="#fffefb"/>
+<g id="v06-s36-p013" data-panel-id="v06-s36-p013" data-lettering-box="26,20,972,222"><title>The book is shut. Maya turns the unfinished schedule toward Rivka, who sets her writing page face up beside it.</title>
+<rect x="3" y="3" width="1018" height="1530" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg x="10.0" y="284" width="1004.0" height="670.640625" viewBox="768 511 768 513" preserveAspectRatio="xMidYMid meet" overflow="hidden"><image href="../art/9ef5a284253c3a9b5d1e2b02.jpg" width="1536" height="1024"/>
+</svg>
+<g class="gn-native-lettering" data-panel-lettering="v06-s36-p013">
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="0" data-speaker="maya">
+<path d="M 265 28 H 759 Q 778 28 778 47 V 75.56 Q 778 94.56 759 94.56 H 353.281 L 347.281 106.56 L 341.281 94.56 H 265 Q 246 94.56 246 75.56 V 47 Q 246 28 265 28 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="262" y="71" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="262" y="71">Would you want any of these evenings?</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="1" data-speaker="rivka">
+<path d="M 54.5 120.56 H 969.5 Q 988.5 120.56 988.5 139.56 V 202.68 Q 988.5 221.68 969.5 221.68 H 821.292 L 815.292 233.68 L 809.292 221.68 H 54.5 Q 35.5 221.68 35.5 202.68 V 139.56 Q 35.5 120.56 54.5 120.56 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="51.5" y="163.56" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="51.5" y="163.56">No. I want them for my writing. And sometimes for things I don’t have to</tspan>
+<tspan x="51.5" y="198.12">justify to a timetable.</tspan>
+</text>
+</g>
+</g>
+</g>
+</svg>

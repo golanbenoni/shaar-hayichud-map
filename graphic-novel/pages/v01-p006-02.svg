@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536" role="img">
+<title>v01-p006-02 — What Holds Us</title>
+<style>@import url("../fonts.css");</style><rect width="1024" height="1536" fill="#fffefb"/>
+<g id="v01-s01-p007" data-panel-id="v01-s01-p007" data-lettering-box="26,20,972,221"><title>Cross-section of the same river: a dark, concentrated main current labeled shtrom, with lighter water above and toward the banks. Beside it, a small unlabeled sentence expands into branching explanations.</title>
+<rect x="3" y="3" width="1018" height="762" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg id="diagram-scope-v01-s01-p007" x="10" y="271" width="1004" height="487" preserveAspectRatio="xMidYMin meet" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 300" role="img" aria-labelledby="v01-s01-p007-title v01-s01-p007-desc">
+<title id="v01-s01-p007-title">Depth supports expansion</title><desc id="v01-s01-p007-desc">A concentrated main current, shtrom, lies beneath surface and side expansion. Separate branching explanations depend on one governing point.</desc>
+
+<defs><marker id="v01-s01-p007-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#20262d" /></marker></defs>
+<style>#diagram-scope-v01-s01-p007 text{font-family:Arial,sans-serif;font-size:20px;fill:#20262d}#diagram-scope-v01-s01-p007 .head{font-family:Georgia,serif;font-size:23px}#diagram-scope-v01-s01-p007 .line{fill:none;stroke:#20262d;stroke-width:2}#diagram-scope-v01-s01-p007 .arrow{fill:none;stroke:#20262d;stroke-width:2;marker-end:url(#v01-s01-p007-arrow)}#diagram-scope-v01-s01-p007 .both{fill:none;stroke:#20262d;stroke-width:2;marker-start:url(#v01-s01-p007-arrow);marker-end:url(#v01-s01-p007-arrow)}</style>
+
+<text class="head" x="230" y="29" text-anchor="middle">Depth supports expansion</text>
+<path d="M20 88H258Q248 159 207 205Q151 256 88 205Q44 166 20 88Z" fill="#e9eef5" stroke="#354d70" stroke-width="2" />
+<path d="M105 123Q142 105 177 124L202 195Q150 244 98 197Z" fill="#354d70" />
+<text x="140" y="78" text-anchor="middle">Surface</text><text x="151" y="164" text-anchor="middle" style="fill:white">Shtrom</text>
+<text x="142" y="278" text-anchor="middle">Main current</text>
+<circle cx="352" cy="92" r="7" fill="#99533f" /><path class="line" d="M352 100V130M352 130L294 178M352 130L409 178M352 130V225" />
+<path d="M276 191h37m-31 9h31M391 191h42m-36 9h36M333 239h40m-34 10h34" fill="none" stroke="#354d70" stroke-width="2" />
+<text x="353" y="67" text-anchor="middle">Point</text><text x="353" y="284" text-anchor="middle">Explanations</text>
+</svg>
+
+<g class="gn-native-lettering" data-panel-lettering="v01-s01-p007">
+<g class="gn-lettering-block gn-caption" data-kind="caption" data-entry-indices="0">
+<rect x="34" y="28" width="956" height="204.8" fill="#fffdf7" stroke="#a8ad9f" stroke-width="1.2"/>
+<text class="gn-balloon-text" x="50" y="71" font-family="&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="50" y="71">Depth is the concentrated current from which the river spreads, called</tspan>
+<tspan x="50" y="105.56">shtrom in the text’s vernacular. The water above and beside it is</tspan>
+<tspan x="50" y="140.12">secondary expansion. Similarly, an idea’s depth is its governing point;</tspan>
+<tspan x="50" y="174.68">breadth, accessible explanation, and the ability to discover something</tspan>
+<tspan x="50" y="209.24">higher all depend on it.</tspan>
+</text>
+</g>
+</g>
+<a href="../index.html#read/v01/v01-s01-p007?sources=1" data-source-panel="v01-s01-p007" aria-label="Sources for Chapter 1 · panel 7"><text x="1004" y="260" text-anchor="end" font-size="16" font-family="GN Sans,Noto Sans,sans-serif" fill="#314b61">Chapter 1 · panel 7</text></a>
+</g>
+<g id="v01-s01-x001" data-panel-id="v01-s01-x001" data-lettering-box="26,788,972,256"><title>The Flood comparison receives a small textual inset naming Noah’s six-hundredth year, lower fountains and upper windows; the rising and descending directions remain distinct.</title>
+<rect x="3" y="771" width="1018" height="762" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg id="diagram-scope-v01-s01-x001" x="10" y="1074" width="1004" height="452" preserveAspectRatio="xMidYMin meet" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 300" role="img" aria-labelledby="v01-s01-x001-title v01-s01-x001-desc">
+<title id="v01-s01-x001-title">Depth below and height above</title><desc id="v01-s01-x001-desc">The source’s Flood comparison joins rising lower fountains with descending upper waters; the directions remain distinct.</desc>
+
+<defs><marker id="v01-s01-x001-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#20262d" /></marker></defs>
+<style>#diagram-scope-v01-s01-x001 text{font-family:Arial,sans-serif;font-size:20px;fill:#20262d}#diagram-scope-v01-s01-x001 .head{font-family:Georgia,serif;font-size:23px}#diagram-scope-v01-s01-x001 .line{fill:none;stroke:#20262d;stroke-width:2}#diagram-scope-v01-s01-x001 .arrow{fill:none;stroke:#20262d;stroke-width:2;marker-end:url(#v01-s01-x001-arrow)}#diagram-scope-v01-s01-x001 .both{fill:none;stroke:#20262d;stroke-width:2;marker-start:url(#v01-s01-x001-arrow);marker-end:url(#v01-s01-x001-arrow)}</style>
+<text x="230.0" y="29" text-anchor="middle" style="font-size:22px;fill:#20262d;font-weight:600"><tspan x="230.0" dy="0">Depth below · height above</tspan></text><rect x="90" y="61" width="40" height="24" fill="none" stroke="#20262d" stroke-width="2" /><path d="M110 88L110 142" fill="none" stroke="#354d70" stroke-width="2" marker-end="url(#v01-s01-x001-arrow)" /><rect x="210" y="61" width="40" height="24" fill="none" stroke="#20262d" stroke-width="2" /><path d="M230 88L230 142" fill="none" stroke="#354d70" stroke-width="2" marker-end="url(#v01-s01-x001-arrow)" /><rect x="330" y="61" width="40" height="24" fill="none" stroke="#20262d" stroke-width="2" /><path d="M350 88L350 142" fill="none" stroke="#354d70" stroke-width="2" marker-end="url(#v01-s01-x001-arrow)" /><path d="M110 227Q150 210 190 227" fill="none" stroke="#354d70" stroke-width="2" /><path d="M150 214L150 164" fill="none" stroke="#99533f" stroke-width="2" marker-end="url(#v01-s01-x001-arrow)" /><path d="M270 227Q310 210 350 227" fill="none" stroke="#354d70" stroke-width="2" /><path d="M310 214L310 164" fill="none" stroke="#99533f" stroke-width="2" marker-end="url(#v01-s01-x001-arrow)" /><text x="230" y="55" text-anchor="middle" style="font-size:20px;fill:#20262d"><tspan x="230" dy="0">Upper windows</tspan></text><text x="230" y="174" text-anchor="middle" style="font-size:20px;fill:#20262d"><tspan x="230" dy="0">Joined depth</tspan></text><text x="230" y="254" text-anchor="middle" style="font-size:20px;fill:#20262d"><tspan x="230" dy="0">Lower fountains</tspan></text><text x="230" y="288" text-anchor="middle" style="font-size:20px;fill:#20262d"><tspan x="230" dy="0">Noah: year 600</tspan></text></svg>
+
+<g class="gn-native-lettering" data-panel-lettering="v01-s01-x001">
+<g class="gn-lettering-block gn-caption" data-kind="caption" data-entry-indices="0">
+<rect x="34" y="796" width="956" height="239.36" fill="#fffdf7" stroke="#a8ad9f" stroke-width="1.2"/>
+<text class="gn-balloon-text" x="50" y="839" font-family="&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="50" y="839">The aside recalls Noah’s six-hundredth year and the Zohar’s opening</tspan>
+<tspan x="50" y="873.56">fountains of wisdom. The author links the rising lower waters and</tspan>
+<tspan x="50" y="908.12">descending upper waters with depth below and depth above, and</tspan>
+<tspan x="50" y="942.68">Isaiah’s invitation to ask deep or rise high. The symbolic future</tspan>
+<tspan x="50" y="977.24">abundance depends on that joined relation, not simply on greater</tspan>
+<tspan x="50" y="1011.8">height.</tspan>
+</text>
+</g>
+</g>
+<a href="../index.html#read/v01/v01-s01-x001?sources=1" data-source-panel="v01-s01-x001" aria-label="Sources for Chapter 1 · panel 8"><text x="1004" y="1063" text-anchor="end" font-size="16" font-family="GN Sans,Noto Sans,sans-serif" fill="#314b61">Chapter 1 · panel 8</text></a>
+</g>
+</svg>

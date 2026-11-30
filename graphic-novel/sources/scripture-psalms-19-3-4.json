@@ -1,0 +1,33 @@
+{
+  "id": "scripture-psalms-19-3-4",
+  "aliases": [
+    "ch37-psalm19"
+  ],
+  "title": "Psalms 19:3-4",
+  "author": "scripture",
+  "authorName": "Tanakh · Hebrew Bible",
+  "workHebrew": "תהלים",
+  "workEnglish": "Psalms",
+  "locatorHebrew": "תהלים י״ט:ג׳–ד׳",
+  "locatorEnglish": "Psalms 19:3-4",
+  "url": "https://www.sefaria.org/Psalms.19.3-4",
+  "status": "Biblical source; the later Chassidic interpretation retains its separate authorship.",
+  "scope": "Complete cited verse range, with its clauses preserved. The verse is the source of the cited expression; the accompanying lesson explains the specific later use.",
+  "relation": "The Hebrew target was retrieved and read. Its wording confirms this source identification; the book’s interpretation is treated in its own context.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "י֣וֹם לְ֭יוֹם יַבִּ֣יעַֽ אֹ֑מֶר וְלַ֥יְלָה לְּ֝לַ֗יְלָה יְחַוֶּה־דָּֽעַת׃",
+      "english": "Day pours forth speech to day, and night declares knowledge to night."
+    },
+    {
+      "id": "p02",
+      "hebrew": "אֵֽין־אֹ֭מֶר וְאֵ֣ין דְּבָרִ֑ים בְּ֝לִ֗י נִשְׁמָ֥ע קוֹלָֽם׃",
+      "english": "There is no speech and there are no words; their voice is not heard."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew witness: Miqra according to the Masorah (MAM), accessed through Sefaria. The digital Hebrew edition is identified by Sefaria as CC BY-SA. The English here is newly translated for this study."
+  ],
+  "limitations": []
+}

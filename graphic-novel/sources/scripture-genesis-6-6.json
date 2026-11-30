@@ -1,0 +1,26 @@
+{
+  "id": "scripture-genesis-6-6",
+  "aliases": [],
+  "title": "Genesis 6:6",
+  "author": "scripture",
+  "authorName": "Tanakh · Hebrew Bible",
+  "workHebrew": "בראשית",
+  "workEnglish": "Genesis",
+  "locatorHebrew": "בראשית ו׳:ו׳",
+  "locatorEnglish": "Genesis 6:6",
+  "url": "https://www.sefaria.org/Genesis.6.6",
+  "status": "Biblical source; the later Chassidic interpretation retains its separate authorship.",
+  "scope": "Complete cited verse, with its clauses preserved. The verse is the source of the cited expression; the accompanying lesson explains the specific later use.",
+  "relation": "Provides the biblical wording cited in the explanatory edition. The application belongs to the Chassidic author.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "וַיִּנָּ֣חֶם יְהֹוָ֔ה כִּֽי־עָשָׂ֥ה אֶת־הָֽאָדָ֖ם בָּאָ֑רֶץ וַיִּתְעַצֵּ֖ב אֶל־לִבּֽוֹ׃",
+      "english": "The Lord regretted that He had made the human being on earth, and He was grieved in His heart."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew witness: Miqra according to the Masorah (MAM), accessed through Sefaria. The digital Hebrew edition is identified by Sefaria as CC BY-SA. The English here is newly translated for this study."
+  ],
+  "limitations": []
+}

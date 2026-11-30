@@ -1,0 +1,28 @@
+{
+  "id": "scripture-ezekiel-29-3",
+  "aliases": [
+    "ch53-ezekiel29"
+  ],
+  "title": "Ezekiel 29:3",
+  "author": "scripture",
+  "authorName": "Tanakh · Hebrew Bible",
+  "workHebrew": "יחזקאל",
+  "workEnglish": "Ezekiel",
+  "locatorHebrew": "יחזקאל כ״ט:ג׳",
+  "locatorEnglish": "Ezekiel 29:3",
+  "url": "https://www.sefaria.org/Ezekiel.29.3",
+  "status": "Biblical source; the later Chassidic interpretation retains its separate authorship.",
+  "scope": "Complete cited verse, with its clauses preserved. The verse is the source of the cited expression; the accompanying lesson explains the specific later use.",
+  "relation": "Ezekiel 29:3 was read in full and attributes the boast לי יאורי ואני עשיתני to Pharaoh. The book’s description of Egypt’s spiritual prince is its interpretive application, not wording asserted to appear in that verse.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "דַּבֵּ֨ר וְאָמַרְתָּ֜ כֹּה־אָמַ֣ר ׀ אֲדֹנָ֣י יֱהֹוִ֗ה הִנְנִ֤י עָלֶ֙יךָ֙ פַּרְעֹ֣ה מֶלֶךְ־מִצְרַ֔יִם הַתַּנִּים֙ הַגָּד֔וֹל הָרֹבֵ֖ץ בְּת֣וֹךְ יְאֹרָ֑יו אֲשֶׁ֥ר אָמַ֛ר לִ֥י יְאֹרִ֖י וַאֲנִ֥י עֲשִׂיתִֽנִי׃",
+      "english": "Speak and say: Thus says the Lord God: I am against you, Pharaoh king of Egypt, the great sea creature lying among its Nile channels, who says, ‘My Nile is mine, and I made myself.’"
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew witness: Miqra according to the Masorah (MAM), accessed through Sefaria. The digital Hebrew edition is identified by Sefaria as CC BY-SA. The English here is newly translated for this study."
+  ],
+  "limitations": []
+}

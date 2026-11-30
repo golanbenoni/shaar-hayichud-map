@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536" role="img">
+<title>v03-p016-04 — What Holds Us</title>
+<style>@import url("../fonts.css");</style><rect width="1024" height="1536" fill="#fffefb"/>
+<g id="v03-s16-p012" data-panel-id="v03-s16-p012" data-lettering-box="26,20,972,319"><title>Rivka puts her own writing-group appointment on the shared calendar while the others gather their papers. Yosef looks at it, then at the promise scrap.</title>
+<rect x="3" y="3" width="1018" height="1530" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg x="10.000000000000057" y="381" width="1003.9999999999999" height="663.1193633952254" viewBox="775 519 754 498" preserveAspectRatio="xMidYMid meet" overflow="hidden"><image href="../art/7b29ab87bd7626098c6f7e9f.jpg" width="1536" height="1024"/>
+<text x="953.0" y="669.0" font-family="GN Sans,Noto Sans,GN Hebrew,Noto Sans Hebrew,sans-serif" font-size="19.0" direction="ltr" text-anchor="start" fill="#20271f" style="unicode-bidi:plaintext">Writing</text>
+<text x="953.0" y="691.8" font-family="GN Sans,Noto Sans,GN Hebrew,Noto Sans Hebrew,sans-serif" font-size="19.0" direction="ltr" text-anchor="start" fill="#20271f" style="unicode-bidi:plaintext">group</text>
+</svg>
+<g class="gn-native-lettering" data-panel-lettering="v03-s16-p012">
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="0" data-speaker="yosef">
+<path d="M 175 28 H 849 Q 868 28 868 47 V 67.56 Q 868 86.56 849 86.56 H 613.873 L 607.873 98.56 L 601.873 86.56 H 175 Q 156 86.56 156 67.56 V 47 Q 156 28 175 28 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="168" y="71" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="168" y="67">My father thought a place could keep people together.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="1" data-speaker="rivka">
+<path d="M 286.5 106.56 H 737.5 Q 756.5 106.56 756.5 125.56 V 146.12 Q 756.5 165.12 737.5 165.12 H 301.5 L 292.21 176.66 L 289.5 165.12 H 286.5 Q 267.5 165.12 267.5 146.12 V 125.56 Q 267.5 106.56 286.5 106.56 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="279.5" y="149.56" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="279.5" y="145.56">It can. It can also keep them waiting.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="2" data-speaker="maya">
+<path d="M 98 185.12 H 926 Q 945 185.12 945 204.12 V 224.68 Q 945 243.68 926 243.68 H 888.175 L 882.175 255.68 L 876.175 243.68 H 98 Q 79 243.68 79 224.68 V 204.12 Q 79 185.12 98 185.12 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="91" y="228.12" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="91" y="224.12">I will look at a smaller plan. I am not agreeing to inherit a promise.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-caption" data-kind="caption" data-entry-indices="3">
+<rect x="34" y="263.68" width="956" height="66.56" fill="#fffdf7" stroke="#a8ad9f" stroke-width="1.2"/>
+<text class="gn-balloon-text" x="50" y="306.68" font-family="&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="50" y="306.68">No one tried to translate her answer into yes.</tspan>
+</text>
+</g>
+</g>
+</g>
+</svg>

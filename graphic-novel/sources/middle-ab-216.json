@@ -1,0 +1,37 @@
+{
+  "id": "middle-ab-216",
+  "aliases": [
+    "middle-ab-215"
+  ],
+  "title": "Essential will differs from knowing beyond apprehension",
+  "author": "rashab",
+  "authorName": "Rabbi Shalom Dovber Schneersohn (Rebbe Rashab)",
+  "workHebrew": "המשך תער״ב",
+  "workEnglish": "Hemshech Ayin Beis",
+  "locatorHebrew": "חלק ראשון / בס\"ד. ש\"פ מטו\"מ, תער\"ב / סו",
+  "locatorEnglish": "Part I, Shabbat Matot–Masei 5672, reader p.66 (סו); continuous argument across neighboring reader pages",
+  "url": "https://www.chabadlibrary.org/books/3601330216",
+  "status": "Checked in the Chabad Library Hebrew reader. The printed scan has not been collated.",
+  "scope": "Complete relevant argument, preserving its distinctions and qualifications. Editorial alignment paragraphs do not imply original print paragraphing.",
+  "relation": "Provides the completed phrase about no concealed reason, and the contrast with Chochmah that remains knowing. It explicitly retains both delight-caused will and will without delight.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "וכמו בבחי' חכ' ובינה הנה החכ' בעצם היא למע' מהשגה, הגם שבכ\"מ בחי' החכ' היא בבחי' ידיעא לא למע' מהטעם והדעת לגמרי, כמו בחי' הכתר בעצם שלמע' מטו\"ד לגמרי, וכמו ענין הרצון שזהו רק הטי' והמשכת הנפש לאיזה דבר בלי שום ידיעה כלל באיזה טעם כו', וכנודע דאמיתת הרצון הוא שאין לו שום סיבה כלל רק שרוצה מצד העצם לבד כו' (ויש רצון שיש בו תענוג שהוא סיבת הרצון ויש ברצון שאין בו תענוג ג\"כ כו' וכמ\"ש במ\"א),",
+      "english": "Consider Chochmah and Binah. Chochmah is intrinsically above apprehension. Nevertheless, in every occurrence Chochmah is a kind of knowing. It is not utterly above reason and understanding, like Keter itself, which is entirely above reason and understanding. Will, for example, is simply the soul's inclination and extension toward something, without any knowledge of a reason. True will is known to have no cause at all: it wills solely from the inward self. There is also will in which delight causes the will, and will without delight as well, as explained elsewhere."
+    },
+    {
+      "id": "p02",
+      "hebrew": "והיינו שאין לו שום טעם כלל דאין טעם לעצם הרצון גם לא טעם כמוס כו' וכמשי\"ת בעזה\"י (ומזה הוא ג\"כ כח האמונה שיש בכאו\"א מישראל שזהו בשרשו מבחי' הכתר שלמע' מטו\"ד כו', רק שבאמונה היא בבחי' קטנות כו', והתגלות הרצון הוא ברעו\"ד, והעיקר הוא במס\"נ בפו\"מ על קדה\"ש שזהו מצד התקשרות עצמות הנפש בעצמות א\"ס ב\"ה שלמע' מטו\"ד, ואין בזה שום ידיעה והתבוננות כו' וכמ\"ש במ\"א). אבל החכ' ה\"ה בחי' ידיעה (ולכן החכ' היא בבחי' או\"פ כו'), רק שהיא למע' מטעם ודעת המושג כו', והיינו שבחכ' מאיר אוא\"ס כמו שהוא למע' מהשגה עדיין והוא מה שלית מח' תפיסא בי' ה\"ז מאיר בבחי' החכ' כו'.",
+      "english": "That is, it has no reason whatsoever. The inward will has no reason, not even a concealed reason, as will be explained with God's help. This is also the root of the power of faith in every Jew, rooted in Keter above reason and understanding, although in faith this is in a state of smallness. Will becomes revealed in the heart's inward desire, and principally in actual self-sacrifice for the sanctification of God's Name. This comes from the bond of the very soul with the very Ein Sof, blessed be He, above reason and understanding, without knowledge or contemplation, as explained elsewhere. Chochmah, however, is a mode of knowing, and therefore is inward light. It is only above apprehended reason and understanding. Within Chochmah shines the light of Ein Sof as it is still above apprehension: that which no thought grasps shines within Chochmah."
+    }
+  ],
+  "editorialNotes": [
+    "Reader markup and marked summaries excluded, whitespace normalized. Brackets mark supplied English clarifications."
+  ],
+  "limitations": [
+    "The juxtaposition qualifies the course comparison. Causal independence here does not by itself reconcile the Mitteler Rebbe claim of mutual kiyum between will and delight.",
+    "This selects the self-contained will/Chochmah comparison from the wider preceding discussion of intrinsic ranks.",
+    "Official reader witness only. No printed-edition or manuscript collation claimed."
+  ]
+}

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536" role="img">
+<title>v01-p019 — What Holds Us</title>
+<style>@import url("../fonts.css");</style><rect width="1024" height="1536" fill="#fffefb"/>
+<g id="v01-s03-p007" data-panel-id="v01-s03-p007" data-lettering-box="26,20,972,221"><title>A two-column comparison shows examples labeled disclosure of what was concealed—movement, speech, an insight, sight, flame in coal—and extension—solar radiance, lamplight, an agent’s force. Soul-vitality is introduced alongside extension, with a qualification marker.</title>
+<rect x="3" y="3" width="1018" height="1530" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg id="diagram-scope-v01-s03-p007" x="10" y="271" width="1004" height="1255" preserveAspectRatio="xMidYMin meet" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 410" role="img" aria-labelledby="v01-s03-p007-title v01-s03-p007-desc">
+<title id="v01-s03-p007-title">Disclosure and extension</title><desc id="v01-s03-p007-desc">The traditional examples remain differentiated rather than being merged into one physical mechanism.</desc>
+
+<defs><marker id="v01-s03-p007-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#20262d" /></marker></defs>
+<style>#diagram-scope-v01-s03-p007 text{font-family:Arial,sans-serif;font-size:20px;fill:#20262d}#diagram-scope-v01-s03-p007 .head{font-family:Georgia,serif;font-size:23px}#diagram-scope-v01-s03-p007 .line{fill:none;stroke:#20262d;stroke-width:2}#diagram-scope-v01-s03-p007 .arrow{fill:none;stroke:#20262d;stroke-width:2;marker-end:url(#v01-s03-p007-arrow)}#diagram-scope-v01-s03-p007 .both{fill:none;stroke:#20262d;stroke-width:2;marker-start:url(#v01-s03-p007-arrow);marker-end:url(#v01-s03-p007-arrow)}</style>
+<text x="350.0" y="29" text-anchor="middle" style="font-size:22px;fill:#20262d;font-weight:600"><tspan x="350.0" dy="0">Two kinds of comparison</tspan></text><path d="M350 54L350 368" fill="none" stroke="#bbc5d0" stroke-width="1" /><text x="174" y="73" text-anchor="middle" style="font-size:22px;fill:#354d70;font-weight:600"><tspan x="174" dy="0">Disclosure</tspan></text><text x="525" y="73" text-anchor="middle" style="font-size:22px;fill:#99533f;font-weight:600"><tspan x="525" dy="0">Extension</tspan></text><text x="174" y="123" text-anchor="middle" style="font-size:20px;fill:#20262d"><tspan x="174" dy="0">Movement</tspan></text><text x="174" y="169" text-anchor="middle" style="font-size:20px;fill:#20262d"><tspan x="174" dy="0">Speech</tspan></text><text x="174" y="215" text-anchor="middle" style="font-size:20px;fill:#20262d"><tspan x="174" dy="0">Intellectual discovery</tspan></text><text x="174" y="261" text-anchor="middle" style="font-size:20px;fill:#20262d"><tspan x="174" dy="0">Sight</tspan></text><text x="174" y="307" text-anchor="middle" style="font-size:20px;fill:#20262d"><tspan x="174" dy="0">Flame in coal</tspan></text><text x="525" y="123" text-anchor="middle" style="font-size:20px;fill:#20262d"><tspan x="525" dy="0">Solar radiance</tspan></text><text x="525" y="169" text-anchor="middle" style="font-size:20px;fill:#20262d"><tspan x="525" dy="0">Lamplight</tspan></text><text x="525" y="215" text-anchor="middle" style="font-size:20px;fill:#20262d"><tspan x="525" dy="0">Agent’s force</tspan></text><text x="525" y="261" text-anchor="middle" style="font-size:20px;fill:#20262d"><tspan x="525" dy="0">Soul-vitality *</tspan></text><text x="350" y="389" text-anchor="middle" style="font-size:20px;fill:#20262d"><tspan x="350" dy="0">* With the source’s qualification</tspan></text></svg>
+
+<g class="gn-native-lettering" data-panel-lettering="v01-s03-p007">
+<g class="gn-lettering-block gn-caption" data-kind="caption" data-entry-indices="0">
+<rect x="34" y="28" width="956" height="204.8" fill="#fffdf7" stroke="#a8ad9f" stroke-width="1.2"/>
+<text class="gn-balloon-text" x="50" y="71" font-family="&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="50" y="71">Soul-vitality in a body is an extension from its source. Movement,</tspan>
+<tspan x="50" y="105.56">speech, intellectual discovery, sight and the flame in a coal illustrate</tspan>
+<tspan x="50" y="140.12">disclosure of what was concealed. Sunlight, lamplight and an agent’s</tspan>
+<tspan x="50" y="174.68">force illustrate extension. Each can clarify a relation; no single image</tspan>
+<tspan x="50" y="209.24">explains every feature of Divine coming-to-be.</tspan>
+</text>
+</g>
+</g>
+<a href="../index.html#read/v01/v01-s03-p007?sources=1" data-source-panel="v01-s03-p007" aria-label="Sources for Chapter 3 · panel 7"><text x="1004" y="260" text-anchor="end" font-size="16" font-family="GN Sans,Noto Sans,sans-serif" fill="#314b61">Chapter 3 · panel 7</text></a>
+</g>
+</svg>

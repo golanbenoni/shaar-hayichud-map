@@ -1,0 +1,41 @@
+{
+  "id": "resolution-zohar-each-day-work",
+  "aliases": [],
+  "title": "Every day performs its own work",
+  "author": "classical",
+  "authorName": "Zohar; traditionally attributed to Rabbi Shimon bar Yochai",
+  "workHebrew": "ספר הזהר",
+  "workEnglish": "Zohar",
+  "locatorHebrew": "חלק ג, אמור, צד ע״ב; ששת ימים תעשה מלאכה",
+  "locatorEnglish": "III, Emor, 94b, the six days and their work",
+  "url": "https://www.sefaria.org/Zohar,_Emor.24.112-115",
+  "status": "primary text; digital witness, not a critical edition",
+  "scope": "The complete question about the six days, two answers distinguishing weekday mediation and permitted work, and the contrast with Sabbath holiness and rest. The next paragraph opens a new royal-wedding analogy.",
+  "relation": "Directly establishes the wording behind section 31: each day has its own operation. The base text applies the differentiated days to kinds of drawing forth, not merely calendar dates.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "שֵׁשֶׁת יָמִים תֵּעָשֶׂה מְלָאכָה, שֵׁשֶׁת יָמִים מַאי עֲבִידְתַיְיהוּ. אָמַר רִבִּי יוֹסֵי, כְּתִיב כִּי שֵׁשֶׁת יָמִים עָשָׂה יְיָ' אֶת הַשָּׁמַיִם וְאֶת הָאָרֶץ, וְלָא כְּתִיב בְּשֵׁשֶׁת. וְהָא אוּקְמוּהָ, וְכָל יוֹמָא וְיוֹמָא עָבִיד עֲבִידְתֵיהּ, וְאִקְרוּן יוֹמֵי מְלָאכָה.",
+      "english": "“Six days work shall be done.” What is the work of these six days? Rabbi Yose said: It is written, “For six days the Lord made the heavens and the earth,” not “in six days.” We have explained this: every day performs its own work, and they are called days of work."
+    },
+    {
+      "id": "p02",
+      "hebrew": "אָמַר רִבִּי יִצְחָק אִי הָכִי אֲמַאי אִקְרוּן שֵׁשֶׁת יְמֵי חוֹל, אֲמַאי חוֹל. אָמַר רִבִּי יוֹסֵי, הַשְׁתָּא אִתְנְהִיג עָלְמָא (רמ\"ח) עַל יְדָא דִּשְׁלוּחַיְיהוּ, בְּגִין כָּךְ יוֹמֵי חוֹל אִקְרוּן.",
+      "english": "Rabbi Yitzchak said: If so, why are they called the six weekdays—why “ordinary”? Rabbi Yose said: Now the world is governed through their agents; therefore they are called ordinary days."
+    },
+    {
+      "id": "p03",
+      "hebrew": "רִבִּי חִיָּיא אָמַר, בְּגִין דְּשָׁרֵי לְמֶעְבַּד בְּהוֹן עֲבִידְתָא, וּבְגִין דָּא לָא אִקְרוּן קֹדֶשׁ. וּמַאן דְּלָאו אִקְרוּן קֹדֶשׁ, חוֹל אִקְרוּן. וְעַל דָּא אַתְקִינוּ חַבְרַיָּיא בְּהַבְדָּלָה, בֵּין קֹדֶשׁ לְחוֹל. מַאי הַבְדָּלָה הָכָא. אֶלָּא קֹדֶשׁ מִלָּה בְּגַרְמֵיהּ הוּא, וְשַׁארָא מִנֵּיהּ אַתְיָין. וְעַל דָּא אִלֵּין לְעוֹבָדָא, וְאִלֵּין לְנַטְרָא. וְאֵימָתַי אִשְׁתְּכַח נְטִירוּ בְּהוּ. כַּד זְמִינִין מִקֹּדֶשׁ.",
+      "english": "Rabbi Hiyya said: Because it is permitted to perform work on them; therefore they are not called holy. What is not called holy is called ordinary. Consequently the companions established in Havdalah, “between holy and ordinary.” What separation is involved here? Holiness is something in its own right, while the others derive from it. Therefore these are for working and those for guarding. When is protection present in them? When they are invited from holiness."
+    },
+    {
+      "id": "p04",
+      "hebrew": "אָמַר רִבִּי יְהוּדָה, חֶדְוָותָא וּנְטִירוּתָא דְּיוֹמָא דְּשַׁבְּתָא עַל כֹּלָּא הוּא, וּבְגִין דְּהָא יוֹמָא אִתְעֲטָּר בְּאַבָּא וְאִימָּא, וְאִתוֹסַף קְדוּשָּׁה עַל קְדוּשָּׁתֵיהּ, מַה דְּלָא אִשְׁתְּכַח הָכִי בִּשְׁאָר יוֹמֵי, דְּהָא הוּא קֹדֶשׁ, וְאִתְעַטָּר בַּקֹּדֶשׁ, וְאוֹסִיף קְדוּשָׁה עַל קְדוּשָּׁתֵיהּ. בְּגִין כַּךְ הַאי יוֹמָא חֶדְוָותָא דְּעִלָּאֵי וְתַתָּאֵי, כֹּלָּא חֲדָאן בֵּיהּ. מָלֵי בִּרְכָאן בְּכֻלְּהוּ עָלְמִין. כֻּלְּהוּ מִנֵּיהּ אִתְקָנוּ (נ\"א אתזנו), בְּהַאי יוֹמָא נַיְיחָא דְּעִלָאֵי וְתַתָּאֵי. בְּהַאי יוֹמָא נַיְיחָא דְּחַיָּיבַיָּא דְּגֵיהִנָם.",
+      "english": "Rabbi Yehudah said: The joy and protection of the Sabbath day are above all, because this day is crowned with Abba and Imma, and holiness is added to its holiness, which is not so with the other days. It is holy and crowned with holiness, adding holiness to its holiness. Therefore this day is the joy of those above and below: all rejoice in it. It fills all worlds with blessings; all are established (another reading: nourished) from it. On this day is rest for those above and below; on this day is rest for the wicked in Gehinnom."
+    }
+  ],
+  "editorialNotes": [],
+  "limitations": [
+    "The original distinguishes weekdays and Sabbath through several explanations. It does not independently establish every detail of the later Chassidic psychology of the sefirot."
+  ]
+}

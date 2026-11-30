@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536" role="img">
+<title>v01-p030-04 — What Holds Us</title>
+<style>@import url("../fonts.css");</style><rect width="1024" height="1536" fill="#fffefb"/>
+<g id="v01-s05-p015" data-panel-id="v01-s05-p015" data-lettering-box="26,20,972,303"><title>Through the kitchen doorway, Yosef asks Eli for the figures. Eli opens a notebook with only the current repair orders visible. Maya and Noa remain on the landing, half hearing.</title>
+<rect x="3" y="3" width="1018" height="1530" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg x="10.000000000000057" y="365" width="1003.9999999999999" height="663.1193633952254" viewBox="775 519 754 498" preserveAspectRatio="xMidYMid meet" overflow="hidden"><image href="../art/4a7346390c46e5993f848987.jpg" width="1536" height="1024"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 94 55" id="prop-v01-s05-p015-0" x="1344.0" y="736.0" width="94.0" height="55.0" preserveAspectRatio="xMidYMid meet" overflow="hidden"><rect x="0.5" y="0.5" width="93" height="54" rx="2" fill="#f2e5d0" fill-opacity="0.985" stroke="#a69a82" stroke-width="0.7" /></svg>
+<text x="1349.0" y="760.0" font-family="GN Sans,Noto Sans,GN Hebrew,Noto Sans Hebrew,sans-serif" font-size="19.0" direction="ltr" text-anchor="start" fill="#20271f" style="unicode-bidi:plaintext">Repair</text>
+<text x="1349.0" y="782.8" font-family="GN Sans,Noto Sans,GN Hebrew,Noto Sans Hebrew,sans-serif" font-size="19.0" direction="ltr" text-anchor="start" fill="#20271f" style="unicode-bidi:plaintext">orders</text>
+</svg>
+<g class="gn-native-lettering" data-panel-lettering="v01-s05-p015">
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="0" data-speaker="yosef">
+<path d="M 400 28 H 624 Q 643 28 643 47 V 75.56 Q 643 94.56 624 94.56 H 621 L 615.968 106.521 L 609 94.56 H 400 Q 381 94.56 381 75.56 V 47 Q 381 28 400 28 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="397" y="71" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="397" y="71">Is this everything?</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="1" data-speaker="eli">
+<path d="M 395.5 120.56 H 628.5 Q 647.5 120.56 647.5 139.56 V 168.12 Q 647.5 187.12 628.5 187.12 H 625.5 L 626.224 197.059 L 613.5 187.12 H 395.5 Q 376.5 187.12 376.5 168.12 V 139.56 Q 376.5 120.56 395.5 120.56 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="392.5" y="163.56" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="392.5" y="163.56">This is what is due.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-caption" data-kind="caption" data-entry-indices="2">
+<rect x="34" y="213.12" width="956" height="101.12" fill="#fffdf7" stroke="#a8ad9f" stroke-width="1.2"/>
+<text class="gn-balloon-text" x="50" y="256.12" font-family="&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Serif&quot;,&quot;Noto Serif&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="50" y="256.12">Noa would remember how many questions could fit inside the word</tspan>
+<tspan x="50" y="290.68">everything.</tspan>
+</text>
+</g>
+</g>
+</g>
+</svg>

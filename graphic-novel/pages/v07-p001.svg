@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536" role="img">
+<title>v07-p001 — What Holds Us</title>
+<style>@import url("../fonts.css");</style><rect width="1024" height="1536" fill="#fffefb"/>
+<g id="v07-s37-p001" data-panel-id="v07-s37-p001" data-lettering-box="26,20,972,188"><title>Late afternoon. Noa points a small microphone at Eli, who is reading a proposed letter to the buyer. Maya has three incompatible drafts spread beside a steel ruler.</title>
+<rect x="3" y="3" width="1018" height="1530" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg x="10.0" y="250" width="1004.0" height="669.3333333333334" viewBox="0 0 768 512" preserveAspectRatio="xMidYMid meet" overflow="hidden"><image href="../art/ca9a739980ae5cd73861ce45.jpg" width="1536" height="1024"/>
+</svg>
+<g class="gn-native-lettering" data-panel-lettering="v07-s37-p001">
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="0" data-speaker="eli">
+<path d="M 125 28 H 899 Q 918 28 918 47 V 75.56 Q 918 94.56 899 94.56 H 480.089 L 474.089 106.56 L 468.089 94.56 H 125 Q 106 94.56 106 75.56 V 47 Q 106 28 125 28 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="122" y="71" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="122" y="71">We request consideration for a continuing workshop tenancy.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="1" data-speaker="noa">
+<path d="M 232 120.56 H 792 Q 811 120.56 811 139.56 V 168.12 Q 811 187.12 792 187.12 H 247 L 239.357 199.007 L 235 187.12 H 232 Q 213 187.12 213 168.12 V 139.56 Q 213 120.56 232 120.56 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="229" y="163.56" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="229" y="163.56">You sound as if you have never met yourself.</tspan>
+</text>
+</g>
+</g>
+</g>
+</svg>

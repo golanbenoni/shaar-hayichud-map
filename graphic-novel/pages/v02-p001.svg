@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536" role="img">
+<title>v02-p001 — What Holds Us</title>
+<style>@import url("../fonts.css");</style><rect width="1024" height="1536" fill="#fffefb"/>
+<g id="v02-s07-p001" data-panel-id="v02-s07-p001" data-lettering-box="26,20,972,244"><title>Someone outside photographs the bindery’s front window. Inside, Eli turns the sign to CLOSED while Noa’s published clip plays silently on a stranger’s phone visible through the glass.</title>
+<rect x="3" y="3" width="1018" height="1530" fill="white" stroke="#242925" stroke-width="2.4"/>
+<svg x="10.000000000000057" y="306" width="1003.9999999999999" height="663.1193633952254" viewBox="7 7 754 498" preserveAspectRatio="xMidYMid meet" overflow="hidden"><image href="../art/fe6295363312a578a9d01c43.jpg" width="1536" height="1024"/>
+<text x="640.0" y="197.0" font-family="GN Sans,Noto Sans,GN Hebrew,Noto Sans Hebrew,sans-serif" font-size="24.0" direction="ltr" text-anchor="start" fill="#20271f" style="unicode-bidi:plaintext">CLOSED</text>
+</svg>
+<g class="gn-native-lettering" data-panel-lettering="v02-s07-p001">
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="0" data-speaker="eli">
+<path d="M 293.5 28 H 730.5 Q 749.5 28 749.5 47 V 67.56 Q 749.5 86.56 730.5 86.56 H 687.109 L 681.109 98.56 L 675.109 86.56 H 293.5 Q 274.5 86.56 274.5 67.56 V 47 Q 274.5 28 293.5 28 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="286.5" y="71" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="286.5" y="67">They want the room from your film.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="1" data-speaker="noa">
+<path d="M 392.5 106.56 H 631.5 Q 650.5 106.56 650.5 125.56 V 146.12 Q 650.5 165.12 631.5 165.12 H 499.358 L 493.358 177.12 L 487.358 165.12 H 392.5 Q 373.5 165.12 373.5 146.12 V 125.56 Q 373.5 106.56 392.5 106.56 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="385.5" y="149.56" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="385.5" y="145.56">It is the same room.</tspan>
+</text>
+</g>
+<g class="gn-lettering-block gn-dialogue" data-kind="dialogue" data-entry-indices="2" data-speaker="eli">
+<path d="M 154.5 185.12 H 869.5 Q 888.5 185.12 888.5 204.12 V 224.68 Q 888.5 243.68 869.5 243.68 H 687.109 L 681.109 255.68 L 675.109 243.68 H 154.5 Q 135.5 243.68 135.5 224.68 V 204.12 Q 135.5 185.12 154.5 185.12 Z" fill="#ffffff" stroke="#303630" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="gn-balloon-text" x="147.5" y="228.12" font-family="&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif" font-size="27" font-weight="400" fill="#20271f" direction="ltr" text-anchor="start" xml:space="preserve" style="font-family:&quot;GN Sans&quot;,&quot;Noto Sans&quot;,&quot;GN Hebrew&quot;,&quot;Noto Sans Hebrew&quot;,sans-serif;fill:#20271f;unicode-bidi:plaintext">
+<tspan x="147.5" y="224.12">They asked whether we could do that conversation again.</tspan>
+</text>
+</g>
+</g>
+</g>
+</svg>
