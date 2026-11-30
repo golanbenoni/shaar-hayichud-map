@@ -172,3 +172,44 @@ h1,.search-results h3{overflow-wrap:anywhere}
 .source-neighbors{margin-top:1rem}
 .source-neighbors>summary,.source-editorial-context>summary{cursor:pointer;font-weight:600;padding:.6rem 0}
 @media(max-width:700px){.source-pair-text{grid-template-columns:1fr;gap:1rem}#source-dialog{width:calc(100vw - 1rem);max-height:94dvh}.source-pair-text .hebrew{font-size:1.15rem}}
+
+/* The supplied English manuscript and new comparisons keep distinct voices. */
+.commentary-context,.commentary-section-intro,.commentary-coverage{font-family:var(--sans);font-size:15px;line-height:1.75;max-width:82ch;margin:1.5rem 0;padding:1rem 0;border-block:1px solid var(--line);overflow-wrap:anywhere}
+.commentary-context>h2,.commentary-context>h3{font:500 1.25rem/1.4 var(--serif);margin:.2rem 0 .5rem}
+.commentary-credit,.commentary-group-label{font:500 14px/1.65 var(--sans);color:var(--teal);margin:.6rem 0}
+.commentary-guidance>p{margin:.5rem 0 .8rem}
+.commentary-controls{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;margin:.75rem 0;font:14px/1.7 var(--sans)}
+.commentary-context details>summary,.commentary-reader details>summary{cursor:pointer;color:var(--teal);font:500 14px/1.75 var(--sans);padding:.45rem 0}
+.commentary-full,.commentary-comparison,.commentary-source,.commentary-citation,.commentary-note{border-top:1px solid var(--line);margin:.75rem 0;padding:.3rem 0}
+.commentary-full>.scope-note{font-size:14px;margin:.8rem 0 1.2rem}
+.commentary-paragraph{padding:1rem 0;scroll-margin-top:1rem;min-width:0}
+.commentary-paragraph+.commentary-paragraph{border-top:1px dotted var(--line)}
+.commentary-paragraph>h3{font:500 1.4rem/1.5 var(--serif);margin:.6rem 0}
+.commentary-role{font:500 13px/1.7 var(--sans);color:var(--muted);margin:0 0 .5rem}
+.commentary-role>span{font-weight:400}
+.commentary-original-text,.commentary-note-text{font:1.05rem/1.85 var(--serif);white-space:pre-wrap;margin:.5rem 0}
+.commentary-original-text strong{font-weight:650}
+.commentary-note-text p{white-space:pre-wrap}
+.commentary-note-marker{display:inline;background:transparent;border:0;color:var(--teal);font:inherit;line-height:inherit;padding:0 .12rem;text-decoration:underline;text-underline-offset:.12em;cursor:pointer;vertical-align:baseline}
+.commentary-note-marker:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.commentary-permalink{font:13px/1.7 var(--sans);margin:.6rem 0 0}
+.commentary-draft{border-inline-start:2px solid var(--gold);padding-inline-start:1rem}
+.commentary-draft-label{font:500 14px/1.7 var(--sans);color:var(--muted);margin:.2rem 0 .6rem}
+.commentary-symbol-marker{font:500 13px/1.7 var(--sans);color:var(--muted)}
+.commentary-original-citation{white-space:pre-wrap}
+.commentary-comparison>p:not(.commentary-role):not(.small):not(.commentary-permalink):not(.scope-note){font:1.05rem/1.85 var(--serif)}
+.commentary-source{padding-inline-start:1rem}
+.commentary-source .source-pair-text>div{font-family:var(--serif)}
+.commentary-coverage p{margin:0 0 .5rem}
+.commentary-contents{list-style:none;padding:0}
+.commentary-contents>li{padding:.7rem 0;border-top:1px solid var(--line)}
+.commentary-contents ul{font-size:16px;margin:.5rem 0}
+.commentary-reader{max-width:1050px}
+.commentary-reader>.commentary-credit{font-size:16px}
+.commentary-reader .commentary-unit{max-width:82ch}
+.commentary-reader .commentary-unit>h2{font-size:1.7rem;margin:2rem 0 1rem}
+.commentary-reading-comparisons{max-width:82ch}
+.commentary-provenance code{overflow-wrap:anywhere;white-space:normal}
+.commentary-reader .commentary-paragraph:target{outline:2px solid var(--teal);outline-offset:.4rem}
+@media(max-width:640px){.commentary-context,.commentary-section-intro,.commentary-coverage{font-size:15px}.commentary-context .commentary-source{padding-inline-start:.5rem}.commentary-source .source-pair-text{gap:.8rem}.commentary-reader h1{font-size:2rem}.commentary-original-text{font-size:1.08rem}.commentary-draft{padding-inline-start:.7rem}.commentary-context .scope-note{font-size:14px}.commentary-controls{gap:.25rem 1rem}}
+@media(pointer:coarse){.commentary-controls .text-link,.commentary-context details>summary,.commentary-reader details>summary{min-height:44px;padding-block:.55rem}}

@@ -8,7 +8,7 @@ The introduction and all **54 sections** are translated in **721 aligned English
 
 ## Read sources without leaving the lesson
 
-The collection includes **365 complete relevant Hebrew–English source discussions**. Hebrew passages are paired with readable English translations, with authorship, precise locators, the extent of the selected argument, and necessary qualifications. These discussions are available inside the online study context and embedded where relevant in the books and lesson presentations.
+The collection includes **713 complete relevant Hebrew–English source discussions**. Hebrew passages are paired with readable English translations, with authorship, precise locators, the extent of the selected argument, and necessary qualifications. These discussions are available inside the online study context and embedded where relevant in the books and lesson presentations.
 
 “Complete relevant discussion” means the coherent argument selected for that citation. It does not mean the whole cited book or every surrounding discourse has been translated. Original sources, later explanations, conceptual parallels, and editorial comments remain distinguishable.
 
@@ -18,6 +18,14 @@ The latest source investigation addresses **53 chapter references**:
 - **5 identifications corrected:** the evidence requires correcting an assumed attribution, identification, or narrative detail.
 
 The final two findings now have positive source chains. In section 7, the original first-circle and crown arguments are connected by explicit Rashab and Rebbe explanations. In section 17, an original level-specific restriction and an explicit early Chassidic inference explain the Mitteler Rebbe’s application. The precise historical “Shaar HaKelalim” locator in section 7 and verbatim Etz Chaim wording in section 17 remain unproved; locating an explanatory argument does not claim either. These limits remain visible beside the sources and in the downloads. The previously identified section 12 and 21 arguments retain their stated scope.
+
+## Additional Walters commentary
+
+The author-supplied updated Walters manuscript is available alongside the existing commentary, covering the introduction and all **54 chapters**. Brief guidance opens first; the full attributed manuscript, comparison notes and complete relevant bilingual sources can be expanded in the same reading context. A continuous commentary reader and precise paragraph links support uninterrupted study.
+
+The addition preserves **2,092 supplied paragraphs**, nine original footnotes and the manuscript’s recorded draft annotations. Its **625 alignments** and **233 separately attributed project comparisons** connect it to the accepted Hebrew and explanatory English. Commentary, comparison and source evidence remain distinct. Unresolved symbols, uncertain citations and differences of interpretation are labelled where they arise.
+
+The same reviewed selections appear in concepts, lessons and the affected books and presentations. The earlier supplied witness remains preserved as provenance; its credits and incomplete coverage are not transferred to the updated manuscript.
 
 ## Three ways to study
 
@@ -31,7 +39,7 @@ The **48 lessons** include teaching, source readings, activities, and **164 revi
 
 The translation, concept companion, and study reference are available as PDF and editable Word documents. Each course also has a student workbook and a separate teacher guide in both formats. Student books provide exercises, writing space, and a course synthesis; teacher guides add timed plans, common misreadings, support and extension suggestions, assessment guidance, and model answers.
 
-All **48 lessons** have editable PowerPoint presentations and matching PDFs, with teacher notes and complete relevant bilingual source appendices. Three course ZIP archives group the presentation files. The source appendices make these substantial teaching resources, extending beyond a short sequence of classroom slides.
+All **48 lessons** have editable PowerPoint presentations and matching PDFs, with teacher notes and complete relevant bilingual source appendices. Three course ZIP archives group the presentation files. Both study sites provide every edition. The complete archives and the translation and study-reference PDFs use canonical downloads on Benoni Online; the GitHub mirror also carries the other individual editions. The source appendices make these substantial teaching resources, extending beyond a short sequence of classroom slides.
 
 ## How to read this edition
 
@@ -41,4 +49,4 @@ The edition preserves the limits of its evidence. A later explanation is not pre
 
 The base translation, later-source translations, and teaching materials have undergone separate source-based editorial reviews. This is a study edition, not a definitive critical text or a claim of independent human scholarly certification.
 
-Permission to reproduce and translate Kehot source materials for this public study project was confirmed on November 28, 2026. This confirmation is not represented as a separately inspected open-source license. Private correspondence, model exchanges, account information, and local research files are excluded from the public collection.
+Permission to reproduce and translate Kehot source materials for this public study project was confirmed on November 28, 2026. This confirmation is not represented as a separately inspected open-source license. The user also confirmed the author’s permission for public use of the Walters commentary on both sites and in downloadable books and presentations, and separately authorized the cited Lahak Hanochos material. These confirmations do not imply publisher or author endorsement. Each primary source retains its stated terms and credits. Private correspondence, model exchanges, account information, and local research files are excluded from the public collection.
