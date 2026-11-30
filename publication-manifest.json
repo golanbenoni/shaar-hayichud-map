@@ -1,9 +1,17 @@
 {
   "schemaVersion": 1,
   "publicUrl": "https://golanbenoni.github.io/shaar-hayichud-map/",
-  "revision": "3f9322457d98",
+  "revision": "1cf27c2b0b26a1dd",
   "commentaryEdition": "78353c8427c7",
   "files": {
+    ".nojekyll": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "README.md": {
+      "bytes": 7080,
+      "sha256": "20a397b99351d4f7bd59f3ea2d0d647a06502aff81a3dd231f13d889fa0dab2e"
+    },
     "app.js": {
       "bytes": 38436,
       "sha256": "1d62179c89e0de2b06234fd6981f85a53803fce0a9eb24678b2d552bdb6af4b1"
@@ -13,8 +21,8 @@
       "sha256": "66b9bee5ce1588318cb0c66c405577f4e513d9c6a297f33858b95d792a7bcac6"
     },
     "content.json": {
-      "bytes": 23821630,
-      "sha256": "c029236b7e2e0b1db8b09cae4bd926b2486f4f88dbfed27e46a44fe69a80d78e"
+      "bytes": 32781171,
+      "sha256": "6638d43530e15ca87bb2727bcf2300e56563c83c34da747d9e3dfad0c44db739"
     },
     "courses.js": {
       "bytes": 20447,
@@ -1708,10 +1716,6 @@
       "bytes": 8902,
       "sha256": "e9f55ab528427754b1abd1b346897620421f2e3a2f33e7899a2eea5566ff5c3e"
     },
-    "graphic-novel/pages/v01-p006-03.svg": {
-      "bytes": 8902,
-      "sha256": "ced74f65a0526d5c54e5fd2c8f6f07c93311460970c7902c571be9f46a798727"
-    },
     "graphic-novel/pages/v01-p006.svg": {
       "bytes": 6156,
       "sha256": "c918876ba986de466c86af375c5fa796a733a5db194b6b7be59fe63d7772264e"
@@ -1984,14 +1988,6 @@
       "bytes": 8569,
       "sha256": "fc1e2e32addbaa25530faace103b09473533b0110353ec84714616a1122ea3d9"
     },
-    "graphic-novel/pages/v01-p032-02-plate-web.svg": {
-      "bytes": 2920,
-      "sha256": "0a5f8049bf818e715875f44da5fa5dee0b1ade62678be4616b833d9358afbb09"
-    },
-    "graphic-novel/pages/v01-p032-02-plate.svg": {
-      "bytes": 3031,
-      "sha256": "a70992e05ce21e2a560ece3e4fefdd8879ddb16b3a473e03b03fc5fcd1bc7c76"
-    },
     "graphic-novel/pages/v01-p032-02.svg": {
       "bytes": 2566,
       "sha256": "51b33e6351361ee9b34df57b608efe055616aa637281cb3326f5d3759ce1aa03"
@@ -2215,14 +2211,6 @@
     "graphic-novel/pages/v02-p008.svg": {
       "bytes": 6223,
       "sha256": "a4e34099db28ed1a76d4cb5c456d83c23476731e84a7d630c0b4b4efcb6f30a7"
-    },
-    "graphic-novel/pages/v02-p009-02-plate-web.svg": {
-      "bytes": 8773,
-      "sha256": "e32d5de0f30c8e522d597126f6376f94511d1704c3d7431173cdcdd92d45045c"
-    },
-    "graphic-novel/pages/v02-p009-02-plate.svg": {
-      "bytes": 8884,
-      "sha256": "810ecaea251dab3db0094e12029a477d97e8c706584c17f1870676173865d925"
     },
     "graphic-novel/pages/v02-p009-02.svg": {
       "bytes": 3391,
@@ -2476,14 +2464,6 @@
       "bytes": 2951,
       "sha256": "d43947baea28d8ff6af3cf1b69be8fe7998d51fd486f650450b4c70f2140cc32"
     },
-    "graphic-novel/pages/v02-p024-02-plate-web.svg": {
-      "bytes": 3812,
-      "sha256": "85835dea020fc73d3f23857735c4e3cbfeda8aced6a8c7439714af9246ae743f"
-    },
-    "graphic-novel/pages/v02-p024-02-plate.svg": {
-      "bytes": 3922,
-      "sha256": "796b615ba149c08e1baaea5f62d2d68f773ebae04be67c0cce7c5dd2a0e61501"
-    },
     "graphic-novel/pages/v02-p024-02.svg": {
       "bytes": 4559,
       "sha256": "acb4c693a9d4ee919d6625a006d77a985aa376f5658feeb39c2b45abe0a2a362"
@@ -2515,14 +2495,6 @@
     "graphic-novel/pages/v02-p024.svg": {
       "bytes": 4518,
       "sha256": "915eac110f9c740eb05daa508f094ab4db7ddb7e4c74bb37f5115fc365570894"
-    },
-    "graphic-novel/pages/v02-p025-02-plate-web.svg": {
-      "bytes": 4239,
-      "sha256": "a1c6a5c7815db4c1135f776d0afa23dbaf27484de544ce657eb2e679619e4492"
-    },
-    "graphic-novel/pages/v02-p025-02-plate.svg": {
-      "bytes": 4349,
-      "sha256": "424bf4fe14bc6cd404ad7f96aa40664d5384361772b8405a3eadb543392453f7"
     },
     "graphic-novel/pages/v02-p025-02.svg": {
       "bytes": 3375,
@@ -2632,14 +2604,6 @@
       "bytes": 4316,
       "sha256": "77ff25a2ddb23ad026f5695ebfe5d2f02a706ade9d12e555b15fede106d40c92"
     },
-    "graphic-novel/pages/v03-p002-02-plate-web.svg": {
-      "bytes": 5145,
-      "sha256": "063be7b1eaacfcaf70db50b2f387a99a029558aadc3e0e431bcfe40a2c2abd9a"
-    },
-    "graphic-novel/pages/v03-p002-02-plate.svg": {
-      "bytes": 5255,
-      "sha256": "a25f0f94a8047e969c66211946c5bafe7a1abd838210d25b40d44f075ed95500"
-    },
     "graphic-novel/pages/v03-p002-02.svg": {
       "bytes": 2858,
       "sha256": "f94db500af286a820c6cfbc921fbc014ed6c7c807208bea98023a96a6d6bbc58"
@@ -2659,14 +2623,6 @@
     "graphic-novel/pages/v03-p002.svg": {
       "bytes": 2997,
       "sha256": "790b149c7732129294708e237202b18d6870e662e514ada2bdb5d37f023089fc"
-    },
-    "graphic-novel/pages/v03-p003-02-plate-web.svg": {
-      "bytes": 3820,
-      "sha256": "98e1fc5a443b438ec47908f80f0eeed079b35fa89f346167656d8e4506e0e603"
-    },
-    "graphic-novel/pages/v03-p003-02-plate.svg": {
-      "bytes": 3929,
-      "sha256": "5370a0c90e868cb0ad7f520590771fe098f795d3bc26f15b53c86f69b06bb5c9"
     },
     "graphic-novel/pages/v03-p003-02.svg": {
       "bytes": 2738,
@@ -2852,14 +2808,6 @@
       "bytes": 5502,
       "sha256": "f2eb4fd17394773f9ad14ed1351b44b235373d363365fd8fb690992c7a05034a"
     },
-    "graphic-novel/pages/v03-p012-02-plate-web.svg": {
-      "bytes": 3913,
-      "sha256": "dc5f7caeadb58387f9b131494e1fd34c8d866e2c8f4f756e506221eeebd19205"
-    },
-    "graphic-novel/pages/v03-p012-02-plate.svg": {
-      "bytes": 4024,
-      "sha256": "86748e6119a7d2639902319bfe49b1a1ea1bc178358d0d7cd0658dd8c1a19b47"
-    },
     "graphic-novel/pages/v03-p012-02.svg": {
       "bytes": 3664,
       "sha256": "f66d83b658d4c91f341f474e2b2e071bf5b3e99dd39aa6c9ec45a93f6edcca11"
@@ -2891,14 +2839,6 @@
     "graphic-novel/pages/v03-p013.svg": {
       "bytes": 2974,
       "sha256": "534ee5a711267809af9fca26a07520a66830a7bdbd575fc01d5a06d85e8b78f3"
-    },
-    "graphic-novel/pages/v03-p014-02-plate-web.svg": {
-      "bytes": 3672,
-      "sha256": "2eccc362fe46ac217273d5b737ae2dd74ed97d9681f10528e303ff48f43fb0a3"
-    },
-    "graphic-novel/pages/v03-p014-02-plate.svg": {
-      "bytes": 3783,
-      "sha256": "129a34a8b29b246c60d412d4ededc858198a1357f865d8eca287aa2244fc6273"
     },
     "graphic-novel/pages/v03-p014-02.svg": {
       "bytes": 3675,
@@ -3088,14 +3028,6 @@
       "bytes": 4728,
       "sha256": "cddf9dc38c0697a5969128855b32f5c1d5c4f21701574bf26133c601dec5facf"
     },
-    "graphic-novel/pages/v03-p022-02-plate-web.svg": {
-      "bytes": 4152,
-      "sha256": "f5428a8b4f02c6ef647a88b43a9ed8e4b1fb76aec6a24cf982cf42b8d0a39e8e"
-    },
-    "graphic-novel/pages/v03-p022-02-plate.svg": {
-      "bytes": 4262,
-      "sha256": "9a2e756202153b3c0cf826698c0ecb79e6e42937282c4220a4e7fee62ebc9480"
-    },
     "graphic-novel/pages/v03-p022-02.svg": {
       "bytes": 3180,
       "sha256": "1cf991933037aed864cef5a526093f023f319b1c9b8726b8fcfc75020bbcbac6"
@@ -3159,14 +3091,6 @@
     "graphic-novel/pages/v03-p023.svg": {
       "bytes": 2194,
       "sha256": "0c9f1f7d4f931b1698a392e40155b85c876a7b6d9fb6348ba60bdfc88b21eff0"
-    },
-    "graphic-novel/pages/v03-p024-02-plate-web.svg": {
-      "bytes": 3843,
-      "sha256": "af1f13b1164ba37dd134276995e7b67023edccad9f2623090dbf6f5532717419"
-    },
-    "graphic-novel/pages/v03-p024-02-plate.svg": {
-      "bytes": 3951,
-      "sha256": "51bb1afd274db185a100d5e84aca471ca2f99b61e7dc5438f5bcb63f12ca0e41"
     },
     "graphic-novel/pages/v03-p024-02.svg": {
       "bytes": 3839,
@@ -3323,10 +3247,6 @@
     "graphic-novel/pages/v04-p011-03.svg": {
       "bytes": 7140,
       "sha256": "d2b9427bbc68d950f77b5ddb78d92b168f6577231393aaf365689b8ef8e0999b"
-    },
-    "graphic-novel/pages/v04-p011-04.svg": {
-      "bytes": 5139,
-      "sha256": "d5382714f8e9438edbeacbd87bad2cc88f6aa89d0b114ba5666c1e92785a3d5d"
     },
     "graphic-novel/pages/v04-p011.svg": {
       "bytes": 2682,
@@ -6650,7 +6570,7 @@
     },
     "index.html": {
       "bytes": 2475,
-      "sha256": "f9995eea956877a42caf989f0678886cc399074060beaad8f63497320e0294a8"
+      "sha256": "d1163e4354cc8ba8779b607ad62b744f93d7d130b2172a959b188a1e4547962c"
     },
     "later-study.js": {
       "bytes": 7120,
@@ -6667,14 +6587,6 @@
     "translation.js": {
       "bytes": 13318,
       "sha256": "0039c6f2e550b90a3db6aebbbcd5ebfb71f5940b0e1e4d0c552023c58cc9ad61"
-    },
-    "README.md": {
-      "bytes": 7080,
-      "sha256": "20a397b99351d4f7bd59f3ea2d0d647a06502aff81a3dd231f13d889fa0dab2e"
-    },
-    ".nojekyll": {
-      "bytes": 0,
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     }
   },
   "externalDownloads": [
