@@ -4,6 +4,66 @@ let referenceDiscussionMap = new Map();
 let paragraphReferenceMap = new Map();
 let referenceResolutionMap = new Map();
 let sourceReturnFocus = null;
+let sourceFrames=[];
+let sourceHistoryHash=null;
+let sourceMetadataTypography=new Map();
+
+function sourceMetadataCharacters(text){return text.replace(/[\p{White_Space}\u001c-\u001f]/gu,'');}
+function sourceMetadataFieldAllowed(parts){return Array.isArray(parts)&&((parts.length===1&&['locatorEnglish','locatorHebrew','scope','status','relation'].includes(parts[0]))||(parts.length===2&&['editorialNotes','limitations'].includes(parts[0])&&Number.isInteger(parts[1])&&parts[1]>=0));}
+async function prepareSourceTypography(){
+ const compiled=new Map(),pack=D.reading?.metadataTypography;
+ if(!pack){sourceMetadataTypography=compiled;return;}
+ if(pack.schemaVersion!==1||!Array.isArray(pack.items))throw new Error('The source metadata display ledger is invalid.');
+ const identities=new Set(),fields=new Set();
+ for(const item of pack.items){
+  const source=sourceDiscussionMap.get(item.sourceId),parts=item.fieldPath;
+  if(!source||source.id!==item.sourceId||!sourceMetadataFieldAllowed(parts)||!/^metadata-spacing-[1-9]\d*$/.test(item.id||'')||identities.has(item.id))throw new Error('A source metadata correction is not an approved metadata field.');
+  const value=parts.reduce((v,key)=>v?.[key],source),key=item.sourceId+'|'+JSON.stringify(parts);
+  if(fields.has(key)||typeof value!=='string'||value!==item.originalText||typeof item.displayText!=='string'||item.displayText===value||sourceMetadataCharacters(value)!==sourceMetadataCharacters(item.displayText)||!/^([a-f0-9]{64})$/.test(item.sourceValueSha256||''))throw new Error('A source metadata correction does not conserve its original text.');
+  const digest=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(value))),n=>n.toString(16).padStart(2,'0')).join('');
+  if(digest!==item.sourceValueSha256)throw new Error('A source metadata correction differs from this source edition.');
+  if(!compiled.has(source.id))compiled.set(source.id,[]);compiled.get(source.id).push({...item,fieldPath:[...parts]});identities.add(item.id);fields.add(key);
+ }
+ sourceMetadataTypography=compiled;
+}
+function sourceMetadataView(source){
+ const items=sourceMetadataTypography.get(source.id);if(!items?.length)return source;
+ const view={...source};
+ for(const item of items){
+  const [field,index]=item.fieldPath,value=item.fieldPath.reduce((v,key)=>v?.[key],source);
+  if(value!==item.originalText)throw new Error('Source metadata changed after its display ledger was checked.');
+  if(item.fieldPath.length===1)view[field]=item.displayText;
+  else {if(view[field]===source[field])view[field]=[...source[field]];view[field][index]=item.displayText;}
+ }
+ return view;
+}
+
+function sourceScrollElement(){return document.getElementById('source-content');}
+function sourceActionLabel(){
+ const back=document.getElementById('close-source'),close=document.getElementById('close-all-source');
+ if(back)back.textContent=sourceFrames.length?'Back to previous view':'Return to reading';
+ if(close){close.hidden=!sourceFrames.length;close.textContent='Return to reading';}
+}
+function sourceReturn(){
+ if(document.getElementById('source-dialog').open&&sourceHistoryHash===location.hash&&history.state?.shaarSourceDepth===sourceFrames.length+1){history.back();return;}
+ sourcePopFrame();
+}
+function sourcePopFrame(){
+ const dialog=document.getElementById('source-dialog');
+ if(!sourceFrames.length){dialog.close();return;}
+ const frame=sourceFrames.pop(),content=document.getElementById('source-content');
+ content.replaceChildren(...frame.nodes);sourceScrollElement().scrollTop=frame.scrollTop;
+ sourceActionLabel();
+ if(frame.focus?.isConnected)frame.focus.focus({preventScroll:true});
+ else document.getElementById('source-title')?.focus({preventScroll:true});
+}
+function sourceCloseAll(rewind=false){const depth=sourceFrames.length+1,own=document.getElementById('source-dialog')?.open&&sourceHistoryHash===location.hash&&history.state?.shaarSourceDepth===depth;if(rewind&&own){history.go(-depth);return;}sourceFrames=[];document.getElementById('source-dialog')?.close();sourceActionLabel();}
+function sourcePopState(event){
+ const dialog=document.getElementById('source-dialog');
+ if(!dialog?.open||sourceHistoryHash!==location.hash)return;
+ const depth=Number(event.state?.shaarSourceDepth)||0;
+ while(dialog.open&&sourceFrames.length+1>depth)sourcePopFrame();
+}
 
 function prepareSourceDiscussions() {
   sourceDiscussionMap = new Map();
@@ -54,7 +114,8 @@ function sourceDiscussionButton(id, label) {
   return `<button type="button" class="text-link" data-discussion="${E(id)}">${E(label)}</button>`;
 }
 
-function sourceDocumentNote(kind) {
+function sourceDocumentNote(kind,{archive=false}={}) {
+  if(!archive&&D.reading?.schemaVersion===1)return '<p class="small muted">This edition links to the complete supporting companions.</p>';
   const edition = D.sourceDocuments?.items?.find(x => x.kind === kind);
   return edition ? '<p class="small muted">This edition includes the complete Hebrew and English source discussions, with links inside the file.</p>' : '';
 }
@@ -77,30 +138,42 @@ function baseSourceParagraph(paragraph, record, selected = false, anchorPrefix =
   }
   const number = Number(paragraph.id.match(/-en-(\d+)$/)?.[1] || 1);
   const evidence = [...discussions.values()].map(source => `<details class="source-editorial-context"><summary>Source for the explanation · ${E(source.authorName)} · ${E(source.workEnglish)} · ${E(readableCitationText(source.locatorEnglish))}</summary>${sourceDiscussionBody(source, `note-${anchorPrefix}${paragraph.id}`)}</details>`).join('');
-  return `<section class="source-pair${selected ? ' source-selected' : ''}" id="${E(anchorPrefix)}source-pair-${E(paragraph.id)}"><p class="small muted source-pair-label">Paragraph ${number}${selected ? ' · cited passage' : ''}</p><div class="source-pair-text"><div lang="he" dir="rtl" class="hebrew">${E(paragraph.sourceHebrew)}</div><div lang="en" dir="ltr">${english}</div></div>${evidence}${paragraphReferenceSources(paragraph, anchorPrefix, true)}</section>`;
+  return `<section class="source-pair${selected ? ' source-selected' : ''}" id="${E(anchorPrefix)}source-pair-${E(paragraph.id)}"><p class="small muted source-pair-label">Paragraph ${number}${selected ? ' · cited passage' : ''}</p><div class="source-pair-text"><div lang="he" dir="rtl" class="hebrew">${E(paragraph.sourceHebrew)}</div><div lang="en" dir="ltr">${english}</div></div>${typeof readingWitnessNote==='function'?readingWitnessNote(paragraph.id):''}${evidence}${paragraphReferenceSources(paragraph, anchorPrefix, true)}${typeof readingBoundaryNote==='function'?readingBoundaryNote(paragraph.id):''}</section>`;
 }
 
-function sourceDiscussionBody(source, anchorPrefix = 'discussion') {
+function sourceDiscussionBody(source, anchorPrefix = 'discussion', options={}) {
+  source=sourceMetadataView(source);
   const statusText = source.status?.startsWith('official-reader-')
     ? 'Checked in the Chabad Library Hebrew reader. The printed scan has not been collated.'
     : source.status;
   const scopeText = source.scope.replace('separately covered by opening-trace-two.', 'covered separately in the discussion of primordial reshimu and the vessel residue of Akudim.');
+  if(options.reading){
+    const header=`<p class="source-author">${E(source.authorName)}</p><p lang="he" dir="rtl">${E(source.workHebrew)} · ${E(readableCitationText(source.locatorHebrew))}</p><p>${E(readableCitationText(source.locatorEnglish))}</p>`;
+    const context=`${statusText&&statusText!=='authorial text'?`<p class="scope-note">${E(readableCitationText(statusText))}</p>`:''}<p>${E(scopeText)}</p><p class="source-relation">${E(source.relation)}</p>${(source.editorialNotes||[]).map(n=>P(typeof n==='string'?n:n.text)).join('')}${(source.limitations||[]).map(n=>`<p class="scope-note">${E(n)}</p>`).join('')}`;
+    const pairs=source.paragraphs.map((p,i)=>`<section class="source-pair" id="${E(anchorPrefix)}-${E(source.id)}-${E(p.id)}"><p class="small muted source-pair-label">Passage ${i+1}</p><div class="source-pair-text"><div lang="he" dir="rtl" class="hebrew">${E(p.hebrew)}</div><div lang="en" dir="ltr">${E(p.english)}</div></div></section>`).join('');
+    return `${header}<details class="source-editorial-context"><summary>Scope, relationship and source qualifications</summary>${context}</details><div class="source-alignment">${pairs}</div>${source.publicationAttribution?`<p class="source-provenance source-publication">${E(source.publicationAttribution)}</p>`:''}<p class="source-provenance"><a href="${E(source.url)}" target="_blank" rel="noopener">${E(source.witnessLabel||'Inspect the original Hebrew witness')}</a></p>`;
+  }
   return `<p class="source-author">${E(source.authorName)}</p><p lang="he" dir="rtl">${E(source.workHebrew)} · ${E(readableCitationText(source.locatorHebrew))}</p><p>${E(readableCitationText(source.locatorEnglish))}</p>${statusText && statusText !== 'authorial text' ? `<p class="scope-note">${E(readableCitationText(statusText))}</p>` : ''}<p>${E(scopeText)}</p><p class="source-relation">${E(source.relation)}</p><div class="source-alignment">${source.paragraphs.map((p, i) => `<section class="source-pair" id="${E(anchorPrefix)}-${E(source.id)}-${E(p.id)}"><p class="small muted source-pair-label">Passage ${i + 1}</p><div class="source-pair-text"><div lang="he" dir="rtl" class="hebrew">${E(p.hebrew)}</div><div lang="en" dir="ltr">${E(p.english)}</div></div></section>`).join('')}</div>${(source.editorialNotes || []).length ? `<details class="source-editorial-context"><summary>Notes on this discussion</summary>${source.editorialNotes.map(n => `<p>${E(typeof n === 'string' ? n : n.text)}</p>`).join('')}</details>` : ''}${(source.limitations || []).map(n => `<p class="scope-note">${E(n)}</p>`).join('')}${source.publicationAttribution ? `<p class="source-provenance source-publication">${E(source.publicationAttribution)}</p>` : ''}<p class="source-provenance"><a href="${E(source.url)}" target="_blank" rel="noopener">${E(source.witnessLabel || 'Inspect the original Hebrew witness')}</a></p>`;
 }
 
 function openStudySource(title, body, trigger) {
   const dialog = document.getElementById('source-dialog');
-  sourceReturnFocus = trigger || document.activeElement;
+  if(dialog.open){sourceFrames.push({nodes:[...document.getElementById('source-content').childNodes],scrollTop:sourceScrollElement().scrollTop,focus:trigger||document.activeElement});}
+  else {sourceFrames=[];sourceReturnFocus = trigger || document.activeElement;}
   document.getElementById('source-content').innerHTML = `<h2 id="source-title" tabindex="-1">${E(title)}</h2>${body}`;
   if (!dialog.open) dialog.showModal();
+  sourceHistoryHash=location.hash;
+  history.pushState({...history.state,shaarSourceDepth:sourceFrames.length+1},'',location.href);
+  sourceActionLabel();
   document.getElementById('source-title').focus({ preventScroll: true });
-  dialog.scrollTop = 0;
+  sourceScrollElement().scrollTop = 0;
 }
 
 function openDiscussion(id, trigger) {
   const sources = discussionsFor(id);
-  if (sources.length === 1) openStudySource(sources[0].title || sources[0].workEnglish, sourceDiscussionBody(sources[0]), trigger);
-  else if (sources.length) openStudySource('Sources for this citation', sources.map(source => `<section><h3>${E(source.title)}</h3>${sourceDiscussionBody(source)}</section>`).join(''), trigger);
+  const options={reading:typeof readingAvailable==='function'&&readingAvailable()};
+  if (sources.length === 1) openStudySource(sources[0].title || sources[0].workEnglish, sourceDiscussionBody(sources[0],'discussion',options), trigger);
+  else if (sources.length) openStudySource('Sources for this citation', sources.map(source => `<section><h3>${E(source.title)}</h3>${sourceDiscussionBody(source,'discussion',options)}</section>`).join(''), trigger);
 }
 
 function sourceDiscussionPage(id) {
@@ -153,7 +226,11 @@ document.addEventListener('click', event => {
 });
 
 document.addEventListener('DOMContentLoaded', () => {
+  window.addEventListener('popstate',sourcePopState);
+  document.getElementById('close-all-source')?.addEventListener('click',()=>sourceCloseAll(true));
+  document.getElementById('source-dialog').addEventListener('cancel',event=>{event.preventDefault();sourceReturn();});
   document.getElementById('source-dialog').addEventListener('close', () => {
+    sourceFrames=[];
     if (sourceReturnFocus?.isConnected) sourceReturnFocus.focus({ preventScroll: true });
     sourceReturnFocus = null;
   });

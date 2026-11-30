@@ -2,6 +2,8 @@
 
 let commentaryParagraphMap=new Map(),commentaryUnitMap=new Map(),commentaryNoteMap=new Map();
 let commentaryRenderSequence=0;
+let commentaryLazySources=0;
+function commentaryForReading(render){commentaryLazySources++;try{return render();}finally{commentaryLazySources--;}}
 
 function commentaryAvailable(){return Boolean(D.commentary?.paragraphs?.length);}
 function prepareCommentary(){
@@ -79,7 +81,7 @@ function commentaryRuns(p){
 function commentarySourceBodies(ids,prefix){
  const requested=commentaryList(ids),sources=commentaryUnique(requested.flatMap(id=>typeof discussionsFor==='function'?discussionsFor(id):[]));
  const missing=requested.some(id=>typeof discussionsFor!=='function'||!discussionsFor(id).length);
- return sources.map(s=>`<details class="commentary-source commentary-expandable"><summary>${E(s.authorName||'Source')} · ${E(s.workEnglish||s.title)} · ${E(typeof readableCitationText==='function'?readableCitationText(s.locatorEnglish):s.locatorEnglish)}</summary>${sourceDiscussionBody(s,`${prefix}-${s.id}`)}</details>`).join('')+(missing?'<p class="scope-note">A cited bilingual discussion is unavailable in this reading collection.</p>':'');
+ return sources.map(s=>commentaryLazySources?`<p class="commentary-source-link">${sourceDiscussionButton(s.id,[s.authorName||'Source',s.workEnglish||s.title,typeof readableCitationText==='function'?readableCitationText(s.locatorEnglish):s.locatorEnglish].join(' · '))}</p>`:`<details class="commentary-source commentary-expandable"><summary>${E(s.authorName||'Source')} · ${E(s.workEnglish||s.title)} · ${E(typeof readableCitationText==='function'?readableCitationText(s.locatorEnglish):s.locatorEnglish)}</summary>${sourceDiscussionBody(s,`${prefix}-${s.id}`)}</details>`).join('')+(missing?'<p class="scope-note">A cited bilingual discussion is unavailable in this reading collection.</p>':'');
 }
 function commentaryCitationStatus(c){
  const labels={located:'Intended source located',verified:'Intended source located','located-exact':'Intended source located','exact-match':'Intended source located',unresolved:'Citation unresolved','intended-source-unidentified':'Intended source unresolved','identified-incomplete':'Witness incomplete','identified-incomplete-witness':'Witness incomplete','located-parallel':'Relevant parallel · exact citation not established','verified-parallel':'Relevant parallel · exact citation not established','uncertain':'Intended citation uncertain'};
@@ -152,7 +154,7 @@ function commentarySelection(alignments,comparisons,options={}){
  const context=alignments.filter(a=>(a.type!=='exact'&&a.type!=='direct-gloss')||commentaryList(a.manuscriptNoteIds).length||a.alignmentScope);
  const exact=alignments.some(a=>a.type==='exact'||a.type==='direct-gloss');
  const guidanceText=guidance.length?guidance.slice(0,2).map(P).join(''):`<p>${exact?'The supplied passages below are aligned with this part of the accepted text.':'These supplied passages offer related discussion; their relationship is identified below.'} Open the full wording and comparisons when you want to study more closely.</p>`;
- return `<section class="commentary-context" data-commentary-scope aria-label="${E(options.label||'Additional commentary')}"><h${options.headingLevel||3}>${E(options.title||'Additional commentary')}</h${options.headingLevel||3}><p class="commentary-credit">${E(commentaryAuthor())}</p><div class="commentary-guidance">${guidanceText}</div>${context.length?`<details class="commentary-alignment"><summary>How these passages relate</summary>${context.map(a=>`<p><strong>${E(commentaryList(a.manuscriptNoteIds).length?'Attached-note alignment':a.type==='thematic'?'Thematic connection':a.type==='chapter-discussion'?'Section discussion':String(a.type||'Relationship').replaceAll('-',' '))}.</strong> ${E(a.explanation||a.rationale||'A discussion of this section; an exact gloss on each selected paragraph is not established.')}${a.confidence?` <span class="small">Alignment: ${E(a.confidence)}.</span>`:''}</p>`).join('')}</details>`:''}<div class="commentary-controls"><button type="button" class="text-link" data-commentary-expand="true">Expand all commentary</button><button type="button" class="text-link" data-commentary-expand="false">Collapse commentary</button></div>${paragraphs.length?`<details class="commentary-full commentary-expandable"><summary>Read the full supplied commentary · ${paragraphs.length} ${paragraphs.length===1?'passage':'passages'}</summary><p class="scope-note">This is the supplied commentary document. Its rendering, explanations and any unfinished wording retain their own status.</p>${paragraphs.map(p=>commentaryParagraph(p,prefix,false,retained)).join('')}</details>`:''}${comparisons.length?`<div class="commentary-comparisons"><p class="commentary-group-label">Compare the explanations</p>${commentaryUnique(comparisons).map(c=>commentaryComparison(c,prefix)).join('')}</div>`:''}${options.footer||''}</section>`;
+ return `<section class="commentary-context" data-commentary-scope aria-label="${E(options.label||'Additional commentary')}"><h${options.headingLevel||3}>${E(options.title||'Additional commentary')}</h${options.headingLevel||3}><p class="commentary-credit">${E(commentaryAuthor())}</p>${options.guidance===false?'':`<div class="commentary-guidance">${guidanceText}</div>`}${context.length?`<details class="commentary-alignment"><summary>How these passages relate</summary>${context.map(a=>`<p><strong>${E(commentaryList(a.manuscriptNoteIds).length?'Attached-note alignment':a.type==='thematic'?'Thematic connection':a.type==='chapter-discussion'?'Section discussion':String(a.type||'Relationship').replaceAll('-',' '))}.</strong> ${E(a.explanation||a.rationale||'A discussion of this section; an exact gloss on each selected paragraph is not established.')}${a.confidence?` <span class="small">Alignment: ${E(a.confidence)}.</span>`:''}</p>`).join('')}</details>`:''}<div class="commentary-controls"><button type="button" class="text-link" data-commentary-expand="true">Expand all commentary</button><button type="button" class="text-link" data-commentary-expand="false">Collapse commentary</button></div>${paragraphs.length?`<details class="commentary-full commentary-expandable"><summary>Read the full supplied commentary · ${paragraphs.length} ${paragraphs.length===1?'passage':'passages'}</summary><p class="scope-note">This is the supplied commentary document. Its rendering, explanations and any unfinished wording retain their own status.</p>${paragraphs.map(p=>commentaryParagraph(p,prefix,false,retained)).join('')}</details>`:''}${comparisons.length?`<div class="commentary-comparisons"><p class="commentary-group-label">Compare the explanations</p>${commentaryUnique(comparisons).map(c=>commentaryComparison(c,prefix)).join('')}</div>`:''}${options.footer||''}</section>`;
 }
 function commentaryForParagraph(id){
  if(!commentaryAvailable())return '';
@@ -180,15 +182,15 @@ function commentaryForConcept(concept){
  const comparisons=commentaryComparisonsFor([],[concept.id]);
  return commentarySelection(alignments,comparisons,{title:'Study this idea with the additional commentary',headingLevel:2});
 }
-function commentaryForLesson(lesson){
+function commentaryForLesson(lesson,options={}){
  if(!commentaryAvailable())return '';
  const manifests=D.commentary.selections?.items||D.commentary.selections||{},selection=manifests['lesson:'+lesson.id];
- if(selection){const aids=new Set(selection.alignmentIds||[]),cids=new Set(selection.comparisonIds||[]);return commentarySelection((D.commentary.alignments||[]).filter(a=>aids.has(a.id)),(D.commentary.comparisons||[]).filter(c=>cids.has(c.id)),{title:'Additional commentary for this lesson',headingLevel:2,label:'Additional commentary for the assigned readings',paragraphIds:selection.paragraphIds});}
+ if(selection){const aids=new Set(selection.alignmentIds||[]),cids=new Set(selection.comparisonIds||[]);return commentarySelection((D.commentary.alignments||[]).filter(a=>aids.has(a.id)),(D.commentary.comparisons||[]).filter(c=>cids.has(c.id)),{...options,title:'Additional commentary for this lesson',headingLevel:2,label:'Additional commentary for the assigned readings',paragraphIds:selection.paragraphIds});}
  const base=[...new Set(commentaryList(lesson.readings).flatMap(r=>commentaryList(r.paragraphIds)))];
  const b=new Set(base),c=new Set(commentaryList(lesson.conceptIds));
  const alignments=(D.commentary.alignments||[]).filter(a=>commentaryIntersects(a.baseParagraphIds,b)||commentaryIntersects(a.conceptIds,c));
  const comparisons=commentaryComparisonsFor(base,[...c]);
- return commentarySelection(alignments,comparisons,{title:'Additional commentary for this lesson',headingLevel:2,label:'Additional commentary for the assigned readings'});
+ return commentarySelection(alignments,comparisons,{...options,title:'Additional commentary for this lesson',headingLevel:2,label:'Additional commentary for the assigned readings'});
 }
 function commentaryIndex(){
  if(!commentaryAvailable())return missing();

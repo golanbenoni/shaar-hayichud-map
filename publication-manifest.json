@@ -1,7 +1,11 @@
 {
   "schemaVersion": 1,
   "publicUrl": "https://golanbenoni.github.io/shaar-hayichud-map/",
-  "revision": "1cf27c2b0b26a1dd",
+  "revision": "4d274e6b8c837e7e",
+  "readerBuild": "1aa7fdb6bee82f70",
+  "readingRevision": "a17a93a26d47e484",
+  "modelRevision": "b43d55aa27441954",
+  "collectionRevision": "a13396d6c36c7e3c",
   "commentaryEdition": "78353c8427c7",
   "files": {
     ".nojekyll": {
@@ -9,24 +13,24 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "README.md": {
-      "bytes": 7080,
-      "sha256": "20a397b99351d4f7bd59f3ea2d0d647a06502aff81a3dd231f13d889fa0dab2e"
+      "bytes": 5475,
+      "sha256": "446f40979cba54c15387d28207660525cfd2df0782b9e84c15f90a33c9b48f31"
     },
     "app.js": {
-      "bytes": 38436,
-      "sha256": "1d62179c89e0de2b06234fd6981f85a53803fce0a9eb24678b2d552bdb6af4b1"
+      "bytes": 40089,
+      "sha256": "208c1d083900adc7fa5af9980a9f0b434f5b00b6a445286cd11fc613b7f97678"
     },
     "commentary.js": {
-      "bytes": 35023,
-      "sha256": "66b9bee5ce1588318cb0c66c405577f4e513d9c6a297f33858b95d792a7bcac6"
+      "bytes": 35488,
+      "sha256": "de16aacf64f996231b052c113542496fb6d25a29f995ff3d2c2d0946c5b85cfb"
     },
     "content.json": {
-      "bytes": 23818944,
-      "sha256": "dd023d2d3bdcb86e44802b407bc6e3e056d4106b553541170d13bc811597f469"
+      "bytes": 23926354,
+      "sha256": "e32e7f2ae48c86929a551a9addc52d967c7d9284d171a9b65e021bb6baf95191"
     },
     "courses.js": {
-      "bytes": 20447,
-      "sha256": "8f083ac9ce5c80cd7a6c11d77257d18d18d8bc009866f13d4bc4d71b125ca5d3"
+      "bytes": 26402,
+      "sha256": "da8d1aadc35a8025cb64ff6958379d2215ef80c7bf031b65763a239264abdbd3"
     },
     "downloads/shaar-hayichud-closer-study-01-slides.pdf": {
       "bytes": 4705162,
@@ -6569,24 +6573,272 @@
       "sha256": "78fa694852ac7b2a74e7f6f8eb0bb3804949da51d471ddddae143c57736a3718"
     },
     "index.html": {
-      "bytes": 2475,
-      "sha256": "d1163e4354cc8ba8779b607ad62b744f93d7d130b2172a959b188a1e4547962c"
+      "bytes": 2651,
+      "sha256": "189345a195fd9eda535b7ec9bca41fd719d81f7e6527312b05d73a33b5a7bcca"
     },
     "later-study.js": {
-      "bytes": 7120,
-      "sha256": "9902b7d83077c123711e102d9dcc8f1d7c534685fdebb088928edbde31e8e105"
+      "bytes": 7328,
+      "sha256": "f7795dea4e8d269aa0ef6e9deac1e74267da612dfac02230a83a664f173ec025"
+    },
+    "reader.js": {
+      "bytes": 31104,
+      "sha256": "2b30b86ef0dfd5d547dd29aa907bf07834c73fa26371e2e7fe2e518a6ee15738"
+    },
+    "reading/chapters/chapter-01-7181b424d8430706.json": {
+      "bytes": 21840,
+      "sha256": "7181b424d84307067080a57b6c4d59b3ad8dfdbd9a98d3f08d56a686c25d2157"
+    },
+    "reading/chapters/chapter-02-8e27421a99b997f2.json": {
+      "bytes": 18857,
+      "sha256": "8e27421a99b997f25743a8b2dcdb4b7c1271d08d3b8909a644c23d9f0dcb9ee2"
+    },
+    "reading/chapters/chapter-03-0ebfb0f84280f84e.json": {
+      "bytes": 17185,
+      "sha256": "0ebfb0f84280f84ecbc8fc515f769e0c776528d1dd64affb38e11b862a3169bd"
+    },
+    "reading/chapters/chapter-04-eff6c25ce511351e.json": {
+      "bytes": 16829,
+      "sha256": "eff6c25ce511351e849eddd385ac383a1d7750d54c7fcbe31c437c70bba7c779"
+    },
+    "reading/chapters/chapter-05-e424386a8edac46d.json": {
+      "bytes": 16203,
+      "sha256": "e424386a8edac46d0128c9898e32d790dd1a5b6e9356d5f2831fc147221f8aee"
+    },
+    "reading/chapters/chapter-06-b735128614b39965.json": {
+      "bytes": 17951,
+      "sha256": "b735128614b39965e644bc9b8f4abf891137fcf48114c6c47a3291f001c68241"
+    },
+    "reading/chapters/chapter-07-4419fa6998e796b3.json": {
+      "bytes": 16427,
+      "sha256": "4419fa6998e796b38d55a51c9b8d8f89544c25cc9f8218e1fface3f06fe959c1"
+    },
+    "reading/chapters/chapter-08-1dddf53f39f760d1.json": {
+      "bytes": 15597,
+      "sha256": "1dddf53f39f760d1a2c37b661141d8920331f733bf2ede992e12b7a87ba26ebb"
+    },
+    "reading/chapters/chapter-09-ca6bae4da79bfc3b.json": {
+      "bytes": 15455,
+      "sha256": "ca6bae4da79bfc3b6aab9e24fe00c392d704fcb9141bfaae040fbb8b9bb42b1e"
+    },
+    "reading/chapters/chapter-10-1ec77fd1ff6f1fb0.json": {
+      "bytes": 16598,
+      "sha256": "1ec77fd1ff6f1fb0d49d8c3b4034302e6dbce1810b9c031c633491630f64a6f9"
+    },
+    "reading/chapters/chapter-11-c554e9854e0f344e.json": {
+      "bytes": 15173,
+      "sha256": "c554e9854e0f344ed6317edb65deed7d5a75ed0b9e6cf30f813f1616cfd8d20b"
+    },
+    "reading/chapters/chapter-12-ee0fabfbfac5d89f.json": {
+      "bytes": 14423,
+      "sha256": "ee0fabfbfac5d89fb4559660415212e6d31edc3497b23a4784a8fe549a337ee1"
+    },
+    "reading/chapters/chapter-13-35760673773dd7b8.json": {
+      "bytes": 15772,
+      "sha256": "35760673773dd7b85ce5c279d6fca53cb15771ce1b54c6ef55c036e6c01b9c9b"
+    },
+    "reading/chapters/chapter-14-180b612505912c5b.json": {
+      "bytes": 13877,
+      "sha256": "180b612505912c5b771035616ed7c911600a51c23e6071e5902033a8d821697b"
+    },
+    "reading/chapters/chapter-15-2d21d0fc2e148a8d.json": {
+      "bytes": 14089,
+      "sha256": "2d21d0fc2e148a8d7308e2cf6d6c37c61d33c80e5643981893fa100c384ccd6e"
+    },
+    "reading/chapters/chapter-16-c5e8086264f14bd5.json": {
+      "bytes": 14523,
+      "sha256": "c5e8086264f14bd548c3a64088b991ce61de6a692d93a6d8e93e74c956a20ffd"
+    },
+    "reading/chapters/chapter-17-fac443224334b43c.json": {
+      "bytes": 14996,
+      "sha256": "fac443224334b43ccf18e36646d73d891169e1bb21dcbfc386a53f3baef98fac"
+    },
+    "reading/chapters/chapter-18-17bbe5b69cb622f2.json": {
+      "bytes": 14294,
+      "sha256": "17bbe5b69cb622f2cbe71ab8d5b925e86715d3e6661c622e64738fd941807d3c"
+    },
+    "reading/chapters/chapter-19-e6d90e7f18d3d7b6.json": {
+      "bytes": 14782,
+      "sha256": "e6d90e7f18d3d7b6dddc9e47813ea69f5db618acc06016d0395ca16add89e25e"
+    },
+    "reading/chapters/chapter-20-de33ce08f4f027e3.json": {
+      "bytes": 13879,
+      "sha256": "de33ce08f4f027e3d7cd24aa053e85b743315d39ed4d3e430f0f82203968938a"
+    },
+    "reading/chapters/chapter-21-81d2bd7b2f0aef35.json": {
+      "bytes": 13624,
+      "sha256": "81d2bd7b2f0aef35b7d6d4937a9a2a0d697360c0240d4fe204ce7df4445e50fb"
+    },
+    "reading/chapters/chapter-22-734c480634d7d70d.json": {
+      "bytes": 14908,
+      "sha256": "734c480634d7d70d893867a6c52159d754678d041f5b009bcb04fcc05ccc3d4b"
+    },
+    "reading/chapters/chapter-23-fc0375c0540a9a1c.json": {
+      "bytes": 13796,
+      "sha256": "fc0375c0540a9a1c73286d8865a300b56dc5359d8db1388d874aa1cda2978d0f"
+    },
+    "reading/chapters/chapter-24-b856a4653e1e4ba0.json": {
+      "bytes": 14400,
+      "sha256": "b856a4653e1e4ba0ff758add6397709995a2e573cb022cb89479cc02e41fcc54"
+    },
+    "reading/chapters/chapter-25-a0ef2589375b6cb8.json": {
+      "bytes": 15135,
+      "sha256": "a0ef2589375b6cb8fa4eaf72a181b60a8abe87eb5cfe7e0aa8616912be5f5b9d"
+    },
+    "reading/chapters/chapter-26-7f7d0e22d84bf449.json": {
+      "bytes": 15952,
+      "sha256": "7f7d0e22d84bf449a567b39df7f83c79b73c8218a588c159529c61c1496a3505"
+    },
+    "reading/chapters/chapter-27-31aab6aa805e69b6.json": {
+      "bytes": 14007,
+      "sha256": "31aab6aa805e69b67e949ca30f1c1acb5df5a024ee03a2b1aeabba5c58bdb506"
+    },
+    "reading/chapters/chapter-28-cdc9fd9c58399185.json": {
+      "bytes": 10781,
+      "sha256": "cdc9fd9c58399185f71aa05708578f82f520c37df4a92fb4a4f86d1657623ed0"
+    },
+    "reading/chapters/chapter-29-e325f2bd847fd591.json": {
+      "bytes": 13069,
+      "sha256": "e325f2bd847fd59142bb47449c7cb49716cfa4153aec1a43c9a28f26c2a23b8f"
+    },
+    "reading/chapters/chapter-30-07d942d2741eb4c5.json": {
+      "bytes": 14074,
+      "sha256": "07d942d2741eb4c5a716333f22b98e153fc5f9050782d54ce7cbeac0697343db"
+    },
+    "reading/chapters/chapter-31-eb3ba900772b7414.json": {
+      "bytes": 14886,
+      "sha256": "eb3ba900772b741475253ef95fe424a3d07da4fd64322d56f7d47614ff2ce12d"
+    },
+    "reading/chapters/chapter-32-017eb0d2707dedfb.json": {
+      "bytes": 14592,
+      "sha256": "017eb0d2707dedfb69b6ae76e0c591120e55bb899935aa85141327485af4d744"
+    },
+    "reading/chapters/chapter-33-203e8216d4a225ac.json": {
+      "bytes": 12318,
+      "sha256": "203e8216d4a225acf0cd251fe99a1565e2d80985488339ab5604e9d59c177d3f"
+    },
+    "reading/chapters/chapter-34-e7626bb080dee2ba.json": {
+      "bytes": 12637,
+      "sha256": "e7626bb080dee2bafd98fa9ae41d8e871bad73b08b7b139df7e548c4f4b6f630"
+    },
+    "reading/chapters/chapter-35-eae701af2405fd79.json": {
+      "bytes": 12486,
+      "sha256": "eae701af2405fd79e7a81c6cfe8644f943890ad31f4c7c2071274c614854ec60"
+    },
+    "reading/chapters/chapter-36-5bc3c532315e93dc.json": {
+      "bytes": 12933,
+      "sha256": "5bc3c532315e93dc425d2fcdbd5e2822d629d0afcdcd789e8230cb18cc936c2d"
+    },
+    "reading/chapters/chapter-37-46d5c270d644288f.json": {
+      "bytes": 13129,
+      "sha256": "46d5c270d644288fe40e87655dc50ed267ec7547d90d34e969daf048d5c05c0b"
+    },
+    "reading/chapters/chapter-38-f0adad9f18298b3a.json": {
+      "bytes": 13176,
+      "sha256": "f0adad9f18298b3af836799ae2c7afa091c606ba7081a34bae07f80c038cc2ce"
+    },
+    "reading/chapters/chapter-39-5606620c924ff8c5.json": {
+      "bytes": 12433,
+      "sha256": "5606620c924ff8c53b4b00f884dfc7a9f7c17e411a7a3d8d54e4eaf1a78095dc"
+    },
+    "reading/chapters/chapter-40-327892ee19c4b3ca.json": {
+      "bytes": 17979,
+      "sha256": "327892ee19c4b3cadf62c0ce19253080242e0319ce2c662dc834c1bf8f438cca"
+    },
+    "reading/chapters/chapter-41-fd76b6659d98ae72.json": {
+      "bytes": 16523,
+      "sha256": "fd76b6659d98ae72996975d20cf040dbb543dd7a5855b3453ca4d480f4d5b07d"
+    },
+    "reading/chapters/chapter-42-6b231dd97a79f47c.json": {
+      "bytes": 16354,
+      "sha256": "6b231dd97a79f47c752c23c4d0afda1604733cc33e5bb7c6c5f6c782ec9e8ffd"
+    },
+    "reading/chapters/chapter-43-2fa21bdfb9574159.json": {
+      "bytes": 20642,
+      "sha256": "2fa21bdfb957415927d37516e525ce48f446adee25d62fdce1979f15f168a06a"
+    },
+    "reading/chapters/chapter-44-765648cccd39b9e0.json": {
+      "bytes": 13262,
+      "sha256": "765648cccd39b9e0ecb86abc9345725d2ac7ada3ef3f6498ec33741b7ba4c913"
+    },
+    "reading/chapters/chapter-45-f1877b73f4f1376c.json": {
+      "bytes": 11770,
+      "sha256": "f1877b73f4f1376ca85e559efbe1c20dbf05134b5170a6b0f9ad643a20bd6443"
+    },
+    "reading/chapters/chapter-46-e17c35856e546851.json": {
+      "bytes": 12054,
+      "sha256": "e17c35856e546851316cc3a20fa9849ed737d5db684e33e2c68e01670c38e351"
+    },
+    "reading/chapters/chapter-47-1dbc73868256bb43.json": {
+      "bytes": 12501,
+      "sha256": "1dbc73868256bb436aba48fcfde9cc72bcb4a026ac5a6ab1beb28b5d6e6d7ba7"
+    },
+    "reading/chapters/chapter-48-f0a822b466fa8330.json": {
+      "bytes": 12018,
+      "sha256": "f0a822b466fa8330fb3664a07fbf2d71f2d91af34343bd9f6c2d2ed485b6101c"
+    },
+    "reading/chapters/chapter-49-85c3fe4b1500ccc3.json": {
+      "bytes": 12161,
+      "sha256": "85c3fe4b1500ccc39f63e44a4d9ff8d2b246b75a761f0d2d3186463eb8f98936"
+    },
+    "reading/chapters/chapter-50-eb37ef57abeebded.json": {
+      "bytes": 12363,
+      "sha256": "eb37ef57abeebded8c53b0850f72e153d1b39c9821afcc069ea68b5355baccf4"
+    },
+    "reading/chapters/chapter-51-4240938d4355ea08.json": {
+      "bytes": 13080,
+      "sha256": "4240938d4355ea08dd4127e2b67bd06b3cfc1e907eb2e83e2420f5e4d1c6e715"
+    },
+    "reading/chapters/chapter-52-58ea9bb120876121.json": {
+      "bytes": 11991,
+      "sha256": "58ea9bb120876121fb8175dceade7ba4ce1573fce819d4a33da72ec1cc99e8d4"
+    },
+    "reading/chapters/chapter-53-11a6bfb6b66b49ab.json": {
+      "bytes": 12754,
+      "sha256": "11a6bfb6b66b49ab5bcc729a6978af4fc02fe853095c13897e51022cf5a1590a"
+    },
+    "reading/chapters/chapter-54-8870efade4d017f9.json": {
+      "bytes": 14470,
+      "sha256": "8870efade4d017f9795653de72f8fd04967ee84a9fa0fc496f9ed3c946708436"
+    },
+    "reading/chapters/intro-ec14183fbe624fd1.json": {
+      "bytes": 10302,
+      "sha256": "ec14183fbe624fd1645975a914af83d7d3db297775fb62d927eb5c974b60a582"
+    },
+    "reading/courses/closer-study-f153dc27a158484e.json": {
+      "bytes": 283556,
+      "sha256": "f153dc27a158484e3c720806997ce5282fd9f2276691f5226a2820774a26a236"
+    },
+    "reading/courses/foundations-1b84f49b80670560.json": {
+      "bytes": 177331,
+      "sha256": "1b84f49b80670560c3291a57eaf84ead6e5a7bfeb046bccc0330872f846115a2"
+    },
+    "reading/courses/in-depth-6fd875c2c57ab953.json": {
+      "bytes": 249533,
+      "sha256": "6fd875c2c57ab9539be8925aee50145799abafd072215132150c783265c274ec"
+    },
+    "reading/search/teaching-4373de244e3af924.json": {
+      "bytes": 762228,
+      "sha256": "4373de244e3af924c8b2f7eebec24dd586b022cd3a4929f70e8aabb76c4d1653"
+    },
+    "reading/structure/primary-flows-30bc0f37845c8f61.json": {
+      "bytes": 90325,
+      "sha256": "30bc0f37845c8f61c62640a611e28a3a8bbcbea26c6424dd7715d947aff3d9d2"
+    },
+    "reading/structure/reading-corrections-e42451dfc2669508.json": {
+      "bytes": 858,
+      "sha256": "e42451dfc2669508684a667067277a4ca69242958b5a99b9f9b68cf417f9b537"
     },
     "source-discussions.js": {
-      "bytes": 12848,
-      "sha256": "1d3db57073b619bd1d3cbd5f655fa6b9e9e684e4ce02d0fd87ce57488435b359"
+      "bytes": 19796,
+      "sha256": "4c9e61d6e8942488d1054fdd958b51e026d9fa53e0d38123a7523102bbe41ff2"
     },
     "styles.css": {
-      "bytes": 38552,
-      "sha256": "530bf2641256f0c433cac04fa8139b6a772ec76a7c75648965a79319c0cf82ba"
+      "bytes": 43508,
+      "sha256": "faf8b2179845d72ce942f510fc2034d723b9db0cd658a48a414be66aed81ba80"
     },
     "translation.js": {
-      "bytes": 13318,
-      "sha256": "0039c6f2e550b90a3db6aebbbcd5ebfb71f5940b0e1e4d0c552023c58cc9ad61"
+      "bytes": 13930,
+      "sha256": "e409fd320c2fc4d19a8c4845b34c9b3f4808324d77ca16dc16ed92e5d7f0184b"
     }
   },
   "externalDownloads": [
@@ -6688,5 +6940,1587 @@
       "sha256": "c88e3f6f3428450d2bdd08d11e7f232a06b5710477f70dae377553013b72bf2e"
     }
   ],
-  "policy": "The three full course ZIPs and the reference and translation PDFs use fixed canonical Benoni Online URLs. Every other individual edition and the separately approved novel web package remain byte-exact in this mirror."
+  "readingDownloads": [
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/closer-study-teacher.docx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/closer-study-teacher.docx",
+      "bytes": 194341,
+      "sha256": "485c767b433de52736a5cc9f199a3f3a08b6ab783f8d83362c037075ad4fcfc0"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/closer-study-teacher.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/closer-study-teacher.html",
+      "bytes": 526230,
+      "sha256": "580996c6e91c68cd080ab7da7c77a7516d830123bcb6a56a5c14924ac0b478ce"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/closer-study-teacher.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/closer-study-teacher.pdf",
+      "bytes": 1202018,
+      "sha256": "8bdea89ad4719ec1806d91502d1ffdf5cfff7054bcc4e6444fc3b935eba42f38"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/closer-study-workbook.docx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/closer-study-workbook.docx",
+      "bytes": 185558,
+      "sha256": "acbbf61d4c4a738e9919584ef89569f93754286e28bdad8a8d1a697257c104ab"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/closer-study-workbook.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/closer-study-workbook.html",
+      "bytes": 498078,
+      "sha256": "7ba0180945da3fd0fea8daad6167fe8c270f7ff3b3a496a05c4c79fe29aa98da"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/closer-study-workbook.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/closer-study-workbook.pdf",
+      "bytes": 1163715,
+      "sha256": "2a1642cec9aab18158aca174bdb6cc4619f75c7cd1d4a333086935f6fb410489"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/collection-manifest.json",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/collection-manifest.json",
+      "bytes": 41013,
+      "sha256": "c28b65e02ceea6ed110765b12bf3da090f015f68358325ac09d884099ba4d72c"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/comparisons.docx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/comparisons.docx",
+      "bytes": 428785,
+      "sha256": "00b09fd37f5cc8b71b415802be92b2321f4b9c9efa2cb1507d0f6abb39002095"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/comparisons.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/comparisons.html",
+      "bytes": 1636436,
+      "sha256": "6efe764fad74f09140c63ce89820738156c9f85d029b9ae152954bab3d8ef961"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/comparisons.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/comparisons.pdf",
+      "bytes": 5513720,
+      "sha256": "444af6a82eedb738e2a335e7fc9912e003449f8f50c21e87494bb4b520eedbeb"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/concepts-01.docx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/concepts-01.docx",
+      "bytes": 131865,
+      "sha256": "e863e7db5c6f2a7ce21446f3eb8eef2dfb5235249137139ed58dd0d42833a212"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/concepts-01.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/concepts-01.html",
+      "bytes": 360997,
+      "sha256": "f8e0039e71f6897ed2f8b5607e3c15989363f527346dd2c2ba32f6aea784c0a0"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/concepts-01.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/concepts-01.pdf",
+      "bytes": 928438,
+      "sha256": "1b7566962022ad6dd442014b4a265e77f95c247de36132c2f2ec60f29245c7ff"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/concepts-02.docx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/concepts-02.docx",
+      "bytes": 136757,
+      "sha256": "31c2fe5188485487888bc6daf1b2d2e8964fd6d865f6d5ceb916801204297719"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/concepts-02.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/concepts-02.html",
+      "bytes": 341646,
+      "sha256": "401d44e35d303668876b5b33ed1b0045a6a6336173ed252cfa962128e015a6ae"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/concepts-02.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/concepts-02.pdf",
+      "bytes": 894789,
+      "sha256": "10c97926ce8574484c008fa2b869da1765ece5df78abde58abd2e0d7eed0a03a"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/concepts-03.docx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/concepts-03.docx",
+      "bytes": 118857,
+      "sha256": "c0f3175ddccd36cb1ec6b1da1809e85de52cf4f4e8630eae609e84d21137b90c"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/concepts-03.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/concepts-03.html",
+      "bytes": 279085,
+      "sha256": "ab98b550fb28b7a08cba8630d6dfeb5e7817de1d3e5df2c6958a2f46d5c3d637"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/concepts-03.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/concepts-03.pdf",
+      "bytes": 732361,
+      "sha256": "e7bf1070a9f4190028a03f3c3a95c31f0e65c806e9b5c22538ea2dbf98e6bc84"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/diplomatic-rendering.json",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/diplomatic-rendering.json",
+      "bytes": 25341,
+      "sha256": "4c33317822f4559f8e1b5d445355e91da7fea309f0ab62c6a9a52fc5b2290eb6"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/editorial-reference.docx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/editorial-reference.docx",
+      "bytes": 141136,
+      "sha256": "e0de9541c3846de412b0c58d6ac2f12570961231a112554a1b4cbb28d5b7ba5c"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/editorial-reference.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/editorial-reference.html",
+      "bytes": 601015,
+      "sha256": "94e5a5c3c6e4ef5236a48340bf5ab71d6df0c12747bcc854add9110e03546f54"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/editorial-reference.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/editorial-reference.pdf",
+      "bytes": 2012431,
+      "sha256": "b0521105c5f37ffd719eb9476816b89f5079907c44db0f037ca580744cc8cfbf"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/foundations-teacher.docx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/foundations-teacher.docx",
+      "bytes": 119625,
+      "sha256": "81e3ef8aa42c258e9417e3ff840e29be076db2c70aa12fc3eb3612a7d9f5834a"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/foundations-teacher.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/foundations-teacher.html",
+      "bytes": 252266,
+      "sha256": "875c9cf05ff51bedf0aac00a7b441f68a13475e929b99260b7c40b1e9fed96c7"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/foundations-teacher.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/foundations-teacher.pdf",
+      "bytes": 621897,
+      "sha256": "a1692b829055734c2251f2ce38ece6f579f28c3acb23d2f7fbedfa7145c23459"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/foundations-workbook.docx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/foundations-workbook.docx",
+      "bytes": 113407,
+      "sha256": "5f109e778d6f81877b33cfda46180444c136331c33b13e67b92b8ba6919bf284"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/foundations-workbook.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/foundations-workbook.html",
+      "bytes": 235397,
+      "sha256": "5ef49fd4f6593ea8fcd116fdd4353f955cdd7434257c1f6cc69d009951818446"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/foundations-workbook.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/foundations-workbook.pdf",
+      "bytes": 598742,
+      "sha256": "ede318f2258043cbe50e259baf40a42a8c752b0daf204791cdc8dc5562622873"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/in-depth-teacher.docx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/in-depth-teacher.docx",
+      "bytes": 169902,
+      "sha256": "3d5fc6e5d20cacbafe601630041dbefecb1099830fce396fb23ffa1ff65d5579"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/in-depth-teacher.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/in-depth-teacher.html",
+      "bytes": 421833,
+      "sha256": "f87acd7024e8bab3e39da67f3446ea0c14a035e489257c087d6c08b39e586c1b"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/in-depth-teacher.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/in-depth-teacher.pdf",
+      "bytes": 909457,
+      "sha256": "d387cf3c99307fa0120ee6080a7a22aed6e6619e5cfcd0bb870c825cadc620ca"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/in-depth-workbook.docx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/in-depth-workbook.docx",
+      "bytes": 160104,
+      "sha256": "04b5c6d36b099c5bebe8c194b9fa8379940beed66df2121b5ee053baf17ccc17"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/in-depth-workbook.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/in-depth-workbook.html",
+      "bytes": 393808,
+      "sha256": "d0738149e7b1af898ff403bf946e098b0599b35fcecafd3222c152ab1b6cffe9"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/in-depth-workbook.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/in-depth-workbook.pdf",
+      "bytes": 871197,
+      "sha256": "b51d914afc4437d3df5b8f5c5de34d955a795e7b779f85e59c5d383d5ff17a6a"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/index.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/index.html",
+      "bytes": 20677,
+      "sha256": "888808236330d40c37fd50e67eaa4a196e4af1cd1dd72a24a6cea04c1bc6247b"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-closer-study-01.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-closer-study-01.html",
+      "bytes": 20774,
+      "sha256": "e3717420c40d1ea6f2a3a3dc9c29f2a0669422d286ebc62772c87b25dd15547e"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-closer-study-01.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-closer-study-01.pdf",
+      "bytes": 104595,
+      "sha256": "ff336c049f4fdb8d8d8ac330754d9a19e795446f0c2e18a3a172ee4cec9c900e"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-closer-study-01.pptx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-closer-study-01.pptx",
+      "bytes": 73588,
+      "sha256": "70d2ef13639d81a707f66b03c10f1adb0f96d89d7ff03859845556d1851dec29"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-closer-study-02.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-closer-study-02.html",
+      "bytes": 24351,
+      "sha256": "47cb7acbfdc2271a5b971ad4698098b714f1889b3ad4149814aef85a5ebb6b88"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-closer-study-02.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-closer-study-02.pdf",
+      "bytes": 80440,
+      "sha256": "5f182fafe6db9569e4a8ef9cab9cec7f37325ededf2b849b96bad8ae67aea458"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-closer-study-02.pptx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-closer-study-02.pptx",
+      "bytes": 71961,
+      "sha256": "e5a945935b4fb7235c908affb2887c32b575f11453585ab08881f7cd506d12fe"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-closer-study-03.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-closer-study-03.html",
+      "bytes": 19511,
+      "sha256": "56b910444ec614ae36b539c08c6b1e31689ed64ae16db2ecdcc4d218e1ea1645"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-closer-study-03.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-closer-study-03.pdf",
+      "bytes": 74358,
+      "sha256": "3bd298725ff9b5e2aced5fc5a27ec1a28b23c87e60aad79b4294df40b33b5490"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-closer-study-03.pptx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-closer-study-03.pptx",
+      "bytes": 62700,
+      "sha256": "9ac27f83372b5fef2dd585fa25adf3e848ec6fb6b90572d773c2c5e5dff4218c"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-closer-study-04.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-closer-study-04.html",
+      "bytes": 17712,
+      "sha256": "3c3b3aae9044b7512b0204bcc6b6df264d7cf384786a8150d900b89568682812"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-closer-study-04.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-closer-study-04.pdf",
+      "bytes": 75493,
+      "sha256": "bc7d9eb91b66c25f49fdd75e726f2ef91154dd797b1a99f5d033820f36bf9ac3"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-closer-study-04.pptx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-closer-study-04.pptx",
+      "bytes": 62542,
+      "sha256": "35fbf71305c7a582303ee739ed7af5a12646c53cd38cf6e01430ff07747d2f93"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-closer-study-05.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-closer-study-05.html",
+      "bytes": 17142,
+      "sha256": "3933c92b745422a5aa8961b62ed577e7fe4349295f742f3140d965d43d116b56"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-closer-study-05.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-closer-study-05.pdf",
+      "bytes": 72006,
+      "sha256": "6804f594268aa0151c6a75c84498e9fa8bfc3b1acbcbadcfc67b4b1e79f94fd7"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-closer-study-05.pptx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-closer-study-05.pptx",
+      "bytes": 61579,
+      "sha256": "05f9f860963bb152adc3d9ef7dc850198e6848af3a0947f84d7b51f91c4a5ece"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-closer-study-06.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-closer-study-06.html",
+      "bytes": 17547,
+      "sha256": "7fbddbb7343e463edfb35b706fa206a467443cce1918269f071fcbde6320e007"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-closer-study-06.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-closer-study-06.pdf",
+      "bytes": 69755,
+      "sha256": "d58651b78b5ebe6a27c04d46745fb8e80a5608d16c33db228c31f13ce3d10053"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-closer-study-06.pptx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-closer-study-06.pptx",
+      "bytes": 58246,
+      "sha256": "d9c422a2d214ba1982d497e6387b68af48053565ec3291636526c7292e0578e2"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-closer-study-07.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-closer-study-07.html",
+      "bytes": 14671,
+      "sha256": "9652d77b422192c7712846114deee6ba230d4b58c111ee7c9bdb3602359878fb"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-closer-study-07.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-closer-study-07.pdf",
+      "bytes": 68257,
+      "sha256": "79be4682c36a847d39be5dc4ec81bc82c69aab5acbf29876560d12feae76eda1"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-closer-study-07.pptx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-closer-study-07.pptx",
+      "bytes": 53958,
+      "sha256": "11ddb7013afc2d74848cd1e374b3cb67cfb7f595853596176f0b6c929bc9683f"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-closer-study-08.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-closer-study-08.html",
+      "bytes": 18695,
+      "sha256": "54f139e3cc2a711ef8320e696d099fcc120ca90f8a43dfe9ad2ff4c12909e52e"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-closer-study-08.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-closer-study-08.pdf",
+      "bytes": 69810,
+      "sha256": "d387ea08df4aaf891de0a1b70c4c669cec617a6d2261abda333e16a1643fb273"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-closer-study-08.pptx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-closer-study-08.pptx",
+      "bytes": 59895,
+      "sha256": "2a501b490dd08ae884f185d3a29463f55d7e45e7913f7c1c8bcd8c7b4b7718d0"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-closer-study-09.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-closer-study-09.html",
+      "bytes": 15319,
+      "sha256": "607252c1466ade2332e3499fb7d3c956b8a66d6a6e0a173f87359eccf0f2b919"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-closer-study-09.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-closer-study-09.pdf",
+      "bytes": 70193,
+      "sha256": "2a1c5fb2b3230f5f27f06b743a4a0898ee1a50452b3bf615d925503ee37dd44b"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-closer-study-09.pptx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-closer-study-09.pptx",
+      "bytes": 57367,
+      "sha256": "e23f2121f1d25a5d1a741317d33f5f00a8410838515ac1f079e0d9824f7ccc01"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-closer-study-10.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-closer-study-10.html",
+      "bytes": 15194,
+      "sha256": "3144f2e336559b43ab12690d5fa2579f733cb07f1cf719e2a5cfd9a10768d57e"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-closer-study-10.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-closer-study-10.pdf",
+      "bytes": 69780,
+      "sha256": "b5b7c843142632c0011aafc58825a1f3095ed2401b176eb9025dd96589078f40"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-closer-study-10.pptx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-closer-study-10.pptx",
+      "bytes": 56592,
+      "sha256": "308d9bda1fa4c29a98fe11ab49bba18943882cf230a66c42d7a67652665a8982"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-closer-study-11.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-closer-study-11.html",
+      "bytes": 15282,
+      "sha256": "90d2f1729466badea2eb109254cd2ebd8d92793691a4812b5fdd07c8899585f6"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-closer-study-11.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-closer-study-11.pdf",
+      "bytes": 69242,
+      "sha256": "da0da3d247e8840fa4a21917bab5fca6d072313bb8eb7836702eb6367a847656"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-closer-study-11.pptx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-closer-study-11.pptx",
+      "bytes": 53731,
+      "sha256": "ecfaf381e76c90da2afb1fb1a9f78582a52d14278d09ab2b21554176d9c982d8"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-closer-study-12.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-closer-study-12.html",
+      "bytes": 15696,
+      "sha256": "0f827372f5a079817346f7b3984a7cb5f129b8238be85eef99614f948a7ef061"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-closer-study-12.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-closer-study-12.pdf",
+      "bytes": 69090,
+      "sha256": "be753bcba0db649765cea6ab6db7caf7d076755fdae8da43cb5bc888d1be665c"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-closer-study-12.pptx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-closer-study-12.pptx",
+      "bytes": 57654,
+      "sha256": "559ebc363097f0c8a5b639d36be502c04f38841bb1283f6c74598e322164592b"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-closer-study-13.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-closer-study-13.html",
+      "bytes": 15306,
+      "sha256": "808d3916f8ccbe84af6d8838708d78e23954b37c1e38357b2d9f04c5ea6f0c26"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-closer-study-13.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-closer-study-13.pdf",
+      "bytes": 67157,
+      "sha256": "24a482cac9ce4f824523135fd0fbabd7da19a1ac5172561c5492594175e4b26e"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-closer-study-13.pptx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-closer-study-13.pptx",
+      "bytes": 53675,
+      "sha256": "08f95537ac79facc1cef0ff7833a3d06c39c1c574b390da6ed8c4b36347e2896"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-closer-study-14.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-closer-study-14.html",
+      "bytes": 21537,
+      "sha256": "fb90243727097b396f068a5e9e076390cd5e550d175f188146b46b858def1910"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-closer-study-14.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-closer-study-14.pdf",
+      "bytes": 102194,
+      "sha256": "843bbb1b4b9c54e246f052fe63aa88d938ecb11e40753a94978fa735defe5cd0"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-closer-study-14.pptx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-closer-study-14.pptx",
+      "bytes": 71285,
+      "sha256": "e17a964e750d1f0e65db46c6ac803f663c9c096d99fc82c9b313d04909fa3c36"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-closer-study-15.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-closer-study-15.html",
+      "bytes": 14177,
+      "sha256": "2b51d493609c05c5678c46d13c645e31a4c032bce7e21201bc826e6aca21b5f3"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-closer-study-15.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-closer-study-15.pdf",
+      "bytes": 66713,
+      "sha256": "df52e196acb955eab73232135df107af1640075d9483a35f4d41b938f9b6819e"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-closer-study-15.pptx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-closer-study-15.pptx",
+      "bytes": 57492,
+      "sha256": "c1be130e01f34d74a76143a6ba76022f6f0547fa646ec02aacf640b52bed59f0"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-closer-study-16.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-closer-study-16.html",
+      "bytes": 14556,
+      "sha256": "454399167c1b64951469bee4727d8c8f86d737a222fbe6507d5befcf135ef094"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-closer-study-16.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-closer-study-16.pdf",
+      "bytes": 69644,
+      "sha256": "8bae0e0910b72fdb2c211856b673f6e522b2c2db38f3ce7cdf4d9ec7ac0412b4"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-closer-study-16.pptx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-closer-study-16.pptx",
+      "bytes": 53573,
+      "sha256": "9bca2ffb5a4df886bd11133a36bae007b6a7a4723b9568419783177cdedff816"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-closer-study-17.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-closer-study-17.html",
+      "bytes": 14905,
+      "sha256": "24ae9fa51daf3149d5b555c029d2a0b63f648d96faa3146c7f48d5cfd9c8aeb7"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-closer-study-17.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-closer-study-17.pdf",
+      "bytes": 66665,
+      "sha256": "5e97ca8bc716ae3c1b14e171c19d706c05a943021ce55149e2a69483130f81ae"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-closer-study-17.pptx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-closer-study-17.pptx",
+      "bytes": 53734,
+      "sha256": "82ca64733c670373aa971c43c219a0165fa4d02b6bc4871cc93b10922d642faf"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-closer-study-18.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-closer-study-18.html",
+      "bytes": 15446,
+      "sha256": "809b93dc348c9abdefe260c4e66a692ce859db93f1a8b9282382a62c130f4100"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-closer-study-18.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-closer-study-18.pdf",
+      "bytes": 68031,
+      "sha256": "8d7f65732792e95d8581da3aac96d2fe1c0441c82f928cab2d99166ff1d1c9df"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-closer-study-18.pptx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-closer-study-18.pptx",
+      "bytes": 53600,
+      "sha256": "6c7436ad70b86e959d3e8a497cf94be1f85352668ceac8b6c5c320ae65016107"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-foundations-01.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-foundations-01.html",
+      "bytes": 18914,
+      "sha256": "7f1126bb8500ed4b523178c38128422a736422d7883dd37a83b7246a853c21cd"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-foundations-01.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-foundations-01.pdf",
+      "bytes": 103181,
+      "sha256": "6058d0e02083bcc954d0802b75830aaed9cdccfe5e25d010172667df897c991c"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-foundations-01.pptx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-foundations-01.pptx",
+      "bytes": 69474,
+      "sha256": "e9cfcba6f575101a3d07bfacedf95395a7c38d5662c4c9cc76cdfefc77137d66"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-foundations-02.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-foundations-02.html",
+      "bytes": 21026,
+      "sha256": "77e42d46eeff12679f6f1d5e564e3111bfe0656424dba34a1dc1c64d895baa57"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-foundations-02.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-foundations-02.pdf",
+      "bytes": 91169,
+      "sha256": "56a6da4571b649123bfbec9fd05fa9250ddb35435a9089ee93bbc7649e0e3314"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-foundations-02.pptx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-foundations-02.pptx",
+      "bytes": 62938,
+      "sha256": "076f09bc8516a57a3cee6947f5c3340526fffa9de3853c4a6e7b49478945e463"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-foundations-03.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-foundations-03.html",
+      "bytes": 24733,
+      "sha256": "6229eaee48f9ecd156b97cf91b54f600d012cece14774dcadf9e01aae04d513d"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-foundations-03.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-foundations-03.pdf",
+      "bytes": 75731,
+      "sha256": "d4e1351547122497ca5d7fe11ad4dc3919948c8a2930c6bbc9232604110ca2c4"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-foundations-03.pptx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-foundations-03.pptx",
+      "bytes": 70622,
+      "sha256": "1ee527c040387daa50cf26100ef9b370b921c0bab5d06c20444cff69263700a0"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-foundations-04.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-foundations-04.html",
+      "bytes": 15598,
+      "sha256": "44fcd409ae47e252ebff835f87d176ac09bcb81d92061dbd707978255eff16ed"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-foundations-04.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-foundations-04.pdf",
+      "bytes": 68674,
+      "sha256": "55121967323625466e73d51ada1b56b8d6bfc29ea16f14cc1d41031debdba92c"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-foundations-04.pptx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-foundations-04.pptx",
+      "bytes": 53897,
+      "sha256": "632909ee8b1a88f92e2e39e81d7be7c331128b8be004abcef5e0a6ae43fe684c"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-foundations-05.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-foundations-05.html",
+      "bytes": 18008,
+      "sha256": "49e9f98f2806bc93d0e7595d5ebbe6fb797f8868cef07d62a518a6fffad804dc"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-foundations-05.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-foundations-05.pdf",
+      "bytes": 68400,
+      "sha256": "f203457fbf1f455282290dcfbf5c1b84ca87d7008dd6ef818f82fdc091a54fd7"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-foundations-05.pptx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-foundations-05.pptx",
+      "bytes": 57725,
+      "sha256": "0780ee53495322b6dd7b1fa0c4da9249e51f9c0c4f9db1d8ebea78ef7ffc4a06"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-foundations-06.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-foundations-06.html",
+      "bytes": 16938,
+      "sha256": "30cf682245774d58d02dd5c9dae087c44af4ca106d078d47712525013bb0de75"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-foundations-06.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-foundations-06.pdf",
+      "bytes": 71145,
+      "sha256": "800cd34a1359d817a89aff834324451c062fff2a15ac10d397ab34b0b299390b"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-foundations-06.pptx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-foundations-06.pptx",
+      "bytes": 57187,
+      "sha256": "d70841595b800c7427bd9307045ca9e6d60d9f29c576ce66a5b2eab6f5f0f21c"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-foundations-07.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-foundations-07.html",
+      "bytes": 15851,
+      "sha256": "d1417ad99de7cd8630b05b0df39576c220fb5e0b732bbc9e1f4abd0cd5aaa083"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-foundations-07.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-foundations-07.pdf",
+      "bytes": 71195,
+      "sha256": "7037a7f725b97777b49bf21aeac293a918ab85f372e3846310f5b36b183adcb3"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-foundations-07.pptx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-foundations-07.pptx",
+      "bytes": 58057,
+      "sha256": "55fa971e38fd8ce405ecd67f5df66f70b6f8e32070ffea120134f599e7098723"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-foundations-08.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-foundations-08.html",
+      "bytes": 13654,
+      "sha256": "b8ed4fae0e61e2442604944099287f76f715bda105a4b02c22d03c22f411138f"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-foundations-08.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-foundations-08.pdf",
+      "bytes": 66210,
+      "sha256": "0e1f3958d0e8d094c5af390da3691cd9974c7e3e22f13f1f32b9544074e09882"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-foundations-08.pptx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-foundations-08.pptx",
+      "bytes": 52351,
+      "sha256": "e0fa2099d91f1b744810bfb26e761b34be782eade55415fab6b698c5af0967f7"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-foundations-09.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-foundations-09.html",
+      "bytes": 15665,
+      "sha256": "459206ef32eea9fa0d4f5a032b236540292bae10fe9e820c72510b5d783b6be2"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-foundations-09.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-foundations-09.pdf",
+      "bytes": 59751,
+      "sha256": "9f2d8b0ce69c7466741a91a4b12f426b7cc6fa428ec546671f84af4e44ba8fd5"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-foundations-09.pptx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-foundations-09.pptx",
+      "bytes": 52897,
+      "sha256": "7f8cf058ce3457aefa60034b4b4e19586fb3b23edccd5df9c4c63404c5576720"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-foundations-10.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-foundations-10.html",
+      "bytes": 21738,
+      "sha256": "014ff6435efb8451af96c2562f1d80c0fde10ecb5b2ceb11f46cee49274835ad"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-foundations-10.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-foundations-10.pdf",
+      "bytes": 111113,
+      "sha256": "36f90a7d4af6b070f9418c99d3d990eaeff98032b312ec61a4034e50b940ddfa"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-foundations-10.pptx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-foundations-10.pptx",
+      "bytes": 73807,
+      "sha256": "4d5a78ce74ee2a29adbd713eb84a7d13b461aec2bcacfa54faa56a3e800245a1"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-foundations-11.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-foundations-11.html",
+      "bytes": 18996,
+      "sha256": "e695f65053d4619100dcdcb72911ed9537b98d5e74b2f2b44bfd10df43d669f8"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-foundations-11.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-foundations-11.pdf",
+      "bytes": 73779,
+      "sha256": "e387672147291b306cffc8cef5bb640846011bfb8b903641b7c8a463f69872e1"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-foundations-11.pptx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-foundations-11.pptx",
+      "bytes": 64611,
+      "sha256": "a1edada3eab4fc8ba2da6d6e0e7e249845b62d5d2a5337bd5c25c4040fc75dde"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-foundations-12.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-foundations-12.html",
+      "bytes": 18059,
+      "sha256": "fcef9aae583347d526272ffdad523b4c92b79010793768569a35a7cefca67ec4"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-foundations-12.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-foundations-12.pdf",
+      "bytes": 69984,
+      "sha256": "cc6016876ad7d156c79ff22cccb79daeaaa9c7de4f29aa5d3ddc05bb665d430f"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-foundations-12.pptx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-foundations-12.pptx",
+      "bytes": 58768,
+      "sha256": "6c032ce9e9d9e2826ccfe6299b6fedc8782d9cc8af73ba641f3cfda758c34262"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-in-depth-01.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-in-depth-01.html",
+      "bytes": 18538,
+      "sha256": "d5eccfd6ce2ae56fb5c720536247cd42612a20266264b98266307a112978786e"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-in-depth-01.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-in-depth-01.pdf",
+      "bytes": 98000,
+      "sha256": "1668586f009e3081541145d01d7f32d4db002d2b2de6b30c7f571a12bb056cdb"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-in-depth-01.pptx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-in-depth-01.pptx",
+      "bytes": 63742,
+      "sha256": "f1d3fb11eb6ddf3ebe7bfbc7709979ddc8c6dbc1b33e35dab4cc8042badc17d8"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-in-depth-02.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-in-depth-02.html",
+      "bytes": 19782,
+      "sha256": "25c31b52df90a64a894461af66bb376ad15386ac818894e006039431dad28c68"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-in-depth-02.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-in-depth-02.pdf",
+      "bytes": 62683,
+      "sha256": "8dd62f225e39929c781d645585dcc71bcf25f1cb51a4c48666ddb00b4522817b"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-in-depth-02.pptx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-in-depth-02.pptx",
+      "bytes": 61071,
+      "sha256": "78f5155bf2e8addf9f44bdc12bbab4b9a540939d8b17c607b199e3ab77f138c6"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-in-depth-03.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-in-depth-03.html",
+      "bytes": 20358,
+      "sha256": "ce647c5c95729062247f148842db557b5b455c74e2a492738c834aaec2c75140"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-in-depth-03.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-in-depth-03.pdf",
+      "bytes": 71037,
+      "sha256": "27b695c2ad403bb7d72d07f5256f347e819c853879c4260476e201bf85ac70af"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-in-depth-03.pptx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-in-depth-03.pptx",
+      "bytes": 61944,
+      "sha256": "e552b871409b174e0748004a58e56b201a3824af302f37a8fede198dda667f7c"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-in-depth-04.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-in-depth-04.html",
+      "bytes": 21390,
+      "sha256": "232510719b714d92e7ced4a21017c9a634d65f3a752e7c98e9bced88e95bdae9"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-in-depth-04.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-in-depth-04.pdf",
+      "bytes": 69201,
+      "sha256": "64af34a6ad13ae9cee009541f2b6e91653fa743d9f4c1f50d14635031e46ef15"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-in-depth-04.pptx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-in-depth-04.pptx",
+      "bytes": 60302,
+      "sha256": "eb8ade01401048bf6a43586a72a4cabf8b275e7cbde85fba26325f16a6d012f2"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-in-depth-05.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-in-depth-05.html",
+      "bytes": 13518,
+      "sha256": "fb5d588dd421c5e1bfef2adfc4fe83c7cf8a8060ece4be8134afbd0261e8180a"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-in-depth-05.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-in-depth-05.pdf",
+      "bytes": 67705,
+      "sha256": "cbe03df6544b20f014ea84817d525d4988d3f0ef7f0e7c30fe6be24d071127b6"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-in-depth-05.pptx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-in-depth-05.pptx",
+      "bytes": 53978,
+      "sha256": "05254dbbcc0f81b3ad40be4d2914b3c84075a34b652e7a4e7e5f395d484db333"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-in-depth-06.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-in-depth-06.html",
+      "bytes": 14773,
+      "sha256": "cafc0ff798b81fdb50bf5ab792850803678e0658ec3162501b71b67705127682"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-in-depth-06.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-in-depth-06.pdf",
+      "bytes": 69053,
+      "sha256": "4e8d0aee4181b9b5b96b9953639e0f77126a7f8fd8c4c43efd99b5f5657c0afa"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-in-depth-06.pptx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-in-depth-06.pptx",
+      "bytes": 59299,
+      "sha256": "74966f00020950cfdf679b43a8279b70d8feba21178e892368dd27b818909f9e"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-in-depth-07.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-in-depth-07.html",
+      "bytes": 13810,
+      "sha256": "87884e4500a0ec879b33b058c660fc84b1c965093521ee70b435837faabbe8c7"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-in-depth-07.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-in-depth-07.pdf",
+      "bytes": 68767,
+      "sha256": "18dc4127a6c7b93710e3d0d4578c7cc71acacabe118880e3eaf4745ccdce9dd2"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-in-depth-07.pptx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-in-depth-07.pptx",
+      "bytes": 54317,
+      "sha256": "09b84a79c55396881449d320c761f240fd4ed373c396610f7dfbeaa2e7c8f49c"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-in-depth-08.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-in-depth-08.html",
+      "bytes": 15330,
+      "sha256": "5144d65111cd6c9ec06da356d129ede66dd264c33693d7559af7b2a9f4bda40b"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-in-depth-08.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-in-depth-08.pdf",
+      "bytes": 58207,
+      "sha256": "25e44fe52cd8bdfdc7fc20b12b640ee3ad40e010858f0c8afe0d8107f822418e"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-in-depth-08.pptx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-in-depth-08.pptx",
+      "bytes": 54294,
+      "sha256": "2a479be01bd738cc3ae7381cff4a293147a390155025cf310c868a2e3f54bc56"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-in-depth-09.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-in-depth-09.html",
+      "bytes": 15034,
+      "sha256": "9e8b420cbe6aaaf87513d06023be0b93a06c1ab0388794f8ed504e8dfafc87b7"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-in-depth-09.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-in-depth-09.pdf",
+      "bytes": 67995,
+      "sha256": "dd079f03e7b2b1ae8d7ab4f8e87223ed7e4059072fb42dc32440dbac59d5eba9"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-in-depth-09.pptx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-in-depth-09.pptx",
+      "bytes": 54381,
+      "sha256": "9893b4103805d65d45fdfde04f57cb976b98414096d59a59ef0cbd2da9cc4a9d"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-in-depth-10.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-in-depth-10.html",
+      "bytes": 17141,
+      "sha256": "4c2aaf6f7b7416a00c86b2207d52082d97590f505964be20d4908f648bdcd4e2"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-in-depth-10.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-in-depth-10.pdf",
+      "bytes": 69193,
+      "sha256": "46a59cee98cdee3a95acde01938e46dae5c385471fede544181997542ea7e9d6"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-in-depth-10.pptx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-in-depth-10.pptx",
+      "bytes": 60576,
+      "sha256": "0caf672bc61887902d1e5f041f52e8d37ce5903127009b002c86f3b9946fe56e"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-in-depth-11.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-in-depth-11.html",
+      "bytes": 13828,
+      "sha256": "f7a282e3c0f71fd4278352ebfa549ccb39eb9f908c397375950cf8d9a915dde1"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-in-depth-11.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-in-depth-11.pdf",
+      "bytes": 68547,
+      "sha256": "1c8016c3d37bd65f43b8185bbc70b024ae539c928fe36d74f7a56fb23aeaa7ed"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-in-depth-11.pptx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-in-depth-11.pptx",
+      "bytes": 54891,
+      "sha256": "97fb979b3c515f2674c2d4e6a9f9191cd0a37165565e4559634270f56ddf4bea"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-in-depth-12.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-in-depth-12.html",
+      "bytes": 16387,
+      "sha256": "99a451d330c63b9e2da5d83e41ad60cdf2322c887a2b49b94909d3e617eaa621"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-in-depth-12.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-in-depth-12.pdf",
+      "bytes": 70705,
+      "sha256": "9fa71f70401cda6c49c813b154d96376f1117ae5b3a812f2b750dc0b86746a35"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-in-depth-12.pptx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-in-depth-12.pptx",
+      "bytes": 59403,
+      "sha256": "5693f9d7fa2b09705d630d0191af32824655477c6a89a9b2d8a617cc4ad83559"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-in-depth-13.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-in-depth-13.html",
+      "bytes": 14099,
+      "sha256": "5f472aa75740463bef7b17f9dee0f11e10c61d166296b26412e586e77bb0ffae"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-in-depth-13.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-in-depth-13.pdf",
+      "bytes": 63428,
+      "sha256": "c71435fe68d2b58283151e23459d2400b665b249808ed7bd8d3718a260643286"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-in-depth-13.pptx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-in-depth-13.pptx",
+      "bytes": 51320,
+      "sha256": "2d16c2455d72bc74f795909cded5379e1831cfb45d33700da3bf79dd6549bae8"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-in-depth-14.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-in-depth-14.html",
+      "bytes": 13095,
+      "sha256": "c5a30a6b62803307851e82d508aa5d29f441921002df949ce9573966dc3e7966"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-in-depth-14.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-in-depth-14.pdf",
+      "bytes": 68823,
+      "sha256": "12b379a2b4f779815f2b328e9af8da5a53b603eee5b85e448c2069e15707f49c"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-in-depth-14.pptx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-in-depth-14.pptx",
+      "bytes": 53620,
+      "sha256": "8c6852a1644541e2c8c768d31dff663900a052f5e7bee2be5775fb4067d8515e"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-in-depth-15.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-in-depth-15.html",
+      "bytes": 23540,
+      "sha256": "aca796a08d6aba3e9412facf162df1a8ccc87d5c4442362cd9423e71c245f097"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-in-depth-15.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-in-depth-15.pdf",
+      "bytes": 100248,
+      "sha256": "12249942f9a6d828ce753c3442687ca411bbefe869246142e16bc86c4ce391da"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-in-depth-15.pptx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-in-depth-15.pptx",
+      "bytes": 72378,
+      "sha256": "3de4ada23da1ea4aed30cede71e9cfb2407678e345d204f5dca4fcb7b486b446"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-in-depth-16.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-in-depth-16.html",
+      "bytes": 13871,
+      "sha256": "faa7f6f86bc139ac848d53ad57b929e25c9fe54810e23484bacbec818ee3438c"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-in-depth-16.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-in-depth-16.pdf",
+      "bytes": 66156,
+      "sha256": "820543ea8dd5c74b6f673d70a1cc500b7ef16abeceaf3439be3430fdb1e26b3c"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-in-depth-16.pptx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-in-depth-16.pptx",
+      "bytes": 53582,
+      "sha256": "991e90601186e32b36b2ae37267f2ac2416219b92ce1fd7f398d600afec288cb"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-in-depth-17.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-in-depth-17.html",
+      "bytes": 14150,
+      "sha256": "aff182cb9317a21eebb3b8df3bee5bd50e478d7fbcae904c218eca5cbe330b2a"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-in-depth-17.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-in-depth-17.pdf",
+      "bytes": 68809,
+      "sha256": "04058e634f11d405033c049f303671500b3bc703fc3b388613f73675f93cd633"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-in-depth-17.pptx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-in-depth-17.pptx",
+      "bytes": 53877,
+      "sha256": "29ce50710e367af6b9645637d956e5f0edab7bcab642b13345583d38eeb363f9"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-in-depth-18.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-in-depth-18.html",
+      "bytes": 18722,
+      "sha256": "f4586e7068624b493a9b6917cbb97184a8a574bb94c8f360cc306847061c1e52"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-in-depth-18.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-in-depth-18.pdf",
+      "bytes": 69630,
+      "sha256": "05f73b7e02ffeaf73748635f09bf8e0a7fd3f1eeb4dab062e085a14c5cd4a934"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/lesson-in-depth-18.pptx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/lesson-in-depth-18.pptx",
+      "bytes": 60213,
+      "sha256": "8aab9f25b1f040f6f449e4fbea47f3b910e0432450c6c05d597e18bfa10b019a"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/primary-reading.docx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/primary-reading.docx",
+      "bytes": 163230,
+      "sha256": "bc84e809d77cdf1f381684aa8365513d89e2aa6c70864839dd4bcd982d78ef3a"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/primary-reading.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/primary-reading.html",
+      "bytes": 431668,
+      "sha256": "0486097bf2a83736f97f80ee6e73e7173248a33e150cef764b9886d8d7dbecec"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/primary-reading.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/primary-reading.pdf",
+      "bytes": 963968,
+      "sha256": "fa23b3fe3e51d82ce92ada6176128ca158a5c3e9d7214f51553fa1d5f8dfcdc5"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/primary-sources-01.docx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/primary-sources-01.docx",
+      "bytes": 284097,
+      "sha256": "71bb5f50372432d291a878b36f9a941e8698084e322a2606d117c35ff85bec38"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/primary-sources-01.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/primary-sources-01.html",
+      "bytes": 1174470,
+      "sha256": "61a7434018ce6e59dc9b687c6aab65d85b576ffb42eff0fa2422b82e42d98ef5"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/primary-sources-01.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/primary-sources-01.pdf",
+      "bytes": 2687644,
+      "sha256": "63e24f27ce38ae171c834f4cc9e1c1be0c415be4f3e189ab7ae3a9cf21644964"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/primary-sources-02.docx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/primary-sources-02.docx",
+      "bytes": 228130,
+      "sha256": "af30511907d70531f45dd20f45468f8efaed2a56968b7dd363cffb592e961f02"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/primary-sources-02.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/primary-sources-02.html",
+      "bytes": 858649,
+      "sha256": "463e09e85f1d600a67c532c2c696ce9b73c03d0893f7c017cefbbe3b262ee138"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/primary-sources-02.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/primary-sources-02.pdf",
+      "bytes": 1962375,
+      "sha256": "1a8b0b7c981f6c5a0c1b29314d015d8f766c1ad19492b5b2fe7f186860cea2b0"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/primary-sources-03.docx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/primary-sources-03.docx",
+      "bytes": 215210,
+      "sha256": "e09fd6db7a7abe92d44d94d39c27cfee5300edede3b2e813601bfed2577318eb"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/primary-sources-03.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/primary-sources-03.html",
+      "bytes": 795143,
+      "sha256": "a2a70d2dfe0d99e29b43014712f693266b19aa99f279c937cf59baf0b0b7c95e"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/primary-sources-03.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/primary-sources-03.pdf",
+      "bytes": 1838607,
+      "sha256": "bf9ab41e91b083fc06adc11f7e4e72532791af9619d1c370a05b41a291660c9d"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/reading-advanced.docx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/reading-advanced.docx",
+      "bytes": 267520,
+      "sha256": "411e9ed8123d637d3b71bbedddb9262ebe7236231b9c889d26b77de88471c4d9"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/reading-advanced.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/reading-advanced.html",
+      "bytes": 765321,
+      "sha256": "f2cb3152da2d74f6834ec191ca11cc350d5c20370853ee4300753c51637ed071"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/reading-advanced.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/reading-advanced.pdf",
+      "bytes": 2489290,
+      "sha256": "8f1d7ab29930a473e423b8f7e94e811dc27bec179bb0bf74a3e6885d97113174"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/reading-beginner.docx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/reading-beginner.docx",
+      "bytes": 260855,
+      "sha256": "9b5cc82eff4d599796eb5d78d09b8bdbba8c4d7e4789ad3fd7efa628a726e553"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/reading-beginner.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/reading-beginner.html",
+      "bytes": 741360,
+      "sha256": "8adf5ca3b68f2db44dc6b6d074209842b79f451337c0f56206e652721ad0ed1a"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/reading-beginner.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/reading-beginner.pdf",
+      "bytes": 2411757,
+      "sha256": "b18a059f816d79aa7d8fd3ab109fc5440f17f335af7bcd22fc91608fd06779f9"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/reading-intermediate.docx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/reading-intermediate.docx",
+      "bytes": 264421,
+      "sha256": "b0d95252a2a07ec014ec087697088dfdf1e91233ea285b3e3f91d6a90099c9a8"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/reading-intermediate.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/reading-intermediate.html",
+      "bytes": 760033,
+      "sha256": "2d5b5f74aa38fc43052327a5368eff1f50af3e4dd32418cc44123b0f468785e5"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/reading-intermediate.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/reading-intermediate.pdf",
+      "bytes": 2466382,
+      "sha256": "7abf99ba86db5737b8f390e673611ef1c7a6bfc03c3cae22fc6910a4491d0c10"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/source-records.json",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/source-records.json",
+      "bytes": 23818944,
+      "sha256": "dd023d2d3bdcb86e44802b407bc6e3e056d4106b553541170d13bc811597f469"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/sources-01.docx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/sources-01.docx",
+      "bytes": 141067,
+      "sha256": "3c80a5a4dcb2d733e761a81417bc82baff7a3da05b2febd3056b40b95b7ce53d"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/sources-01.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/sources-01.html",
+      "bytes": 323970,
+      "sha256": "21bcf8067e72970668d54de1f5ce87bbb1fcad2134e54a7dd6fb472fb486f3db"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/sources-01.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/sources-01.pdf",
+      "bytes": 642713,
+      "sha256": "bb0b9b8f4bb8ea937f705721efea07f67aae7d9a7c7ceba8ae0d62060a5bc597"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/sources-02.docx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/sources-02.docx",
+      "bytes": 172141,
+      "sha256": "04ec641054b6e4a2a3c2851bfde5eb7ea91992ba516229b4ac8068975ac17b13"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/sources-02.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/sources-02.html",
+      "bytes": 414983,
+      "sha256": "287952b2ff654a99355da925cb433311a0428e6c05f275a4b0802cb2e658b080"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/sources-02.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/sources-02.pdf",
+      "bytes": 766202,
+      "sha256": "40908e469e1455f236f2b98288db1e1843bbe9abecab7368c639ad49770b0764"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/sources-03.docx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/sources-03.docx",
+      "bytes": 196463,
+      "sha256": "0489455dfc9fa413a48cc41e0caec5820f2fbe2f4b7cdfe15baa5a02b1342494"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/sources-03.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/sources-03.html",
+      "bytes": 541206,
+      "sha256": "351d4a2cb8e41be96688d25f521129e880ebda3ab81b680e6261b7af4025b8af"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/sources-03.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/sources-03.pdf",
+      "bytes": 819505,
+      "sha256": "61985d688c95ae53ffe72848447da0f0f84b5abc20765614eb65e94cabc85071"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/sources-04.docx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/sources-04.docx",
+      "bytes": 183548,
+      "sha256": "22a3decec85b3af9b971b29a69760b227c3452bf240d39aba0141bb05d04cf55"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/sources-04.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/sources-04.html",
+      "bytes": 505541,
+      "sha256": "6dea00f1388fe3fc6a44354190cbdf1233dcbe63ed71ce208416d0b9f2abdcdd"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/sources-04.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/sources-04.pdf",
+      "bytes": 701898,
+      "sha256": "8f8ba2376422d9a0915c98c4fa5945ac9d6c7bc0bac3c6c7f47e4f8a7c27e988"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/sources-05.docx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/sources-05.docx",
+      "bytes": 224231,
+      "sha256": "b2ca417c8f2d10ce50e55362f53a99d07b4cfaccabd6785927e45d16db7d1eae"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/sources-05.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/sources-05.html",
+      "bytes": 654549,
+      "sha256": "af291427061bc27de9c46af717c7c5b4dd17b5123a3975624f6646c23a1c3cdb"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/sources-05.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/sources-05.pdf",
+      "bytes": 930464,
+      "sha256": "6eaed256722471945597a8501b94cfb8f35c8ad936fd7bd07efaf25d31a55fda"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/sources-06.docx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/sources-06.docx",
+      "bytes": 144984,
+      "sha256": "b9a44817db1f5f99bbd2c0ffad8216ac7794bbae68daeff63605613c0404658f"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/sources-06.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/sources-06.html",
+      "bytes": 363671,
+      "sha256": "2b6e65b3610c88ef20156d6ae3a0cc21ba2bd513a63d58d3cf287f5c275e8009"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/sources-06.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/sources-06.pdf",
+      "bytes": 646421,
+      "sha256": "04ad4246eed3fd46d8823d9a833161aa58d2b0dde083fe5ceb9a9a71b646766f"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/sources-07.docx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/sources-07.docx",
+      "bytes": 59816,
+      "sha256": "b9df564737d7bd9f50ec0243b219499ed180c1e702b87cb84b9d81187b555713"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/sources-07.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/sources-07.html",
+      "bytes": 101942,
+      "sha256": "c3f5b5e849a1ee0eafb372590d90390bf6eaf54696d815f1c042b44b49abc446"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/sources-07.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/sources-07.pdf",
+      "bytes": 344506,
+      "sha256": "380395d233d47ac594b5a8148bc8a5cb67a8a8041287ad0e0d46195f4af102db"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/sources-08.docx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/sources-08.docx",
+      "bytes": 70504,
+      "sha256": "260a3e75d0e9f8bbbc6d7c50644c206f023dd2246a77deb28ea57fcf9b4f61dc"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/sources-08.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/sources-08.html",
+      "bytes": 139802,
+      "sha256": "3a8156b758d2f739a803b064d54a507e9a87506b0af2ef8b31e9971889436922"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/sources-08.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/sources-08.pdf",
+      "bytes": 417784,
+      "sha256": "c67243d1694c3a8811d6522d4037c4d9dadf2da47f8e5ee6694de52e70bb2a07"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/sources-09.docx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/sources-09.docx",
+      "bytes": 172332,
+      "sha256": "45df9db6d52c539570a3c8684bb3c2ca1f8dcf106bad90629adc8f9809aca6fc"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/sources-09.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/sources-09.html",
+      "bytes": 457413,
+      "sha256": "2bdb744ab2094bb1ee915f14ae78ad6fd680776611aea59da552fc7ddf0fba09"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/sources-09.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/sources-09.pdf",
+      "bytes": 973810,
+      "sha256": "dcbd8c482743ead3b13d6b157529cbf42ebfb270a6551833428f346e2f4711fc"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/sources-10.docx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/sources-10.docx",
+      "bytes": 169208,
+      "sha256": "b4d7cb8e35a28d36cfcbac237c27b3577904c73cffdd045a6a0e1697ff4c2f24"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/sources-10.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/sources-10.html",
+      "bytes": 416393,
+      "sha256": "d2521db57e4733a323e81d7a9b1294566b55292edb93531002f1375da6ffb563"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/sources-10.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/sources-10.pdf",
+      "bytes": 933099,
+      "sha256": "e693d7bb981e82dd53fdd987c46b3e08cbae360d9aa0eb68c1498a0830b2bc4e"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/sources-11.docx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/sources-11.docx",
+      "bytes": 188543,
+      "sha256": "e40275cba7fedb86d516a48eb6b9839d24eb24f6c3d4d7ec6e953ac1de4507b2"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/sources-11.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/sources-11.html",
+      "bytes": 501713,
+      "sha256": "c04240a7abbcbb77ad5dfa2c488a449c5b3597f60f5a881acf97f42ede24ee8b"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/sources-11.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/sources-11.pdf",
+      "bytes": 949280,
+      "sha256": "5b7c0985855e5f900f6040f12b7276fd17458263e1228f6d09c27a8ba99a6102"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/sources-12.docx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/sources-12.docx",
+      "bytes": 180251,
+      "sha256": "190f03d561e9fb488bab8d959198a5a947a98607a04bcda066cf843f67f4c35d"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/sources-12.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/sources-12.html",
+      "bytes": 467946,
+      "sha256": "24debf99da08d4f30c98dc2c4ca5731641adc5db1c636a99a75424ced2787b5a"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/sources-12.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/sources-12.pdf",
+      "bytes": 748508,
+      "sha256": "e12150707df8809b15e00b28ee596a7fd6c9d5fcc855a1a86620b862b4f9e6ff"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/sources-13.docx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/sources-13.docx",
+      "bytes": 135891,
+      "sha256": "b906778c16412d33782c541e9cf802df24c002a2b310fc69d4cdcd1035962a1d"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/sources-13.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/sources-13.html",
+      "bytes": 319989,
+      "sha256": "c045ae19f550f88ad7023b255e014029e1a28158942855646eac3a68dc45a46b"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/sources-13.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/sources-13.pdf",
+      "bytes": 785799,
+      "sha256": "2f85f74d77e379e54045311c6158a892ec4b2e70f087a5daeaacc519e93ac32d"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/sources-14.docx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/sources-14.docx",
+      "bytes": 114925,
+      "sha256": "ccf7b7f245db30a16a64a7b8be23ad3939c34d74753cfec89a9dbd8e806e4aa8"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/sources-14.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/sources-14.html",
+      "bytes": 255027,
+      "sha256": "303222b7e2ed04dc85254f2e353864334696800e3c17844e139c0cccf4d80171"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/sources-14.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/sources-14.pdf",
+      "bytes": 658410,
+      "sha256": "ecdbf633c85272df751968b2e50a39745fed7958a6a1d2a87e13a3a8c7460c17"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/sources-15.docx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/sources-15.docx",
+      "bytes": 73229,
+      "sha256": "3f681358021c41c44672d90ceabc0798bb79823a26a21d491654ee49ad7150ac"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/sources-15.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/sources-15.html",
+      "bytes": 113236,
+      "sha256": "321efc71d00a101d20e5506329b6c952e2c667a6b3248d68cde2973bcd3fed0a"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/sources-15.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/sources-15.pdf",
+      "bytes": 311663,
+      "sha256": "6355d58a185b0b479639c3054ad2839dec2f15ed1017dce7259fc95657a16a7f"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/supplied-witness.json",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/supplied-witness.json",
+      "bytes": 19666583,
+      "sha256": "6d6b329a6e7b47d15588941d588c0a98fa8bedeaff29260d48f582a3a18619bc"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/teaching-records.json",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/teaching-records.json",
+      "bytes": 2671277,
+      "sha256": "e2ceef7edb962683ae2e327595918366d62b37207f896e97a58c2091ce60d26f"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/walters-01.docx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/walters-01.docx",
+      "bytes": 338716,
+      "sha256": "62e5f254fad114ab8b1da555dd7b3fedd2a6ae1e1a866b59b14e2373dc8aafce"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/walters-01.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/walters-01.html",
+      "bytes": 1009504,
+      "sha256": "1d512f4ab6509777524b1ad535d280e059a20117775ae82fca18795cf2e8bad7"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/walters-01.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/walters-01.pdf",
+      "bytes": 1805705,
+      "sha256": "87b2cc9b95a467dedba4829e84c888b65d111fcbd407ba6e9dc8c48e397d2885"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/walters-02.docx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/walters-02.docx",
+      "bytes": 336418,
+      "sha256": "6ab729ff437cb4070889f90998da1ea6938b066222637b38585b595b26156e57"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/walters-02.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/walters-02.html",
+      "bytes": 991178,
+      "sha256": "b91f97b7f517deafa59e07cee3a4ed8d7de89f9efee1dd3c9e5aa6dcec4533b7"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/walters-02.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/walters-02.pdf",
+      "bytes": 1834479,
+      "sha256": "7db97fcef7628ecc920f2d587cef2ccadf9f965eb7fe098a99f40d0bede9aadf"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/walters-03.docx",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/walters-03.docx",
+      "bytes": 250068,
+      "sha256": "53ff5b72b4ef940f469073359546631193c7d47be62e42b0330bf7d3d8e9c33a"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/walters-03.html",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/walters-03.html",
+      "bytes": 822634,
+      "sha256": "1a48802bbc9d0b9b57d60b65c50343225c91d5ff4e6965043daba3c12513a9d6"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/walters-03.pdf",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/walters-03.pdf",
+      "bytes": 1701857,
+      "sha256": "93522ec31b74911cb8af69f4d277fb5f8f2bb2bfe6836ee7bd8458bcc96e0b32"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/offline-beginner-a13396d6c36c7e3c.zip",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/offline-beginner-a13396d6c36c7e3c.zip",
+      "bytes": 50952757,
+      "sha256": "3fc4db7c515b443ddbcd90fada3050001fa28a9ff680f2852aa100ee5a44f7d5",
+      "releaseUrl": "https://github.com/golanbenoni/shaar-hayichud-map/releases/download/readership-a13396d6c36c7e3c/offline-beginner-a13396d6c36c7e3c.zip"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/offline-intermediate-a13396d6c36c7e3c.zip",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/offline-intermediate-a13396d6c36c7e3c.zip",
+      "bytes": 50952758,
+      "sha256": "423ca346b47d4f952f0409d72a4cf985b086089f5c1f601f525fe18d2196f2dd",
+      "releaseUrl": "https://github.com/golanbenoni/shaar-hayichud-map/releases/download/readership-a13396d6c36c7e3c/offline-intermediate-a13396d6c36c7e3c.zip"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/offline-advanced-a13396d6c36c7e3c.zip",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/offline-advanced-a13396d6c36c7e3c.zip",
+      "bytes": 50952763,
+      "sha256": "933ea9a144d798fc76937eac60e915fde5f3aca0fe2fa8ff55aa8d8b97cd798b",
+      "releaseUrl": "https://github.com/golanbenoni/shaar-hayichud-map/releases/download/readership-a13396d6c36c7e3c/offline-advanced-a13396d6c36c7e3c.zip"
+    },
+    {
+      "file": "downloads/reading/a13396d6c36c7e3c/complete-companions-a13396d6c36c7e3c.zip",
+      "url": "https://www.benonionline.com/shaar-hayichud/downloads/reading/a13396d6c36c7e3c/complete-companions-a13396d6c36c7e3c.zip",
+      "bytes": 50952659,
+      "sha256": "a045b2d48ccaa55d1c159a38259f49a79afba4fd340363b6fd86cda9bac01f2a",
+      "releaseUrl": "https://github.com/golanbenoni/shaar-hayichud-map/releases/download/readership-a13396d6c36c7e3c/complete-companions-a13396d6c36c7e3c.zip"
+    }
+  ],
+  "previousPublication": {
+    "revision": "1cf27c2b0b26a1dd",
+    "manifestSha256": "92cf58db1321571dad9bce5fc97803bf7a2c5ebb1fd56fb0aca4a154931dada1"
+  },
+  "policy": "All mirror files are identified here. Five legacy canonical downloads remain unchanged. The focused native library uses versioned Benoni Online addresses; four complete offline archives use controlled redirects to the matching GitHub release. Earlier editions and the approved novel remain preserved."
 }
