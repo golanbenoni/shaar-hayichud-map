@@ -7,10 +7,84 @@ let sourceReturnFocus = null;
 let sourceFrames=[];
 let sourceHistoryHash=null;
 let sourceMetadataTypography=new Map();
+let sourceProjectCopies=new Map();
+const SOURCE_PROJECT_COPY_RULES=Object.freeze([
+ {
+  "kind": "concept",
+  "ownerId": "ch36-gathering-small-vav",
+  "fieldPath": [
+   "relatedConcepts",
+   0,
+   "explanation"
+  ],
+  "sourceTextSha256": "66203dda072c5914ead8df0367fc466e8caddbaf67f12d5235941ffcbef94a05",
+  "rawText": "Concentrating an influence is for the connective relation to a recipient;the function supports the symbol without independently proving it.",
+  "displayText": "Concentrating an influence is for the connective relation to a recipient; the function supports the symbol without independently proving it."
+ },
+ {
+  "kind": "source",
+  "ownerId": "middle-ab-160",
+  "fieldPath": [
+   "relation"
+  ],
+  "sourceTextSha256": "de1b11c4d7749656cb82271837925f224fc42d00a4e0c89d1dc0b7984d53e709",
+  "rawText": "Distinguishes the light invested in a vessel from the vessel own sustaining vitality and explains the source of the relevant Divine names.",
+  "displayText": "Distinguishes the light invested in a vessel from the vessel’s own sustaining vitality and explains the source of the relevant Divine names."
+ },
+ {
+  "kind": "source",
+  "ownerId": "middle-ab-1660",
+  "fieldPath": [
+   "scope"
+  ],
+  "sourceTextSha256": "65adfc3ccc887631fd9644ab64b749b941a2b3583be369292942165eb2400280",
+  "rawText": "Complete explanation of the singular covenant and its two suggested senses of middle, concluding with the reason Tiferet compassion escapes interruption. Ends before a distinct explanation of answering Kaddish with all ones power.",
+  "displayText": "Complete explanation of the singular covenant and its two suggested senses of middle, concluding with the reason Tiferet compassion escapes interruption. Ends before a distinct explanation of answering Kaddish with all one’s power."
+ },
+ {
+  "kind": "source",
+  "ownerId": "final-four-ch12-rashab5647-published-autograph-note",
+  "fieldPath": [
+   "editorialNotes",
+   1
+  ],
+  "sourceTextSha256": "3caf604c77ae4c40023ea58bdc323e343189103b1c3e8f11bc1c95a332bb49b6",
+  "rawText": "לה׳ is expanded as the discourse incipit להבין; שעה״י here identifies Shaar HaYichud: its chapter 12 supplies the same distinctive intellectual-light, recipient and concise-teaching argument. It is not silently identified with Tanya’s Shaar HaYichud VehaEmunah.",
+  "displayText": "לה׳ is expanded as the discourse incipit להבין. The abbreviation שעה״י here identifies Shaar HaYichud: its chapter 12 supplies the same distinctive intellectual-light, recipient and concise-teaching argument. It is not silently identified with Tanya’s Shaar HaYichud VehaEmunah."
+ }
+].map(item=>Object.freeze({...item,fieldPath:Object.freeze(item.fieldPath)})));
+function sourceProjectCopyKey(kind,id,path){return kind+'|'+id+'|'+JSON.stringify(path);}
+async function prepareSourceProjectCopies(){
+ const compiled=new Map();
+ for(const item of SOURCE_PROJECT_COPY_RULES){
+  const owner=item.kind==='source'?(D.sourceDiscussions?.items||[]).find(s=>s.id===item.ownerId):(D.conceptExpansion?.entries||[]).find(e=>e.conceptId===item.ownerId);
+  if(!owner)continue;
+  const raw=item.fieldPath.reduce((value,key)=>value?.[key],owner);
+  if(typeof raw!=='string'||raw!==item.rawText)throw new Error('A project display correction differs from this source edition.');
+  const digest=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(raw))),n=>n.toString(16).padStart(2,'0')).join('');
+  if(digest!==item.sourceTextSha256)throw new Error('A project display correction has a mismatched source identity.');
+  compiled.set(sourceProjectCopyKey(item.kind,item.ownerId,item.fieldPath),item);
+ }
+ sourceProjectCopies=compiled;
+}
+function sourceProjectCopyItems(kind,id){return SOURCE_PROJECT_COPY_RULES.filter(item=>item.kind===kind&&item.ownerId===id&&sourceProjectCopies.has(sourceProjectCopyKey(kind,id,item.fieldPath)));}
+function sourceProjectConceptView(entry){
+ if(!entry)return entry;
+ const items=sourceProjectCopyItems('concept',entry.conceptId);if(!items.length)return entry;
+ const view={...entry,relatedConcepts:[...entry.relatedConcepts]};
+ for(const item of items){
+  const [field,index,key]=item.fieldPath,raw=item.fieldPath.reduce((value,part)=>value?.[part],entry);
+  if(raw!==item.rawText)throw new Error('Project concept text changed after its display correction was checked.');
+  view[field][index]={...entry[field][index],[key]:item.displayText};
+ }
+ return view;
+}
+
 
 function sourceMetadataCharacters(text){return text.replace(/[\p{White_Space}\u001c-\u001f]/gu,'');}
 function sourceMetadataFieldAllowed(parts){return Array.isArray(parts)&&((parts.length===1&&['locatorEnglish','locatorHebrew','scope','status','relation'].includes(parts[0]))||(parts.length===2&&['editorialNotes','limitations'].includes(parts[0])&&Number.isInteger(parts[1])&&parts[1]>=0));}
 async function prepareSourceTypography(){
+ await prepareSourceProjectCopies();
  const compiled=new Map(),pack=D.reading?.metadataTypography;
  if(!pack){sourceMetadataTypography=compiled;return;}
  if(pack.schemaVersion!==1||!Array.isArray(pack.items))throw new Error('The source metadata display ledger is invalid.');
@@ -19,6 +93,7 @@ async function prepareSourceTypography(){
   const source=sourceDiscussionMap.get(item.sourceId),parts=item.fieldPath;
   if(!source||source.id!==item.sourceId||!sourceMetadataFieldAllowed(parts)||!/^metadata-spacing-[1-9]\d*$/.test(item.id||'')||identities.has(item.id))throw new Error('A source metadata correction is not an approved metadata field.');
   const value=parts.reduce((v,key)=>v?.[key],source),key=item.sourceId+'|'+JSON.stringify(parts);
+  if(sourceProjectCopies.has(sourceProjectCopyKey('source',item.sourceId,parts)))throw new Error('Two display policies target the same metadata field.');
   if(fields.has(key)||typeof value!=='string'||value!==item.originalText||typeof item.displayText!=='string'||item.displayText===value||sourceMetadataCharacters(value)!==sourceMetadataCharacters(item.displayText)||!/^([a-f0-9]{64})$/.test(item.sourceValueSha256||''))throw new Error('A source metadata correction does not conserve its original text.');
   const digest=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(value))),n=>n.toString(16).padStart(2,'0')).join('');
   if(digest!==item.sourceValueSha256)throw new Error('A source metadata correction differs from this source edition.');
@@ -27,11 +102,17 @@ async function prepareSourceTypography(){
  sourceMetadataTypography=compiled;
 }
 function sourceMetadataView(source){
- const items=sourceMetadataTypography.get(source.id);if(!items?.length)return source;
+ const items=sourceMetadataTypography.get(source.id)||[],projectItems=sourceProjectCopyItems('source',source.id);if(!items.length&&!projectItems.length)return source;
  const view={...source};
  for(const item of items){
   const [field,index]=item.fieldPath,value=item.fieldPath.reduce((v,key)=>v?.[key],source);
   if(value!==item.originalText)throw new Error('Source metadata changed after its display ledger was checked.');
+  if(item.fieldPath.length===1)view[field]=item.displayText;
+  else {if(view[field]===source[field])view[field]=[...source[field]];view[field][index]=item.displayText;}
+ }
+ for(const item of projectItems){
+  const [field,index]=item.fieldPath,value=item.fieldPath.reduce((v,key)=>v?.[key],source);
+  if(value!==item.rawText)throw new Error('Project source text changed after its display correction was checked.');
   if(item.fieldPath.length===1)view[field]=item.displayText;
   else {if(view[field]===source[field])view[field]=[...source[field]];view[field][index]=item.displayText;}
  }
@@ -151,9 +232,9 @@ function sourceDiscussionBody(source, anchorPrefix = 'discussion', options={}) {
     const header=`<p class="source-author">${E(source.authorName)}</p><p lang="he" dir="rtl">${E(source.workHebrew)} · ${E(readableCitationText(source.locatorHebrew))}</p><p>${E(readableCitationText(source.locatorEnglish))}</p>`;
     const context=`${statusText&&statusText!=='authorial text'?`<p class="scope-note">${E(readableCitationText(statusText))}</p>`:''}<p>${E(scopeText)}</p><p class="source-relation">${E(source.relation)}</p>${(source.editorialNotes||[]).map(n=>P(typeof n==='string'?n:n.text)).join('')}${(source.limitations||[]).map(n=>`<p class="scope-note">${E(n)}</p>`).join('')}`;
     const pairs=source.paragraphs.map((p,i)=>`<section class="source-pair" id="${E(anchorPrefix)}-${E(source.id)}-${E(p.id)}"><p class="small muted source-pair-label">Passage ${i+1}</p><div class="source-pair-text"><div lang="he" dir="rtl" class="hebrew">${E(p.hebrew)}</div><div lang="en" dir="ltr">${E(p.english)}</div></div></section>`).join('');
-    return `${header}<details class="source-editorial-context"><summary>Scope, relationship and source qualifications</summary>${context}</details><div class="source-alignment">${pairs}</div>${source.publicationAttribution?`<p class="source-provenance source-publication">${E(source.publicationAttribution)}</p>`:''}<p class="source-provenance"><a href="${E(source.url)}" target="_blank" rel="noopener">${E(source.witnessLabel||'Inspect the original Hebrew witness')}</a></p>`;
+    return `${header}<details class="source-editorial-context"><summary>About this passage</summary>${context}</details><div class="source-alignment">${pairs}</div>${source.publicationAttribution?`<p class="source-provenance source-publication">${E(source.publicationAttribution)}</p>`:''}<p class="source-provenance"><a href="${E(source.url)}" target="_blank" rel="noopener">${E(source.witnessLabel||'Open the original Hebrew')}</a></p>`;
   }
-  return `<p class="source-author">${E(source.authorName)}</p><p lang="he" dir="rtl">${E(source.workHebrew)} · ${E(readableCitationText(source.locatorHebrew))}</p><p>${E(readableCitationText(source.locatorEnglish))}</p>${statusText && statusText !== 'authorial text' ? `<p class="scope-note">${E(readableCitationText(statusText))}</p>` : ''}<p>${E(scopeText)}</p><p class="source-relation">${E(source.relation)}</p><div class="source-alignment">${source.paragraphs.map((p, i) => `<section class="source-pair" id="${E(anchorPrefix)}-${E(source.id)}-${E(p.id)}"><p class="small muted source-pair-label">Passage ${i + 1}</p><div class="source-pair-text"><div lang="he" dir="rtl" class="hebrew">${E(p.hebrew)}</div><div lang="en" dir="ltr">${E(p.english)}</div></div></section>`).join('')}</div>${(source.editorialNotes || []).length ? `<details class="source-editorial-context"><summary>Notes on this discussion</summary>${source.editorialNotes.map(n => `<p>${E(typeof n === 'string' ? n : n.text)}</p>`).join('')}</details>` : ''}${(source.limitations || []).map(n => `<p class="scope-note">${E(n)}</p>`).join('')}${source.publicationAttribution ? `<p class="source-provenance source-publication">${E(source.publicationAttribution)}</p>` : ''}<p class="source-provenance"><a href="${E(source.url)}" target="_blank" rel="noopener">${E(source.witnessLabel || 'Inspect the original Hebrew witness')}</a></p>`;
+  return `<p class="source-author">${E(source.authorName)}</p><p lang="he" dir="rtl">${E(source.workHebrew)} · ${E(readableCitationText(source.locatorHebrew))}</p><p>${E(readableCitationText(source.locatorEnglish))}</p>${statusText && statusText !== 'authorial text' ? `<p class="scope-note">${E(readableCitationText(statusText))}</p>` : ''}<p>${E(scopeText)}</p><p class="source-relation">${E(source.relation)}</p><div class="source-alignment">${source.paragraphs.map((p, i) => `<section class="source-pair" id="${E(anchorPrefix)}-${E(source.id)}-${E(p.id)}"><p class="small muted source-pair-label">Passage ${i + 1}</p><div class="source-pair-text"><div lang="he" dir="rtl" class="hebrew">${E(p.hebrew)}</div><div lang="en" dir="ltr">${E(p.english)}</div></div></section>`).join('')}</div>${(source.editorialNotes || []).length ? `<details class="source-editorial-context"><summary>Notes on this discussion</summary>${source.editorialNotes.map(n => `<p>${E(typeof n === 'string' ? n : n.text)}</p>`).join('')}</details>` : ''}${(source.limitations || []).map(n => `<p class="scope-note">${E(n)}</p>`).join('')}${source.publicationAttribution ? `<p class="source-provenance source-publication">${E(source.publicationAttribution)}</p>` : ''}<p class="source-provenance"><a href="${E(source.url)}" target="_blank" rel="noopener">${E(source.witnessLabel || 'Open the original Hebrew')}</a></p>`;
 }
 
 function openStudySource(title, body, trigger) {

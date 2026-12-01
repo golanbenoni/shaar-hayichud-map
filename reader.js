@@ -117,7 +117,7 @@ function readingLink(n,view,query=new URLSearchParams(),extra={}){
  return `translation/${n||'intro'}?${q}`;
 }
 function readingNavigation(n,view,query){return `<nav class="chapter-nav" aria-label="Sections">${n?link(readingLink(n-1,view,query,{paragraph:null,passage:null,explanation:null}),n===1?'Previous · Introduction':`Previous · Section ${n-1}`):'<span></span>'}${n<54?link(readingLink(n+1,view,query,{paragraph:null,passage:null,explanation:null}),`Next · Section ${n+1}`):link('translation','Contents')}</nav>`;}
-function readingArticle(pack,code){const article=pack.levels[code];return `<article class="reading-prose teaching-prose" aria-label="${READING_LABELS[code]} explanation"><p class="reading-credit">Project teaching · ${READING_LABELS[code]}</p>${article.sections.map(s=>`<section class="reading-teaching-section" id="${E(s.id)}" data-reading-section="${E(s.id)}" data-reading-anchor="${E(s.primaryAnchorId||(s.baseParagraphIds||[]).find(id=>Number(readingParagraphs.get(id)?.record.chapterNumber||0)===pack.chapterNumber)||'')}">${s.heading?`<h2>${E(s.heading)}</h2>`:''}${s.paragraphs.map(p=>`<p dir="auto">${E(p)}</p>`).join('')}</section>`).join('')}</article>`;}
+function readingArticle(pack,code){const article=pack.levels[code];return `<article class="reading-prose teaching-prose" aria-label="${READING_LABELS[code]} explanation"><p class="reading-credit">Study explanation · ${READING_LABELS[code]}</p>${article.sections.map(s=>`<section class="reading-teaching-section" id="${E(s.id)}" data-reading-section="${E(s.id)}" data-reading-anchor="${E(s.primaryAnchorId||(s.baseParagraphIds||[]).find(id=>Number(readingParagraphs.get(id)?.record.chapterNumber||0)===pack.chapterNumber)||'')}">${s.heading?`<h2>${E(s.heading)}</h2>`:''}${s.paragraphs.map(p=>`<p dir="auto">${E(p)}</p>`).join('')}</section>`).join('')}</article>`;}
 function readingPrimary(groups){return `<article class="reading-prose primary-prose" aria-label="The primary argument in English"><p class="reading-credit">Rabbi Dovber of Lubavitch · The Mitteler Rebbe<br><span>English translation; editorial additions available in help</span></p>${groups.map(g=>`<p class="reading-primary-group" data-reading-group="${E(g.id)}">${readingDisplayPieces(g).map(piece=>`${piece.before}<span id="${E(piece.id)}" data-reading-paragraph="${E(piece.id)}">${E(piece.text)}</span>`).join('')}</p>`).join('')}</article>`;}
 async function readingRead(n,query,view='text',scroll=true){
  const generation=++readingGeneration,descriptor=readingDescriptor(n);
@@ -188,16 +188,16 @@ function readingHelpContent(kind,trigger){
  const c=readingCurrent;if(!c)return;const s=c.helpSection,ids=c.helpBaseIds||[];
  if(kind==='primary'){
   const found=ids.map(id=>readingParagraphs.get(id)).filter(Boolean);
-  openStudySource('The primary text and editorial explanations',`<p>The original records remain unchanged. Square brackets identify editorial explanations; their complete sources are available below.</p>${found.length?found.map(x=>baseSourceParagraph(x.paragraph,x.record,false,'reading-help-')).join(''):'<p>Choose a passage in this section.</p>'}`,trigger);
+  openStudySource('The primary text and editorial explanations',`<p>Square brackets mark added explanations. Read their Hebrew and English sources below.</p>${found.length?found.map(x=>baseSourceParagraph(x.paragraph,x.record,false,'reading-help-')).join(''):'<p>Choose a passage in this section.</p>'}`,trigger);
  }else if(kind==='sources'){
   const sourceIds=[...new Set(s?.sourceDiscussionIds||[])];
-  openStudySource('Sources for this explanation',sourceIds.length?`<p>These sources support the current movement of the explanation. Their scope and qualifications belong to each discussion.</p><ul>${sourceIds.map(id=>{const d=discussionFor(id);return d?`<li>${sourceDiscussionButton(id,d.title)}</li>`:'';}).join('')}</ul>`:'<p>No separate source discussion is attached to this part of the project teaching. The primary passage remains available in help.</p>',trigger);
+  openStudySource('Sources for this explanation',sourceIds.length?`<p>Read these passages alongside the explanation. Each gives the author, work and relevant notes.</p><ul>${sourceIds.map(id=>{const d=discussionFor(id);return d?`<li>${sourceDiscussionButton(id,d.title)}</li>`:'';}).join('')}</ul>`:'<p>For this part, begin with the Hebrew text and English translation.</p>',trigger);
  }else if(kind==='commentary'){
   const base=new Set(ids),explicit=new Set(s?.manuscriptParagraphIds||[]),compIds=new Set(s?.comparisonIds||[]);
   const alignments=(D.commentary?.alignments||[]).filter(a=>(a.baseParagraphIds||[]).some(id=>base.has(id))||(a.manuscriptParagraphIds||[]).some(id=>explicit.has(id)));
   const comparisons=(D.commentary?.comparisons||[]).filter(a=>compIds.has(a.id)||(a.baseParagraphIds||[]).some(id=>base.has(id)));
   const relevant=commentaryForReading(()=>commentarySelection(alignments,comparisons,{title:'Additional commentary',paragraphIds:[...explicit],guidance:false}));
-  openStudySource('Walters and project comparisons',`${relevant||'<p>No passage-level alignment is recorded here.</p>'}<p><button class="button secondary" data-reading-help-kind="manuscript">Read Walters’s complete section here</button></p>`,trigger);
+  openStudySource('Walters and comparison notes',`${relevant||'<p>Read Walters’s complete discussion of this section below.</p>'}<p><button class="button secondary" data-reading-help-kind="manuscript">Read Walters’s complete section here</button></p>`,trigger);
  }else if(kind==='manuscript'){
   readingOpenManuscript(String(c.n),new URLSearchParams(),trigger);
  }else if(kind==='reading-notes'){
@@ -215,7 +215,7 @@ function readingOpenManuscript(id,query,trigger){
  const exact=commentaryUnitMap.get(id),units=exact?[exact]:commentaryUnitsForChapter(commentaryChapter(id));
  const paragraphs=(D.commentary?.paragraphs||[]).filter(p=>units.some(u=>u.id===p.unitId)),retained=commentaryRetainedContext(paragraphs),prefix='reading-manuscript-'+(++commentaryRenderSequence);
  const comparisons=(D.commentary?.comparisons||[]).filter(c=>c.id===query.get('comparison'));
- openStudySource('Walters · supplied manuscript',`<p class="commentary-credit">${E(commentaryAuthor())}</p><p>Supplied wording, notes and unfinished passages are preserved. The manuscript has its own voice, distinct from the primary text and project teaching.</p>${commentaryForReading(()=>comparisons.map(c=>commentaryComparison(c,prefix)).join('')+paragraphs.map(p=>commentaryParagraph(p,prefix,false,retained)).join(''))}`,trigger);
+ openStudySource('Walters · supplied manuscript',`<p class="commentary-credit">${E(commentaryAuthor())}</p><p>Read Benyomin Walters’s commentary with its original notes. Unfinished wording is marked where it occurs.${commentaryWitnessLimitation()?` ${E(commentaryWitnessLimitation())}`:''}</p>${commentaryRoleGuidance(paragraphs)}${commentaryForReading(()=>comparisons.map(c=>commentaryComparison(c,prefix)).join('')+paragraphs.map(p=>commentaryParagraph(p,prefix,false,retained)).join(''))}`,trigger);
  const target=query.get('paragraph');if(target)document.getElementById(prefix+'-'+target)?.scrollIntoView({block:'start',behavior:'instant'});
 }
 async function readingEnsureCourse(id){
