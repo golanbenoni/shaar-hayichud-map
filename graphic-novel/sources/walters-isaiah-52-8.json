@@ -1,0 +1,30 @@
+{
+  "id": "walters-isaiah-52-8",
+  "aliases": [],
+  "title": "Isaiah 52:8",
+  "author": "classical",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "ישעיהו",
+  "workEnglish": "Hebrew Bible",
+  "locatorHebrew": "Isaiah 52:8",
+  "locatorEnglish": "Isaiah 52:8",
+  "url": "https://www.sefaria.org/Isaiah_52:8",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The complete cited verse Isaiah 52:8; no surrounding commentary is represented as biblical text.",
+  "relation": "Earlier prerelease commentary context: supplies the biblical wording cited or invoked in the earlier prerelease Walters commentary.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "ק֥וֹל צֹפַ֛יִךְ נָ֥שְׂאוּ ק֖וֹל יַחְדָּ֣ו יְרַנֵּ֑נוּ כִּ֣י עַ֤יִן בְּעַ֙יִן֙ יִרְא֔וּ בְּשׁ֥וּב יְהֹוָ֖ה צִיּֽוֹן׃",
+      "english": "The voice of your watchmen! They raise their voices and sing together, for they will see eye to eye when Havayah returns to Zion."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "The complete cited verse or verse pair is given. The earlier prerelease commentary’s conceptual application is an interpretation, not part of the biblical wording."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

@@ -1,0 +1,35 @@
+{
+  "id": "walters2025-sanhedrin10-1-name-letters",
+  "aliases": [],
+  "title": "The world-to-come teaching and pronouncing the Name by its letters",
+  "author": "classical",
+  "authorName": "Sages of the Mishnah",
+  "workHebrew": "משנה, סנהדרין",
+  "workEnglish": "Mishnah, Sanhedrin",
+  "locatorHebrew": "10:1, complete mishnah in this witness",
+  "locatorEnglish": "10:1, complete mishnah in this witness",
+  "url": "https://www.sefaria.org.il/Mishnah_Sanhedrin.10.1",
+  "status": "Digital primary text; printed scan not collated.",
+  "scope": "The complete opening mishnah of the selected chapter, retaining the inclusive opening, all listed exclusions and attributed additional opinions, through AbbaShaul’s exact Name-pronunciation clause. The following mishnah begins the distinct list of kings and ordinary persons.",
+  "relation": "Walters 2025 P2020 invokes one who articulates the divine Name as a lexical illustration involving expression or protrusion.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "כָּל יִשְׂרָאֵל יֵשׁ לָהֶם חֵלֶק לָעוֹלָם הַבָּא, שֶׁנֶּאֱמַר (ישעיה ס) וְעַמֵּךְ כֻּלָּם צַדִּיקִים לְעוֹלָם יִירְשׁוּ אָרֶץ נֵצֶר מַטָּעַי מַעֲשֵׂה יָדַי לְהִתְפָּאֵר. וְאֵלּוּ שֶׁאֵין לָהֶם חֵלֶק לָעוֹלָם הַבָּא, הָאוֹמֵר אֵין תְּחִיַּת הַמֵּתִים מִן הַתּוֹרָה, וְאֵין תּוֹרָה מִן הַשָּׁמָיִם, וְאֶפִּיקוֹרֶס. רַבִּי עֲקִיבָא אוֹמֵר, אַף הַקּוֹרֵא בַסְּפָרִים הַחִיצוֹנִים, וְהַלּוֹחֵשׁ עַל הַמַּכָּה וְאוֹמֵר (שמות טו) כָּל הַמַּחֲלָה אֲשֶׁר שַׂמְתִּי בְמִצְרַיִם לֹא אָשִׂים עָלֶיךָ כִּי אֲנִי ה' רֹפְאֶךָ. אַבָּא שָׁאוּל אוֹמֵר, אַף הַהוֹגֶה אֶת הַשֵּׁם בְּאוֹתִיּוֹתָיו:",
+      "english": "All Israel have a share in the world to come, as it is said: “Your people are all righteous; they shall inherit the land forever, the shoot of My planting, the work of My hands, in which to be glorified.” These have no share in the world to come: one who says that resurrection of the dead is not from the Torah, that the Torah is not from Heaven, and an epikoros. Rabbi Akiva says: Also one who reads external books, and one who whispers over a wound and says, “All the illness that I placed upon Egypt I shall not place upon you, for I am the LORD who heals you.” Abba Shaul says: Also one who pronounces the Name by its letters.",
+      "primaryLocator": "Mishnah_Sanhedrin.10.1:1"
+    }
+  ],
+  "editorialNotes": [
+    "The English is newly translated for this project from the preserved primary Hebrew/Aramaic. No modern English translation was copied.",
+    "The supplied manuscript remains unchanged; this separately attributed discussion preserves its own source boundaries.",
+    "Selected original-language digital version: Torat Emet 357, via Sefaria, explicitly labelled Public Domain in the retained metadata. The modern API English is not reused."
+  ],
+  "limitations": [
+    "The clause about pronunciation is Abba Shaul’s additional opinion within a discussion of the world to come. It is not a general definition of nogah or a statement that every utterance of a divine title is the act described.",
+    "Epikoros is retained as the Mishnah’s technical designation; this unit does not replace its later legal and interpretive discussions.",
+    "This is Mishnah 10:1 in the selected digital witness; related Bavli chapter numbering is not silently substituted."
+  ],
+  "witnessLabel": "Read the preserved primary Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Selected original-language digital version: Torat Emet 357, via Sefaria, explicitly labelled Public Domain in the retained metadata. The modern API English is not reused."
+}

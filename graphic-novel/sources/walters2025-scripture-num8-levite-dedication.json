@@ -1,0 +1,118 @@
+{
+  "id": "walters2025-scripture-num8-levite-dedication",
+  "aliases": [],
+  "title": "Purification, presentation and service of the Levites",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "במדבר",
+  "workEnglish": "Numbers",
+  "locatorHebrew": "במדבר ח׳:ה׳-כ״ב",
+  "locatorEnglish": "Numbers 8:5-22",
+  "url": "https://www.sefaria.org/Numbers.8.5-22?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Numbers 8:5–22, the entire Levite-purification and dedication sequence, including substitution for the firstborn and the reported fulfillment. The subsequent service-age law is a distinct unit.",
+  "relation": "Manuscript paragraph 933 invokes the Levites’ waving, purification and transfer to priestly service in place of the firstborn. This unit supplies the complete instruction and its performance.",
+  "paragraphs": [
+    {
+      "id": "v05",
+      "hebrew": "וַיְדַבֵּ֥ר יְהֹוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃",
+      "english": "The LORD spoke to Moses, saying:"
+    },
+    {
+      "id": "v06",
+      "hebrew": "קַ֚ח אֶת־הַלְוִיִּ֔ם מִתּ֖וֹךְ בְּנֵ֣י יִשְׂרָאֵ֑ל וְטִהַרְתָּ֖ אֹתָֽם׃",
+      "english": "Take the Levites from among the Israelites and purify them."
+    },
+    {
+      "id": "v07",
+      "hebrew": "וְכֹֽה־תַעֲשֶׂ֤ה לָהֶם֙ לְטַֽהֲרָ֔ם הַזֵּ֥ה עֲלֵיהֶ֖ם מֵ֣י חַטָּ֑את וְהֶעֱבִ֤ירוּ תַ֙עַר֙ עַל־כׇּל־בְּשָׂרָ֔ם וְכִבְּס֥וּ בִגְדֵיהֶ֖ם וְהִטֶּהָֽרוּ׃",
+      "english": "This is what you shall do to them to purify them: sprinkle purifying water upon them; they shall pass a razor over all their flesh, wash their garments and purify themselves."
+    },
+    {
+      "id": "v08",
+      "hebrew": "וְלָֽקְחוּ֙ פַּ֣ר בֶּן־בָּקָ֔ר וּמִ֨נְחָת֔וֹ סֹ֖לֶת בְּלוּלָ֣ה בַשָּׁ֑מֶן וּפַר־שֵׁנִ֥י בֶן־בָּקָ֖ר תִּקַּ֥ח לְחַטָּֽאת׃",
+      "english": "They shall take a young bull with its grain offering of fine flour mixed with oil; you shall take a second young bull as a purification offering."
+    },
+    {
+      "id": "v09",
+      "hebrew": "וְהִקְרַבְתָּ֙ אֶת־הַלְוִיִּ֔ם לִפְנֵ֖י אֹ֣הֶל מוֹעֵ֑ד וְהִ֨קְהַלְתָּ֔ אֶֽת־כׇּל־עֲדַ֖ת בְּנֵ֥י יִשְׂרָאֵֽל׃",
+      "english": "Bring the Levites before the Tent of Meeting and assemble the entire Israelite congregation."
+    },
+    {
+      "id": "v10",
+      "hebrew": "וְהִקְרַבְתָּ֥ אֶת־הַלְוִיִּ֖ם לִפְנֵ֣י יְהֹוָ֑ה וְסָמְכ֧וּ בְנֵי־יִשְׂרָאֵ֛ל אֶת־יְדֵיהֶ֖ם עַל־הַלְוִיִּֽם׃",
+      "english": "Bring the Levites before the LORD, and the Israelites shall lay their hands upon the Levites."
+    },
+    {
+      "id": "v11",
+      "hebrew": "וְהֵנִיף֩ אַהֲרֹ֨ן אֶת־הַלְוִיִּ֤ם תְּנוּפָה֙ לִפְנֵ֣י יְהֹוָ֔ה מֵאֵ֖ת בְּנֵ֣י יִשְׂרָאֵ֑ל וְהָי֕וּ לַעֲבֹ֖ד אֶת־עֲבֹדַ֥ת יְהֹוָֽה׃",
+      "english": "Aaron shall present the Levites as an elevation offering before the LORD on behalf of the Israelites, so that they may perform the LORD’s service."
+    },
+    {
+      "id": "v12",
+      "hebrew": "וְהַלְוִיִּם֙ יִסְמְכ֣וּ אֶת־יְדֵיהֶ֔ם עַ֖ל רֹ֣אשׁ הַפָּרִ֑ים וַ֠עֲשֵׂ֠ה אֶת־הָאֶחָ֨ד חַטָּ֜את וְאֶת־הָאֶחָ֤ד עֹלָה֙ לַֽיהֹוָ֔ה לְכַפֵּ֖ר עַל־הַלְוִיִּֽם׃",
+      "english": "The Levites shall lay their hands upon the bulls’ heads. Offer one as a purification offering and the other as a burnt offering to the LORD, to make atonement for the Levites."
+    },
+    {
+      "id": "v13",
+      "hebrew": "וְהַֽעֲמַדְתָּ֙ אֶת־הַלְוִיִּ֔ם לִפְנֵ֥י אַהֲרֹ֖ן וְלִפְנֵ֣י בָנָ֑יו וְהֵנַפְתָּ֥ אֹתָ֛ם תְּנוּפָ֖ה לַֽיהֹוָֽה׃",
+      "english": "Stand the Levites before Aaron and his sons, and present them as an elevation offering to the LORD."
+    },
+    {
+      "id": "v14",
+      "hebrew": "וְהִבְדַּלְתָּ֙ אֶת־הַלְוִיִּ֔ם מִתּ֖וֹךְ בְּנֵ֣י יִשְׂרָאֵ֑ל וְהָ֥יוּ לִ֖י הַלְוִיִּֽם׃",
+      "english": "Separate the Levites from among the Israelites, and the Levites shall be Mine."
+    },
+    {
+      "id": "v15",
+      "hebrew": "וְאַֽחֲרֵי־כֵן֙ יָבֹ֣אוּ הַלְוִיִּ֔ם לַעֲבֹ֖ד אֶת־אֹ֣הֶל מוֹעֵ֑ד וְטִֽהַרְתָּ֣ אֹתָ֔ם וְהֵנַפְתָּ֥ אֹתָ֖ם תְּנוּפָֽה׃",
+      "english": "Afterward the Levites shall enter to serve the Tent of Meeting, once you have purified them and presented them as an elevation offering."
+    },
+    {
+      "id": "v16",
+      "hebrew": "כִּי֩ נְתֻנִ֨ים נְתֻנִ֥ים הֵ֙מָּה֙ לִ֔י מִתּ֖וֹךְ בְּנֵ֣י יִשְׂרָאֵ֑ל תַּ֩חַת֩ פִּטְרַ֨ת כׇּל־רֶ֜חֶם בְּכ֥וֹר כֹּל֙ מִבְּנֵ֣י יִשְׂרָאֵ֔ל לָקַ֥חְתִּי אֹתָ֖ם לִֽי׃",
+      "english": "For they are wholly given to Me from among the Israelites. I have taken them for Myself in place of every first issue of the womb, every firstborn among the Israelites."
+    },
+    {
+      "id": "v17",
+      "hebrew": "כִּ֣י לִ֤י כׇל־בְּכוֹר֙ בִּבְנֵ֣י יִשְׂרָאֵ֔ל בָּאָדָ֖ם וּבַבְּהֵמָ֑ה בְּי֗וֹם הַכֹּתִ֤י כׇל־בְּכוֹר֙ בְּאֶ֣רֶץ מִצְרַ֔יִם הִקְדַּ֥שְׁתִּי אֹתָ֖ם לִֽי׃",
+      "english": "For every firstborn among the Israelites, human and animal, is Mine. On the day I struck every firstborn in the land of Egypt, I consecrated them for Myself."
+    },
+    {
+      "id": "v18",
+      "hebrew": "וָאֶקַּ֖ח אֶת־הַלְוִיִּ֑ם תַּ֥חַת כׇּל־בְּכ֖וֹר בִּבְנֵ֥י יִשְׂרָאֵֽל׃",
+      "english": "I have taken the Levites in place of every firstborn among the Israelites."
+    },
+    {
+      "id": "v19",
+      "hebrew": "וָאֶתְּנָ֨ה אֶת־הַלְוִיִּ֜ם נְתֻנִ֣ים ׀ לְאַהֲרֹ֣ן וּלְבָנָ֗יו מִתּוֹךְ֮ בְּנֵ֣י יִשְׂרָאֵל֒ לַעֲבֹ֞ד אֶת־עֲבֹדַ֤ת בְּנֵֽי־יִשְׂרָאֵל֙ בְּאֹ֣הֶל מוֹעֵ֔ד וּלְכַפֵּ֖ר עַל־בְּנֵ֣י יִשְׂרָאֵ֑ל וְלֹ֨א יִהְיֶ֜ה בִּבְנֵ֤י יִשְׂרָאֵל֙ נֶ֔גֶף בְּגֶ֥שֶׁת בְּנֵֽי־יִשְׂרָאֵ֖ל אֶל־הַקֹּֽדֶשׁ׃",
+      "english": "I gave the Levites as a gift to Aaron and his sons from among the Israelites, to perform the Israelites’ service in the Tent of Meeting and make atonement for the Israelites, so that no plague will strike the Israelites when they approach the sanctuary."
+    },
+    {
+      "id": "v20",
+      "hebrew": "וַיַּ֨עַשׂ מֹשֶׁ֧ה וְאַהֲרֹ֛ן וְכׇל־עֲדַ֥ת בְּנֵי־יִשְׂרָאֵ֖ל לַלְוִיִּ֑ם כְּ֠כֹ֠ל אֲשֶׁר־צִוָּ֨ה יְהֹוָ֤ה אֶת־מֹשֶׁה֙ לַלְוִיִּ֔ם כֵּן־עָשׂ֥וּ לָהֶ֖ם בְּנֵ֥י יִשְׂרָאֵֽל׃",
+      "english": "Moses, Aaron and the entire Israelite congregation did this for the Levites. The Israelites did for them everything the LORD had commanded Moses concerning the Levites."
+    },
+    {
+      "id": "v21",
+      "hebrew": "וַיִּֽתְחַטְּא֣וּ הַלְוִיִּ֗ם וַֽיְכַבְּסוּ֙ בִּגְדֵיהֶ֔ם וַיָּ֨נֶף אַהֲרֹ֥ן אֹתָ֛ם תְּנוּפָ֖ה לִפְנֵ֣י יְהֹוָ֑ה וַיְכַפֵּ֧ר עֲלֵיהֶ֛ם אַהֲרֹ֖ן לְטַהֲרָֽם׃",
+      "english": "The Levites purified themselves and washed their garments. Aaron presented them as an elevation offering before the LORD and made atonement for them to purify them."
+    },
+    {
+      "id": "v22",
+      "hebrew": "וְאַחֲרֵי־כֵ֞ן בָּ֣אוּ הַלְוִיִּ֗ם לַעֲבֹ֤ד אֶת־עֲבֹֽדָתָם֙ בְּאֹ֣הֶל מוֹעֵ֔ד לִפְנֵ֥י אַהֲרֹ֖ן וְלִפְנֵ֣י בָנָ֑יו כַּאֲשֶׁר֩ צִוָּ֨ה יְהֹוָ֤ה אֶת־מֹשֶׁה֙ עַל־הַלְוִיִּ֔ם כֵּ֖ן עָשׂ֥וּ לָהֶֽם׃ {ס}",
+      "english": "Afterward the Levites entered to perform their service in the Tent of Meeting before Aaron and his sons. As the LORD had commanded Moses concerning the Levites, so they did for them."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced.",
+    "Tenufah is rendered presentation as an elevation offering; the manuscript calls the rite waving. The same Hebrew term is retained throughout."
+  ],
+  "limitations": [
+    "The assignment of priestly souls to kindness and Levite souls to severity, and the account of their musical yearnings, are mystical interpretations rather than assertions of these verses.",
+    "The manuscript’s draw-near-with-you formula belongs to Numbers 18:2; the distinct service-charge unit is supplied separately."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

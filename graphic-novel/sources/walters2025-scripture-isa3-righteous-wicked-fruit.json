@@ -1,0 +1,36 @@
+{
+  "id": "walters2025-scripture-isa3-righteous-wicked-fruit",
+  "aliases": [],
+  "title": "The righteous and wicked receive the fruit of their deeds",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "ישעיהו",
+  "workEnglish": "Isaiah",
+  "locatorHebrew": "ישעיהו ג׳:י׳-י״א",
+  "locatorEnglish": "Isaiah 3:10-11",
+  "url": "https://www.sefaria.org/Isaiah.3.10-11?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Isaiah 3:10–11, the complete paired pronouncements about the righteous and the wicked and their reasons.",
+  "relation": "Manuscript paragraph 1510 connects tzaddik and good. Verse 10 is the actual righteous/good clause, paired with the corresponding judgment of the wicked.",
+  "paragraphs": [
+    {
+      "id": "v10",
+      "hebrew": "אִמְר֥וּ צַדִּ֖יק כִּי־ט֑וֹב כִּֽי־פְרִ֥י מַעַלְלֵיהֶ֖ם יֹאכֵֽלוּ׃",
+      "english": "Say of the righteous that it is good, for they shall eat the fruit of their deeds."
+    },
+    {
+      "id": "v11",
+      "hebrew": "א֖וֹי לְרָשָׁ֣ע רָ֑ע כִּֽי־גְמ֥וּל יָדָ֖יו יֵעָ֥שֶׂה לּֽוֹ׃",
+      "english": "Woe to the wicked: it is evil, for what his hands have done shall be done to him."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced."
+  ],
+  "limitations": [
+    "The pair speaks about deeds and recompense. Its use to identify Yesod with tzaddik and good is a later interpretation, not a sefirah named in the verses."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

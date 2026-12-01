@@ -1,0 +1,40 @@
+{
+  "id": "walters2025-rosh-hashanah18a-single-glance",
+  "aliases": [],
+  "title": "Individual passage and a single Divine glance",
+  "author": "classical",
+  "authorName": "Sages of the Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, ראש השנה",
+  "workEnglish": "Babylonian Talmud, Rosh Hashanah",
+  "locatorHebrew": "18a:13–14",
+  "locatorEnglish": "18a:13–14",
+  "url": "https://www.sefaria.org.il/Rosh_Hashanah.18a?lang=he&vhe=Wikisource_Talmud_Bavli",
+  "status": "Digital primary text; printed scan not collated.",
+  "scope": "The complete explanation of passing like benei maron and being surveyed together, through the rejected identical-hearts reading and its resolution. The following Mishnah begins the calendrical messengers topic.",
+  "relation": "Locates the single-glance formula used in Walters 2025 P653.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "בר\"ה כל באי העולם עוברין לפניו כבני מרון: מאי כבני מרון הכא תרגימו כבני אמרנא ריש לקיש אמר כמעלות בית מרון (אמר) רב יהודה אמר שמואל כחיילות של בית דוד",
+      "english": "“On Rosh Hashanah, all who enter the world pass before Him like benei maron.” What does “like benei maron” mean? Here they interpreted it as lambs. Reish Lakish said: Like the ascent of Beit Maron. Rav Yehudah said in Shmuel’s name: Like the troops of the house of David.",
+      "primaryLocator": "Rosh_Hashanah.18a:13"
+    },
+    {
+      "id": "p02",
+      "hebrew": "אמר רבב\"ח א\"ר יוחנן וכולן נסקרין בסקירה אחת אמר ר\"נ בר יצחק אף אנן נמי תנינא (תהלים לג, טו) היוצר יחד לבם המבין אל כל מעשיהם מאי קאמר אילימא ה\"ק דברנהו לכולי עלמא ומייחד לבייהו כהדדי והא קא חזינן דלאו הכי הוא אלא לאו הכי קאמר היוצר רואה יחד לבם ומבין אל כל מעשיהם:",
+      "english": "Rabbah bar bar Chanah said in Rabbi Yochanan’s name: Yet all of them are surveyed in a single glance. Rav Nachman bar Yitzchak said: We too have learned this: “He who forms their hearts together, who understands all their deeds.” What does it mean? If it means that He created everyone and makes their hearts alike, we see that this is not so! Rather, does it not mean this: The Creator sees their hearts together and understands all their deeds?",
+      "primaryLocator": "Rosh_Hashanah.18a:14"
+    }
+  ],
+  "editorialNotes": [
+    "The English is newly translated for this project from the preserved primary Hebrew/Aramaic. No modern English translation was copied.",
+    "The supplied manuscript remains unchanged; this separately attributed discussion preserves its own source boundaries.",
+    "Hebrew/Aramaic: Wikisource Talmud Bavli contributors, via Sefaria (selected Wikisource Hebrew version), CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. New English adaptation: Shaar Hayichud study project, also CC BY-SA 4.0. Changes: source passages selected and segmented; markup removed; a new English translation and separately labelled editorial explanations added. No endorsement by Wikisource, Sefaria or their contributors is implied."
+  ],
+  "limitations": [
+    "The immediate setting is the judgment of all people on Rosh Hashanah. It does not itself identify the glance with Adam Kadmon or a primordial thought of creation.",
+    "The source explicitly rejects the suggestion that all hearts are alike. A single glance does not erase the differences it surveys.",
+    "The manuscript combines this formula with Maimonides’ different self-knowledge argument; the two source arguments retain their separate authorship and scope."
+  ],
+  "witnessLabel": "Read Wikisource Talmud Bavli through the Sefaria Hebrew reader"
+}

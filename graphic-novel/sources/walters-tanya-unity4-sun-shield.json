@@ -1,0 +1,77 @@
+{
+  "id": "walters-tanya-unity4-sun-shield",
+  "aliases": [],
+  "title": "Sun and shield: creating vitality and its concealment",
+  "author": "classical",
+  "authorName": "Rabbi Shneur Zalman of Liadi",
+  "workHebrew": "תניא, שער היחוד והאמונה",
+  "workEnglish": "Tanya, Shaar HaYichud VehaEmunah",
+  "locatorHebrew": "פרק ד, בשלמותו, כולל ההערה שבסוגריים מרובעים",
+  "locatorEnglish": "Chapter 4, complete, including the closing bracketed aside",
+  "url": "https://www.sefaria.org/Tanya,_Part_II;_Shaar_HaYichud_VehaEmunah.4",
+  "status": "Kehot Hebrew digital witness via Sefaria; printed scan not independently collated",
+  "scope": "Complete chapter 4: the sun-and-shield analogy, continuous creation, greatness and might, and the entire concluding bracketed aside identifying vessels with letters and tracing kindness/severity to Atik Yomin.",
+  "relation": "Earlier prerelease commentary context: Supplies the complete chapter explicitly requested in the earlier prerelease commentary’s unfinished lookup. It explains Havayah, greatness/kindness and Elokim/contraction; that commentary’s Sennacherib application remains a separate explanation.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "כִּי הִנֵּה כְּתִיב: ״כִּי שֶׁמֶשׁ וּמָגֵן ה׳ אֱלֹהִים״, פֵּירוּשׁ, ״מָגֵן״ – הוּא נַרְתֵּק לַשֶּׁמֶשׁ, לְהָגֵן שֶׁיּוּכְלוּ הַבְּרִיּוֹת לְסָבְלוֹ, כְּמַאֲמַר רַבּוֹתֵינוּ־זִכְרוֹנָם־לִבְרָכָה: ״לֶעָתִיד לָבֹא הַקָּדוֹשׁ־בָּרוּךְ־הוּא מוֹצִיא חַמָּה מִנַּרְתֵּקָהּ, רְשָׁעִים נִידּוֹנִין בָּהּ כוּ׳״. וּכְמוֹ שֶׁהַנַּרְתֵּק מֵגִין בְּעַד הַשֶּׁמֶשׁ, כָּךְ שֵׁם ״אֱלֹהִים״ מֵגִין לְשֵׁם הֲוָיָ״ה בָּרוּךְ־הוּא.",
+      "english": "It is written, “For Havayah Elokim is a sun and shield.” A shield means the sun’s sheath, which protects creatures so that they can bear it. As our Sages of blessed memory said, “In the future the Holy One, blessed be He, will take the sun out of its sheath; the wicked will be judged by it....” Just as the sheath shields against the sun, so the Name Elokim shields the blessed Name Havayah.",
+      "sourceSegmentNumber": 1
+    },
+    {
+      "id": "p02",
+      "hebrew": "דְּשֵׁם הֲוָיָ״ה, פֵּירוּשׁוֹ – שֶׁמְּהַוֶּה אֶת הַכֹּל מֵאַיִן לְיֵשׁ, וְהַיּוּ״ד מְשַׁמֶּשֶׁת עַל הַפְּעוּלָּה שֶׁהִיא בִּלְשׁוֹן הֹוֶה וְתָמִיד, כִּדְפֵירֵשׁ רַשִׁ״י עַל פָּסוּק: ״כָּכָה יַעֲשֶׂה אִיּוֹב כָּל הַיָּמִים״, וְהַיְינוּ – הַחַיּוּת הַנִּשְׁפָּע בְּכָל רֶגַע מַמָּשׁ בְּכָל הַבְּרוּאִים מִמּוֹצָא פִי ה׳ וְרוּחוֹ, וּמְהַוֶּה אוֹתָם מֵאַיִן לְיֵשׁ בְּכָל רֶגַע, כִּי לֹא דַי לָהֶם בְּמַה שֶּׁנִּבְרְאוּ בְּשֵׁשֶׁת יְמֵי בְרֵאשִׁית לִהְיוֹת קַיָּימִים בָּזֶה, כְּמוֹ שֶׁנִּתְבָּאֵר לְעֵיל.",
+      "english": "The Name Havayah means that He brings everything into being from nothingness. The yud marks an action in the present and continuous tense, as Rashi explains concerning the verse, “Thus Job would do all the days.” This is the vitality that flows, at literally every moment, into all creatures from the utterance of Havayah’s mouth and His breath, bringing them into being from nothingness at every moment. Their creation during the six days of Creation is not sufficient for their continued existence, as explained above.",
+      "sourceSegmentNumber": 2
+    },
+    {
+      "id": "p03",
+      "hebrew": "וְהִנֵּה, בְּסִידּוּר שְׁבָחָיו שֶׁל הַקָּדוֹשׁ־בָּרוּךְ־הוּא כְּתִיב: ״הַגָּדוֹל הַגִּבּוֹר כוּ׳״, וּפֵירוּשׁ ״הַגָּדוֹל״ – הִיא מִדַּת חֶסֶד וְהִתְפַּשְּׁטוּת הַחַיּוּת בְּכָל הָעוֹלָמוֹת וּבְרוּאִים לְאֵין קֵץ וְתַכְלִית, לִהְיוֹת בְּרוּאִים מֵאַיִן לְיֵשׁ וְקַיָּימִים בְּחֶסֶד חִנָּם, וְנִקְרֵאת ״גְּדוּלָּה״, כִּי בָּאָה מִגְּדוּלָּתוֹ שֶׁל הַקָּדוֹשׁ־בָּרוּךְ־הוּא בִּכְבוֹדוֹ וּבְעַצְמוֹ, ״כִּי גָדוֹל ה׳ וְלִגְדוּלָּתוֹ אֵין חֵקֶר״, וְלָכֵן מַשְׁפִּיעַ גַּם כֵּן חַיּוּת וְהִתְהַוּוּת מֵאַיִן לְיֵשׁ לְעוֹלָמוֹת וּבְרוּאִים אֵין קֵץ, שֶׁטֶּבַע הַטּוֹב לְהֵטִיב.",
+      "english": "In the ordered praises of the Holy One, blessed be He, it is written, “The great, the mighty....” “The great” means the attribute of kindness and the extension of vitality into all worlds and creatures without end or limit, so that creatures come into being from nothingness and endure through freely given kindness. It is called greatness because it comes from the greatness of the Holy One, blessed be He, in His own glory and being: “For Havayah is great, and His greatness is beyond investigation.” He therefore also bestows vitality and existence from nothingness upon worlds and creatures without end, for the nature of the good is to do good.",
+      "sourceSegmentNumber": 3
+    },
+    {
+      "id": "p04",
+      "hebrew": "וְהִנֵּה, כְּמוֹ שֶׁמִּדָּה זוֹ הִיא שְׁבְָחוֹ שֶׁל הַקָּדוֹשׁ־בָּרוּךְ־הוּא לְבַדּוֹ, שֶׁאֵין בִּיכוֹלֶת שׁוּם נִבְרָא לִבְרוֹא יֵשׁ מֵאַיִן וּלְהַחֲיוֹתוֹ, וְגַם, מִדָּה זוֹ הִיא לְמַעְלָה מֵהַשְׂכָּלַת כָּל הַבְּרוּאִים וְהַשָּׂגָתָם, שֶׁאֵין כֹּחַ בְּשֵׂכֶל שׁוּם נִבְרָא לְהַשְׂכִּיל וּלְהַשִּׂיג מִדָּה זוֹ וִיכָלְתָּהּ לִבְרוֹא יֵשׁ מֵאַיִן וּלְהַחֲיוֹתוֹ, כִּי הַבְּרִיאָה יֵשׁ מֵאַיִן הוּא דָּבָר שֶׁלְּמַעְלָה מִשֵּׂכֶל הַנִּבְרָאִים, כִּי הִיא מִמִּדַּת גְּדוּלָּתוֹ שֶׁל הַקָּדוֹשׁ־בָּרוּךְ־הוּא, וְהַקָּדוֹשׁ־בָּרוּךְ־הוּא וּמִדּוֹתָיו – אַחְדּוּת פָּשׁוּט, כִּדְאִיתָא בַּזֹּהַר הַקָּדוֹשׁ דְּ״אִיהוּ וְגַרְמוֹהִי חַד״, וּכְשֵׁם שֶׁאֵין בִּיכוֹלֶת שׁוּם שֵׂכֶל נִבְרָא לְהַשִּׂיג בּוֹרְאוֹ, כָּךְ אֵינוֹ יָכוֹל לְהַשִּׂיג מִדּוֹתָיו.",
+      "english": "This attribute is the praise of the Holy One, blessed be He, alone, since no creature has the ability to create something from nothing and give it life. This attribute is also above all creatures’ intellectual understanding and apprehension. No created intellect has the power to understand and apprehend this attribute and its ability to create something from nothing and give it life, because creation from nothing is beyond the intellect of created beings. It comes from the greatness of the Holy One, blessed be He, and the Holy One, blessed be He, and His attributes are a simple unity, as the holy Zohar states, “He and His attributes are one.” Just as no created intellect can apprehend its Creator, so it cannot apprehend His attributes.",
+      "sourceSegmentNumber": 4
+    },
+    {
+      "id": "p05",
+      "hebrew": "וּכְמוֹ שֶׁאֵין בִּיכוֹלֶת שׁוּם שֵׂכֶל נִבְרָא לְהַשִּׂיג מִדַּת גְּדוּלָּתוֹ, שֶׁהִיא הַיְכוֹלֶת לִבְרוֹא יֵשׁ מֵאַיִן וּלְהַחֲיוֹתוֹ, כְּדִכְתִיב: ״עוֹלָם חֶסֶד יִבָּנֶה״ – כָּךְ מַמָּשׁ אֵין בִּיכָלְתּוֹ לְהַשִּׂיג מִדַּת גְּבוּרָתוֹ שֶׁל הַקָּדוֹשׁ־בָּרוּךְ־הוּא, שֶׁהִיא מִדַּת הַצִּמְצוּם וּמְנִיעַת הִתְפַּשְּׁטוּת הַחַיּוּת מִגְּדוּלָּתוֹ, מִלֵּירֵד וּלְהִתְגַּלּוֹת עַל הַנִּבְרָאִים לְהַחֲיוֹתָם וּלְקַיְּימָם בְּגִילּוּי, כִּי אִם בְּהֶסְתֵּר פָּנִים, שֶׁהַחַיּוּת מִסְתַּתֵּר בְּגוּף הַנִּבְרָא, וּכְאִילּוּ גּוּף הַנִּבְרָא הוּא דָבָר בִּפְנֵי עַצְמוֹ, וְאֵינוֹ הִתְפַּשְּׁטוּת הַחַיּוּת וְהָרוּחָנִיּוּת כְּהִתְפַּשְּׁטוּת הַזִּיו וְהָאוֹר מֵהַשֶּׁמֶשׁ, אֶלָּא הוּא דָבָר בִּפְנֵי עַצְמוֹ.",
+      "english": "Just as no created intellect can apprehend His greatness—the ability to create something from nothing and give it life, as it is written, “A world shall be built through kindness”—so, in exactly the same way, it cannot apprehend His might. This is the attribute of contraction: restraining the extension of vitality from His greatness from descending and becoming revealed to creatures, to give them life and sustain them openly. Instead, it operates through concealment of the face: vitality is hidden within the created body, as though the created body were something in its own right rather than an extension of vitality and spirituality, as radiance and light extend from the sun. It appears instead to be a thing in its own right.",
+      "sourceSegmentNumber": 5
+    },
+    {
+      "id": "p06",
+      "hebrew": "וְאַף שֶׁבֶּאֱמֶת, אֵינוֹ דָבָר בִּפְנֵי עַצְמוֹ, אֶלָּא כְּמוֹ הִתְפַּשְּׁטוּת הָאוֹר מֵהַשֶּׁמֶשׁ, מִכָּל מָקוֹם, הֵן הֵן גְּבוּרוֹתָיו שֶׁל הַקָּדוֹשׁ־בָּרוּךְ־הוּא, אֲשֶׁר כֹּל יָכוֹל, לְצַמְצֵם הַחַיּוּת וְהָרוּחָנִיּוּת הַנִּשְׁפָּע מֵרוּחַ פִּיו וּלְהַסְתִּירוֹ, שֶׁלֹּא יִבָּטֵל גּוּף הַנִּבְרָא בִּמְצִיאוּת.",
+      "english": "In truth, however, it is not a thing in its own right, but is like the extension of light from the sun. Nevertheless, these are the mighty powers of the Holy One, blessed be He, who is all-powerful: to contract the vitality and spirituality flowing from the breath of His mouth and conceal it, so that the created body will not be nullified out of existence.",
+      "sourceSegmentNumber": 6
+    },
+    {
+      "id": "p07",
+      "hebrew": "וְזֶה, אֵין בְּשֵׂכֶל שׁוּם נִבְרָא לְהַשִּׂיג מַהוּת הַצִּמְצוּם וְהַהֶסְתֵּר, וְשֶׁיִּהְיֶה אַף־עַל־פִּי־כֵן גּוּף הַנִּבְרָא – נִבְרָא מֵאַיִן לְיֵשׁ, כְּמוֹ שֶׁאֵין יְכוֹלֶת בְּשֵׂכֶל שׁוּם נִבְרָא, לְהַשִּׂיג מַהוּת הַבְּרִיאָה מֵאַיִן לְיֵשׁ.",
+      "english": "No created intellect can apprehend the nature of this contraction and concealment together with the fact that, despite it, the created body is brought into being from nothingness—just as no created intellect has the ability to apprehend the nature of creation from nothingness.",
+      "sourceSegmentNumber": 7
+    },
+    {
+      "id": "p08",
+      "hebrew": "[וְהִנֵּה, בְּחִינַת הַצִּמְצוּם וְהֶסְתֵּר הַחַיּוּת – נִקְרָא בְּשֵׁם ״כֵּלִים״, וְהַחַיּוּת עַצְמוֹ – נִקְרָא בְּשֵׁם ״אוֹר״, שֶׁכְּמוֹ שֶׁהַכְּלִי מְכַסֶּה עַל מַה שֶּׁבְּתוֹכוֹ, כָּךְ בְּחִינַת הַצִּמְצוּם מְכַסֶּה וּמַסְתִּיר הָאוֹר וְהַחַיּוּת הַשּׁוֹפֵעַ; וְהַכֵּלִים – הֵן הֵן הָאוֹתִיּוֹת, שֶׁשָּׁרְשָׁן ה׳ אוֹתִיּוֹת מנצפ״ך, שֶׁהֵן ה׳ גְּבוּרוֹת הַמְחַלְּקוֹת וּמַפְרִידוֹת הַהֶבֶל וְהַקּוֹל בְּה׳ מוֹצָאוֹת הַפֶּה לְהִתְהַוּוֹת כ״ב אוֹתִיּוֹת, וְשֹׁרֶשׁ הַה׳ גְּבוּרוֹת – הוּא ״בּוּצִינָא דְקַרְדּוּנִיתָא״, שֶׁהִיא גְּבוּרָה עִילָּאָה דְּ״עַתִּיק יוֹמִין״, וְשֹׁרֶשׁ הַחֲסָדִים – הוּא גַּם כֵּן חֶסֶד דְּ״עַתִּיק יוֹמִין״, כַּיָּדוּעַ לְיוֹדְעֵי חֵן]:",
+      "english": "[This contraction and concealment of vitality is called “vessels,” while the vitality itself is called “light.” Just as a vessel covers what is within it, so contraction covers and conceals the flowing light and vitality. The vessels are precisely the letters, whose root is the five letters mem-nun-tzadi-peh-khaf, the five severities that divide and separate breath and voice at the mouth’s five points of articulation to form the twenty-two letters. The root of the five severities is butzina de-kardunita, the supernal Gevurah of Atik Yomin; the root of the kindnesses is likewise Chesed of Atik Yomin, as is known to those versed in the esoteric wisdom.]",
+      "sourceSegmentNumber": 8
+    }
+  ],
+  "editorialNotes": [
+    "The English is newly translated for this project directly from the preserved Hebrew. No modern English translation supplied by the API was used.",
+    "Empty platform page/date overlay tags and presentational HTML are excluded; every Hebrew segment and the complete closing bracketed aside are retained.",
+    "Finding the cited chapter does not complete, delete or rewrite the earlier prerelease commentary’s source-lookup annotation."
+  ],
+  "limitations": [
+    "This is the Alter Rebbe’s Shaar HaYichud VehaEmunah, distinct from the Mitteler Rebbe’s Shaar Hayichud studied in the main reader.",
+    "This chapter does not relate the Sennacherib narrative or establish that its several talmudic explanations form a single account. It supplies the named conceptual context only.",
+    "The description of yud as indicating a continuous present action is the source’s grammatical explanation; it is preserved as the author’s argument."
+  ],
+  "witnessLabel": "Inspect the preserved Hebrew digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: Kehot Publication Society, via Sefaria; CC-BY-NC (license version not specified in the preserved metadata). This Hebrew reproduction and this source discussion’s new English translation are supplied for attributed noncommercial reuse under the same terms."
+}

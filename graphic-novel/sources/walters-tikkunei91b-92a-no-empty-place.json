@@ -1,0 +1,35 @@
+{
+  "id": "walters-tikkunei91b-92a-no-empty-place",
+  "aliases": [],
+  "title": "No place is empty: divine Name and the angelic orders",
+  "author": "classical",
+  "authorName": "Tikkunei Zohar, traditional attribution to Rabbi Shimon bar Yochai",
+  "workHebrew": "תקוני זהר",
+  "workEnglish": "Tikkunei Zohar",
+  "locatorHebrew": "תיקון נז, צא ע״ב–צב ע״א, סוף יחידת המלאכים והשם",
+  "locatorEnglish": "Tikkun 57, 91b:6–92a:1",
+  "url": "https://www.sefaria.org/Tikkunei_Zohar_91b",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "Complete concluding angelic-elements/divine-Name unit, from “All angels whose horses...” through the unification of the four letters and the final sovereignty conclusion. The sentence crosses from 91b into 92a; the following 92a paragraph opens a new Bereshit/daughter/rib interpretation.",
+  "relation": "Earlier prerelease commentary context: Supplies the exact “no place is empty of Him” clause at folio 91b, expressly named in the earlier prerelease commentary.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "וְכָל מַלְאָכַיָּא דְסוּסֵיהוֹן סוּסֵי אֶשָּׁא, וּמֶרְכָּבוֹתֵיהֶן אֶשָּׁא וְקַשְׁתּוֹתֵיהוֹן אֶשָּׁא וְרוֹמְחֵיהוֹן אֶשָּׁא, וְכָל מָאנֵי קְרָבָא דִלְהוֹן אֶשָּׁא, יְסוֹדֵיהוֹן בִּגְבוּרָה, וּמַלְאֲכֵי חַבָּלָה דְאִנּוּן אֶשָּׁא, יְסוֹדָא דִלְהוֹן בְּגֵיהִנָּם, וְאִית מַלְאָכַיָּא דְאִתְּמַר בְּהוֹן (תהלים קד ד) עוֹשֶׂה מַלְאָכָיו רוּחוֹת, יְסוֹדָא דִלְהוֹן בְּעַמּוּדָא דְאֶמְצָעִיתָא, וְאִית מַלְאָכַיָּא דְאִינוּן מִמַּיָּא דִרְקִיעָא, דְאִתְּמַר בְּהוֹן (שם קמח ד) וְהַמַּיִם אֲשֶׁר מֵעַל הַשָּׁמָיִם, מִסִּטְרָא דִימִינָא, כֻּלְּהוֹן עִקָּרֵיהוֹן לְעִילָא, וְלֵית מַלְאָכָא דְלָא אִשְׁתַּכַּח בֵּיהּ שֵׁם יהו\"ה, דְּאִשְׁתַּכַּח בְּכָל אֲתַר, כְּגַוְונָא דְנִשְׁמָתָא דְאִשְׁתַּכְּחַת בְּכָל אֵבֶר וְאֵבֶר, וּבְגִין דָּא אִית לְבַר נַשׁ לְאַמְלָכָא יהו\"ה בְּכָל סְפִירָן, וּבְכָל כָּרְסַיָּין, וּבְכָל מַלְאָכִין, וּבְכָל אֵבֶר וְאֵבֶר דְּבַר נַשׁ, דְּלֵית אֲתַר פָּנוּי מִנֵּיהּ לָא בְּעִלָּאִין וְלָא בְתַתָּאִין, יהו\"ה לָא אִתְקְרֵי בְּיִחוּדָא דְאַרְבַּע אַתְוָון אֶלָּא בְּעִלַּת הָעִלּוֹת דִּמְיַחֵד לוֹן, וּבְגִין דְּאִיהוּ מְיַחֵד",
+      "english": "All angels whose horses are horses of fire, whose chariots, bows, spears and weapons of war are fire have their foundation in Gevurah. Destructive angels of fire have their foundation in Gehinnom. There are angels of whom it is said, “He makes His angels winds,” whose foundation is the central column. There are angels from the waters of the firmament, of whom it says, “The waters above the heavens,” from the right side. All have their root above. No angel lacks the name Havayah, which is present everywhere, as the soul is present in every bodily organ. A person must therefore proclaim Havayah King in every sefirah, every throne, every angel and every human organ, for no place is empty of Him, above or below. Havayah is called a unity of four letters only through the Cause of causes, who unites them. And because He unites—"
+    },
+    {
+      "id": "p02",
+      "hebrew": "אַרְבַּע אַתְוָון, בֵּיהּ אִתְקְרִיאוּ יהו\"ה בְּיִחוּדָא חֲדָא יהו\"ה אֶחָד וּשְׁמוֹ אֶחָד, וּבְגִין דָּא שַׁוִּי אֱמוּנָה דְיִשְׂרָאֵל בְּאַרְבַּע אַתְוָון אִלֵּין, וְכָל שְׁמָהָן שַׁוִּי כִּנּוּיִין לִשְׁמָא דָא, לֵית שְׁמָא עַד אֵין סוֹף וְעַד אֵין תַּכְלִית רַבְרְבָא וְשָׁלְטָנָא מִן דָּא, לְעִילָא עַד אֵין סוֹף, וּלְתַתָּא עַד אֵין תַּכְלִית, וְכָל חֲיָילִין וּמַשִּׁרְיָין מִנֵּיהּ דַּחֲלִין וּמִזְדַּעִִזְעִין.",
+      "english": "the four letters. Through Him they are called Havayah in a single unity: “Havayah is One and His name is One.” He therefore established Israel’s faith in these four letters and made all names subordinate designations of this name. No name, to infinity and without end, is greater or more sovereign than this one, above to infinity and below without end. All hosts and camps fear and tremble before it."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "The immediately preceding paragraphs explain angelic names. This selected unit restates the angelic categories needed for its argument and preserves its own theological conclusion.",
+    "The source’s angelic fire/water classifications are its mystical account, not a scientific model. Its “no place empty” clause is not by itself a complete statement of every tzimtzum interpretation given in Walters."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness"
+}

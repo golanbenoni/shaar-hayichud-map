@@ -1,0 +1,30 @@
+{
+  "id": "walters-i-samuel-20-41",
+  "aliases": [],
+  "title": "I Samuel 20:41",
+  "author": "classical",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "שמואל א",
+  "workEnglish": "Hebrew Bible",
+  "locatorHebrew": "I Samuel 20:41",
+  "locatorEnglish": "I Samuel 20:41",
+  "url": "https://www.sefaria.org/I_Samuel_20:41",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The complete cited verse I Samuel 20:41; no surrounding commentary is represented as biblical text.",
+  "relation": "Earlier prerelease commentary context: supplies the biblical wording cited or invoked in the earlier prerelease Walters commentary.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "הַנַּ֘עַר֮ בָּא֒ וְדָוִ֗ד קָ֚ם מֵאֵ֣צֶל הַנֶּ֔גֶב וַיִּפֹּ֨ל לְאַפָּ֥יו אַ֛רְצָה וַיִּשְׁתַּ֖חוּ שָׁלֹ֣שׁ פְּעָמִ֑ים וַֽיִּשְּׁק֣וּ ׀ אִ֣ישׁ אֶת־רֵעֵ֗הוּ וַיִּבְכּוּ֙ אִ֣ישׁ אֶת־רֵעֵ֔הוּ עַד־דָּוִ֖ד הִגְדִּֽיל׃",
+      "english": "The boy departed, and David rose from beside the southern side. He fell with his face to the ground and bowed three times. They kissed one another and wept together, until David exceeded [the other in weeping]."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "The complete cited verse or verse pair is given. The earlier prerelease commentary’s conceptual application is an interpretation, not part of the biblical wording."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

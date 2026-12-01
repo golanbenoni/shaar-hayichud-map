@@ -1,0 +1,29 @@
+{
+  "id": "walters-rashi-numbers11-17-lamp",
+  "aliases": [],
+  "title": "Moses as a lamp kindling other lamps",
+  "author": "classical",
+  "authorName": "Rabbi Shlomo Yitzchaki (Rashi)",
+  "workHebrew": "רש״י על במדבר",
+  "workEnglish": "Rashi on Numbers",
+  "locatorHebrew": "11:17, s.v. ושמתי עליהם",
+  "locatorEnglish": "11:17, s.v. ושמתי עליהם",
+  "url": "https://www.sefaria.org/Rashi_on_Numbers_11:17",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The complete independent comment on ושמתי עליהם, including its stated Sifrei source. Adjacent Rashi comments explain other clauses.",
+  "relation": "Earlier prerelease commentary context: Locates the lamp analogy expressly attributed to Rashi in the earlier prerelease commentary.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "ושמתי עליהם. לְמָה מֹשֶׁה דוֹמֶה בְאוֹתָהּ שָׁעָה? לְנֵר שֶׁמּוּנַח עַל גַּבֵּי מְנוֹרָה וְהַכֹּל מַדְלִיקִין הֵימֶנּוּ וְאֵין אוֹרוֹ חָסֵר כְּלוּם (ספרי):",
+      "english": "“I shall place it upon them”: To what was Moses comparable at that time? To a lamp resting on a lampstand, from which everyone kindles [other lamps], while its light is not diminished at all. (Sifrei.)"
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "Rashi explicitly says the original light is not diminished. The earlier prerelease commentary’s terminology about the ray, its essence and coal is further explanation."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness"
+}

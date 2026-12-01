@@ -1,0 +1,72 @@
+{
+  "id": "walters2025-rosh-hashanah32a-ten-utterances",
+  "aliases": [],
+  "title": "Ten verses, nine said-formulas and Bereshit as an utterance",
+  "author": "classical",
+  "authorName": "Sages of the Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, ראש השנה",
+  "workEnglish": "Babylonian Talmud, Rosh Hashanah",
+  "locatorHebrew": "32a:16–22",
+  "locatorEnglish": "32a:16–22",
+  "url": "https://www.sefaria.org.il/Rosh_Hashanah.32a",
+  "status": "Digital primary text; printed scan not collated.",
+  "scope": "The full local mishnah and Gemara on the number of verses: alternative explanations of ten, Bereshit’s inclusion, the complete question about three, the seven-verse baraita, both correspondences and the final ruling. The next Mishnah addresses verses of punishment.",
+  "relation": "Supplies the sages’ Bereshit-is-also-an-utterance teaching used in Walters 2025 P1880–1881 and P2069/P2075.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "מתני׳ אין פוחתין מעשרה מלכיות מעשרה זכרונות מעשרה שופרות ר' יוחנן בן נורי אומר אם אמר ג' ג' מכולן יצא:",
+      "english": "Mishnah: One does not recite fewer than ten verses of Kingship, ten of Remembrance and ten of Shofar. Rabbi Yochanan ben Nuri says: If one said three of each, he has fulfilled the obligation.",
+      "primaryLocator": "Rosh_Hashanah.32a:16"
+    },
+    {
+      "id": "p02",
+      "hebrew": "גמ׳ הני עשרה מלכיות כנגד מי אמר (רבי) כנגד עשרה הלולים שאמר דוד בספר תהלים הלולים טובא הוו הנך דכתיב בהו (תהלים קנ, ג) הללוהו בתקע שופר",
+      "english": "Gemara: To what do these ten Kingship verses correspond? Rabbi said: To the ten praises that David said in the Book of Psalms. But there are many praises! It means those in which it is written, “Praise Him with the blast of a shofar.”",
+      "primaryLocator": "Rosh_Hashanah.32a:17"
+    },
+    {
+      "id": "p03",
+      "hebrew": "רב יוסף אמר כנגד עשרת הדברות שנאמרו לו למשה בסיני ר' יוחנן אמר כנגד עשרה מאמרות שבהן נברא העולם הי נינהו ויאמר",
+      "english": "Rav Yosef said: They correspond to the Ten Commandments said to Moses at Sinai. Rabbi Yochanan said: To the ten utterances through which the world was created. Which are these? The “And He said” utterances.",
+      "primaryLocator": "Rosh_Hashanah.32a:18"
+    },
+    {
+      "id": "p04",
+      "hebrew": "(ויאמר) דבראשית ט' הוו בראשית נמי מאמר הוא דכתיב (תהלים לג, ו) בדבר ה' שמים נעשו:",
+      "english": "But those of Genesis are nine! “In the beginning” is also an utterance, for it is written, “By the word of the LORD the heavens were made.”",
+      "primaryLocator": "Rosh_Hashanah.32a:19"
+    },
+    {
+      "id": "p05",
+      "hebrew": "ר' יוחנן בן נורי אומר אם אמר שלש שלש מכולן יצא: איבעיא להו היכי קתני שלש מן התורה שלש מן הנביאים ושלש מן הכתובים דהוו תשע ואיכא בינייהו חדא או דלמא אחד מן התורה ואחד מן הנביאים ואחד מן הכתובים דהויין להו שלש ואיכא בינייהו טובא",
+      "english": "“Rabbi Yochanan ben Nuri says: If one said three of each, he has fulfilled the obligation.” They asked: How is this taught? Three from Torah, three from Prophets and three from Writings, totaling nine, so that the difference between them is one? Or perhaps one from Torah, one from Prophets and one from Writings, totaling three, so that there is a large difference between them?",
+      "primaryLocator": "Rosh_Hashanah.32a:20"
+    },
+    {
+      "id": "p06",
+      "hebrew": "ת\"ש דתניא אין פוחתין מעשרה מלכיות מעשרה זכרונות מעשרה שופרות ואם אמר שבע מכולן יצא כנגד שבעה רקיעים",
+      "english": "Come and hear, for it was taught: One does not recite fewer than ten verses of Kingship, ten of Remembrance and ten of Shofar. If one said seven of each, he has fulfilled the obligation, corresponding to the seven heavens.",
+      "primaryLocator": "Rosh_Hashanah.32a:21"
+    },
+    {
+      "id": "p07",
+      "hebrew": "רבי יוחנן בן נורי אמר הפוחת לא יפחות משבע ואם אמר שלש מכולן יצא כנגד תורה נביאים וכתובים ואמרי לה כנגד כהנים לוים וישראלים אמר רב הונא אמר שמואל הלכה כר' יוחנן בן נורי:",
+      "english": "Rabbi Yochanan ben Nuri says: One who reduces the number should not reduce it below seven. If he said three of each, he has fulfilled the obligation, corresponding to Torah, Prophets and Writings. Some say: Corresponding to priests, Levites and Israelites. Rav Huna said in Shmuel’s name: The law follows Rabbi Yochanan ben Nuri.",
+      "primaryLocator": "Rosh_Hashanah.32a:22"
+    }
+  ],
+  "editorialNotes": [
+    "The English is newly translated for this project from the preserved primary Hebrew/Aramaic. No modern English translation was copied.",
+    "The supplied manuscript remains unchanged; this separately attributed discussion preserves its own source boundaries.",
+    "Hebrew/Aramaic: Wikisource Talmud Bavli contributors, via Sefaria, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. New English adaptation: Shaar Hayichud study project, also CC BY-SA 4.0. Changes: source passages selected and segmented; markup removed; new English translation and separately labelled editorial explanations added. No endorsement by Wikisource, Sefaria or their contributors is implied.",
+    "The selected Hebrew parenthesizes רבי in the first attribution. English says Rabbi without inventing a personal name or resolving that witness notation."
+  ],
+  "limitations": [
+    "The Talmud’s received argument says nine And He-said utterances plus Bereshit. An exact literal count of the complete Genesis 1 witness gives ten occurrences of vayomer, including the blessing formulation at 1:28, and nine adjacent vayomer Elohim formulas. This local Talmudic passage does not specify which formulations it excludes; its nine is preserved rather than silently harmonized with a mechanical token count.",
+    "The identification of Bereshit with essential will, Chochmah, concealed thought or a pre-contraction distinction is the manuscript’s mystical application, not this local numerical argument.",
+    "The alternative opinions and final ruling about three are retained, so the ten-verse opening is not detached from its stated qualifications."
+  ],
+  "witnessLabel": "Read the preserved primary Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: Wikisource Talmud Bavli contributors, via Sefaria, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. New English adaptation: Shaar Hayichud study project, also CC BY-SA 4.0. Changes: source passages selected and segmented; markup removed; new English translation and separately labelled editorial explanations added. No endorsement by Wikisource, Sefaria or their contributors is implied."
+}

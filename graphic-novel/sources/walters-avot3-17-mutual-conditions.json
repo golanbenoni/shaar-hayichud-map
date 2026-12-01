@@ -1,0 +1,29 @@
+{
+  "id": "walters-avot3-17-mutual-conditions",
+  "aliases": [],
+  "title": "Understanding, knowledge and the rooted tree",
+  "author": "classical",
+  "authorName": "Rabbi Elazar ben Azaryah, in the Mishnah",
+  "workHebrew": "משנה, אבות",
+  "workEnglish": "Mishnah, Pirkei Avot",
+  "locatorHebrew": "אבות ג, יז",
+  "locatorEnglish": "3:17",
+  "url": "https://www.sefaria.org/Pirkei_Avot_3:17",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The whole numbered mishnah, including all reciprocal conditions and the complete deeds/roots comparison with its two scriptural proofs.",
+  "relation": "Earlier prerelease commentary context: Supplies the actual Avot 3:17 quotation explicitly cited in the earlier prerelease commentary.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "רַבִּי אֶלְעָזָר בֶּן עֲזַרְיָה אוֹמֵר, אִם אֵין תּוֹרָה, אֵין דֶּרֶךְ אֶרֶץ. אִם אֵין דֶּרֶךְ אֶרֶץ, אֵין תּוֹרָה. אִם אֵין חָכְמָה, אֵין יִרְאָה. אִם אֵין יִרְאָה, אֵין חָכְמָה. אִם אֵין בִּינָה, אֵין דַּעַת. אִם אֵין דַּעַת, אֵין בִּינָה. אִם אֵין קֶמַח, אֵין תּוֹרָה. אִם אֵין תּוֹרָה, אֵין קֶמַח. הוּא הָיָה אוֹמֵר, כָּל שֶׁחָכְמָתוֹ מְרֻבָּה מִמַּעֲשָׂיו, לְמַה הוּא דוֹמֶה, לְאִילָן שֶׁעֲנָפָיו מְרֻבִּין וְשָׁרָשָׁיו מֻעָטִין, וְהָרוּחַ בָּאָה וְעוֹקַרְתּוֹ וְהוֹפַכְתּוֹ עַל פָּנָיו, שֶׁנֶּאֱמַר (ירמיה יז) וְהָיָה כְּעַרְעָר בָּעֲרָבָה וְלֹא יִרְאֶה כִּי יָבוֹא טוֹב וְשָׁכַן חֲרֵרִים בַּמִּדְבָּר אֶרֶץ מְלֵחָה וְלֹא תֵשֵׁב. אֲבָל כָּל שֶׁמַּעֲשָׂיו מְרֻבִּין מֵחָכְמָתוֹ, לְמַה הוּא דוֹמֶה, לְאִילָן שֶׁעֲנָפָיו מֻעָטִין וְשָׁרָשָׁיו מְרֻבִּין, שֶׁאֲפִלּוּ כָל הָרוּחוֹת שֶׁבָּעוֹלָם בָּאוֹת וְנוֹשְׁבוֹת בּוֹ אֵין מְזִיזִין אוֹתוֹ מִמְּקוֹמוֹ, שֶׁנֶּאֱמַר (שם) וְהָיָה כְּעֵץ שָׁתוּל עַל מַיִם וְעַל יוּבַל יְשַׁלַּח שָׁרָשָׁיו וְלֹא יִרְאֶה כִּי יָבֹא חֹם, וְהָיָה עָלֵהוּ רַעֲנָן, וּבִשְׁנַת בַּצֹּרֶת לֹא יִדְאָג, וְלֹא יָמִישׁ מֵעֲשׂוֹת פֶּרִי:",
+      "english": "Rabbi Elazar ben Azaryah says: Without Torah there is no proper conduct; without proper conduct there is no Torah. Without wisdom there is no awe; without awe there is no wisdom. Without understanding there is no knowledge; without knowledge there is no understanding. Without flour there is no Torah; without Torah there is no flour. He would say: One whose wisdom exceeds his deeds resembles a tree with many branches and few roots: a wind comes, uproots it and overturns it, as it says, “He shall be like a barren shrub in the wilderness, not seeing when good comes, dwelling in parched places in the desert, a salty uninhabited land.” But one whose deeds exceed his wisdom resembles a tree with few branches and many roots: even all the winds in the world cannot move it from its place, as it says, “He shall be like a tree planted by water, sending its roots toward the stream, not fearing when heat comes; its leaf remains fresh; in a year of drought it does not worry and does not cease producing fruit.”"
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "The earlier prerelease commentary’s identification of Daat with mental connection and its student/teacher application are its explanatory interpretation, not wording in this mishnah."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness"
+}

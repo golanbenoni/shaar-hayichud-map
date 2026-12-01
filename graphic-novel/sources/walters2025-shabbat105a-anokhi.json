@@ -1,0 +1,33 @@
+{
+  "id": "walters2025-shabbat105a-anokhi",
+  "aliases": [],
+  "title": "Three acronym readings of Anokhi",
+  "author": "classical",
+  "authorName": "Sages of the Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, שבת",
+  "workEnglish": "Babylonian Talmud, Shabbat",
+  "locatorHebrew": "105a:3, complete Anokhi unit",
+  "locatorEnglish": "105a:3, complete Anokhi unit",
+  "url": "https://www.sefaria.org.il/Shabbat.105a?lang=he&vhe=Wikisource_Talmud_Bavli",
+  "status": "Digital primary text; printed scan not collated.",
+  "scope": "All three readings of Anokhi in the discussion of notariqon. The preceding segment gives a different acronym and attribution; the following segment turns to other words.",
+  "relation": "Supplies the actual Aramaic formulation behind the Torah-and-Divine-essence interpretation in Walters 2025 P490.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "ר' יוחנן דידיה אמר (שמות כ, ב) אנכי נוטריקון אנא נפשי כתיבת יהבית רבנן אמרי אמירה נעימה כתיבה יהיבה איכא דאמרי אנכי למפרע יהיבה כתיבה נאמנין אמריה",
+      "english": "Rabbi Yochanan himself said: “Anokhi” is an acronym for ana nafshi ketavit yehavit: “I Myself wrote and gave.” The Rabbis say: amirah ne’imah ketivah yehivah: “A pleasant utterance, written and given.” Some say that “Anokhi” read backward is yehivah ketivah ne’emanim amareha: “Given, written—its sayings are trustworthy.”",
+      "primaryLocator": "Shabbat.105a:3"
+    }
+  ],
+  "editorialNotes": [
+    "The English is newly translated for this project from the preserved primary Hebrew/Aramaic. No modern English translation was copied.",
+    "The supplied manuscript remains unchanged; this separately attributed discussion preserves its own source boundaries.",
+    "Hebrew/Aramaic: Wikisource Talmud Bavli contributors, via Sefaria (selected Wikisource Hebrew version), CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. New English adaptation: Shaar Hayichud study project, also CC BY-SA 4.0. Changes: source passages selected and segmented; markup removed; a new English translation and separately labelled editorial explanations added. No endorsement by Wikisource, Sefaria or their contributors is implied."
+  ],
+  "limitations": [
+    "Ana nafshi is rendered here reflexively as “I Myself.” The manuscript’s “My very essence into it” articulates a Chassidic interpretation rather than a further explicit phrase in this Talmudic sentence.",
+    "The alternative readings are retained rather than presenting one expansion as the only Talmudic reading."
+  ],
+  "witnessLabel": "Read Wikisource Talmud Bavli through the Sefaria Hebrew reader"
+}

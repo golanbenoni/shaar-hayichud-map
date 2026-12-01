@@ -1,0 +1,30 @@
+{
+  "id": "walters-isaiah63-16-our-father",
+  "aliases": [],
+  "title": "For You are our Father",
+  "author": "classical",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "מקרא",
+  "workEnglish": "Hebrew Bible",
+  "locatorHebrew": "ישעיהו סג, טז",
+  "locatorEnglish": "Isaiah 63:16",
+  "url": "https://www.sefaria.org/Isaiah_63:16",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The complete cited verse, retaining its Abraham/Israel contrast and final Redeemer clause.",
+  "relation": "Earlier prerelease commentary context: Supplies the actual our-Father clause quoted in the earlier prerelease commentary, whose supplied Isaiah 66:16 locator is erroneous.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "כִּֽי־אַתָּ֣ה אָבִ֔ינוּ כִּ֤י אַבְרָהָם֙ לֹ֣א יְדָעָ֔נוּ וְיִשְׂרָאֵ֖ל לֹ֣א יַכִּירָ֑נוּ אַתָּ֤ה יְהֹוָה֙ אָבִ֔ינוּ גֹּאֲלֵ֥נוּ מֵעוֹלָ֖ם שְׁמֶֽךָ׃",
+      "english": "For You are our Father, though Abraham does not know us and Israel does not recognize us. You, Havayah, are our Father; our Redeemer from of old is Your name."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "The earlier prerelease commentary’s Isaac/Father application is interpreted in the separately supplied complete Shabbat 89b narrative. Isaiah 66:16 instead concerns judgment by fire and sword; the original locator is not silently overwritten."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

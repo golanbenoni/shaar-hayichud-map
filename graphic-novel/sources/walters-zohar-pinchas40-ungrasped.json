@@ -1,0 +1,118 @@
+{
+  "id": "walters-zohar-pinchas40-ungrasped",
+  "aliases": [],
+  "title": "He grasps all and remains ungrasped: the complete Raaya Mehemna argument",
+  "author": "classical",
+  "authorName": "Zohar, traditional attribution to Rabbi Shimon bar Yochai",
+  "workHebrew": "ספר הזוהר — רעיא מהימנא",
+  "workEnglish": "Zohar — Raaya Mehemna",
+  "locatorHebrew": "רעיא מהימנא, פנחס, פרק מ, סעיפים רטז–רל; וילנה רכד ע״א–רכה ע״ב; הלשון הנידונה ברכה ע״א",
+  "locatorEnglish": "Raaya Mehemna, Pinchas chapter 40, §§216–230; Vilna III 224a–225b, matching phrase at 225a",
+  "url": "https://www.sefaria.org/Zohar%2C_Pinchas.40",
+  "status": "Unpointed classical Aramaic transcription from the retained Sefaria version Vocalized Zohar, Israel 2013; printed witness not independently collated",
+  "scope": "The complete fifteen-segment Raaya Mehemna discourse, beginning with sacrifice and drawing near, proceeding through the difference between created levels and the transcendent Cause, and ending with repair, reunion and the explicit close of Raaya Mehemna.",
+  "relation": "Earlier prerelease commentary context: The precise phrase behind a note in the earlier prerelease commentary is present in §225: איהו תפיס בכלא ולית מאן דתפיס ביה. The earlier prerelease commentary gives III 225a, matching the explicitly named Vilna Pages overlay in this digital witness. The source says all, without the added word worlds in that commentary’s paraphrase. The complete argument distinguishes created levels, names and radiance, and includes both surrounding and filling all worlds.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "sourceSegment": 216,
+      "hebrew": "רעיא מהימנא אמר רעיא מהימנא, לית קרבנין, אלא לרחקא סטרין מסאבין, ולקרבא דרגין קדישין. ואתמר בחבורא קדמאה, דלהון, (ערקין דכבדא, אלין אישים וכל אינון חיילין ואתמר) ערקין דכבדא אית מנהון רברבין, אית מנהון רברבין וזעירין, ומתפשטין מנהון לכמה סטרין. ואלין נטלין אברין ואמורין ופדרין דמתאכלין כל הלילה, דהא קרבן כלא ליי.",
+      "english": "Raaya Mehemna. The Faithful Shepherd said: Sacrifices serve to distance impure sides and draw holy levels near. In the earlier composition it was stated concerning them—with the parenthetical wording “the veins of the liver: These are ishim, and all those hosts; and it was said”—that some veins of the liver are large, and some are large and small, branching out to many sides. These take the limbs, sacrificial portions and fats that are consumed throughout the night, for the entire sacrifice is to the Lord."
+    },
+    {
+      "id": "p02",
+      "sourceSegment": 217,
+      "hebrew": "אמר בוצינא קדישא, רעיא מהימנא, והלא אמרת לעיל דקרבנין דקודשא בריך הוא לאו אינון אלא לקרבא י' בה' ו' בה'. אלא, אף על גב דכל קרבנין צריכין לקרב קמיה, איהו פליג לכל משריין, מאכלין דקרבנין, לכל חד כדקא חזי ליה, לשכליים, מזוני דאורייתא, ומשתייא דיינא ומיא דאורייתא. לטבעיים, דאינון שדים דאינון כבני אדם, יהיב לון אלין מאכלין טבעיים, דנחית אשא דלהון, למיכל לון.",
+      "english": "The Holy Lamp said: Faithful Shepherd, did you not say above that sacrifices to the Holy One, blessed be He, are only to bring yod near he and vav near he? Rather, although all sacrifices must be brought near before Him, He distributes the foods of the sacrifices to all the camps, to each as fitting. To intellectual beings He gives the food of Torah and the drink of Torah’s wine and water. To natural beings, which are demons resembling human beings, He gives these natural foods: Their fire descends to consume them."
+    },
+    {
+      "id": "p03",
+      "sourceSegment": 218,
+      "hebrew": "כמה דאוקמוה רבנן, אי זכו, הוה נחית כמו אריה דאשא למיכל קרבנין. ואי לא, הוה נחית תמן כמין כלבא דאשא. ואוף הכי כד מית בר נש, אי זכי, נחית בדמות אריה, לקבלא נפשיה. ואי לאו בדמות כלב, דאמר דוד עליה, (תהילים כ״ב:כ״א) הצילה מחרב נפשי מיד כלב יחידתי.",
+      "english": "As the rabbis explained: If they merited, something like a lion of fire descended to consume the sacrifices. If not, something like a dog of fire descended there. Likewise, when a person dies: If the person merits, it descends in a lion’s likeness to receive the soul; if not, in a dog’s likeness. Of this David said: “Save my soul from the sword; my only one from the power of the dog” (Psalms 22:21)."
+    },
+    {
+      "id": "p04",
+      "sourceSegment": 219,
+      "hebrew": "ובגין לשיזבא קודשא בריך הוא גופיהון דישראל מנהון ונפשהון. מני, לקרב קרבנין דבעירן וגופן באתרייהו, לקיים (משלי כ״ה:כ״א) אם רעב שונאך האכילהו לחם ואם צמא השקהו מים. אבל קודשא בריך הוא, לא נטיל אלא רעותא דלבא, ותבירו דיליה (דאיהו ישראל). הדא הוא דכתיב, (תהילים נ״א:י״ט) זבחי אלהים רוח נשברה לב נשבר ונדכה אלהים לא תבזה. כגוונא דכלי חרס, דאתמר בהון נשברו נטהרו.",
+      "english": "To save Israel’s bodies and souls from them, the Holy One, blessed be He, commanded that animal sacrifices and bodies be offered in their place, fulfilling: “If your enemy is hungry, feed him bread; if he is thirsty, give him water” (Proverbs 25:21). But the Holy One, blessed be He, takes only the heart’s willing intention and its brokenness, with the source’s parenthetical wording “which is Israel.” This is as it is written: “The sacrifices of God are a broken spirit; a broken and crushed heart, God, You will not despise” (Psalms 51:19). This resembles earthenware vessels, of which it is said: Once broken, they become pure."
+    },
+    {
+      "id": "p05",
+      "sourceSegment": 220,
+      "hebrew": "כהנא מוחא. לוי לבא. גופא ישראל. ואתמר בהון, כהנים בעבודתם, ולוים בדוכנם, וישראל במעמדם. ואי כבד בעי לקרבא לגבי דלבא, חלביה דאינון מסאבין, איהו לא נטיל. אלא שמנונו דחלב טהור. כגוונא דאית בגופא, חלב טהור וחלב טמא, דם צליל בלא פסולת, ודם עכור בפסולת. וערקין דלבא, חיילין קדישין. וערקין דכבד, חיילין מסאבין. אוף הכי אינון משריין דיצר הרע, ומשריין דיצר הטוב, אלין ממנן על ערקין דלבא, ואלין ממנן על ערקין דכבדא. אוף הכי תרי אומי, ישראל, ואומין דעלמא עובדי כוכבים ומזלות.",
+      "english": "The priest is brain; the Levite, heart; Israel, body. Of them it is said: Priests at their service, Levites on their platform, and Israelites at their station. If the liver wishes to bring its impure fats near to the heart, the heart does not take them, but only the richness of pure fat. So in the body there are pure and impure fat, clear blood without waste, and turbid blood containing waste. The heart’s veins are holy hosts; the liver’s veins are impure hosts. The same applies to the camps of the evil inclination and the good inclination: These are appointed over the heart’s veins, and those over the liver’s veins. Likewise there are two peoples: Israel and the nations of the world who worship stars and constellations."
+    },
+    {
+      "id": "p06",
+      "sourceSegment": 221,
+      "hebrew": "אמר ליה רעיא מהימנא, שפיר קא אמרת בכלא, אבל אפילו ישראל לאו כלהו שוין, דאית בהון בני מלכות, מסטרא דמלכות קדישא, כלילא מעשר ספיראן, ומכל הוויין וכנויין. ואית מנהון עבדין, מסטרא דעבד, דאיהו (בראשית כ״ד:ב׳) עבדו זקן ביתו. ואית מנהון כבעירן, ואתמר בהון, (יחזקאל ל״ד:ל״א) ואתן צאני צאן מרעיתי אדם אתם. ואינון דדמיין לענא, קודשא בריך הוא מני לקרבא בעירן באתרייהו, לכפרא עלייהו. ואינון דדמיין למלאכין, קרבנין דלהון אינון עובדין טבין, דממנן עלייהו מלאכים, דמקריבין לקודשא בריך הוא באתרייהו.",
+      "english": "The Faithful Shepherd said to him: You have spoken well in everything, but even Israel are not all equal. Some are children of kingship, from the side of holy Malchut, comprising ten sefirot and all forms of the Divine Name and its appellations. Some are servants, from the side of the servant, “the senior servant of his house” (Genesis 24:2). Some are like animals, and of them it is said: “You are My flock, the flock of My pasture; you are man” (Ezekiel 34:31). For those resembling sheep, the Holy One, blessed be He, commanded that animals be offered in their place to atone for them. For those resembling angels, their sacrifices are good deeds, over which angels are appointed; those angels bring them near to the Holy One, blessed be He, in their place."
+    },
+    {
+      "id": "p07",
+      "sourceSegment": 222,
+      "hebrew": "ואינון דהוו בנין לידוד, הדא הוא דכתיב, (דברים י״ד:א׳) בנים אתם ליי אלהיכם. בחובין דלהון מתפרדי אתוון, ותקונא (ס\"א דלהון הוא אורייתא), הוא דלהוי אורייתא דאיהו שם ידוד, לקרבא אתוון, י' בה', ו' בה', בקרבנא דלהון.",
+      "english": "Those who are children of the Divine Name are described by: “You are children of the Lord your God” (Deuteronomy 14:1). Through their sins the letters become separated. Their repair—the source retains the alternative wording “their repair is Torah”—is that Torah, which is the Divine Name, should bring the letters near, yod to he and vav to he, through their sacrifice."
+    },
+    {
+      "id": "p08",
+      "sourceSegment": 223,
+      "hebrew": "הרי בכל קרבנין, בין דבעירי, בין דמלאכין דממנן על פקודין, בין במלכותא, בין בשמיה. כלא צריך לקרבא לקודשא בריך הוא (דאורייתא דיליה) באתוון קדישין. ואיהו רכיב בארבע חיון דמלאכים. ואיהו רכיב בארבע יסודין, דמנהון אתבריאו ארבע חיון טבעיים. ואיהו הוא דמקרב מיא באשא, ורוחא בעפרא. הדא הוא דכתיב, (איוב כ״ה:ב׳) עושה שלום במרומיו. ואוף הכי הוא מקרב מיכאל דאיהו מים שכליים, עם גבריאל. דהוא אש שכלי. ואיהו מקרב אוריאל, דאיהו אויר. דהיינו רוח שכלי. עם רפאל, דאיהו אפר, דהיינו עפר שכלית. דמיד דאסתלק קודשא בריך הוא מבינייהו, לית בהון חילא.",
+      "english": "Thus in all sacrifices—whether of animals, of angels appointed over commandments, in Malchut, or in His Name—everything must be brought near to the Holy One, blessed be He, through holy letters. The source adds in parentheses, “whose Torah it is.” He rides upon the four angelic living creatures, and upon the four elements from which the four natural living creatures were created. He brings water near fire and air near earth. Thus it is written: “He makes peace in His heights” (Job 25:2). Likewise He brings Michael, intellectual water, near Gabriel, intellectual fire; and Uriel, air or intellectual wind, near Raphael, ash or intellectual earth. As soon as the Holy One, blessed be He, withdraws from among them, they have no strength."
+    },
+    {
+      "id": "p09",
+      "sourceSegment": 224,
+      "hebrew": "ואי תימא, הא כתיב בכל קרבנין לידו\"ד, ואיך אמרנא דאית פרודא באתוון. אלא האי אתמר, בדרגין דאתבריאו ואתקריאו בשמיה. ולא דאינון איהו ממש. הדא הוא דכתיב, (ישעיהו מ״ג:ז׳) כל הנקרא בשמי ולכבודי בראתיו יצרתיו אף עשיתיו. דאית אתוון דידו\"ד באצילות, דלית בהון פרודא והפסקה, דאינון כמבועין לגבייהו, דאשקיין לאילנין. ובגין אלין דאתבריאו, אדמיין י' לרישא, ו' לגופא, ה' ה' לעשר אצבען.",
+      "english": "If you say: In all sacrifices it is written “to the Lord,” so how can we speak of separation among the letters? Rather, this is said of levels that were created and called by His Name; they are not literally He Himself. Thus it is written: “Everyone called by My Name, whom I created for My glory, whom I formed and indeed made” (Isaiah 43:7). There are letters of the Divine Name in Atzilut in which there is no separation or interruption. They are like springs in relation to the created levels, watering the trees. On account of these created beings, yod is likened to the head, vav to the body, and the two hes to the ten fingers."
+    },
+    {
+      "id": "p10",
+      "sourceSegment": 225,
+      "hebrew": "אבל עלות העלות על כלא, דאתקרי ידו\"ד, אתמר ביה, (ישעיהו מ׳:כ״ה) ואל מי תדמיוני ואשוה יאמר קדוש. (ישעיהו מ׳:י״ח) ואל מי תדמיון אל ומה דמות תערכו לו. (מלאכי ג׳:ו׳) אני יי לא שניתי. לא מטי ביה חובין לאפרשא אתווי, י' מה', ו' מה', דלית ביה פרודא. ועליה אתמר, (תהילים ה׳:ה׳) לא יגורך רע. איהו שליט על כלא, ולית מאן דשליט ביה. איהו תפיס בכלא, ולית מאן דתפיס ביה. ואיהו לא אתקרי ידו\"ד, ובכל שמהן, אלא באתפשטות נהוריה עלייהו. וכד אסתליק מנייהו, לית ליה מגרמיה שם כלל מנהון. (קהלת ז׳:כ״ד) עמוק עמוק מי ימצאנו.",
+      "english": "But concerning the Cause of causes above all, called by the Divine Name, it is said: “To whom would you liken Me, that I should be equal? says the Holy One” (Isaiah 40:25); “To whom would you liken God, and what likeness would you set beside Him?” (Isaiah 40:18); and “I, the Lord, have not changed” (Malachi 3:6). Sins do not reach Him so as to separate His letters, yod from he and vav from he, for there is no separation in Him. Of Him it is said: “Evil will not dwell with You” (Psalms 5:5). He rules over all, and none rules over Him. He grasps all, and none grasps Him. He is not called by the Divine Name or by any names except through the extension of His light upon them. When He withdraws from them, He has, in Himself, none of those names at all. “Deep, deep—who can find it?” (Ecclesiastes 7:24)."
+    },
+    {
+      "id": "p11",
+      "sourceSegment": 226,
+      "hebrew": "לית נהורא יכיל לאסתכלא ביה, דלא אתחשכת. אפילו כתר עליון, דאיהו נהוריה תקיף על כל דרגין, ועל כל חילי שמיא, עלאין ותתאין, אתמר עליה, (תהילים י״ח:י״ב) ישת חשך סתרו. ועל חכמה ובינה, (תהילים צ״ז:ב׳) ענן וערפל סביביו. כל שכן שאר ספיראן. כל שכן חיון. כל שכן יסודין, דאינון מתים. איהו סובב על כל עלמין, ולית סובב לון לכל סטרא, עילא ותתא, ולארבע סטרין, בר מניה. ולית מאן דנפיק מרשותיה לבר. איהו ממלא כל עלמין. ולית (ס\"א אלהא וכו' לון בר מיניה) אוחרא ממלא לון.",
+      "english": "No light can look upon Him without becoming dark. Even the supernal Keter, whose light is mighty above all levels and all the heavenly hosts, higher and lower, is described by: “He makes darkness His hiding place” (Psalms 18:12). Of Chochmah and Binah: “Cloud and thick darkness surround Him” (Psalms 97:2). How much more the remaining sefirot; how much more the living creatures; how much more the elements, which are dead. He encompasses all worlds, and none but He encompasses them on every side—above, below and in the four directions. None goes outside His authority. He fills all worlds; no other fills them. The source retains an alternative fragment here: “god,” and so forth, “them except Him.”"
+    },
+    {
+      "id": "p12",
+      "sourceSegment": 227,
+      "hebrew": "איהו מחיה לון ולית עליה אלהא אחרא, למיהב ליה חיין. הדא הוא דכתיב, (נחמיה ט׳:ו׳) ואתה מחיה את כולם. ובגיניה אמר דניאל, (דניאל ד׳:ל״ב) וכל דארי ארעא כלא חשיבין וכמצבייה עביד בחיל שמיא. איהו מקשר ומיחד זינא לזיניה, עילא ותתא. ולית קורבא להו בד' יסודין, אלא קודשא בריך הוא כד איהו בינייהו.",
+      "english": "He gives them life, and there is no other god above Him to give Him life. Thus it is written: “You give life to them all” (Nehemiah 9:6). Of Him Daniel said: “All the earth’s inhabitants are accounted as nothing, and He acts according to His will among the heavenly host” (Daniel 4:32). He binds and unites kind to kind, above and below. Among the four elements they have no closeness except when the Holy One, blessed be He, is among them."
+    },
+    {
+      "id": "p13",
+      "sourceSegment": 228,
+      "hebrew": "מיד דחבו, אלין דאתקריאו בנים אתם לידוד אלקיכם, אסתלק מן אתוון, אשתארו בפרודא. ומאי תקוניה, לקרבא אתוון בקודשא בריך הוא, י' בה', ו' בה'. אוף הכי אינון עבדין דיליה, מסטרא דחיון. בחובין דלהון גרמו ליה, לאסתלקא מנהון. מאי תקנתא דלהון. לנחתא קודשא בריך הוא עלייהו, לקרבא לון. אוף הכי אינון דהוו מארבע יסודין, דאינון עאנא דקודשא בריך הוא, דגרמו לסלקא קודשא בריך הוא מינייהו. מאי תקנה. לקרבא לון לקודשא בריך הוא.",
+      "english": "As soon as those called “children of the Lord your God” sinned, He withdrew from the letters and they remained separated. What is their repair? To bring the letters near through the Holy One, blessed be He: yod to he and vav to he. Likewise His servants, from the side of the living creatures, caused Him through their sins to withdraw from them. What is their repair? To draw the Holy One, blessed be He, down upon them and bring them near. Likewise those from the four elements, who are the flock of the Holy One, blessed be He, caused Him to withdraw from them. What is their repair? To bring them near to the Holy One, blessed be He."
+    },
+    {
+      "id": "p14",
+      "sourceSegment": 229,
+      "hebrew": "ובגין דא בכלהו מני, קרבן לידוד, את קרבני לחמי לאשי. אוף את הכבש אחד תעשה בבקר ואת הכבש השני תעשה בין הערבים. וכתיב (ולקחת) (ויקרא ה׳:ז׳) שתי תורים או שני בני יונה, כל זינא אזיל לזיניה. וקודשא בריך הוא מקרב כלא באתר דא, איהו עלת על כלא, דלית אלהא בר מניה. ולית מאן דיכיל לקרבא חילין, בר מניה.",
+      "english": "Therefore, concerning them all He commanded a sacrifice to the Lord: “My offering, My food for My fire-offerings”; also, “You shall offer the one lamb in the morning and the second lamb toward evening.” It is also written—with “you shall take” retained parenthetically in the source—“two turtledoves or two young pigeons” (Leviticus 5:7). Every kind goes to its kind, and the Holy One, blessed be He, brings everything near in this place. He is the Cause above all; there is no god besides Him, and none but He can bring the hosts near."
+    },
+    {
+      "id": "p15",
+      "sourceSegment": 230,
+      "hebrew": "אבל חילין דאומין עובדי עבודת כוכבים ומזלות, אינון מסטרא דפרודא. ווי למאן דגרים בחובוי, לאעלא אתוון וחיון ויסודין. דמיד אסתלק קודשא בריך הוא מישראל. וייעלון אומין עובדי עבודת כוכבים ומזלות בינייהו. לית לון קריבות בקודשא בריך הוא, דלית קורבנין בחוצה לארץ. ובגין דא אוקמוה רבנן, הדר בחוצה לארץ דומה כמי שאין לו אלוה. בההוא זמנא דאמר מלין אלין, נחתו כל אתוון קדישין, וחיון קדישין, וד' יסודין, לגביה, ובריכו ליה ואמרו, על ידך רעיא מהימנא, נחית עלן קודשא בריך הוא, ומתקרבין זינא לזיניה, בריך אנת לקודשא בריך הוא, בארבע יסודין. כען אתבריר כלא על בורייה. (ע\"כ רעיא מהימנא) (ובחבורא קדמאה קיבה רל\"ד ע\"ב)",
+      "english": "But the hosts of the nations who worship stars and constellations belong to the side of separation. Woe to one who through sins causes an intrusion into the letters, living creatures and elements: The Holy One, blessed be He, immediately withdraws from Israel, and the idolatrous nations enter among them. They have no closeness with the Holy One, blessed be He, for there are no sacrifices outside the Land. Therefore the rabbis explained: One who lives outside the Land is like one who has no God. As he spoke these words, all the holy letters, holy living creatures and four elements descended to him, blessed him and said: Through you, Faithful Shepherd, the Holy One, blessed be He, descends upon us and kind is brought near its kind. Blessed are you to the Holy One, blessed be He, through the four elements. Now everything has been clarified thoroughly. The source marks the end of Raaya Mehemna and adds the cross-reference “in the earlier composition: the stomach,234b.”"
+    }
+  ],
+  "editorialNotes": [
+    "The English is newly translated from the retained Aramaic. No separate modern English translation was used.",
+    "The original digital witness’s vocalization is not reproduced. The unpointed transcription retains its words, parenthetical alternatives, abbreviations and sequence; the original raw response and extraction remain preserved.",
+    "The word grasps in תפיס includes the source’s claim of encompassing or holding all while remaining ungrasped. It is not a claim of physical grasping or a silent substitution of the different formula no thought grasps Him."
+  ],
+  "limitations": [
+    "This is a digital primary-text witness, not a newly inspected printed scan or a critical edition.",
+    "The retained response labels the modern vocalized version’s license unknown. Its pointing is omitted; only classical wording is transcribed and newly translated. No license for the modern digital edition is asserted.",
+    "The complete chapter crosses folio boundaries. The folios given here follow the explicitly named Vilna Pages markers embedded in the retained raw response. The index’s separate alternate Daf map has different offsets and is not silently equated with the Vilna overlay."
+  ],
+  "witnessLabel": "Inspect the retained digital primary-text witness"
+}

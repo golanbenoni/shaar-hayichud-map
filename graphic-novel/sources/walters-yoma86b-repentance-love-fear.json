@@ -1,0 +1,32 @@
+{
+  "id": "walters-yoma86b-repentance-love-fear",
+  "aliases": [],
+  "title": "Repentance from love and from fear",
+  "author": "rabbinic",
+  "authorName": "Reish Lakish, in the Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, יומא",
+  "workEnglish": "Babylonian Talmud, Yoma",
+  "locatorHebrew": "יומא פו ע״ב, כל הדיון בדברי ריש לקיש על תשובה מאהבה ומיראה",
+  "locatorEnglish": "Yoma 86b:3",
+  "url": "https://www.sefaria.org/Yoma_86b:3",
+  "status": "Actual preserved digital Hebrew/Aramaic witness; printed-page collation not claimed",
+  "scope": "The entire Reish Lakish unit: first claim, apparent contradiction, second prooftext and completed love/fear distinction. The separate preceding and following teachings on other effects of repentance are outside this independently resolved argument.",
+  "relation": "Earlier prerelease commentary context: Supplies the deliberate-sins-become-merits teaching used in the earlier prerelease commentary.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "אמר ריש לקיש: גדולה תשובה שזדונות נעשות לו כשגגות, שנאמר: ״שובה ישראל עד ה׳ אלהיך כי כשלת בעונך״, הא ״עון״ — מזיד הוא, וקא קרי ליה מכשול. איני?! והאמר ריש לקיש: גדולה תשובה שזדונות נעשות לו כזכיות, שנאמר: ״ובשוב רשע מרשעתו ועשה משפט וצדקה עליהם (חיה) יחיה״! לא קשיא: כאן מאהבה, כאן מיראה.",
+      "english": "Reish Lakish said: Great is repentance, for deliberate sins become like inadvertent sins for a person, as it is said, “Return, Israel, to Havayah your God, for you have stumbled through your iniquity.” Iniquity is deliberate, yet it is called stumbling. Is that so? But Reish Lakish said: Great is repentance, for deliberate sins become like merits for a person, as it is said, “When a wicked person turns from his wickedness and performs justice and righteousness, through them he shall live.” There is no difficulty: here [sins become merits] through love; there [they become inadvertent] through fear."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the saved Hebrew primary witness, not the manuscript’s English or a modern published English translation.",
+    "Modern vocalization is omitted; source punctuation and explicit reading/writing variants are retained. The complete raw response remains preserved for comparison."
+  ],
+  "limitations": [
+    "The earlier prerelease commentary’s further Yechidah, complete-tzaddik, animal-inclination and very-good/Adam letter argument is not stated in this Talmudic unit.",
+    "The two conditions remain explicit: the source does not say every form of repentance automatically converts deliberate sins into merits."
+  ],
+  "witnessLabel": "Inspect the identified primary witness",
+  "publicationAttribution": "Hebrew/Aramaic: William Davidson Edition - Vocalized Aramaic, via Sefaria; CC-BY-NC (license version not specified in the preserved metadata). This Hebrew reproduction and this source discussion’s new English translation are supplied for attributed noncommercial reuse under the same terms."
+}

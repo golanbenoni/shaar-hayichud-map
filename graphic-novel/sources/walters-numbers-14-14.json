@@ -1,0 +1,30 @@
+{
+  "id": "walters-numbers-14-14",
+  "aliases": [],
+  "title": "Numbers 14:14",
+  "author": "classical",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "במדבר",
+  "workEnglish": "Hebrew Bible",
+  "locatorHebrew": "Numbers 14:14",
+  "locatorEnglish": "Numbers 14:14",
+  "url": "https://www.sefaria.org/Numbers_14:14",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The complete cited verse Numbers 14:14; no surrounding commentary is represented as biblical text.",
+  "relation": "Earlier prerelease commentary context: supplies the biblical wording cited or invoked in the earlier prerelease Walters commentary.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "וְאָמְר֗וּ אֶל־יוֹשֵׁב֮ הָאָ֣רֶץ הַזֹּאת֒ שָֽׁמְעוּ֙ כִּֽי־אַתָּ֣ה יְהֹוָ֔ה בְּקֶ֖רֶב הָעָ֣ם הַזֶּ֑ה אֲשֶׁר־עַ֨יִן בְּעַ֜יִן נִרְאָ֣ה ׀ אַתָּ֣ה יְהֹוָ֗ה וַעֲנָֽנְךָ֙ עֹמֵ֣ד עֲלֵהֶ֔ם וּבְעַמֻּ֣ד עָנָ֗ן אַתָּ֨ה הֹלֵ֤ךְ לִפְנֵיהֶם֙ יוֹמָ֔ם וּבְעַמּ֥וּד אֵ֖שׁ לָֽיְלָה׃",
+      "english": "They will tell the inhabitants of this land. They have heard that You, Havayah, are among this people; that You, Havayah, are seen face to face, Your cloud stands over them, and You go before them by day in a pillar of cloud and by night in a pillar of fire."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "The complete cited verse or verse pair is given. The earlier prerelease commentary’s conceptual application is an interpretation, not part of the biblical wording."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

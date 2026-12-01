@@ -1,0 +1,49 @@
+{
+  "id": "vayikra-rabbah13-3-kinigin",
+  "aliases": [],
+  "title": "Behemoth, Leviathan, and the question of slaughter",
+  "author": "classical",
+  "authorName": "Vayikra Rabbah",
+  "workHebrew": "ויקרא רבה",
+  "workEnglish": "Vayikra Rabbah",
+  "locatorHebrew": "יג, ג, דבר אחר זאת הבהמה עד זאת החיה אשר תאכלו",
+  "locatorEnglish": "13:3, complete numbered unit",
+  "url": "https://www.sefaria.org/Vayikra_Rabbah.13.3?lang=he",
+  "status": "Classical primary text; fresh English translation from the attributed source witness.",
+  "scope": "The whole short midrashic unit: refinement through mitzvot, the future spectacle, the Sages’ slaughter objection, the response about an innovation of Torah, and the future feast with the present warning. No response or practical warning is cut off.",
+  "relation": "Provides the midrash’s own question and answer behind the later use of Behemoth and Leviathan; the symbolic interpretation remains the later author’s contribution.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "דָּבָר אַחֵר, זֹאת הַבְּהֵמָה, הֲדָא הוּא דִכְתִיב (משלי ל, ה): כָּל אִמְרַת אֱלוֹהַּ צְרוּפָה, רַב אָמַר לֹא נִתְּנוּ הַמִּצְווֹת לְיִשְׂרָאֵל אֶלָּא לְצָרֵף בָּהֶן אֶת הַבְּרִיּוֹת, וְכָל כָּךְ לָמָּה, שֶׁנֶּאֱמַר (משלי ל, ה): מָגֵן הוּא לְכָל הַחֹסִים בּוֹ,",
+      "english": "Another interpretation: “This is the animal.” This is what is written: “Every word of God is refined.” Rav said: The commandments were given to Israel only to refine created beings through them. Why all this? As it says: “He is a shield to all who take refuge in Him.”"
+    },
+    {
+      "id": "p02",
+      "hebrew": "אָמַר רַבִּי יוּדָן בְּרַבִּי שִׁמְעוֹן כָּל בְּהֵמוֹת וְלִוְיָתָן הֵן קֶנִיגִין שֶׁל צַדִּיקִים לֶעָתִיד לָבוֹא, וְכָל מִי שֶׁלֹּא רָאָה קֶנִיגִין שֶׁל אֻמּוֹת הָעוֹלָם בָּעוֹלָם הַזֶּה, זוֹכֶה לִרְאוֹתָהּ לָעוֹלָם הַבָּא, כֵּיצַד הֵם נִשְׁחָטִים, בְּהֵמוֹת נוֹתֵץ לַלִּוְיָתָן בְּקַרְנָיו וְקוֹרְעוֹ, וְלִוְיָתָן נוֹתֵץ לַבְּהֵמוֹת בִּסְנַפִּירָיו וְנוֹחֲרוֹ.",
+      "english": "Rabbi Yudan son of Rabbi Shimon said: Behemoth and Leviathan are the hunting spectacle of the righteous in the future. Whoever has not watched the hunting spectacles of the nations in this world will merit seeing it in the World to Come. How are they slaughtered? Behemoth strikes Leviathan with its horns and tears it open, and Leviathan strikes Behemoth with its fins and pierces its throat."
+    },
+    {
+      "id": "p03",
+      "hebrew": "וַחֲכָמִים אוֹמְרִים זוֹ שְׁחִיטָה כְּשֵׁרָה הִיא, וְלֹא כָּךְ תָּנִינַן הַכֹּל שׁוֹחֲטִין וּבַכֹּל שׁוֹחֲטִין וּלְעוֹלָם שׁוֹחֲטִין חוּץ מִמַּגַּל קָצִיר, וְהַמְגֵרָה, וְהַשִּׁנַּיִם, מִפְּנֵי שֶׁהֵן חוֹנְקִין.",
+      "english": "The Sages say: “Is this valid slaughter? Have we not learned: All may slaughter, and one may slaughter with anything and at any time, except with a harvesting sickle, a saw, or teeth, because they choke [rather than cut]?”"
+    },
+    {
+      "id": "p04",
+      "hebrew": "אָמַר רַבִּי אָבִין בַּר כַּהֲנָא אָמַר הַקָּדוֹשׁ בָּרוּךְ הוּא (ישעיה נא, ד): תּוֹרָה חֲדָשָׁה מֵאִתִּי תֵצֵא, חִדּוּשׁ תּוֹרָה מֵאִתִּי תֵצֵא.",
+      "english": "Rabbi Avin bar Kahana said: The Holy One, blessed be He, said: “A new Torah will go forth from Me”—an innovation of Torah will go forth from Me."
+    },
+    {
+      "id": "p05",
+      "hebrew": "אָמַר רַבִּי בֶּרֶכְיָה בְּשֵׁם רַבִּי יִצְחָק אֲרִיסְטוֹן עָתִיד הַקָּדוֹשׁ בָּרוּךְ הוּא לַעֲשׂוֹת לַעֲבָדָיו הַצַּדִּיקִים לֶעָתִיד לָבוֹא וְכָל מִי שֶׁלֹּא אָכַל נְבֵלוֹת בָּעוֹלָם הַזֶּה זוֹכֶה לִרְאוֹתוֹ לָעוֹלָם הַבָּא, הֲדָא הוּא דִכְתִיב (ויקרא ז, כד): וְחֵלֶב נְבֵלָה וְחֵלֶב טְרֵפָה יֵעָשֶׂה לְכָל מְלָאכָה וְאָכֹל לֹא תֹאכְלֻהוּ, בִּשְׁבִיל שֶׁתֹּאכְלוּ מִמֶּנּוּ לֶעָתִיד לָבוֹא, לְפִיכָךְ משֶׁה מַזְהִיר לְיִשְׂרָאֵל וְאוֹמֵר לָהֶם (ויקרא יא, ב): זֹאת הַחַיָּה אֲשֶׁר תֹּאכֵלוּ.",
+      "english": "Rabbi Berechyah said in the name of Rabbi Yitzchak: In the future the Holy One, blessed be He, will prepare a feast for His righteous servants. Whoever did not eat unslaughtered carcasses in this world will merit seeing it in the World to Come. This is what is written: “The fat of a carcass and the fat of a torn animal may be used for any work, but you shall certainly not eat it”—so that you may eat of it in the future. Therefore Moses warns Israel and says to them: “This is the living creature that you may eat.”"
+    }
+  ],
+  "editorialNotes": [
+    "The Sages’ sentence is translated as a rhetorical question, as required by the objection that immediately follows. The Sefaria witness identifies its Hebrew edition as Midrash Rabbah -- TE, CC-BY-NC; its English has not been reused."
+  ],
+  "limitations": [
+    "This aggadic future description is not a ruling permitting present-day invalid slaughter or forbidden food."
+  ],
+  "publicationAttribution": "Hebrew/Aramaic: Midrash Rabbah -- TE, via Sefaria; CC-BY-NC (license version not specified in the preserved metadata). This Hebrew reproduction and this source discussion’s new English translation are supplied for attributed noncommercial reuse under the same terms."
+}

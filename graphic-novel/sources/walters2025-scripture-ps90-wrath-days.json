@@ -1,0 +1,57 @@
+{
+  "id": "walters2025-scripture-ps90-wrath-days",
+  "aliases": [],
+  "title": "Who knows the power of Your anger?",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "תהילים",
+  "workEnglish": "Psalms",
+  "locatorHebrew": "תהילים צ׳:ז׳-י״ב",
+  "locatorEnglish": "Psalms 90:7-12",
+  "url": "https://www.sefaria.org/Psalms.90.7-12?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Psalm 90:7–12, the coherent anger, human brevity, unanswered question and wisdom-petition movement.",
+  "relation": "Manuscript paragraph 2088 invokes the power of divine anger. This complete mortality meditation places the question between human guilt and the prayer to number our days wisely.",
+  "paragraphs": [
+    {
+      "id": "v07",
+      "hebrew": "כִּי־כָלִ֥ינוּ בְאַפֶּ֑ךָ וּֽבַחֲמָתְךָ֥ נִבְהָֽלְנוּ׃",
+      "english": "For we are consumed by Your anger and dismayed by Your wrath."
+    },
+    {
+      "id": "v08",
+      "hebrew": "שַׁתָּ֣ עֲוֺנֹתֵ֣ינוּ לְנֶגְדֶּ֑ךָ עֲ֝לֻמֵ֗נוּ לִמְא֥וֹר פָּנֶֽיךָ׃",
+      "english": "You have set our iniquities before You, our hidden things in the light of Your face."
+    },
+    {
+      "id": "v09",
+      "hebrew": "כִּ֣י כׇל־יָ֭מֵינוּ פָּנ֣וּ בְעֶבְרָתֶ֑ךָ כִּלִּ֖ינוּ שָׁנֵ֣ינוּ כְמוֹ־הֶֽגֶה׃",
+      "english": "For all our days pass away in Your fury; we finish our years like a sigh."
+    },
+    {
+      "id": "v10",
+      "hebrew": "יְמֵֽי־שְׁנוֹתֵ֨ינוּ בָהֶ֥ם שִׁבְעִ֪ים שָׁנָ֡ה וְאִ֤ם בִּגְבוּרֹ֨ת ׀ שְׁמ֘וֹנִ֤ים שָׁנָ֗ה וְ֭רׇהְבָּם עָמָ֣ל וָאָ֑וֶן כִּי־גָ֥ז חִ֝֗ישׁ וַנָּעֻֽפָה׃",
+      "english": "The days of our years are seventy years, or with strength eighty years, and their pride is toil and trouble; for it passes quickly, and we fly away."
+    },
+    {
+      "id": "v11",
+      "hebrew": "מִֽי־י֭וֹדֵעַ עֹ֣ז אַפֶּ֑ךָ וּ֝כְיִרְאָתְךָ֗ עֶבְרָתֶֽךָ׃",
+      "english": "Who knows the power of Your anger, and Your wrath according to the fear due You?"
+    },
+    {
+      "id": "v12",
+      "hebrew": "לִמְנ֣וֹת יָ֭מֵינוּ כֵּ֣ן הוֹדַ֑ע וְ֝נָבִ֗א לְבַ֣ב חׇכְמָֽה׃",
+      "english": "Teach us thus to number our days, so that we may gain a heart of wisdom."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced.",
+    "The final phrase of verse 11 is difficult; according to the fear due You preserves the relation between Your fear and Your wrath. It does not literally say those who transgress Your will, one of the manuscript’s draft alternatives."
+  ],
+  "limitations": [
+    "The psalm’s anger imagery does not itself enumerate the manuscript’s impure crowns or prove an identity between divine anger and an independently existing evil power."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

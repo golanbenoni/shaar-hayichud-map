@@ -1,0 +1,46 @@
+{
+  "id": "walters2025-scripture-num18-levite-service",
+  "aliases": [],
+  "title": "The Levite shall perform the service",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "במדבר",
+  "workEnglish": "Numbers",
+  "locatorHebrew": "במדבר י״ח:כ״א-כ״ד",
+  "locatorEnglish": "Numbers 18:21-24",
+  "url": "https://www.sefaria.org/Numbers.18.21-24?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Numbers 18:21–24, the full paragraph assigning tithes and sanctuary responsibility to the Levites instead of a landed inheritance.",
+  "relation": "Manuscript paragraph 1712 invokes veAvad haLevi hu. In its direct biblical syntax, hu emphasizes the Levite who performs the service; its use as a pointer to Atik revealed in Binah is a mystical reading.",
+  "paragraphs": [
+    {
+      "id": "v21",
+      "hebrew": "וְלִבְנֵ֣י לֵוִ֔י הִנֵּ֥ה נָתַ֛תִּי כׇּל־מַֽעֲשֵׂ֥ר בְּיִשְׂרָאֵ֖ל לְנַחֲלָ֑ה חֵ֤לֶף עֲבֹֽדָתָם֙ אֲשֶׁר־הֵ֣ם עֹֽבְדִ֔ים אֶת־עֲבֹדַ֖ת אֹ֥הֶל מוֹעֵֽד׃",
+      "english": "To the children of Levi, I have given every tithe in Israel as an inheritance in return for their service, the service they perform in the Tent of Meeting."
+    },
+    {
+      "id": "v22",
+      "hebrew": "וְלֹא־יִקְרְב֥וּ ע֛וֹד בְּנֵ֥י יִשְׂרָאֵ֖ל אֶל־אֹ֣הֶל מוֹעֵ֑ד לָשֵׂ֥את חֵ֖טְא לָמֽוּת׃",
+      "english": "The children of Israel shall no longer approach the Tent of Meeting, thereby bearing sin and dying."
+    },
+    {
+      "id": "v23",
+      "hebrew": "וְעָבַ֨ד הַלֵּוִ֜י ה֗וּא אֶת־עֲבֹדַת֙ אֹ֣הֶל מוֹעֵ֔ד וְהֵ֖ם יִשְׂא֣וּ עֲוֺנָ֑ם חֻקַּ֤ת עוֹלָם֙ לְדֹרֹ֣תֵיכֶ֔ם וּבְתוֹךְ֙ בְּנֵ֣י יִשְׂרָאֵ֔ל לֹ֥א יִנְחֲל֖וּ נַחֲלָֽה׃",
+      "english": "The Levite himself shall perform the service of the Tent of Meeting, and they shall bear their responsibility: an everlasting statute throughout your generations. Among the children of Israel they shall receive no landed inheritance."
+    },
+    {
+      "id": "v24",
+      "hebrew": "כִּ֞י אֶת־מַעְשַׂ֣ר בְּנֵֽי־יִשְׂרָאֵ֗ל אֲשֶׁ֨ר יָרִ֤ימוּ לַֽיהֹוָה֙ תְּרוּמָ֔ה נָתַ֥תִּי לַלְוִיִּ֖ם לְנַחֲלָ֑ה עַל־כֵּן֙ אָמַ֣רְתִּי לָהֶ֔ם בְּתוֹךְ֙ בְּנֵ֣י יִשְׂרָאֵ֔ל לֹ֥א יִנְחֲל֖וּ נַחֲלָֽה׃ {פ}",
+      "english": "For the tithe of the children of Israel, which they set apart as an offering to the LORD, I have given to the Levites as an inheritance. Therefore I have said of them: Among the children of Israel they shall receive no landed inheritance."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced."
+  ],
+  "limitations": [
+    "The biblical paragraph does not explicitly name Atik, Binah or the horns of a yud. It supplies the precise verbal basis for that later interpretation."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

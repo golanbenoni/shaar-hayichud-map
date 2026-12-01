@@ -1,0 +1,36 @@
+{
+  "id": "walters-isaiah58-13-14-sabbath-delight",
+  "aliases": [],
+  "title": "Calling the Sabbath delight",
+  "author": "classical",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "ישעיהו",
+  "workEnglish": "Isaiah",
+  "locatorHebrew": "58:13–14",
+  "locatorEnglish": "58:13–14",
+  "url": "https://www.sefaria.org/Isaiah_58:13",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The complete if/then Sabbath exhortation, retaining both condition and promised result.",
+  "relation": "Earlier prerelease commentary context: Locates the Sabbath-delight phrase in the earlier prerelease commentary.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "אִם־תָּשִׁ֤יב מִשַּׁבָּת֙ רַגְלֶ֔ךָ עֲשׂ֥וֹת חֲפָצֶ֖ךָ בְּי֣וֹם קׇדְשִׁ֑י וְקָרָ֨אתָ לַשַּׁבָּ֜ת עֹ֗נֶג לִקְד֤וֹשׁ יְהֹוָה֙ מְכֻבָּ֔ד וְכִבַּדְתּוֹ֙ מֵעֲשׂ֣וֹת דְּרָכֶ֔יךָ מִמְּצ֥וֹא חֶפְצְךָ֖ וְדַבֵּ֥ר דָּבָֽר׃",
+      "english": "If you restrain your foot on the Sabbath from pursuing your affairs on My holy day, and call the Sabbath a delight, Havayah’s holy day honorable, and honor it by not following your own ways, seeking your affairs or speaking of them;"
+    },
+    {
+      "id": "p02",
+      "hebrew": "אָ֗ז תִּתְעַנַּג֙ עַל־יְהֹוָ֔ה וְהִרְכַּבְתִּ֖יךָ עַל־[בָּ֣מֳתֵי] (במותי) אָ֑רֶץ וְהַאֲכַלְתִּ֗יךָ נַחֲלַת֙ יַעֲקֹ֣ב אָבִ֔יךָ כִּ֛י פִּ֥י יְהֹוָ֖ה דִּבֵּֽר׃ {פ}",
+      "english": "then you shall delight in Havayah. I shall make you ride upon the heights of the earth and feed you with the heritage of Jacob your father, for Havayah’s mouth has spoken."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "The earlier prerelease commentary’s association with Chochmah is an interpretation; the verse does not name that sefirah.",
+    "The digital witness retains both the reading and written form of “heights”; English follows the reading."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

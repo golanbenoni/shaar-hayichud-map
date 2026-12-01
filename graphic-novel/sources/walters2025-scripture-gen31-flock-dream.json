@@ -1,0 +1,92 @@
+{
+  "id": "walters2025-scripture-gen31-flock-dream",
+  "aliases": [],
+  "title": "Jacob’s flock, dream and decision to leave",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "בראשית",
+  "workEnglish": "Genesis",
+  "locatorHebrew": "בראשית ל״א:ד׳-ט״ז",
+  "locatorEnglish": "Genesis 31:4-16",
+  "url": "https://www.sefaria.org/Genesis.31.4-16?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Genesis 31:4–16, Jacob’s complete field address to Rachel and Leah, including the wage changes, dream and divine command, and their complete response.",
+  "relation": "Manuscript paragraphs 773 and 775 derive Akudim, Nekudim and Berudim from Jacob’s flock and dream and apply them to point, sefirah and partzuf. The three exact coat-pattern terms occur together in verses 10 and 12.",
+  "paragraphs": [
+    {
+      "id": "v04",
+      "hebrew": "וַיִּשְׁלַ֣ח יַעֲקֹ֔ב וַיִּקְרָ֖א לְרָחֵ֣ל וּלְלֵאָ֑ה הַשָּׂדֶ֖ה אֶל־צֹאנֽוֹ׃",
+      "english": "Jacob sent and called Rachel and Leah to the field, to his flock."
+    },
+    {
+      "id": "v05",
+      "hebrew": "וַיֹּ֣אמֶר לָהֶ֗ן רֹאֶ֤ה אָנֹכִי֙ אֶת־פְּנֵ֣י אֲבִיכֶ֔ן כִּֽי־אֵינֶ֥נּוּ אֵלַ֖י כִּתְמֹ֣ל שִׁלְשֹׁ֑ם וֵֽאלֹהֵ֣י אָבִ֔י הָיָ֖ה עִמָּדִֽי׃",
+      "english": "He said to them, “I see that your father’s attitude toward me is not as it was before, but the God of my father has been with me."
+    },
+    {
+      "id": "v06",
+      "hebrew": "וְאַתֵּ֖נָה יְדַעְתֶּ֑ן כִּ֚י בְּכׇל־כֹּחִ֔י עָבַ֖דְתִּי אֶת־אֲבִיכֶֽן׃",
+      "english": "You know that I served your father with all my strength."
+    },
+    {
+      "id": "v07",
+      "hebrew": "וַאֲבִיכֶן֙ הֵ֣תֶל בִּ֔י וְהֶחֱלִ֥ף אֶת־מַשְׂכֻּרְתִּ֖י עֲשֶׂ֣רֶת מֹנִ֑ים וְלֹֽא־נְתָנ֣וֹ אֱלֹהִ֔ים לְהָרַ֖ע עִמָּדִֽי׃",
+      "english": "Yet your father has deceived me and changed my wages ten times, but God did not allow him to harm me."
+    },
+    {
+      "id": "v08",
+      "hebrew": "אִם־כֹּ֣ה יֹאמַ֗ר נְקֻדִּים֙ יִהְיֶ֣ה שְׂכָרֶ֔ךָ וְיָלְד֥וּ כׇל־הַצֹּ֖אן נְקֻדִּ֑ים וְאִם־כֹּ֣ה יֹאמַ֗ר עֲקֻדִּים֙ יִהְיֶ֣ה שְׂכָרֶ֔ךָ וְיָלְד֥וּ כׇל־הַצֹּ֖אן עֲקֻדִּֽים׃",
+      "english": "If he said, ‘The speckled shall be your wages,’ all the flock bore speckled young; and if he said, ‘The banded shall be your wages,’ all the flock bore banded young."
+    },
+    {
+      "id": "v09",
+      "hebrew": "וַיַּצֵּ֧ל אֱלֹהִ֛ים אֶת־מִקְנֵ֥ה אֲבִיכֶ֖ם וַיִּתֶּן־לִֽי׃",
+      "english": "Thus God took away your father’s livestock and gave it to me."
+    },
+    {
+      "id": "v10",
+      "hebrew": "וַיְהִ֗י בְּעֵת֙ יַחֵ֣ם הַצֹּ֔אן וָאֶשָּׂ֥א עֵינַ֛י וָאֵ֖רֶא בַּחֲל֑וֹם וְהִנֵּ֤ה הָֽעַתֻּדִים֙ הָעֹלִ֣ים עַל־הַצֹּ֔אן עֲקֻדִּ֥ים נְקֻדִּ֖ים וּבְרֻדִּֽים׃",
+      "english": "At the time when the flock was mating, I raised my eyes and saw in a dream: the male goats mounting the flock were banded, speckled and mottled."
+    },
+    {
+      "id": "v11",
+      "hebrew": "וַיֹּ֨אמֶר אֵלַ֜י מַלְאַ֧ךְ הָאֱלֹהִ֛ים בַּחֲל֖וֹם יַֽעֲקֹ֑ב וָאֹמַ֖ר הִנֵּֽנִי׃",
+      "english": "The angel of God said to me in the dream, ‘Jacob!’ I said, ‘Here I am.’"
+    },
+    {
+      "id": "v12",
+      "hebrew": "וַיֹּ֗אמֶר שָׂא־נָ֨א עֵינֶ֤יךָ וּרְאֵה֙ כׇּל־הָֽעַתֻּדִים֙ הָעֹלִ֣ים עַל־הַצֹּ֔אן עֲקֻדִּ֥ים נְקֻדִּ֖ים וּבְרֻדִּ֑ים כִּ֣י רָאִ֔יתִי אֵ֛ת כׇּל־אֲשֶׁ֥ר לָבָ֖ן עֹ֥שֶׂה לָּֽךְ׃",
+      "english": "He said, ‘Raise your eyes and see: all the male goats mounting the flock are banded, speckled and mottled, for I have seen everything Laban is doing to you."
+    },
+    {
+      "id": "v13",
+      "hebrew": "אָנֹכִ֤י הָאֵל֙ בֵּֽית־אֵ֔ל אֲשֶׁ֨ר מָשַׁ֤חְתָּ שָּׁם֙ מַצֵּבָ֔ה אֲשֶׁ֨ר נָדַ֥רְתָּ לִּ֛י שָׁ֖ם נֶ֑דֶר עַתָּ֗ה ק֥וּם צֵא֙ מִן־הָאָ֣רֶץ הַזֹּ֔את וְשׁ֖וּב אֶל־אֶ֥רֶץ מוֹלַדְתֶּֽךָ׃",
+      "english": "I am the God of Bethel, where you anointed a pillar and made a vow to Me. Now arise, leave this land and return to the land of your birth.’”"
+    },
+    {
+      "id": "v14",
+      "hebrew": "וַתַּ֤עַן רָחֵל֙ וְלֵאָ֔ה וַתֹּאמַ֖רְנָה ל֑וֹ הַע֥וֹד לָ֛נוּ חֵ֥לֶק וְנַחֲלָ֖ה בְּבֵ֥ית אָבִֽינוּ׃",
+      "english": "Rachel and Leah answered him, “Do we still have a portion or inheritance in our father’s house?"
+    },
+    {
+      "id": "v15",
+      "hebrew": "הֲל֧וֹא נׇכְרִיּ֛וֹת נֶחְשַׁ֥בְנוּ ל֖וֹ כִּ֣י מְכָרָ֑נוּ וַיֹּ֥אכַל גַּם־אָכ֖וֹל אֶת־כַּסְפֵּֽנוּ׃",
+      "english": "Are we not considered strangers by him? For he sold us and has also consumed our money."
+    },
+    {
+      "id": "v16",
+      "hebrew": "כִּ֣י כׇל־הָעֹ֗שֶׁר אֲשֶׁ֨ר הִצִּ֤יל אֱלֹהִים֙ מֵֽאָבִ֔ינוּ לָ֥נוּ ה֖וּא וּלְבָנֵ֑ינוּ וְעַתָּ֗ה כֹּל֩ אֲשֶׁ֨ר אָמַ֧ר אֱלֹהִ֛ים אֵלֶ֖יךָ עֲשֵֽׂה׃",
+      "english": "Surely all the wealth God took away from our father belongs to us and our children. Now do everything God has told you.”"
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced."
+  ],
+  "limitations": [
+    "The biblical narrative describes flock patterns and wage changes. Their identification with three supernal configurations is the later mystical application, not a literal claim in these verses.",
+    "The terms are translated banded, speckled and mottled. The manuscript’s specific explanation of bands around ankles is not stated by this Hebrew wording alone."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

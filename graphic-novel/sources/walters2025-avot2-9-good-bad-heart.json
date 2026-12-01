@@ -1,0 +1,33 @@
+{
+  "id": "walters2025-avot2-9-good-bad-heart",
+  "aliases": [],
+  "title": "The good heart and the bad heart within all five paths",
+  "author": "classical",
+  "authorName": "Sages of the Mishnah",
+  "workHebrew": "משנה, אבות",
+  "workEnglish": "Mishnah, Avot",
+  "locatorHebrew": "2:9, complete mishnah",
+  "locatorEnglish": "2:9, complete mishnah",
+  "url": "https://www.sefaria.org.il/Pirkei_Avot.2.9",
+  "status": "Digital primary text; a printed edition has not been collated.",
+  "scope": "The entire selected Mishnah 2:9: the question about a good path, all five replies, Rabban Yochanan ben Zakkai’s conclusion, then the bad-path question, all five replies including the borrower’s prooftext, and the corresponding final conclusion. The previous mishnah names the five students; the following mishnah begins their separate three-saying teachings.",
+  "relation": "Supplies the Ethics of the Fathers teaching explicitly invoked in manuscript paragraph 1590, that a good heart includes the other proposed good paths.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "אָמַר לָהֶם, צְאוּ וּרְאוּ אֵיזוֹהִי דֶרֶךְ יְשָׁרָה שֶׁיִּדְבַּק בָּהּ הָאָדָם. רַבִּי אֱלִיעֶזֶר אוֹמֵר, עַיִן טוֹבָה. רַבִּי יְהוֹשֻׁעַ אוֹמֵר, חָבֵר טוֹב. רַבִּי יוֹסֵי אוֹמֵר, שָׁכֵן טוֹב. רַבִּי שִׁמְעוֹן אוֹמֵר, הָרוֹאֶה אֶת הַנּוֹלָד. רַבִּי אֶלְעָזָר אוֹמֵר, לֵב טוֹב. אָמַר לָהֶם, רוֹאֶה אֲנִי אֶת דִּבְרֵי אֶלְעָזָר בֶּן עֲרָךְ מִדִּבְרֵיכֶם, שֶׁבִּכְלָל דְּבָרָיו דִּבְרֵיכֶם. אָמַר לָהֶם צְאוּ וּרְאוּ אֵיזוֹהִי דֶרֶךְ רָעָה שֶׁיִּתְרַחֵק מִמֶּנָּה הָאָדָם. רַבִּי אֱלִיעֶזֶר אוֹמֵר, עַיִן רָעָה. רַבִּי יְהוֹשֻׁעַ אוֹמֵר, חָבֵר רָע. רַבִּי יוֹסֵי אוֹמֵר, שָׁכֵן רָע. רַבִּי שִׁמְעוֹן אוֹמֵר, הַלֹּוֶה וְאֵינוֹ מְשַׁלֵּם. אֶחָד הַלֹּוֶה מִן הָאָדָם, כְּלֹוֶה מִן הַמָּקוֹם בָּרוּךְ הוּא, שֶׁנֶּאֱמַר (תהלים לז) לֹוֶה רָשָׁע וְלֹא יְשַׁלֵּם, וְצַדִּיק חוֹנֵן וְנוֹתֵן. רַבִּי אֶלְעָזָר אוֹמֵר, לֵב רָע. אָמַר לָהֶם, רוֹאֶה אֲנִי אֶת דִּבְרֵי אֶלְעָזָר בֶּן עֲרָךְ מִדִּבְרֵיכֶם, שֶׁבִּכְלָל דְּבָרָיו דִּבְרֵיכֶם:",
+      "english": "He said to them: Go out and see which is the upright path to which a person should cleave. Rabbi Eliezer says: A good eye. Rabbi Yehoshua says: A good companion. Rabbi Yose says: A good neighbor. Rabbi Shimon says: One who foresees what will result. Rabbi Elazar says: A good heart. He said to them: I prefer the words of Elazar ben Arach to your words, for your words are included in his words. He said to them: Go out and see which is the bad path from which a person should keep away. Rabbi Eliezer says: An evil eye. Rabbi Yehoshua says: A bad companion. Rabbi Yose says: A bad neighbor. Rabbi Shimon says: One who borrows and does not repay. One who borrows from a person is like one who borrows from the Omnipresent, blessed be He, as it is said: “The wicked person borrows and does not repay, but the righteous one is gracious and gives.” Rabbi Elazar says: A bad heart. He said to them: I prefer the words of Elazar ben Arach to your words, for your words are included in his words.",
+      "primaryLocator": "2:9, complete mishnah"
+    }
+  ],
+  "editorialNotes": [
+    "The English is newly translated from the preserved original-language witness. Original Hebrew points and section markers are retained; HTML display tags and leading/trailing or repeated display whitespace are normalized.",
+    "Hebrew: Torat Emet 357, via Sefaria, explicitly labelled Public Domain in the preserved metadata. English newly translated for this project; no modern API English reused."
+  ],
+  "limitations": [
+    "The Mishnah says that the other speakers’ words are included in Elazar ben Arach’s words. The manuscript’s identification of the good heart with a good intellectual understanding and its full Leah/Tevunah/emotions model are later interpretations.",
+    "The complete parallel warning about a bad heart and failure to repay is retained; the good-heart conclusion is not detached from the whole discussion."
+  ],
+  "witnessLabel": "Read the attributed original-language digital witness",
+  "publicationAttribution": "Hebrew: Torat Emet 357, via Sefaria, explicitly labelled Public Domain in the preserved metadata. English newly translated for this project; no modern API English reused."
+}

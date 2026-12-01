@@ -1,0 +1,63 @@
+{
+  "id": "walters2025-scripture-job1-satan-challenge",
+  "aliases": [],
+  "title": "The accuser’s question: does Job fear God for nothing?",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "איוב",
+  "workEnglish": "Job",
+  "locatorHebrew": "איוב א׳:ו׳-י״ב",
+  "locatorEnglish": "Job 1:6-12",
+  "url": "https://www.sefaria.org/Job.1.6-12?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Job 1:6–12, from the assembly’s arrival through the accuser’s departure with a limited authorization.",
+  "relation": "Manuscript paragraph 2088 invokes the accuser appearing among the heavenly assembly and questioning Job’s fear of God. This is the entire first heavenly dialogue.",
+  "paragraphs": [
+    {
+      "id": "v06",
+      "hebrew": "וַיְהִ֣י הַיּ֔וֹם וַיָּבֹ֙אוּ֙ בְּנֵ֣י הָאֱלֹהִ֔ים לְהִתְיַצֵּ֖ב עַל־יְהֹוָ֑ה וַיָּב֥וֹא גַֽם־הַשָּׂטָ֖ן בְּתוֹכָֽם׃",
+      "english": "One day the sons of God came to present themselves before the LORD, and the accuser also came among them."
+    },
+    {
+      "id": "v07",
+      "hebrew": "וַיֹּ֧אמֶר יְהֹוָ֛ה אֶל־הַשָּׂטָ֖ן מֵאַ֣יִן תָּבֹ֑א וַיַּ֨עַן הַשָּׂטָ֤ן אֶת־יְהֹוָה֙ וַיֹּאמַ֔ר מִשּׁ֣וּט בָּאָ֔רֶץ וּמֵֽהִתְהַלֵּ֖ךְ בָּֽהּ׃",
+      "english": "The LORD said to the accuser: Where have you come from? The accuser answered the LORD: From roaming the earth and walking about upon it."
+    },
+    {
+      "id": "v08",
+      "hebrew": "וַיֹּ֤אמֶר יְהֹוָה֙ אֶל־הַשָּׂטָ֔ן הֲשַׂ֥מְתָּ לִבְּךָ֖ עַל־עַבְדִּ֣י אִיּ֑וֹב כִּ֣י אֵ֤ין כָּמֹ֙הוּ֙ בָּאָ֔רֶץ אִ֣ישׁ תָּ֧ם וְיָשָׁ֛ר יְרֵ֥א אֱלֹהִ֖ים וְסָ֥ר מֵרָֽע׃",
+      "english": "The LORD said to the accuser: Have you considered My servant Job? There is none like him on earth, a blameless and upright man, fearing God and turning from evil."
+    },
+    {
+      "id": "v09",
+      "hebrew": "וַיַּ֧עַן הַשָּׂטָ֛ן אֶת־יְהֹוָ֖ה וַיֹּאמַ֑ר הַֽחִנָּ֔ם יָרֵ֥א אִיּ֖וֹב אֱלֹהִֽים׃",
+      "english": "The accuser answered the LORD: Does Job fear God for nothing?"
+    },
+    {
+      "id": "v10",
+      "hebrew": "הֲלֹֽא־[אַ֠תָּ֠ה] (את) שַׂ֣כְתָּ בַעֲד֧וֹ וּבְעַד־בֵּית֛וֹ וּבְעַ֥ד כׇּל־אֲשֶׁר־ל֖וֹ מִסָּבִ֑יב מַעֲשֵׂ֤ה יָדָיו֙ בֵּרַ֔כְתָּ וּמִקְנֵ֖הוּ פָּרַ֥ץ בָּאָֽרֶץ׃",
+      "english": "Have You not made a hedge around him, around his household and around everything he has on every side? You have blessed the work of his hands, and his livestock has spread throughout the land."
+    },
+    {
+      "id": "v11",
+      "hebrew": "וְאוּלָם֙ שְֽׁלַֽח־נָ֣א יָֽדְךָ֔ וְגַ֖ע בְּכׇל־אֲשֶׁר־ל֑וֹ אִם־לֹ֥א עַל־פָּנֶ֖יךָ יְבָרְכֶֽךָּ׃",
+      "english": "But stretch out Your hand and touch everything he has; surely he will curse You to Your face."
+    },
+    {
+      "id": "v12",
+      "hebrew": "וַיֹּ֨אמֶר יְהֹוָ֜ה אֶל־הַשָּׂטָ֗ן הִנֵּ֤ה כׇל־אֲשֶׁר־לוֹ֙ בְּיָדֶ֔ךָ רַ֣ק אֵלָ֔יו אַל־תִּשְׁלַ֖ח יָדֶ֑ךָ וַיֵּצֵא֙ הַשָּׂטָ֔ן מֵעִ֖ם פְּנֵ֥י יְהֹוָֽה׃",
+      "english": "The LORD said to the accuser: Look, everything he has is in your hand; only do not stretch out your hand against him. The accuser went out from the LORD’s presence."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced.",
+    "HaSatan is rendered the accuser, preserving the Hebrew definite article and narrative role. This does not settle later theological interpretations of Satan.",
+    "Verse 11 literally uses bless in a context understood as a euphemism for curse; the English renders the contextual sense while the Hebrew remains unchanged."
+  ],
+  "limitations": [
+    "The narrative does not portray the accuser as independent of divine authority: its permission is expressly limited. The manuscript’s use for a system of impure powers is interpretive."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

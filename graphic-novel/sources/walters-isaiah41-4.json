@@ -1,0 +1,30 @@
+{
+  "id": "walters-isaiah41-4",
+  "aliases": [],
+  "title": "Isaiah 41:4",
+  "author": "classical",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "ישעיהו",
+  "workEnglish": "Hebrew Bible",
+  "locatorHebrew": "Isaiah 41:4",
+  "locatorEnglish": "Isaiah 41:4",
+  "url": "https://www.sefaria.org/Isaiah_41:4",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The complete question and divine answer about the generations.",
+  "relation": "Earlier prerelease commentary context: locates a biblical quotation or allusion in the earlier prerelease Walters commentary.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "מִֽי־פָעַ֣ל וְעָשָׂ֔ה קֹרֵ֥א הַדֹּר֖וֹת מֵרֹ֑אשׁ אֲנִ֤י יְהֹוָה֙ רִאשׁ֔וֹן וְאֶת־אַחֲרֹנִ֖ים אֲנִי־הֽוּא׃",
+      "english": "Who has acted and accomplished, calling the generations from the beginning? I, Havayah, am first, and with the last I am He."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "The earlier prerelease commentary’s reading of “beginning/head” as Adam Kadmon is a Kabbalistic interpretation beyond the verse’s explicit words."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

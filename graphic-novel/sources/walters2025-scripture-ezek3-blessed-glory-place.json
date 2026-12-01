@@ -1,0 +1,46 @@
+{
+  "id": "walters2025-scripture-ezek3-blessed-glory-place",
+  "aliases": [],
+  "title": "Blessed is the glory of the LORD from His place",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "יחזקאל",
+  "workEnglish": "Ezekiel",
+  "locatorHebrew": "יחזקאל ג׳:י״ב-ט״ו",
+  "locatorEnglish": "Ezekiel 3:12-15",
+  "url": "https://www.sefaria.org/Ezekiel.3.12-15?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Ezekiel 3:12–15, from the lifting spirit and rushing blessing to the prophet’s seven-day stunned stay among the exiles.",
+  "relation": "Manuscript paragraph 2082 quotes Blessed is the glory of the LORD from His place. This is the close of Ezekiel’s commission-vision and his return to the exiles.",
+  "paragraphs": [
+    {
+      "id": "v12",
+      "hebrew": "וַתִּשָּׂאֵ֣נִי ר֔וּחַ וָאֶשְׁמַ֣ע אַחֲרַ֔י ק֖וֹל רַ֣עַשׁ גָּד֑וֹל בָּר֥וּךְ כְּבוֹד־יְהֹוָ֖ה מִמְּקוֹמֽוֹ׃",
+      "english": "A spirit lifted me, and behind me I heard a great rushing sound: Blessed is the glory of the LORD from His place."
+    },
+    {
+      "id": "v13",
+      "hebrew": "וְק֣וֹל ׀ כַּנְפֵ֣י הַחַיּ֗וֹת מַשִּׁיקוֹת֙ אִשָּׁ֣ה אֶל־אֲחוֹתָ֔הּ וְק֥וֹל הָאוֹפַנִּ֖ים לְעֻמָּתָ֑ם וְק֖וֹל רַ֥עַשׁ גָּדֽוֹל׃",
+      "english": "And the sound of the wings of the living creatures touching one another, the sound of the wheels beside them, and a great rushing sound."
+    },
+    {
+      "id": "v14",
+      "hebrew": "וְר֥וּחַ נְשָׂאַ֖תְנִי וַתִּקָּחֵ֑נִי וָאֵלֵ֥ךְ מַר֙ בַּחֲמַ֣ת רוּחִ֔י וְיַד־יְהֹוָ֥ה עָלַ֖י חָזָֽקָה׃",
+      "english": "A spirit lifted me and took me away; I went in bitterness, in the heat of my spirit, and the hand of the LORD was strong upon me."
+    },
+    {
+      "id": "v15",
+      "hebrew": "וָאָב֨וֹא אֶל־הַגּוֹלָ֜ה תֵּ֣ל אָ֠בִ֠יב הַיֹּשְׁבִ֤ים אֶֽל־נְהַר־כְּבָר֙ (ואשר) [וָאֵשֵׁ֔ב] הֵ֖מָּה יוֹשְׁבִ֣ים שָׁ֑ם וָאֵשֵׁ֥ב שָׁ֛ם שִׁבְעַ֥ת יָמִ֖ים מַשְׁמִ֥ים בְּתוֹכָֽם׃",
+      "english": "I came to the exiles at Tel-abib who dwelt by the River Chebar, and I sat where they were sitting. I sat there among them seven days, stunned."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced."
+  ],
+  "limitations": [
+    "The passage gives a vision and heard blessing. Its assignment to a particular world, angelic order or divine-name combination is a mystical interpretation."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

@@ -1,0 +1,89 @@
+{
+  "id": "walters2025-chullin91a-jacob-thigh",
+  "aliases": [],
+  "title": "Jacob’s wrestling and the thigh-sinew interpretations",
+  "author": "classical",
+  "authorName": "Sages of the Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, חולין",
+  "workEnglish": "Babylonian Talmud, Chullin",
+  "locatorHebrew": "91a:12–21, the thigh-sinew interpretive branch",
+  "locatorEnglish": "91a:12–21, the thigh-sinew interpretive branch",
+  "url": "https://www.sefaria.org.il/Chullin.91a",
+  "status": "Digital primary text; printed scan not collated.",
+  "scope": "The whole explanation branch for the preceding right/both-thigh legal dispute: right-thigh wording, alternative wrestling positions and appearances, the Rabbis’ answer, dust-to-Throne exposition, the sinew’s name and spread of prohibition, and the final Joseph/slaughter interpretation. The next verse lemma turns to Jacob’s remaining alone.",
+  "relation": "Supplies the actual wrestling/thigh context related to Walters 2025 P1488, separately from its knowledge and serves-above formulas.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "וטעמא מאי אמר רבא אמר קרא הירך המיומנת שבירך",
+      "english": "What is the reason? Rava said: Scripture says “the thigh”—the distinguished thigh, the right one.",
+      "primaryLocator": "Chullin.91a:12"
+    },
+    {
+      "id": "p02",
+      "hebrew": "ורבנן ההוא דפשיט איסוריה בכוליה ירך לאפוקי חיצון דלא",
+      "english": "The Rabbis use that wording for the sinew whose prohibition extends throughout the whole thigh, excluding the outer sinew, whose prohibition does not.",
+      "primaryLocator": "Chullin.91a:13"
+    },
+    {
+      "id": "p03",
+      "hebrew": "וריב\"ל אמר אמר קרא (בראשית לב, כו) בהאבקו עמו כאדם שחובק את חבירו וידו מגעת לכף ימינו של חבירו",
+      "english": "Rabbi Yehoshua ben Levi said: Scripture says, “As he wrestled with him”—like a person embracing another, whose hand reaches the other person’s right hip.",
+      "primaryLocator": "Chullin.91a:14"
+    },
+    {
+      "id": "p04",
+      "hebrew": "רבי שמואל בר נחמני אמר כעובד כוכבים נדמה לו דאמר מר ישראל שנטפל לו עובד כוכבים בדרך טופלו לימינו",
+      "english": "Rabbi Shmuel bar Nachmani said: He appeared to him as a gentile, for the Master said: If a gentile joins an Israelite on the road, the Israelite should place him to his right.",
+      "primaryLocator": "Chullin.91a:15"
+    },
+    {
+      "id": "p05",
+      "hebrew": "רב שמואל בר אחא קמיה דרב פפא משמיה דרבא בר עולא אמר כת\"ח נדמה לו דאמר מר המהלך לימין רבו הרי זה בור",
+      "english": "Rav Shmuel bar Acha said before Rav Pappa in Rava bar Ulla’s name: He appeared to him as a Torah scholar, for the Master said: One who walks to his teacher’s right is an ignoramus.",
+      "primaryLocator": "Chullin.91a:16"
+    },
+    {
+      "id": "p06",
+      "hebrew": "ורבנן מאחוריה אתא ונשייה בתרוייהו",
+      "english": "And the Rabbis? He came from behind him and dislocated both of them.",
+      "primaryLocator": "Chullin.91a:17"
+    },
+    {
+      "id": "p07",
+      "hebrew": "ורבנן האי בהאבקו עמו מאי דרשי ביה מבעי ליה לכאידך דר' יהושע בן לוי דאמר ר' יהושע ב\"ל מלמד שהעלו אבק מרגלותם עד כסא הכבוד כתיב הכא בהאבקו עמו וכתיב התם (נחום א, ג) וענן אבק רגליו",
+      "english": "How, then, do the Rabbis interpret “as he wrestled with him”? They need it for another teaching of Rabbi Yehoshua ben Levi. Rabbi Yehoshua ben Levi said: This teaches that they raised dust from their feet up to the Throne of Glory. Here it is written, “as he wrestled with him,” and there it is written, “Clouds are the dust of His feet.”",
+      "primaryLocator": "Chullin.91a:18"
+    },
+    {
+      "id": "p08",
+      "hebrew": "ואמר רבי יהושע בן לוי למה נקרא שמו גיד הנשה שנשה ממקומו ועלה וכן הוא אומר (ירמיהו נא, ל) נשתה גבורתם היו לנשים",
+      "english": "Rabbi Yehoshua ben Levi also said: Why is it called gid ha-nasheh? Because it was displaced from its place and rose up. Similarly it says, “Their strength is exhausted; they have become women.”",
+      "primaryLocator": "Chullin.91a:19"
+    },
+    {
+      "id": "p09",
+      "hebrew": "אמר ר' יוסי ברבי חנינא מאי דכתיב (ישעיהו ט, ז) דבר שלח ביעקב ונפל בישראל דבר שלח ביעקב זה גיד הנשה ונפל בישראל שפשט איסורו בכל ישראל",
+      "english": "Rabbi Yosei son of Rabbi Chanina said: What is the meaning of “He sent a word against Jacob, and it fell upon Israel”? “He sent a word against Jacob”—this is the displaced sinew; “it fell upon Israel”—its prohibition spread throughout all Israel.",
+      "primaryLocator": "Chullin.91a:20"
+    },
+    {
+      "id": "p10",
+      "hebrew": "ואמר רבי יוסי ברבי חנינא מאי דכתיב (בראשית מג, טז) וטבוח טבח והכן פרע להן בית השחיטה והכן טול גיד הנשה בפניהם כמ\"ד גיד הנשה נאסר לבני נח",
+      "english": "Rabbi Yosei son of Rabbi Chanina also said: What does “Slaughter a slaughtering and prepare” mean? “Slaughter a slaughtering”—expose the place of slaughter to them. “And prepare”—remove the displaced sinew in their presence. This accords with the view that the displaced sinew was forbidden to the descendants of Noah.",
+      "primaryLocator": "Chullin.91a:21"
+    }
+  ],
+  "editorialNotes": [
+    "The English is newly translated for this project from the preserved primary Hebrew/Aramaic. No modern English translation was copied.",
+    "The supplied manuscript remains unchanged; this separately attributed discussion preserves its own source boundaries.",
+    "Hebrew/Aramaic: Wikisource Talmud Bavli contributors, via Sefaria, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. New English adaptation: Shaar Hayichud study project, also CC BY-SA 4.0. Changes: source passages selected and segmented; markup removed; new English translation and separately labelled editorial explanations added. No endorsement by Wikisource, Sefaria or their contributors is implied."
+  ],
+  "limitations": [
+    "The paragraph’s “and he hit him on his foot” is a loose rendering of the biblical thigh-touch account. This discussion concerns the thigh and its sinew; the foot-dust image is a distinct homily, not a correction of the wound’s location.",
+    "The actual source is 91a in this digital witness;91b has later ladder, angel and song discussions. The source is not falsely cited as 91b merely because that was an initial research lead.",
+    "The phrase “Jacob serves above” is not present in this unit. A separately researched Zohar locus, rather than this thematic context, is required for that phrase.",
+    "The source’s traditional ethnic, anatomical and gendered formulations are retained as historical wording. This local argument does not give the manuscript’s universal stress/illness/death causal account."
+  ],
+  "witnessLabel": "Read the preserved primary Hebrew/Aramaic digital witness"
+}

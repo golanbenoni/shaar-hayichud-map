@@ -1,0 +1,26 @@
+{
+  "id": "chapter-additional-sefer-yetzirah1-2",
+  "aliases": [],
+  "title": "Ten sefirot and twenty-two foundational letters",
+  "author": "classical",
+  "authorName": "Sefer Yetzirah",
+  "workHebrew": "ספר יצירה",
+  "workEnglish": "Sefer Yetzirah",
+  "locatorHebrew": "א:ב, נוסח ורשה תרמ״ד",
+  "locatorEnglish": "1:2, Warsaw 1884 recension",
+  "url": "https://www.sefaria.org/Sefer_Yetzirah.1.2",
+  "status": "Primary authorial text; the later Chassidic application remains separately attributed.",
+  "scope": "The complete numbered teaching, preserving its distinction between ten sefirot and twenty-two letters and the full three/seven/twelve classification.",
+  "relation": "Provides the complete relevant primary argument for the cited expression. The Chassidic interpretation is distinguished from the source’s own wording.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "עשר ספירות בלי מה ועשרים ושתים אותיות יסוד שלש אמות ושבע כפולות ושתים עשרה פשוטות:",
+      "english": "Ten sefirot of belimah, and twenty-two foundational letters: three mothers, seven doubles, and twelve simples."
+    }
+  ],
+  "editorialNotes": [
+    "Belimah is retained as a technical term. The source’s wording does not itself resolve the chapter’s later interpretation of the sefirot before their separate specification."
+  ],
+  "limitations": []
+}

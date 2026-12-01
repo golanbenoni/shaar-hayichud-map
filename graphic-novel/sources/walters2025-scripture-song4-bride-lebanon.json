@@ -1,0 +1,67 @@
+{
+  "id": "walters2025-scripture-song4-bride-lebanon",
+  "aliases": [],
+  "title": "The bride from Lebanon and the living-water garden",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "שיר השירים",
+  "workEnglish": "Song of Songs",
+  "locatorHebrew": "שיר השירים ד׳:ח׳-ט״ו",
+  "locatorEnglish": "Song of Songs 4:8-15",
+  "url": "https://www.sefaria.org/Song_of_Songs.4.8-15?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Song of Songs 4:8–15, the complete invitation and sustained garden portrait before the new wind-invocation speech at verse 16.",
+  "relation": "Manuscript paragraph 1563 invokes the bride from Lebanon within a Zoharic interpretation of Leah and Rachel. This is the biblical poetic speech that supplies the bride-and-Lebanon wording.",
+  "paragraphs": [
+    {
+      "id": "v08",
+      "hebrew": "אִתִּ֤י מִלְּבָנוֹן֙ כַּלָּ֔ה אִתִּ֖י מִלְּבָנ֣וֹן תָּב֑וֹאִי תָּשׁ֣וּרִי ׀ מֵרֹ֣אשׁ אֲמָנָ֗ה מֵרֹ֤אשׁ שְׂנִיר֙ וְחֶרְמ֔וֹן מִמְּעֹנ֣וֹת אֲרָי֔וֹת מֵֽהַרְרֵ֖י נְמֵרִֽים׃",
+      "english": "With me from Lebanon, bride, with me from Lebanon you shall come. Look out from the summit of Amanah, from the summit of Senir and Hermon, from the dens of lions, from the mountains of leopards."
+    },
+    {
+      "id": "v09",
+      "hebrew": "לִבַּבְתִּ֖נִי אֲחֹתִ֣י כַלָּ֑ה לִבַּבְתִּ֙נִי֙ (באחד) [בְּאַחַ֣ת] מֵעֵינַ֔יִךְ בְּאַחַ֥ד עֲנָ֖ק מִצַּוְּרֹנָֽיִךְ׃",
+      "english": "You have captured my heart, my sister, bride; you have captured my heart with one of your eyes, with one chain of your necklace."
+    },
+    {
+      "id": "v10",
+      "hebrew": "מַה־יָּפ֥וּ דֹדַ֖יִךְ אֲחֹתִ֣י כַלָּ֑ה מַה־טֹּ֤בוּ דֹדַ֙יִךְ֙ מִיַּ֔יִן וְרֵ֥יחַ שְׁמָנַ֖יִךְ מִכׇּל־בְּשָׂמִֽים׃",
+      "english": "How beautiful are your caresses, my sister, bride; how much better are your caresses than wine, and the scent of your oils than all spices."
+    },
+    {
+      "id": "v11",
+      "hebrew": "נֹ֛פֶת תִּטֹּ֥פְנָה שִׂפְתוֹתַ֖יִךְ כַּלָּ֑ה דְּבַ֤שׁ וְחָלָב֙ תַּ֣חַת לְשׁוֹנֵ֔ךְ וְרֵ֥יחַ שַׂלְמֹתַ֖יִךְ כְּרֵ֥יחַ לְבָנֽוֹן׃",
+      "english": "Your lips drip nectar, bride; honey and milk are beneath your tongue, and the scent of your garments is like the scent of Lebanon."
+    },
+    {
+      "id": "v12",
+      "hebrew": "גַּ֥ן ׀ נָע֖וּל אֲחֹתִ֣י כַלָּ֑ה גַּ֥ל נָע֖וּל מַעְיָ֥ן חָתֽוּם׃",
+      "english": "A locked garden is my sister, bride; a locked spring, a sealed fountain."
+    },
+    {
+      "id": "v13",
+      "hebrew": "שְׁלָחַ֙יִךְ֙ פַּרְדֵּ֣ס רִמּוֹנִ֔ים עִ֖ם פְּרִ֣י מְגָדִ֑ים כְּפָרִ֖ים עִם־נְרָדִֽים׃",
+      "english": "Your shoots are an orchard of pomegranates with choice fruits, henna with nard,"
+    },
+    {
+      "id": "v14",
+      "hebrew": "נֵ֣רְדְּ ׀ וְכַרְכֹּ֗ם קָנֶה֙ וְקִנָּמ֔וֹן עִ֖ם כׇּל־עֲצֵ֣י לְבוֹנָ֑ה מֹ֚ר וַאֲהָל֔וֹת עִ֖ם כׇּל־רָאשֵׁ֥י בְשָׂמִֽים׃",
+      "english": "Nard and saffron, cane and cinnamon, with every incense tree, myrrh and aloes, with all the finest spices:"
+    },
+    {
+      "id": "v15",
+      "hebrew": "מַעְיַ֣ן גַּנִּ֔ים בְּאֵ֖ר מַ֣יִם חַיִּ֑ים וְנֹזְלִ֖ים מִן־לְבָנֽוֹן׃",
+      "english": "A fountain of gardens, a well of living waters, and streams from Lebanon."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced.",
+    "Plant and geographic names are rendered conventionally; the exact botanical identifications of ancient aromatic terms are not settled here."
+  ],
+  "limitations": [
+    "The speaker’s bride is interpreted mystically in the manuscript and its cited Zohar. The biblical speech does not itself state the two-heh or Leah-and-Rachel scheme."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

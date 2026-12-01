@@ -1,0 +1,30 @@
+{
+  "id": "walters-i-kings6-20-inner-sanctuary",
+  "aliases": [],
+  "title": "Dimensions of the Temple’s inner sanctuary",
+  "author": "classical",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "מלכים א",
+  "workEnglish": "I Kings",
+  "locatorHebrew": "6:20",
+  "locatorEnglish": "6:20",
+  "url": "https://www.sefaria.org/I_Kings_6:20",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The complete verse describing the inner sanctuary’s dimensions and covering.",
+  "relation": "Earlier prerelease commentary context: gives the Temple dimensions used in the Ark-space discussion.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "וְלִפְנֵ֣י הַדְּבִ֡יר עֶשְׂרִים֩ אַמָּ֨ה אֹ֜רֶךְ וְעֶשְׂרִ֧ים אַמָּ֣ה רֹ֗חַב וְעֶשְׂרִ֤ים אַמָּה֙ קוֹמָת֔וֹ וַיְצַפֵּ֖הוּ זָהָ֣ב סָג֑וּר וַיְצַ֥ף מִזְבֵּ֖חַ אָֽרֶז׃",
+      "english": "The inner sanctuary’s interior was twenty cubits long, twenty cubits wide and twenty cubits high. He overlaid it with refined gold, and overlaid the cedar altar."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "The earlier prerelease commentary’s ten-cubit example should not be presented as the dimensions of Solomon’s Temple inner sanctuary. The Torah’s Tabernacle and Solomon’s Temple are distinct structures."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

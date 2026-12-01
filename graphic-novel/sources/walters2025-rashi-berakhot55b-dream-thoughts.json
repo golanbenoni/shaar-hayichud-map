@@ -1,0 +1,50 @@
+{
+  "id": "walters2025-rashi-berakhot55b-dream-thoughts",
+  "aliases": [],
+  "title": "Rashi on daytime thoughts and the needle’s eye",
+  "author": "classical",
+  "authorName": "Rabbi Shlomo Yitzchaki (Rashi)",
+  "workHebrew": "רש״י על ברכות",
+  "workEnglish": "Rashi on Berakhot",
+  "locatorHebrew": "55b:21:1–4, all four comments on the unit",
+  "locatorEnglish": "55b:21:1–4, all four comments on the unit",
+  "url": "https://www.sefaria.org.il/Rashi_on_Berakhot.55b.21",
+  "status": "Digital primary text; printed scan not collated.",
+  "scope": "All four complete comments attached to the waking-thought/elephant unit: day thought, the lexical distinction of thought/desire, the golden-palm explanation and needle-hole gloss. No comment within this local set is omitted.",
+  "relation": "Checks the Rashi attribution in Walters 2025 P1741 against the actual complete local comments.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "הרהורי לבו – מה שהוא מהרהר ביום:",
+      "english": "“The thoughts of his heart”—what he thinks about during the day.",
+      "primaryLocator": "Rashi_on_Berakhot.55b.21:1"
+    },
+    {
+      "id": "p02",
+      "hebrew": "רעיונך – מחשבותיך וכן כל לשון רעיון שבמקרא אינו לשון רצון אלא לשון מחשבה וזה יוכיח ורעיוניה יבהלוניה (דניאל ד') וכי רצונו של אדם מבהלו אלא מחשבותיו מבהלין אותו:",
+      "english": "“Your thoughts”—your thoughts. Likewise, every use of the word raayon in Scripture means thought rather than desire. This proves it: “His thoughts alarmed him.” Does a person’s desire alarm him? Rather, his thoughts alarm him.",
+      "primaryLocator": "Rashi_on_Berakhot.55b.21:2"
+    },
+    {
+      "id": "p03",
+      "hebrew": "דקלא דדהבא – דבר שלא הורגל לראות ולא הרהר בו מעולם:",
+      "english": "“A golden date palm”—something he is not accustomed to seeing and has never thought about.",
+      "primaryLocator": "Rashi_on_Berakhot.55b.21:3"
+    },
+    {
+      "id": "p04",
+      "hebrew": "קופא דמחטא – נקב המחט:",
+      "english": "“The eye of a needle”—the hole of the needle.",
+      "primaryLocator": "Rashi_on_Berakhot.55b.21:4"
+    }
+  ],
+  "editorialNotes": [
+    "The English is newly translated for this project from the preserved primary Hebrew/Aramaic. No modern English translation was copied.",
+    "The supplied manuscript remains unchanged; this separately attributed discussion preserves its own source boundaries."
+  ],
+  "limitations": [
+    "Rashi expressly glosses the golden date palm as something unfamiliar and never considered. The manuscript applies the explanation to the elephant example as well; that is an interpretation of the combined Talmud/Rashi context rather than a separate elephant-specific sentence by Rashi.",
+    "The claim that deliberate daytime thinking would make the elephant dream possible is the manuscript’s further inference, not a quoted sentence in these four comments."
+  ],
+  "witnessLabel": "Read the preserved primary Hebrew/Aramaic digital witness"
+}

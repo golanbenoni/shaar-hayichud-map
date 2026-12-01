@@ -1,0 +1,37 @@
+{
+  "id": "walters2025-prayer-yishtabach-kehot",
+  "aliases": [],
+  "title": "Yishtabach: the unique King, Life of the worlds",
+  "author": "liturgy",
+  "authorName": "Traditional Jewish liturgy; Nusach Ari as printed by Kehot",
+  "workHebrew": "סידור תהלת ה׳, נוסח האר״י",
+  "workEnglish": "Siddur Tehillat Hashem, Nusach Ari",
+  "locatorHebrew": "ישתבח בשלמותו; דפי קובץ 55–56",
+  "locatorEnglish": "Yishtabach, complete blessing; Classic Hebrew PDF pages 55–56",
+  "url": "https://www.chabad.org/library/article_cdo/aid/3796901/jewish/Siddur-App-Classic-Hebrew-Edition.htm",
+  "status": "Actual PDF images inspected; new unpointed transcription.",
+  "scope": "The whole Yishtabach blessing, from its opening praise through its concluding unique King, Life of the worlds. The preceding Song at the Sea verses and the raised editorial note marker are excluded.",
+  "relation": "Manuscript paragraph 324 interprets Yachid, Life of the worlds. This complete prayer supplies that exact closing formula in its Nusach Ari setting.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "ישתבח שמך לעד מלכנו, האל המלך הגדול והקדוש, בשמים ובארץ. כי לך נאה יי אלהינו ואלהי אבותינו, לעולם ועד: שיר ושבחה, הלל וזמרה, עז וממשלה, נצח גדלה וגבורה, תהלה ותפארת, קדושה ומלכות, ברכות והודאות לשמך הגדול והקדוש, ומעולם עד עולם אתה אל.",
+      "english": "May Your name be praised forever, our King, the God who is the great and holy King, in heaven and on earth. For to You, LORD our God and God of our ancestors, are fitting forever: song and praise, acclaim and melody, strength and dominion, victory, greatness and might, glory and splendor, holiness and kingship, blessings and thanksgivings to Your great and holy name. From eternity to eternity You are God."
+    },
+    {
+      "id": "p02",
+      "hebrew": "ברוך אתה יי, אל מלך גדול ומהלל בתשבחות, אל ההודאות, אדון הנפלאות, בורא כל הנשמות, רבון כל המעשים הבוחר בשירי זמרה, מלך יחיד, חי העולמים.",
+      "english": "Blessed are You, LORD, God, a King great and acclaimed in praises, God of thanksgivings, Master of wonders, Creator of all souls, Ruler of all deeds, who chooses songs of melody, the unique King, Life of the worlds."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew is newly transcribed without vowel points or cantillation from the two inspected PDF pages. Printed double-yud forms of the divine name are retained. Punctuation organizes the visible phrasing; no claim of an exact underlying Unicode extraction is made.",
+    "The closing formula includes King, unique, Life of the worlds. The source is identified as this printed Nusach Ari blessing, without claiming every rite has identical wording.",
+    "English is newly translated for this project; no published modern English is copied."
+  ],
+  "limitations": [
+    "The prayer names God through praise. Its closing words do not themselves enumerate the stages before and after contraction or define Yachid through a numbered sefirotic scheme; those are the manuscript’s interpretation."
+  ],
+  "witnessLabel": "Inspect the owning Kehot Classic Hebrew edition",
+  "publicationAttribution": "Hebrew: Kehot Publication Society, Siddur Tehillat Hashem, Classic Hebrew edition, Nusach Ari; reproduced with permission for this project. English: new project translation."
+}

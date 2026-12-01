@@ -1,0 +1,57 @@
+{
+  "id": "walters2025-scripture-deut8-manna-obedience",
+  "aliases": [],
+  "title": "Manna and life from what God’s mouth brings forth",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "דברים",
+  "workEnglish": "Deuteronomy",
+  "locatorHebrew": "דברים ח׳:א׳-ו׳",
+  "locatorEnglish": "Deuteronomy 8:1-6",
+  "url": "https://www.sefaria.org/Deuteronomy.8.1-6?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Deuteronomy 8:1–6, the opening wilderness-memory and obedience exhortation, before the account of the good land begins.",
+  "relation": "Manuscript paragraph 1480 quotes not by bread alone and applies it to spiritual understanding and future bodily sustenance. Verse 3 gives the exact line within the recollection of manna and training in obedience.",
+  "paragraphs": [
+    {
+      "id": "v01",
+      "hebrew": "כׇּל־הַמִּצְוָ֗ה אֲשֶׁ֨ר אָנֹכִ֧י מְצַוְּךָ֛ הַיּ֖וֹם תִּשְׁמְר֣וּן לַעֲשׂ֑וֹת לְמַ֨עַן תִּֽחְי֜וּן וּרְבִיתֶ֗ם וּבָאתֶם֙ וִֽירִשְׁתֶּ֣ם אֶת־הָאָ֔רֶץ אֲשֶׁר־נִשְׁבַּ֥ע יְהֹוָ֖ה לַאֲבֹתֵיכֶֽם׃",
+      "english": "Keep and perform the whole commandment that I command you today, so that you may live, increase, and enter and possess the land that the LORD swore to your ancestors."
+    },
+    {
+      "id": "v02",
+      "hebrew": "וְזָכַרְתָּ֣ אֶת־כׇּל־הַדֶּ֗רֶךְ אֲשֶׁ֨ר הוֹלִֽיכְךָ֜ יְהֹוָ֧ה אֱלֹהֶ֛יךָ זֶ֛ה אַרְבָּעִ֥ים שָׁנָ֖ה בַּמִּדְבָּ֑ר לְמַ֨עַן עַנֹּֽתְךָ֜ לְנַסֹּֽתְךָ֗ לָדַ֜עַת אֶת־אֲשֶׁ֧ר בִּֽלְבָבְךָ֛ הֲתִשְׁמֹ֥ר מִצְוֺתָ֖ו אִם־לֹֽא׃",
+      "english": "Remember the whole way that the LORD your God led you these forty years in the wilderness, to humble you and test you, to know what was in your heart: whether you would keep His commandments or not."
+    },
+    {
+      "id": "v03",
+      "hebrew": "וַֽיְעַנְּךָ֮ וַיַּרְעִבֶ֒ךָ֒ וַיַּאֲכִֽלְךָ֤ אֶת־הַמָּן֙ אֲשֶׁ֣ר לֹא־יָדַ֔עְתָּ וְלֹ֥א יָדְע֖וּן אֲבֹתֶ֑יךָ לְמַ֣עַן הוֹדִֽיעֲךָ֗ כִּ֠י לֹ֣א עַל־הַלֶּ֤חֶם לְבַדּוֹ֙ יִחְיֶ֣ה הָֽאָדָ֔ם כִּ֛י עַל־כׇּל־מוֹצָ֥א פִֽי־יְהֹוָ֖ה יִחְיֶ֥ה הָאָדָֽם׃",
+      "english": "He humbled you, made you hungry and fed you manna, which you did not know and your ancestors did not know, to make you know that a person does not live by bread alone, but lives by everything that comes forth from the LORD’s mouth."
+    },
+    {
+      "id": "v04",
+      "hebrew": "שִׂמְלָ֨תְךָ֜ לֹ֤א בָֽלְתָה֙ מֵֽעָלֶ֔יךָ וְרַגְלְךָ֖ לֹ֣א בָצֵ֑קָה זֶ֖ה אַרְבָּעִ֥ים שָׁנָֽה׃",
+      "english": "Your garment did not wear out upon you and your foot did not swell these forty years."
+    },
+    {
+      "id": "v05",
+      "hebrew": "וְיָדַעְתָּ֖ עִם־לְבָבֶ֑ךָ כִּ֗י כַּאֲשֶׁ֨ר יְיַסֵּ֥ר אִישׁ֙ אֶת־בְּנ֔וֹ יְהֹוָ֥ה אֱלֹהֶ֖יךָ מְיַסְּרֶֽךָּ׃",
+      "english": "Know in your heart that as a man disciplines his son, the LORD your God disciplines you."
+    },
+    {
+      "id": "v06",
+      "hebrew": "וְשָׁ֣מַרְתָּ֔ אֶת־מִצְוֺ֖ת יְהֹוָ֣ה אֱלֹהֶ֑יךָ לָלֶ֥כֶת בִּדְרָכָ֖יו וּלְיִרְאָ֥ה אֹתֽוֹ׃",
+      "english": "Keep the commandments of the LORD your God, walking in His ways and fearing Him."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced."
+  ],
+  "limitations": [
+    "The passage says that God fed the people manna; it does not say that an ordinary person can dispense with food and drink. The manuscript’s claims about assimilating creation’s energy and future eternal embodiment are further interpretations, not the literal teaching of these verses.",
+    "The verse does not promise automatic knowledge of every detail of Torah law. That is an additional manuscript conclusion."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

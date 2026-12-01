@@ -1,0 +1,31 @@
+{
+  "id": "walters-amidah-kedushat-hashem",
+  "aliases": [],
+  "title": "You are holy and Your name is holy",
+  "author": "liturgy",
+  "authorName": "Traditional Jewish liturgy",
+  "workHebrew": "סידור תהלת ה׳, נוסח האר״י",
+  "workEnglish": "Siddur Tehillat Hashem, Nusach Ari",
+  "locatorHebrew": "עמידה, ברכת קדושת השם, נוסח כל השנה; דף הקובץ עז",
+  "locatorEnglish": "Amidah, third blessing, standard ending; PDF77",
+  "url": "https://www.chabad.org/library/article_cdo/aid/3796901/jewish/Siddur-App-Classic-Hebrew-Edition.htm",
+  "status": "Original Hebrew manually transcribed from individually inspected Kehot Classic Siddur pages",
+  "scope": "The entire ordinary third Amidah blessing, from “You are holy” through its concluding benediction. The optional Ten Days of Repentance ending is shown separately on PDF78, not silently mixed into this standard text.",
+  "relation": "Earlier prerelease commentary context: Supplies the exact “You are holy and Your name is holy” wording quoted in the earlier prerelease commentary. The first Amidah blessing does not contain this clause.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "אתה קדוש ושמך קדוש, וקדושים בכל יום יהללוך סלה. ברוך אתה יי האל הקדוש.",
+      "english": "You are holy and Your name is holy, and holy ones praise You every day, forever. Blessed are You, Havayah, the holy God."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the saved Hebrew primary witness, not the manuscript’s English or a modern published English translation.",
+    "Vowel points and pronunciation asterisks are omitted; divine-name typography is represented by יי. The English is newly authored from the individually read actual Hebrew image, not copied from a modern published prayer translation."
+  ],
+  "limitations": [
+    "The earlier prerelease commentary’s interpretation of holiness as transcendence of worlds is its exposition, not wording in the prayer itself.",
+    "The Ten Days variant concludes “the holy King.” The congregational Kedushah insertion that follows on PDF79 belongs to the reader’s repetition and is outside this selected silent-Amidah blessing."
+  ],
+  "witnessLabel": "Inspect the identified primary witness"
+}

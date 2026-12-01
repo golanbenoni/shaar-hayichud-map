@@ -1,0 +1,50 @@
+{
+  "id": "walters-deuteronomy6-5-9",
+  "aliases": [],
+  "title": "Deuteronomy 6:5–9",
+  "author": "classical",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "מקרא",
+  "workEnglish": "Hebrew Bible",
+  "locatorHebrew": "דברים ו, ה–ט",
+  "locatorEnglish": "Deuteronomy 6:5–9",
+  "url": "https://www.sefaria.org/Deuteronomy_6:5-9",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The complete paragraph from “You shall love” through “your gates.” Its 42-word count in the consonantal text can be checked independently; the mystical 42/72 interinclusion is a separate interpretation.",
+  "relation": "Earlier prerelease commentary context: supplies the actual biblical wording quoted in the earlier prerelease Walters commentary, with the stated immediate context.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "וְאָ֣הַבְתָּ֔ אֵ֖ת יְהֹוָ֣ה אֱלֹהֶ֑יךָ בְּכׇל־לְבָבְךָ֥ וּבְכׇל־נַפְשְׁךָ֖ וּבְכׇל־מְאֹדֶֽךָ׃",
+      "english": "You shall love Havayah your God with all your heart, all your soul and all your might."
+    },
+    {
+      "id": "p02",
+      "hebrew": "וְהָי֞וּ הַדְּבָרִ֣ים הָאֵ֗לֶּה אֲשֶׁ֨ר אָנֹכִ֧י מְצַוְּךָ֛ הַיּ֖וֹם עַל־לְבָבֶֽךָ׃",
+      "english": "These words that I command you today shall be upon your heart."
+    },
+    {
+      "id": "p03",
+      "hebrew": "וְשִׁנַּנְתָּ֣ם לְבָנֶ֔יךָ וְדִבַּרְתָּ֖ בָּ֑ם בְּשִׁבְתְּךָ֤ בְּבֵיתֶ֙ךָ֙ וּבְלֶכְתְּךָ֣ בַדֶּ֔רֶךְ וּֽבְשׇׁכְבְּךָ֖ וּבְקוּמֶֽךָ׃",
+      "english": "You shall teach them diligently to your children and speak of them when you sit in your house, when you walk on the way, when you lie down and when you rise."
+    },
+    {
+      "id": "p04",
+      "hebrew": "וּקְשַׁרְתָּ֥ם לְא֖וֹת עַל־יָדֶ֑ךָ וְהָי֥וּ לְטֹטָפֹ֖ת בֵּ֥ין עֵינֶֽיךָ׃",
+      "english": "You shall bind them as a sign upon your hand, and they shall be frontlets between your eyes."
+    },
+    {
+      "id": "p05",
+      "hebrew": "וּכְתַבְתָּ֛ם עַל־מְזֻז֥וֹת בֵּיתֶ֖ךָ וּבִשְׁעָרֶֽיךָ׃",
+      "english": "You shall write them upon the doorposts of your house and upon your gates."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "No further mystical, historical or medical assertion in the earlier prerelease commentary is treated as part of the quoted biblical wording."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

@@ -1,0 +1,52 @@
+{
+  "id": "walters2025-yetzirah5-twelve-borders",
+  "aliases": [],
+  "title": "Sefer Yetzirah chapter 5: twelve diagonal borders and simple letters",
+  "author": "classical",
+  "authorName": "Sefer Yetzirah; no historical author asserted",
+  "workHebrew": "ספר יצירה",
+  "workEnglish": "Sefer Yetzirah",
+  "locatorHebrew": "ספר יצירה ה׳",
+  "locatorEnglish": "Sefer Yetzirah 5",
+  "url": "https://www.sefaria.org/Sefer_Yetzirah_5?lang=he",
+  "status": "Attributed digital source; supplied version label retained without claiming physical-edition collation.",
+  "scope": "The entire four-paragraph chapter 5 in the selected general Sefer Yetzirah recension, including all twelve borders, the full simple-letter/world-year-person correspondences and the concluding twenty-two-letter classification.",
+  "relation": "Manuscript paragraph 854 names the twelve diagonal borders as particular unions of the lines. Paragraph 2075 invokes letter rulership and combinations. This source supplies the actual named borders and the full local letter-rulership scheme.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "שתים עשרה פשוטות ה\"ו ז\"ח ט\"י ל\"נ ס\"ע צ\"ק יסודן ראיה, שמיעה, ריחה, שיחה, לעיטה, תשמיש, מעשה, הלוך, רוגז, שחוק, הרהור, שינה. מדתן שתים עשרה גבולים באלכסונן. גבול מזרחית צפונית, גבול מזרחית דרומית, גבול מזרחית רומית, גבול מזרחית תחתית, גבול צפונית רומית, גבול צפונית תחתית, גבול מערבית דרומית, גבול מערבית צפונית, גבול מערבית רומית, גבול מערבית תחתית, גבול דרומית רומית, גבול דרומית תחתית. ומרחיבין והולכין עד עדי עד והם זרועות עולם:",
+      "english": "Twelve simple letters, heh, vav, zayin, chet, tet, yod, lamed, nun, samekh, ayin, tzadi and qof: their foundation is sight, hearing, smell, speech, swallowing, sexual union, action, walking, anger, laughter, thought and sleep. Their measure is twelve diagonal borders: the northeast border, southeast border, east-upper border, east-lower border, north-upper border, north-lower border, southwest border, northwest border, west-upper border, west-lower border, south-upper border and south-lower border. They widen and continue forever, and they are the arms of the world."
+    },
+    {
+      "id": "p02",
+      "hebrew": "שתים עשרה פשוטות ה\"ו ז\"ח ט\"י ל\"נ ס\"ע צ\"ק חקקן חצבן שקלן צרפן המירן וצר בהם שנים עשר מזלות בעולם סימן טש\"ת סא\"ב מע\"ק גד\"ד. ואלו הן שנים עשר חדשים בשנה ניסן אייר סיון תמוז אב אלול תשרי מרחשון כסלו טבת שבט אדר. ואלו הן שנים עשר מנהיגין בנפש שתי ידים ושתי רגלים שתי כליות טחול כבד מרה המסס קיבה קרקבן [שתי לועזים ושתי עליזים שתי יועצים ושתי יעוצים שתי טורפין ושתי ציידים]. עשאן כמין (מדינה) [מריבה] וערכן כמין מלחמה גם את זה לעומת זה עשה האלהים:כיצד צרפן. המליך אות ה' וקשר לו כתר וצר בו טלה בעולם וניסן בשנה ויד ימין בנפש זכר ונקבה. המליך אות ו' וקשר לו כתר וצר בו שור בעולם ואייר בשנה ויד שמאל בנפש. המליך אות ז' וקשר לו כתר וצר בו תאומים בעולם וסיון בשנה ורגל ימין בנפש. המליך אות ח' וקשר לו כתר וצר בו סרטן בעולם ותמוז בשנה ורגל שמאל בנפש. המליך אות ט' וקשר לו כתר וצר בו אריה בעולם ואב בשנה וכוליא ימין בנפש. המליך אות י' וקשר לו כתר וצר בו בתולה בעולם ואלול בשנה וכוליא שמאל בנפש. המליך אות ל' וקשר לו כתר וצר בו מאזנים בעולם ותשרי בשנה וכבד בנפש. המליך אות נ' וקשר לו כתר וצר בו עקרב בעולם ומרחשוון בשנה וטחול בנפש. המליך אות ס' וקשר לו כתר וצר בו קשת בעולם וכסלו בשנה ומרה בנפש. המליך אות ע' וקשר לו כתר וצר בו גדי בעולם וטבת בשנה והמסס בנפש. המליך אות צ' וקשר לו כתר וצר בו דלי בעולם ושבט בשנה וקיבה בנפש. המליך אות ק' וקשר לו כתר וצר בו דגים בעולם ואדר בשנה וקרקבן בנפש:",
+      "english": "Twelve simple letters, heh, vav, zayin, chet, tet, yod, lamed, nun, samekh, ayin, tzadi and qof: He engraved them, hewed them, weighed them, combined them, exchanged them, and formed through them twelve constellations in the world, whose mnemonic is טש״ת סא״ב מע״ק גד״ד. These are the twelve months in the year: Nisan, Iyar, Sivan, Tammuz, Av, Elul, Tishrei, Marcheshvan, Kislev, Tevet, Shevat and Adar. These are the twelve directors in the person: two hands, two feet, two kidneys, spleen, liver, gall, hemses, stomach and gizzard [two speakers and two joyful ones, two advisers and two advised ones, two seizers and two hunters]. He made them like (a city) [a conflict] and arranged them like a war: God made this opposite that. How did He combine them? He made the letter heh reign, bound a crown to it, and formed through it Aries in the world, Nisan in the year, and the right hand in the person, male and female. He made the letter vav reign, bound a crown to it, and formed through it Taurus in the world, Iyar in the year, and the left hand in the person. He made the letter zayin reign, bound a crown to it, and formed through it Gemini in the world, Sivan in the year, and the right foot in the person. He made the letter chet reign, bound a crown to it, and formed through it Cancer in the world, Tammuz in the year, and the left foot in the person. He made the letter tet reign, bound a crown to it, and formed through it Leo in the world, Av in the year, and the right kidney in the person. He made the letter yod reign, bound a crown to it, and formed through it Virgo in the world, Elul in the year, and the left kidney in the person. He made the letter lamed reign, bound a crown to it, and formed through it Libra in the world, Tishrei in the year, and the liver in the person. He made the letter nun reign, bound a crown to it, and formed through it Scorpio in the world, Marcheshvan in the year, and the spleen in the person. He made the letter samekh reign, bound a crown to it, and formed through it Sagittarius in the world, Kislev in the year, and the gall in the person. He made the letter ayin reign, bound a crown to it, and formed through it Capricorn in the world, Tevet in the year, and the hemses in the person. He made the letter tzadi reign, bound a crown to it, and formed through it Aquarius in the world, Shevat in the year, and the stomach in the person. He made the letter qof reign, bound a crown to it, and formed through it Pisces in the world, Adar in the year, and the gizzard in the person."
+    },
+    {
+      "id": "p03",
+      "hebrew": "שלש אמות שהם שלשה אבות שמהם יצא אש ורוח ומים, שלש אמות ושבע כפולות ושנים עשר פשוטות:",
+      "english": "Three mothers, which are three fathers, from which came fire, air and water: three mothers, seven doubles and twelve simples."
+    },
+    {
+      "id": "p04",
+      "hebrew": "אלו עשרים ושתים אותיות שבהם יסד הקב\"ה יה יהוה צבאות אלהים חיים אלהי ישראל רם ונשא שוכן עד וקדוש שמו מרום וקדוש הוא:",
+      "english": "These are the twenty-two letters through which the Holy One, blessed be He, founded: Yah, the LORD of hosts, living God, God of Israel, high and exalted, dwelling forever, whose name is holy; He is high and holy."
+    }
+  ],
+  "editorialNotes": [
+    "All original-language wording, vowel points, substantive parentheses and textual alternatives are retained. HTML display tags, reading-schedule overlays and display whitespace are normalized; no modern supplied English is reproduced.",
+    "The mnemonic in paragraph 2 is preserved as Hebrew initials rather than silently expanded into a different order. The ensuing explicit zodiac sequence is fully translated.",
+    "Hemses is retained as an ancient digestive-organ term rather than assigned a modern human organ with false certainty. Stomach and gizzard likewise follow the traditional scheme’s own terminology.",
+    "The parenthetical city and square-bracketed conflict alternative, and the bracketed pairs of functions, are supplied in this digital witness and remain visibly distinguished in English.",
+    "Diagonal borders is the traditional term here; its named directional borders are not a claim that every item is a space diagonal under modern geometric terminology.",
+    "Original language: Sefer Yetzirah, Warsaw 1884, via Sefaria; identified as Public Domain in the preserved witness metadata. English: new project translation."
+  ],
+  "limitations": [
+    "The chapter names the twelve borders, but does not itself state the manuscript’s complete Daat–Tiferet–Yesod account of how the three lines unite. That technical application belongs to the exposition.",
+    "The world-year-person scheme is a traditional cosmology, not a certified modern anatomical or astrological model.",
+    "This is the selected general recension; no claim is made that all recensions share its exact letters, faculties or organ correspondences."
+  ],
+  "witnessLabel": "Read the attributed original-language digital witness",
+  "publicationAttribution": "Original language: Sefer Yetzirah, Warsaw 1884, via Sefaria; identified as Public Domain in the preserved witness metadata. English: new project translation."
+}

@@ -1,0 +1,42 @@
+{
+  "id": "walters2025-scripture-gen2-seventh-day",
+  "aliases": [],
+  "title": "Completion, cessation and the seventh day",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "בראשית",
+  "workEnglish": "Genesis",
+  "locatorHebrew": "בראשית ב׳:א׳-ג׳",
+  "locatorEnglish": "Genesis 2:1-3",
+  "url": "https://www.sefaria.org/Genesis.2.1-3?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Genesis 2:1–3 in full, completion of the six-day narrative and the blessing and holiness of the seventh day.",
+  "relation": "Manuscript paragraph 1520 invokes completion and rest to explain pleasure in a finished result. These are the actual three concluding verses of the creation account.",
+  "paragraphs": [
+    {
+      "id": "v01",
+      "hebrew": "וַיְכֻלּ֛וּ הַשָּׁמַ֥יִם וְהָאָ֖רֶץ וְכׇל־צְבָאָֽם׃",
+      "english": "The heavens and the earth and all their hosts were completed."
+    },
+    {
+      "id": "v02",
+      "hebrew": "וַיְכַ֤ל אֱלֹהִים֙ בַּיּ֣וֹם הַשְּׁבִיעִ֔י מְלַאכְתּ֖וֹ אֲשֶׁ֣ר עָשָׂ֑ה וַיִּשְׁבֹּת֙ בַּיּ֣וֹם הַשְּׁבִיעִ֔י מִכׇּל־מְלַאכְתּ֖וֹ אֲשֶׁ֥ר עָשָֽׂה׃",
+      "english": "On the seventh day God completed the work He had done, and on the seventh day He ceased from all the work He had done."
+    },
+    {
+      "id": "v03",
+      "hebrew": "וַיְבָ֤רֶךְ אֱלֹהִים֙ אֶת־י֣וֹם הַשְּׁבִיעִ֔י וַיְקַדֵּ֖שׁ אֹת֑וֹ כִּ֣י ב֤וֹ שָׁבַת֙ מִכׇּל־מְלַאכְתּ֔וֹ אֲשֶׁר־בָּרָ֥א אֱלֹהִ֖ים לַעֲשֽׂוֹת׃ {פ}",
+      "english": "God blessed the seventh day and made it holy, because on it He ceased from all His work that God had created to do."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced.",
+    "Verse 2 explicitly says on the seventh day. The manuscript summarizes completion on the sixth day and rest on the seventh. This source preserves the biblical wording without silently harmonizing the summary."
+  ],
+  "limitations": [
+    "The identification of completion with Yesod and Malchut and the artist/painting example are interpretive applications, not stated definitions in these verses."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

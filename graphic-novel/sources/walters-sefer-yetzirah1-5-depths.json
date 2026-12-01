@@ -1,0 +1,29 @@
+{
+  "id": "walters-sefer-yetzirah1-5-depths",
+  "aliases": [],
+  "title": "Ten depths under one sovereign",
+  "author": "classical",
+  "authorName": "Sefer Yetzirah, traditional attribution",
+  "workHebrew": "ספר יצירה",
+  "workEnglish": "Sefer Yetzirah",
+  "locatorHebrew": "פרק א, משנה ה במהדורה הדיגיטלית",
+  "locatorEnglish": "1:5",
+  "url": "https://www.sefaria.org/Sefer_Yetzirah_1:5",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The complete independently numbered mishnah in the saved digital witness.",
+  "relation": "Earlier prerelease commentary context: Locates “depth of good” and “depth of evil” in the earlier prerelease commentary while retaining all ten depths and the concluding sovereignty claim.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "עשר ספירות בלי מה מדתן עשר שאין להם סוף עומק ראשית ועומק אחרית עומק טוב ועומק רע עומק רום ועומק תחת עומק מזרח ועומק מערב עומק צפון ועומק דרום אדון יחיד אל מלך נאמן מושל בכולם ממעון קדשו ועד עדי עד:",
+      "english": "Ten sefirot without substance: their measure is ten, without end—depth of beginning and depth of end, depth of good and depth of evil, depth of above and depth of below, depth of east and depth of west, depth of north and depth of south. The singular Master, God, the faithful King, rules over them all from His holy dwelling, forever and ever."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "Recensions and paragraph numbering of Sefer Yetzirah vary. This identifies the actual text of the saved witness, without claiming a specific manuscript recension or resolving all later interpretations."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness"
+}

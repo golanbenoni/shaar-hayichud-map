@@ -1,0 +1,72 @@
+{
+  "id": "walters2025-scripture-ex25-sanctuary-offering",
+  "aliases": [],
+  "title": "Offerings for a sanctuary in which God will dwell",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "שמות",
+  "workEnglish": "Exodus",
+  "locatorHebrew": "שמות כ״ה:א׳-ט׳",
+  "locatorEnglish": "Exodus 25:1-9",
+  "url": "https://www.sefaria.org/Exodus.25.1-9?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Exodus 25:1–9, the complete opening instruction about the voluntary offering, its materials and the sanctuary’s purpose and pattern. Detailed vessel specifications begin in the following verse.",
+  "relation": "Manuscript paragraph 1082 quotes making a sanctuary and indwelling, then explains it as within each person. Verse 8 supplies the exact plural wording among them; the individual inward interpretation is a later exposition.",
+  "paragraphs": [
+    {
+      "id": "v01",
+      "hebrew": "וַיְדַבֵּ֥ר יְהֹוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃",
+      "english": "The LORD spoke to Moses, saying:"
+    },
+    {
+      "id": "v02",
+      "hebrew": "דַּבֵּר֙ אֶל־בְּנֵ֣י יִשְׂרָאֵ֔ל וְיִקְחוּ־לִ֖י תְּרוּמָ֑ה מֵאֵ֤ת כׇּל־אִישׁ֙ אֲשֶׁ֣ר יִדְּבֶ֣נּוּ לִבּ֔וֹ תִּקְח֖וּ אֶת־תְּרוּמָתִֽי׃",
+      "english": "Speak to the Israelites, that they take an offering for Me. Take My offering from every person whose heart moves him willingly."
+    },
+    {
+      "id": "v03",
+      "hebrew": "וְזֹאת֙ הַתְּרוּמָ֔ה אֲשֶׁ֥ר תִּקְח֖וּ מֵאִתָּ֑ם זָהָ֥ב וָכֶ֖סֶף וּנְחֹֽשֶׁת׃",
+      "english": "This is the offering you shall take from them: gold, silver and copper;"
+    },
+    {
+      "id": "v04",
+      "hebrew": "וּתְכֵ֧לֶת וְאַרְגָּמָ֛ן וְתוֹלַ֥עַת שָׁנִ֖י וְשֵׁ֥שׁ וְעִזִּֽים׃",
+      "english": "blue, purple and scarlet yarn, fine linen and goats’ hair;"
+    },
+    {
+      "id": "v05",
+      "hebrew": "וְעֹרֹ֨ת אֵילִ֧ם מְאׇדָּמִ֛ים וְעֹרֹ֥ת תְּחָשִׁ֖ים וַעֲצֵ֥י שִׁטִּֽים׃",
+      "english": "reddened rams’ skins, tachash skins and acacia wood;"
+    },
+    {
+      "id": "v06",
+      "hebrew": "שֶׁ֖מֶן לַמָּאֹ֑ר בְּשָׂמִים֙ לְשֶׁ֣מֶן הַמִּשְׁחָ֔ה וְלִקְטֹ֖רֶת הַסַּמִּֽים׃",
+      "english": "oil for lighting, spices for the anointing oil and for the fragrant incense;"
+    },
+    {
+      "id": "v07",
+      "hebrew": "אַבְנֵי־שֹׁ֕הַם וְאַבְנֵ֖י מִלֻּאִ֑ים לָאֵפֹ֖ד וְלַחֹֽשֶׁן׃",
+      "english": "shoham stones and stones for settings in the ephod and breastpiece."
+    },
+    {
+      "id": "v08",
+      "hebrew": "וְעָ֥שׂוּ לִ֖י מִקְדָּ֑שׁ וְשָׁכַנְתִּ֖י בְּתוֹכָֽם׃",
+      "english": "They shall make Me a sanctuary, and I shall dwell among them."
+    },
+    {
+      "id": "v09",
+      "hebrew": "כְּכֹ֗ל אֲשֶׁ֤ר אֲנִי֙ מַרְאֶ֣ה אוֹתְךָ֔ אֵ֚ת תַּבְנִ֣ית הַמִּשְׁכָּ֔ן וְאֵ֖ת תַּבְנִ֣ית כׇּל־כֵּלָ֑יו וְכֵ֖ן תַּעֲשֽׂוּ׃ {ס}",
+      "english": "You shall make it according to everything I show you: the pattern of the Tabernacle and the pattern of all its vessels."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced.",
+    "Tachash and shoham are retained as Hebrew material names; no disputed zoological or mineral identification is asserted."
+  ],
+  "limitations": [
+    "The verse does not literally say within each individual, and it does not itself state the separate desire-for-a-dwelling-in-the-lower-realm formula. Those interpretive sources are distinguished from this biblical instruction."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

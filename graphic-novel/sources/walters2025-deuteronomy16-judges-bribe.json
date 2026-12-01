@@ -1,0 +1,40 @@
+{
+  "id": "walters2025-deuteronomy16-judges-bribe",
+  "aliases": [],
+  "title": "Judges, impartiality and the bribe that blinds",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "דברים",
+  "workEnglish": "Deuteronomy",
+  "locatorHebrew": "דברים טז, יח–כ",
+  "locatorEnglish": "Deuteronomy 16.18-20",
+  "url": "https://www.sefaria.org.il/Deuteronomy.16.18-20",
+  "status": "Actual identified digital Hebrew version; complete local source unit selected, not the entire book.",
+  "scope": "The complete judges/impartiality unit, Deuteronomy 16:18–20: appointment, all three prohibitions, the bribe explanation and justice/life/land conclusion, ending at the source’s closed-section marker before the Asherah prohibition.",
+  "relation": "Manuscript paragraph 1027 explicitly quotes a bribe blinds the eyes of the wise. This is the complete biblical legal context, separately from the Ketubot sharecropper narrative.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "שֹׁפְטִ֣ים וְשֹֽׁטְרִ֗ים תִּֽתֶּן־לְךָ֙ בְּכׇל־שְׁעָרֶ֔יךָ אֲשֶׁ֨ר יְהֹוָ֧ה אֱלֹהֶ֛יךָ נֹתֵ֥ן לְךָ֖ לִשְׁבָטֶ֑יךָ וְשָׁפְט֥וּ אֶת־הָעָ֖ם מִשְׁפַּט־צֶֽדֶק׃",
+      "english": "Appoint judges and officers for yourself in all your gates that Havayah your God gives you, according to your tribes, and let them judge the people with righteous judgment."
+    },
+    {
+      "id": "p02",
+      "hebrew": "לֹא־תַטֶּ֣ה מִשְׁפָּ֔ט לֹ֥א תַכִּ֖יר פָּנִ֑ים וְלֹא־תִקַּ֣ח שֹׁ֔חַד כִּ֣י הַשֹּׁ֗חַד יְעַוֵּר֙ עֵינֵ֣י חֲכָמִ֔ים וִֽיסַלֵּ֖ף דִּבְרֵ֥י צַדִּיקִֽם׃",
+      "english": "Do not bend judgment, do not show partiality and do not take a bribe, for a bribe blinds the eyes of the wise and distorts the words of the righteous."
+    },
+    {
+      "id": "p03",
+      "hebrew": "צֶ֥דֶק צֶ֖דֶק תִּרְדֹּ֑ף לְמַ֤עַן תִּֽחְיֶה֙ וְיָרַשְׁתָּ֣ אֶת־הָאָ֔רֶץ אֲשֶׁר־יְהֹוָ֥ה אֱלֹהֶ֖יךָ נֹתֵ֥ן לָֽךְ׃ {ס}",
+      "english": "Justice, justice shall you pursue, so that you may live and inherit the land that Havayah your God gives you."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew: Miqra according to the Masorah contributors, via Sefaria, CC-BY-SA (license version not stated in the retained API metadata). Source: https://he.wikisource.org/wiki/משתמש:Dovi/מקרא_על_פי_המסורה . Hebrew points retained; new English adaptation by the Shaar Hayichud study project, shared under the same attribution/share-alike terms; no supplied modern API English reused."
+  ],
+  "limitations": [
+    "The immediate instruction concerns judges and impartial judgment. The manuscript’s concealed-will/Abba–Imma interpretation is a further symbolic application."
+  ],
+  "witnessLabel": "Read the identified original-language Bible witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah contributors, via Sefaria, CC-BY-SA (license version not stated in the retained API metadata). Source: https://he.wikisource.org/wiki/משתמש:Dovi/מקרא_על_פי_המסורה . Hebrew points retained; new English adaptation by the Shaar Hayichud study project, shared under the same attribution/share-alike terms; no supplied modern API English reused."
+}

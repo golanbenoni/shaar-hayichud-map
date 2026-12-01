@@ -1,0 +1,76 @@
+{
+  "id": "walters2025-scripture-deut8-my-strength",
+  "aliases": [],
+  "title": "My strength and the might of my hand: the warning against forgetting",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "דברים",
+  "workEnglish": "Deuteronomy",
+  "locatorHebrew": "דברים ח׳:י״א-כ׳",
+  "locatorEnglish": "Deuteronomy 8:11-20",
+  "url": "https://www.sefaria.org/Deuteronomy.8.11-20?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Deuteronomy 8:11–20, the full prosperity-and-forgetting warning, wilderness recollection, correction of self-sufficiency and concluding covenant consequence.",
+  "relation": "Manuscript paragraph 2085 invokes my strength and the might of my hand; paragraph 2088 invokes the serpent and scorpion imagery. Both belong to this warning to remember divine care amid prosperity.",
+  "paragraphs": [
+    {
+      "id": "v11",
+      "hebrew": "הִשָּׁ֣מֶר לְךָ֔ פֶּן־תִּשְׁכַּ֖ח אֶת־יְהֹוָ֣ה אֱלֹהֶ֑יךָ לְבִלְתִּ֨י שְׁמֹ֤ר מִצְוֺתָיו֙ וּמִשְׁפָּטָ֣יו וְחֻקֹּתָ֔יו אֲשֶׁ֛ר אָנֹכִ֥י מְצַוְּךָ֖ הַיּֽוֹם׃",
+      "english": "Guard yourself lest you forget the LORD your God by failing to keep His commandments, judgments and statutes that I command you today."
+    },
+    {
+      "id": "v12",
+      "hebrew": "פֶּן־תֹּאכַ֖ל וְשָׂבָ֑עְתָּ וּבָתִּ֥ים טֹבִ֛ים תִּבְנֶ֖ה וְיָשָֽׁבְתָּ׃",
+      "english": "Lest you eat and be satisfied, build good houses and dwell in them,"
+    },
+    {
+      "id": "v13",
+      "hebrew": "וּבְקָֽרְךָ֤ וְצֹֽאנְךָ֙ יִרְבְּיֻ֔ן וְכֶ֥סֶף וְזָהָ֖ב יִרְבֶּה־לָּ֑ךְ וְכֹ֥ל אֲשֶׁר־לְךָ֖ יִרְבֶּֽה׃",
+      "english": "And your cattle and flocks multiply, your silver and gold increase, and everything you have increases,"
+    },
+    {
+      "id": "v14",
+      "hebrew": "וְרָ֖ם לְבָבֶ֑ךָ וְשָֽׁכַחְתָּ֙ אֶת־יְהֹוָ֣ה אֱלֹהֶ֔יךָ הַמּוֹצִיאֲךָ֛ מֵאֶ֥רֶץ מִצְרַ֖יִם מִבֵּ֥ית עֲבָדִֽים׃",
+      "english": "And your heart becomes proud and you forget the LORD your God, who brought you out of the land of Egypt, out of the house of slavery,"
+    },
+    {
+      "id": "v15",
+      "hebrew": "הַמּוֹלִ֨יכְךָ֜ בַּמִּדְבָּ֣ר ׀ הַגָּדֹ֣ל וְהַנּוֹרָ֗א נָחָ֤שׁ ׀ שָׂרָף֙ וְעַקְרָ֔ב וְצִמָּא֖וֹן אֲשֶׁ֣ר אֵֽין־מָ֑יִם הַמּוֹצִ֤יא לְךָ֙ מַ֔יִם מִצּ֖וּר הַֽחַלָּמִֽישׁ׃",
+      "english": "Who led you through the great and awesome wilderness, with fiery serpents and scorpions, and thirsty ground without water; who brought water for you out of flinty rock,"
+    },
+    {
+      "id": "v16",
+      "hebrew": "הַמַּאֲכִ֨לְךָ֥ מָן֙ בַּמִּדְבָּ֔ר אֲשֶׁ֥ר לֹא־יָדְע֖וּן אֲבֹתֶ֑יךָ לְמַ֣עַן עַנֹּֽתְךָ֗ וּלְמַ֙עַן֙ נַסֹּתֶ֔ךָ לְהֵיטִֽבְךָ֖ בְּאַחֲרִיתֶֽךָ׃",
+      "english": "Who fed you manna in the wilderness, which your ancestors had not known, in order to humble you and test you, to benefit you in the end."
+    },
+    {
+      "id": "v17",
+      "hebrew": "וְאָמַרְתָּ֖ בִּלְבָבֶ֑ךָ כֹּחִי֙ וְעֹ֣צֶם יָדִ֔י עָ֥שָׂה לִ֖י אֶת־הַחַ֥יִל הַזֶּֽה׃",
+      "english": "You may say in your heart: My strength and the might of my hand made me this wealth."
+    },
+    {
+      "id": "v18",
+      "hebrew": "וְזָֽכַרְתָּ֙ אֶת־יְהֹוָ֣ה אֱלֹהֶ֔יךָ כִּ֣י ה֗וּא הַנֹּתֵ֥ן לְךָ֛ כֹּ֖חַ לַעֲשׂ֣וֹת חָ֑יִל לְמַ֨עַן הָקִ֧ים אֶת־בְּרִית֛וֹ אֲשֶׁר־נִשְׁבַּ֥ע לַאֲבֹתֶ֖יךָ כַּיּ֥וֹם הַזֶּֽה׃ {פ}",
+      "english": "Remember the LORD your God, for He is the one who gives you strength to make wealth, in order to uphold His covenant that He swore to your ancestors, as this day."
+    },
+    {
+      "id": "v19",
+      "hebrew": "וְהָיָ֗ה אִם־שָׁכֹ֤חַ תִּשְׁכַּח֙ אֶת־יְהֹוָ֣ה אֱלֹהֶ֔יךָ וְהָֽלַכְתָּ֗ אַחֲרֵי֙ אֱלֹהִ֣ים אֲחֵרִ֔ים וַעֲבַדְתָּ֖ם וְהִשְׁתַּחֲוִ֣יתָ לָהֶ֑ם הַעִדֹ֤תִי בָכֶם֙ הַיּ֔וֹם כִּ֥י אָבֹ֖ד תֹּאבֵדֽוּן׃",
+      "english": "If you do indeed forget the LORD your God, follow other gods, serve them and bow to them, I testify against you today that you shall surely perish."
+    },
+    {
+      "id": "v20",
+      "hebrew": "כַּגּוֹיִ֗ם אֲשֶׁ֤ר יְהֹוָה֙ מַאֲבִ֣יד מִפְּנֵיכֶ֔ם כֵּ֖ן תֹּאבֵד֑וּן עֵ֚קֶב לֹ֣א תִשְׁמְע֔וּן בְּק֖וֹל יְהֹוָ֥ה אֱלֹהֵיכֶֽם׃ {פ}",
+      "english": "Like the nations that the LORD causes to perish before you, so you shall perish, because you do not listen to the voice of the LORD your God."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced."
+  ],
+  "limitations": [
+    "The wilderness animals are part of Israel’s historical-poetic recollection. Their identification with spiritual crowns or degrees of impurity is the manuscript’s mystical interpretation."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

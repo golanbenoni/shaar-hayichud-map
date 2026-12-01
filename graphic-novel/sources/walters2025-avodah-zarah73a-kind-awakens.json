@@ -1,0 +1,52 @@
+{
+  "id": "walters2025-avodah-zarah73a-kind-awakens",
+  "aliases": [],
+  "title": "Its kind awakens it: the wine-and-water qualifications",
+  "author": "classical",
+  "authorName": "Sages of the Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, עבודה זרה",
+  "workEnglish": "Babylonian Talmud, Avodah Zarah",
+  "locatorHebrew": "73a:9–12",
+  "locatorEnglish": "73a:9–12",
+  "url": "https://www.sefaria.org.il/Avodah_Zarah.73a",
+  "status": "Digital primary text; printed scan not collated.",
+  "scope": "The entire Ravin/Rav Shmuel bar Yehudah argument: wine/water method, first-water qualification, alternative placement on the Mishnah and explicit practical difference between the two versions. The next “It was stated” introduces a distinct Chizkiyah/Rabbi Yochanan dispute.",
+  "relation": "Locates the actual finds-its-kind-and-awakens maxim used in Walters 2025 P934/P935.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "כי אתא רבין אמר רבי יוחנן יין נסך שנפל לבור ונפל שם קיתון של מים רואין את ההיתר כאילו אינו והשאר מים רבין עליו ומבטלין אותו",
+      "english": "When Ravin came, he said in Rabbi Yochanan’s name: If libation wine fell into a wine-pit and a pitcher of water fell there, we view the permitted wine as though it were absent, and the remaining water exceeds the forbidden wine and nullifies it.",
+      "primaryLocator": "Avodah_Zarah.73a:9"
+    },
+    {
+      "id": "p02",
+      "hebrew": "כי אתא רב שמואל בר יהודה א\"ר יוחנן לא שנו אלא שנפל קיתון של מים תחלה אבל לא נפל שם קיתון של מים תחלה מצא מין את מינו וניעור",
+      "english": "When Rav Shmuel bar Yehudah came, he said in Rabbi Yochanan’s name: They taught this only when the pitcher of water fell in first. But if the pitcher of water did not fall in first, the forbidden wine found its own kind and was reawakened.",
+      "primaryLocator": "Avodah_Zarah.73a:10"
+    },
+    {
+      "id": "p03",
+      "hebrew": "איכא דמתני לה אמתני' יין ביין כל שהוא אמר רב שמואל בר יהודה א\"ר יוחנן לא שנו אלא שלא נפל שם קיתון של מים אבל נפל שם קיתון של מים רואין את ההיתר כאילו אינו והשאר מים רבין עליו ומבטלין אותו",
+      "english": "Some teach this statement in reference to the Mishnah: “Wine mixed with wine, in any quantity.” Rav Shmuel bar Yehudah said in Rabbi Yochanan’s name: They taught this only when a pitcher of water did not fall there. But if a pitcher of water fell there, we view the permitted wine as though it were absent, and the remaining water exceeds the forbidden wine and nullifies it.",
+      "primaryLocator": "Avodah_Zarah.73a:11"
+    },
+    {
+      "id": "p04",
+      "hebrew": "מאי איכא בין לדמתני לה אמתני' בין לדמתני לה אדרבין מאן דמתני לה אמתני' לא בעי תחלה ומאן דמתני לה אדרבין בעי תחלה",
+      "english": "What difference is there between teaching it in reference to the Mishnah and teaching it in reference to Ravin’s statement? The version referring to the Mishnah does not require the water to have fallen first; the version referring to Ravin does require it first.",
+      "primaryLocator": "Avodah_Zarah.73a:12"
+    }
+  ],
+  "editorialNotes": [
+    "The English is newly translated for this project from the preserved primary Hebrew/Aramaic. No modern English translation was copied.",
+    "The supplied manuscript remains unchanged; this separately attributed discussion preserves its own source boundaries.",
+    "Hebrew/Aramaic: Wikisource Talmud Bavli contributors, via Sefaria, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. New English adaptation: Shaar Hayichud study project, also CC BY-SA 4.0. Changes: source passages selected and segmented; markup removed; new English translation and separately labelled editorial explanations added. No endorsement by Wikisource, Sefaria or their contributors is implied."
+  ],
+  "limitations": [
+    "The actual local case concerns libation wine, permitted wine and water, with special mixture rules and two distinct versions. It is not itself the manuscript’s milk-and-meat-gravy example.",
+    "The source’s requirement that water fall first is disputed between the two transmitted placements. That condition is retained rather than presenting the maxim as a conditionless general legal rule.",
+    "The spiritual account of opposites sharing subdivisions is the manuscript’s analogy. This source is not the unrelated absorption/expulsion maxim; the two are not aliased."
+  ],
+  "witnessLabel": "Read the preserved primary Hebrew/Aramaic digital witness"
+}

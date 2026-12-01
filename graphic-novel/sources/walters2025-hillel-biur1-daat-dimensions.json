@@ -1,0 +1,43 @@
+{
+  "id": "walters2025-hillel-biur1-daat-dimensions",
+  "aliases": [],
+  "title": "Depth, breadth and length of daat",
+  "author": "hillel",
+  "authorName": "Rabbi Hillel of Paritch",
+  "workHebrew": "לקוטי ביאורים לשער היחוד, הביאור השני",
+  "workEnglish": "Likkutei Biurim on Shaar Hayichud, second explanation",
+  "locatorHebrew": "פרק א, עמ׳ שג–שד (303–304), הטור השמאלי; מהדורת קה״ת המתוקנת תשס״ג",
+  "locatorEnglish": "Chapter 1, printed 303–304, left column; Kehot corrected tenth edition 5763/2003, PDF 309–310",
+  "url": "https://media.col.org.il/files/uploads/original/2019/03/5c9cc0d177eb2_1553776849.pdf",
+  "status": "Printed Hebrew visually transcribed; fresh English translation.",
+  "scope": "The complete local argument explicitly introduced as the three divisions of daat: its definition as concentrated attachment, the child/adult contrast and depth, the consequent ability to tolerate an opposite (breadth), and the multiplication of vessels for one desired thing (length), including the closing reported teaching. Ends before the new application beginning והנה כל הנ״ל הוא מלמעלה למטה. Only the left column is this continuous second explanation; the parallel right-column explanation is not interleaved.",
+  "relation": "The 2025 manuscript paragraph 79 attributes long daat to Reb Hillel and describes wanting many letters/information about a subject. The actual printed paragraph says many vessels and many different forms of the desired thing. It defines breadth as tolerating the opposite, rather than being interested in many separate subjects. The manuscript’s celebrity-fan illustration and jack-of-all-trades description are its further explanatory applications.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "ומעתה יש להבין ענין ג׳ חלקי הדעת שהוא בחי׳ עומק ורוחב ואורך שבו כי הנה מבואר למעלה בענין מהות הדעת שהוא הכיווץ במוחו לקבץ כל כח מחשבתו ושכלו לחשב רק במושכל זה הפרטי וידוע שבמקום שמחשבתו של אדם הוא מלובש הוא כולו שם ונמצא שע״י הדעת הוא מקשר כל עצמות נפשו בשכל שמחשב בו. והנה אנו רואים חילוקי מדרגות בענין ההתקשרות הזאת כי בקטן אעפ״י שמקשר דעתו בדבר מה מ״מ בנקל יתפתה להיפוכו משא״כ בגדול שלא יתפתה להיפוכו והיינו מצד שהוא מקושר בעומק דעתו בדבר שרוצה והעומק של הדעת הוא כח הבטול שלו השורה בכלי המוח הג׳ (שהוא לאחוריו) שהוא מוח הדעת שבכחו להגיע למהות עצם הדבר ממש (שבחי׳ השכלת עצם הדבר הנק׳ חכ׳ ג״כ אינו אלא התפשטות מעצם הדבר כו׳) ועי״ז פועל בנפשו השרשה טובה ועמוקה בעצם מהות הדבר שרוצה בו (ומחמת זה פועל ומעורר כח המשכיל להשכיל ולהשיג כמשי״ת כו׳ וד״ל).",
+      "english": "We must now understand the three divisions of daat: its depth, breadth and length. As explained above concerning the nature of daat, it is the contraction within one’s mind that gathers the whole power of thought and intellect to think only about this particular intelligible subject. It is known that wherever a person’s thought is invested, the whole person is there. Through daat, therefore, one binds the entire essence of one’s soul to the intellectual subject about which one thinks. We see different degrees of this attachment. Although a child attaches his daat to something, he can nevertheless easily be persuaded toward its opposite. An adult, by contrast, is not persuaded toward its opposite, because he is attached through the depth of his daat to the thing he wants. The depth of daat is his power of self-nullification, residing in the vessel of the third brain, which is at the back: the brain of daat. Its power can reach the actual essential nature of the thing itself. Even the intellectual apprehension of the thing itself, called chochmah, is only an extension from the thing itself. Through this, he brings about a sound, deep rooting within his soul in the essential nature of the thing he wants. Consequently he activates and arouses the capacity that generates understanding to conceive and comprehend, as will be explained; this suffices for the understanding."
+    },
+    {
+      "id": "p02",
+      "hebrew": "והנה מבחי׳ העומק הנ״ל נמשך ממילא רוחב הדעת ואורך הדעת כי הנה רוחב הדעת הוא מה שיכול לסבול היפוכו כי הנה בקטן אנו רואים שאע״פ שבקל מתפתה להיפוכו מ״מ כל זמן שאינו מתפתה להיפוכו לא יוכל לסבול ההיפך אבל בגדול אע״פ שאינו מתפת׳ להיפוכו מצד העומק שיש לו בדע׳ כנ״ל מ״מ היא הנותנת שיוכל לסבול ההיפוך ולא יהיה ניזוז ממקומו כלל כו׳.",
+      "english": "From this depth, breadth of daat and length of daat follow naturally. Breadth of daat is the ability to tolerate its opposite. We see that although a child is easily persuaded toward the opposite, so long as he has not been persuaded toward it he cannot tolerate the opposite. An adult, however, although he is not persuaded toward the opposite because of the depth of his daat, as explained above, is for that very reason able to tolerate the opposite without being moved from his position at all."
+    },
+    {
+      "id": "p03",
+      "hebrew": "ואורך הדעת הוא מה שבכחו להמשיך רבוי כלים לדבר שרוצה בו (ולכן בגדול כשמתאוה לאיזה דבר אינו מסתפק במועט רק שרוצה שיהי׳ הדבר אצלו ברבוי אופני׳ שונים משא״כ בקטן כו׳ וע״ד ששמעתי מאדמו״ר נבג״מ בענין ויספו ענוים שרבוי צי״א דמחדו״מ שהם כלים לבחי׳ עצם המדה שהוא כח המתאוה שרשם מבחי׳ הדעת כו׳ וד״ל).",
+      "english": "Length of daat is his ability to draw forth many vessels for the thing he wants. Thus, when an adult desires something, he is not satisfied with a little; he wants to have the thing in many different forms, unlike a child. This resembles what I heard from our master and teacher, of blessed memory, concerning “the humble shall increase”: the multiplicity of צי״א in thought, speech and action—which are vessels for the essential emotional quality, the power of desire—has its root in daat; this suffices for the understanding."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew newly transcribed from the actual printed left column; English newly translated from that Hebrew. Typographical line breaks and spacing are normalized. Superscript apparatus numerals are excluded from the running text; the substantive parentheses and reported teaching are retained.",
+    "The printed abbreviation צי״א is retained unexpanded in the Hebrew and English because its precise expansion has not been independently established here. The following abbreviation מחדו״מ is translated as thought, speech and action.",
+    "The source locates daat in the third brain as part of its traditional conceptual account. This passage is not an independently verified anatomical model."
+  ],
+  "limitations": [
+    "This source does not literally say many letters. Its terms are many vessels and many different forms. The manuscript’s information-seeking interpretation must remain attributed to the manuscript.",
+    "Breadth here means bearing an opposite without being displaced; the manuscript’s broad-but-shallow interests are not a verbatim rendering of this local definition.",
+    "The reference to the discourse ויספו ענוים and the printed apparatus abbreviations are not separately bibliographically resolved in this source unit."
+  ],
+  "witnessLabel": "Read the actual Kehot printed explanation"
+}

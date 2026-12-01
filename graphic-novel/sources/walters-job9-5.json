@@ -1,0 +1,30 @@
+{
+  "id": "walters-job9-5",
+  "aliases": [],
+  "title": "Job 9:5",
+  "author": "classical",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "איוב",
+  "workEnglish": "Hebrew Bible",
+  "locatorHebrew": "Job 9:5",
+  "locatorEnglish": "Job 9:5",
+  "url": "https://www.sefaria.org/Job_9:5",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The complete mountain-uprooting verse.",
+  "relation": "Earlier prerelease commentary context: locates a biblical quotation or allusion in the earlier prerelease Walters commentary.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "הַמַּעְתִּ֣יק הָ֭רִים וְלֹ֣א יָדָ֑עוּ אֲשֶׁ֖ר הֲפָכָ֣ם בְּאַפּֽוֹ׃",
+      "english": "He uproots mountains without their knowing, when He overturns them in His anger."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "The connection between the root of “uproot” and the technical name Atik is the earlier prerelease commentary’s interpretation."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

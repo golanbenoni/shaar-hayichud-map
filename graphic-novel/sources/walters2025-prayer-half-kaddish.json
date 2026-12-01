@@ -1,0 +1,53 @@
+{
+  "id": "walters2025-prayer-half-kaddish",
+  "aliases": [],
+  "title": "Half Kaddish: may His great name be blessed",
+  "author": "liturgy",
+  "authorName": "Traditional Jewish liturgy; Ashkenaz digital witness",
+  "workHebrew": "סידור אשכנז",
+  "workEnglish": "Siddur Ashkenaz",
+  "locatorHebrew": "סידור אשכנז, ימי חול, תפילת שחרית, פסוקי דזמרה, חצי קדיש",
+  "locatorEnglish": "Siddur Ashkenaz, Weekday, Shacharit, Pesukei Dezimra, Half Kaddish",
+  "url": "https://www.sefaria.org/Siddur_Ashkenaz,_Weekday,_Shacharit,_Pesukei_Dezimra,_Half_Kaddish?lang=he",
+  "status": "Attributed digital liturgical witness; no Nusach Ari collation claimed.",
+  "scope": "The entire Half Kaddish, excluding only the modern introductory instruction to the prayer leader. The witness’s parenthetic Ten Days variant is retained and identified.",
+  "relation": "Manuscript paragraphs 697 and 1029 interpret the Kaddish response May His great name be blessed through desire and the sefirot. This supplies the complete Half Kaddish containing that response.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "יִתְגַּדַּל וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא (אָמֵן)",
+      "english": "May His great name grow great and be sanctified. (Amen.)"
+    },
+    {
+      "id": "p02",
+      "hebrew": "בְּעָלְ֒מָֽא דִּי־בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל־בֵּית יִשְׂרָאֵל בַּעֲגָלָא וּבִזְמַן קָרִיב וְאִמְרוּ אָמֵן:",
+      "english": "In the world that He created according to His will, may He establish His kingship in your lifetimes and in your days, and in the lifetime of the entire house of Israel, speedily and soon; and say: Amen."
+    },
+    {
+      "id": "p03",
+      "hebrew": "יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְ֒מֵי עָלְ֒מַיָּא",
+      "english": "May His great name be blessed forever and to all eternity."
+    },
+    {
+      "id": "p04",
+      "hebrew": "יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ דְקוּדְשָׁא בְּרִיךְ הוּא",
+      "english": "May the name of the Holy One, blessed is He, be blessed, praised, glorified, exalted, raised, honored, elevated and acclaimed,"
+    },
+    {
+      "id": "p05",
+      "hebrew": "לְעֵֽלָּא מִן־כָּל־ (בעשי\"ת לְעֵֽלָּא לְעֵֽלָּא מִכָּל) בִּרְכָתָֽא וְשִׁירָתָֽא תֻּשְׁבְּ֒חָתָֽא וְנֶחָמָתָֽא דַּאֲמִירָן בְּעָלְ֒מָֽא וְאִמְרוּ אָמֵן:",
+      "english": "Above every (during the Ten Days of Repentance: far above every) blessing and song, praise and consolation spoken in the world; and say: Amen."
+    }
+  ],
+  "editorialNotes": [
+    "The selected witness is explicitly Ashkenaz. This reproduces the named liturgical formula without claiming identical wording in every rite.",
+    "Original vowel points and wording are retained; HTML display tags are removed and display whitespace normalized. Modern introductory instructions outside the selected liturgical body are excluded. English is newly translated from the original for this project.",
+    "The short Hebrew rubric בעשי״ת within the final paragraph is translated as during the Ten Days of Repentance; it is a supplied ritual instruction, not part of the Aramaic prayer.",
+    "Hebrew/Aramaic: The Metsudah siddur, 1981, via Sefaria; CC-BY (no license version specified in retained metadata). English: new project translation."
+  ],
+  "limitations": [
+    "The formula itself does not identify His name with a particular sefirah, calculate a gematria, or specify the seventh millennium. Those are interpretive applications in the manuscript."
+  ],
+  "witnessLabel": "Read the attributed Ashkenaz Hebrew/Aramaic witness",
+  "publicationAttribution": "Hebrew/Aramaic: The Metsudah siddur, 1981, via Sefaria; CC-BY (no license version specified in retained metadata). English: new project translation."
+}

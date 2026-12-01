@@ -1,0 +1,61 @@
+{
+  "id": "walters2025-scripture-num18-priest-levite-charge",
+  "aliases": [],
+  "title": "Distinct duties and joined service of priests and Levites",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "במדבר",
+  "workEnglish": "Numbers",
+  "locatorHebrew": "במדבר י״ח:א׳-ז׳",
+  "locatorEnglish": "Numbers 18:1-7",
+  "url": "https://www.sefaria.org/Numbers.18.1-7?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Numbers 18:1–7, the complete opening charge to Aaron concerning priestly responsibility and the Levites’ supporting service. The next verse begins a new discussion of priestly gifts.",
+  "relation": "Manuscript paragraph 933 says to draw the Levites near and interprets their cooperation with the priests as joining severity to kindness. Verse 2 supplies the exact bring-near and join language, while the whole charge preserves their distinct duties.",
+  "paragraphs": [
+    {
+      "id": "v01",
+      "hebrew": "וַיֹּ֤אמֶר יְהֹוָה֙ אֶֽל־אַהֲרֹ֔ן אַתָּ֗ה וּבָנֶ֤יךָ וּבֵית־אָבִ֙יךָ֙ אִתָּ֔ךְ תִּשְׂא֖וּ אֶת־עֲוֺ֣ן הַמִּקְדָּ֑שׁ וְאַתָּה֙ וּבָנֶ֣יךָ אִתָּ֔ךְ תִּשְׂא֖וּ אֶת־עֲוֺ֥ן כְּהֻנַּתְכֶֽם׃",
+      "english": "The LORD said to Aaron: You, your sons and your ancestral house with you shall bear responsibility for offenses against the sanctuary; you and your sons with you shall bear responsibility for offenses concerning your priesthood."
+    },
+    {
+      "id": "v02",
+      "hebrew": "וְגַ֣ם אֶת־אַחֶ֩יךָ֩ מַטֵּ֨ה לֵוִ֜י שֵׁ֤בֶט אָבִ֙יךָ֙ הַקְרֵ֣ב אִתָּ֔ךְ וְיִלָּו֥וּ עָלֶ֖יךָ וִישָֽׁרְת֑וּךָ וְאַתָּה֙ וּבָנֶ֣יךָ אִתָּ֔ךְ לִפְנֵ֖י אֹ֥הֶל הָעֵדֻֽת׃",
+      "english": "Also bring near to you your brothers, the tribe of Levi, your father’s tribe. They shall join you and serve you, while you and your sons with you stand before the Tent of the Testimony."
+    },
+    {
+      "id": "v03",
+      "hebrew": "וְשָֽׁמְרוּ֙ מִֽשְׁמַרְתְּךָ֔ וּמִשְׁמֶ֖רֶת כׇּל־הָאֹ֑הֶל אַךְ֩ אֶל־כְּלֵ֨י הַקֹּ֤דֶשׁ וְאֶל־הַמִּזְבֵּ֙חַ֙ לֹ֣א יִקְרָ֔בוּ וְלֹֽא־יָמֻ֥תוּ גַם־הֵ֖ם גַּם־אַתֶּֽם׃",
+      "english": "They shall attend to your charge and the charge of the entire Tent. But they must not approach the sacred vessels or the altar, lest both they and you die."
+    },
+    {
+      "id": "v04",
+      "hebrew": "וְנִלְו֣וּ עָלֶ֔יךָ וְשָֽׁמְר֗וּ אֶת־מִשְׁמֶ֙רֶת֙ אֹ֣הֶל מוֹעֵ֔ד לְכֹ֖ל עֲבֹדַ֣ת הָאֹ֑הֶל וְזָ֖ר לֹא־יִקְרַ֥ב אֲלֵיכֶֽם׃",
+      "english": "They shall join you and attend to the charge of the Tent of Meeting, for all the Tent’s service; no outsider shall approach you."
+    },
+    {
+      "id": "v05",
+      "hebrew": "וּשְׁמַרְתֶּ֗ם אֵ֚ת מִשְׁמֶ֣רֶת הַקֹּ֔דֶשׁ וְאֵ֖ת מִשְׁמֶ֣רֶת הַמִּזְבֵּ֑חַ וְלֹֽא־יִהְיֶ֥ה ע֛וֹד קֶ֖צֶף עַל־בְּנֵ֥י יִשְׂרָאֵֽל׃",
+      "english": "You shall attend to the charge of the sanctuary and the charge of the altar, so that wrath will no longer fall upon the Israelites."
+    },
+    {
+      "id": "v06",
+      "hebrew": "וַאֲנִ֗י הִנֵּ֤ה לָקַ֙חְתִּי֙ אֶת־אֲחֵיכֶ֣ם הַלְוִיִּ֔ם מִתּ֖וֹךְ בְּנֵ֣י יִשְׂרָאֵ֑ל לָכֶ֞ם מַתָּנָ֤ה נְתֻנִים֙ לַֽיהֹוָ֔ה לַעֲבֹ֕ד אֶת־עֲבֹדַ֖ת אֹ֥הֶל מוֹעֵֽד׃",
+      "english": "I have taken your brothers the Levites from among the Israelites: they are given to you as a gift, dedicated to the LORD, to perform the service of the Tent of Meeting."
+    },
+    {
+      "id": "v07",
+      "hebrew": "וְאַתָּ֣ה וּבָנֶ֣יךָ אִ֠תְּךָ֠ תִּשְׁמְר֨וּ אֶת־כְּהֻנַּתְכֶ֜ם לְכׇל־דְּבַ֧ר הַמִּזְבֵּ֛חַ וּלְמִבֵּ֥ית לַפָּרֹ֖כֶת וַעֲבַדְתֶּ֑ם עֲבֹדַ֣ת מַתָּנָ֗ה אֶתֵּן֙ אֶת־כְּהֻנַּתְכֶ֔ם וְהַזָּ֥ר הַקָּרֵ֖ב יוּמָֽת׃ {פ}",
+      "english": "You and your sons with you shall attend to your priesthood in every matter concerning the altar and what is within the curtain, and you shall serve. I grant your priesthood as a gift of service; the outsider who approaches shall be put to death."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced."
+  ],
+  "limitations": [
+    "The biblical legal distinction and cooperation do not themselves identify priestly souls with kindness or Levite souls with severity. Those are the manuscript’s mystical applications."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

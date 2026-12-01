@@ -1,0 +1,30 @@
+{
+  "id": "walters-proverbs27-19",
+  "aliases": [],
+  "title": "Proverbs 27:19",
+  "author": "classical",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "מקרא",
+  "workEnglish": "Hebrew Bible",
+  "locatorHebrew": "משלי כז, יט",
+  "locatorEnglish": "Proverbs 27:19",
+  "url": "https://www.sefaria.org/Proverbs_27:19",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The complete independent two-part proverb, including the human-heart comparison. The particular application to reciprocal desire belongs to the earlier prerelease commentary.",
+  "relation": "Earlier prerelease commentary context: supplies the actual biblical wording quoted in the earlier prerelease Walters commentary, with the stated immediate context.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "כַּ֭מַּיִם הַפָּנִ֣ים לַפָּנִ֑ים כֵּ֤ן לֵֽב־הָ֝אָדָ֗ם לָאָדָֽם׃",
+      "english": "As in water face answers to face, so the human heart answers to another."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "No further mystical, historical or medical assertion in the earlier prerelease commentary is treated as part of the quoted biblical wording."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

@@ -1,0 +1,88 @@
+{
+  "id": "walters2025-prayer-adon-olam",
+  "aliases": [],
+  "title": "Adon Olam: the complete poem, from universal kingship to personal trust",
+  "author": "liturgy",
+  "authorName": "Traditional liturgical poem; authorship not established by this selected digital witness",
+  "workHebrew": "סידור אשכנז — אדון עולם",
+  "workEnglish": "Siddur Ashkenaz, Adon Olam",
+  "locatorHebrew": "כל עשר שורות הפיוט, תפילת שחרית של חול",
+  "locatorEnglish": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Adon Olam",
+  "url": "https://www.sefaria.org.il/Siddur_Ashkenaz,_Weekday,_Shacharit,_Preparatory_Prayers,_Adon_Olam",
+  "status": "Complete selected Ashkenaz digital prayer text; a printed edition has not been collated.",
+  "scope": "All ten lines of Adon Olam in the selected weekday Ashkenaz preparatory-prayer section, from Master of the world through the concluding I shall not fear. No surrounding preparatory prayers or modern English are represented as part of the poem.",
+  "relation": "Supplies the complete actual Adon Olam invoked by name and repeated word examples in manuscript paragraphs 1743, 1745 and 1747. The manuscript analyzes the same prayer words at different levels of hearing and thought.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "אֲדוֹן עוֹלָם אֲשֶׁר מָלַךְ, בְּטֶֽרֶם כָּל יְצִיר נִבְרָא:",
+      "english": "Master of the world, who reigned before any created being was created.",
+      "primaryLocator": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Adon Olam, line 1"
+    },
+    {
+      "id": "p02",
+      "hebrew": "לְעֵת נַעֲשָׂה בְחֶפְצוֹ כֹּל, אֲזַי מֶֽלֶךְ שְׁמוֹ נִקְרָא:",
+      "english": "When all was made according to His will, then His name was called King.",
+      "primaryLocator": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Adon Olam, line 2"
+    },
+    {
+      "id": "p03",
+      "hebrew": "וְאַחֲרֵי כִּכְלוֹת הַכֹּל, לְבַדּוֹ יִמְלֹךְ נוֹרָא:",
+      "english": "And after all has ceased, He alone shall reign, awesome.",
+      "primaryLocator": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Adon Olam, line 3"
+    },
+    {
+      "id": "p04",
+      "hebrew": "וְהוּא הָיָה וְהוּא הֹוֶה, וְהוּא יִהְיֶה בְּתִפְאָרָה:",
+      "english": "He was, He is, and He shall be in splendor.",
+      "primaryLocator": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Adon Olam, line 4"
+    },
+    {
+      "id": "p05",
+      "hebrew": "וְהוּא אֶחָד וְאֵין שֵׁנִי, לְהַמְשִׁיל לוֹ לְהַחְבִּֽירָה:",
+      "english": "He is One, and there is no second to compare to Him or join with Him.",
+      "primaryLocator": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Adon Olam, line 5"
+    },
+    {
+      "id": "p06",
+      "hebrew": "בְּלִי רֵאשִׁית בְּלִי תַכְלִית, וְלוֹ הָעֹז וְהַמִּשְׂרָה:",
+      "english": "Without beginning, without end; His are strength and dominion.",
+      "primaryLocator": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Adon Olam, line 6"
+    },
+    {
+      "id": "p07",
+      "hebrew": "וְהוּא אֵלִי וְחַי גּוֹאֲלִי, וְצוּר חֶבְלִי בְּעֵת צָרָה:",
+      "english": "He is my God and my living Redeemer, and the rock of my travail in a time of distress.",
+      "primaryLocator": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Adon Olam, line 7"
+    },
+    {
+      "id": "p08",
+      "hebrew": "וְהוּא נִסִּי וּמָנוֹס לִי, מְנָת כּוֹסִי בְּיוֹם אֶקְרָא:",
+      "english": "He is my banner and my refuge, the portion of my cup when I call.",
+      "primaryLocator": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Adon Olam, line 8"
+    },
+    {
+      "id": "p09",
+      "hebrew": "בְּיָדוֹ אַפְקִיד רוּחִי, בְּעֵת אִישַׁן וְאָעִֽירָה:",
+      "english": "Into His hand I entrust my spirit, when I sleep and when I awake.",
+      "primaryLocator": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Adon Olam, line 9"
+    },
+    {
+      "id": "p10",
+      "hebrew": "וְעִם רוּחִי גְּוִיָּתִי, יְהֹוָה לִי וְלֹא אִירָא:",
+      "english": "And with my spirit, my body; the LORD is with me, and I shall not fear.",
+      "primaryLocator": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Adon Olam, line 10"
+    }
+  ],
+  "editorialNotes": [
+    "The English is newly translated from the preserved Hebrew. The opening HTML bold tag is a display mark, omitted from plain text; all ten lines and their Hebrew wording are retained.",
+    "Hebrew: The Metsudah siddur, 1981, via Sefaria, CC-BY (license version not specified in the preserved metadata). English newly translated for this project; the modern API English translation is not reused."
+  ],
+  "limitations": [
+    "This is the explicitly selected Ashkenaz prayer witness, not an assertion that every rite or manuscript has the same expanded wording.",
+    "The prayer’s meaning concerns divine unity, kingship and trust. Its use to distinguish mere auditory recognition, thought of speech and inward understanding is the manuscript’s explanation, not an explicit taxonomy in the poem.",
+    "Tzur chevli is rendered the rock of my travail, preserving its distress context. The manuscript’s separate examples of how a listener recognizes the words do not replace the poem’s complete meaning."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital prayer witness",
+  "publicationAttribution": "Hebrew: The Metsudah siddur, 1981, via Sefaria, CC-BY (license version not specified in the preserved metadata). English newly translated for this project; the modern API English translation is not reused."
+}

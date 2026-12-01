@@ -1,0 +1,36 @@
+{
+  "id": "walters2025-scripture-eccl7-opposite-days",
+  "aliases": [],
+  "title": "God made this opposite that: prosperity and adversity",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "קהלת",
+  "workEnglish": "Ecclesiastes",
+  "locatorHebrew": "קהלת ז׳:י״ג-י״ד",
+  "locatorEnglish": "Ecclesiastes 7:13-14",
+  "url": "https://www.sefaria.org/Ecclesiastes.7.13-14?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Ecclesiastes 7:13–14, the paired instruction to consider divine work and the two kinds of day.",
+  "relation": "Manuscript paragraph 2088 invokes this opposite this to discuss the relation of holiness and its opposing shell. The direct passage contrasts prosperity and adversity under divine governance.",
+  "paragraphs": [
+    {
+      "id": "v13",
+      "hebrew": "רְאֵ֖ה אֶת־מַעֲשֵׂ֣ה הָאֱלֹהִ֑ים כִּ֣י מִ֤י יוּכַל֙ לְתַקֵּ֔ן אֵ֖ת אֲשֶׁ֥ר עִוְּתֽוֹ׃",
+      "english": "See the work of God, for who can straighten what He has bent?"
+    },
+    {
+      "id": "v14",
+      "hebrew": "בְּי֤וֹם טוֹבָה֙ הֱיֵ֣ה בְט֔וֹב וּבְי֥וֹם רָעָ֖ה רְאֵ֑ה גַּ֣ם אֶת־זֶ֤ה לְעֻמַּת־זֶה֙ עָשָׂ֣ה הָֽאֱלֹהִ֔ים עַל־דִּבְרַ֗ת שֶׁלֹּ֨א יִמְצָ֧א הָֽאָדָ֛ם אַחֲרָ֖יו מְאֽוּמָה׃",
+      "english": "On a day of good, be in good; on a day of adversity, consider: God made this opposite that, so that a person cannot discover anything that comes afterward."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced."
+  ],
+  "limitations": [
+    "The direct contrast is not an explicit list of ten holy and ten impure sefirot. Applying it to those structures is the manuscript’s mystical interpretation."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

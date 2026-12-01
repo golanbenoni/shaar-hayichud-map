@@ -1,0 +1,31 @@
+{
+  "id": "walters-amidah-atah-chonen",
+  "aliases": [],
+  "title": "The request for wisdom, understanding and knowledge",
+  "author": "liturgy",
+  "authorName": "Traditional Jewish liturgy",
+  "workHebrew": "סידור תהלת ה׳, נוסח האר״י",
+  "workEnglish": "Siddur Tehillat Hashem, Nusach Ari",
+  "locatorHebrew": "עמידת שחרית לחול, ברכת אתה חונן; דף הקובץ פ",
+  "locatorEnglish": "Weekday morning Amidah, fourth blessing; PDF80",
+  "url": "https://www.chabad.org/library/article_cdo/aid/3796901/jewish/Siddur-App-Classic-Hebrew-Edition.htm",
+  "status": "Original Hebrew manually transcribed from the individually inspected Kehot Siddur page",
+  "scope": "The complete fourth blessing of the ordinary weekday morning Amidah, ending before the separate repentance blessing Hashivenu that follows on the same page.",
+  "relation": "Earlier prerelease commentary context: Supplies the actual prayer quotation explicitly present in the earlier prerelease commentary.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "אתה חונן לאדם דעת, ומלמד לאנוש בינה, חננו מאתך חכמה בינה ודעת. ברוך אתה יי חונן הדעת.",
+      "english": "You graciously grant a person knowledge and teach a mortal understanding. Grant us, from Yourself, wisdom, understanding and knowledge. Blessed are You, Havayah, who graciously grants knowledge."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the saved Hebrew primary witness, not the manuscript’s English or a modern published English translation.",
+    "Vowel points and pronunciation asterisks are omitted; divine-name typography is represented by יי. The English is newly translated from the actual inspected Hebrew image."
+  ],
+  "limitations": [
+    "The earlier prerelease commentary’s explanation of how Chochmah, Binah and Daat proceed from a deeper root is its interpretation; the prayer itself asks for these gifts.",
+    "This unit follows the checked Chabad morning nusach, without substituting another rite’s alternative phrasing."
+  ],
+  "witnessLabel": "Inspect the identified primary witness"
+}

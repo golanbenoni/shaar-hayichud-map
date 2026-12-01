@@ -1,0 +1,41 @@
+{
+  "id": "walters2025-scripture-deut22-assault-victim-innocence",
+  "aliases": [],
+  "title": "The assaulted woman’s innocence and the murder analogy",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "דברים",
+  "workEnglish": "Deuteronomy",
+  "locatorHebrew": "דברים כ״ב:כ״ה-כ״ז",
+  "locatorEnglish": "Deuteronomy 22:25-27",
+  "url": "https://www.sefaria.org/Deuteronomy.22.25-27?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Deuteronomy 22:25–27, the entire open-country coercion case, its judgment, explicit innocence and explanation. The preceding town case and following different marital-status case are not merged into this selection.",
+  "relation": "Manuscript draft paragraph 1458 compares the assaulted woman’s innocence with the victim of murder. Verse 26 is the exact biblical analogy, within the complete open-country case.",
+  "paragraphs": [
+    {
+      "id": "v25",
+      "hebrew": "וְֽאִם־בַּשָּׂדֶ֞ה יִמְצָ֣א הָאִ֗ישׁ אֶת־הַֽנַּעֲרָ֙ הַמְאֹ֣רָשָׂ֔ה וְהֶחֱזִֽיק־בָּ֥הּ הָאִ֖ישׁ וְשָׁכַ֣ב עִמָּ֑הּ וּמֵ֗ת הָאִ֛ישׁ אֲשֶׁר־שָׁכַ֥ב עִמָּ֖הּ לְבַדּֽוֹ׃",
+      "english": "But if a man finds the betrothed young woman in the open country, seizes her and lies with her, only the man who lay with her shall die."
+    },
+    {
+      "id": "v26",
+      "hebrew": "וְלַֽנַּעֲרָ֙ לֹא־תַעֲשֶׂ֣ה דָבָ֔ר אֵ֥ין לַֽנַּעֲרָ֖ חֵ֣טְא מָ֑וֶת כִּ֡י כַּאֲשֶׁר֩ יָק֨וּם אִ֤ישׁ עַל־רֵעֵ֙הוּ֙ וּרְצָח֣וֹ נֶ֔פֶשׁ כֵּ֖ן הַדָּבָ֥ר הַזֶּֽה׃",
+      "english": "You shall do nothing to the young woman; the young woman has committed no capital offense. For just as a man rises against his neighbor and murders him, so is this matter."
+    },
+    {
+      "id": "v27",
+      "hebrew": "כִּ֥י בַשָּׂדֶ֖ה מְצָאָ֑הּ צָעֲקָ֗ה הַֽנַּעֲרָ֙ הַמְאֹ֣רָשָׂ֔ה וְאֵ֥ין מוֹשִׁ֖יעַ לָֽהּ׃ {ס}",
+      "english": "For he found her in the open country; the betrothed young woman cried out, but there was no one to rescue her."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced."
+  ],
+  "limitations": [
+    "The passage does not say that a male victim cannot be assaulted or that an involuntary bodily response proves consent. Those claims are not derived from this biblical wording. The manuscript’s broader inference and the distinct Talmudic discussion require separate examination."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

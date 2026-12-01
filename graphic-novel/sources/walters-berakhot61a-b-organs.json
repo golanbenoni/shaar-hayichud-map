@@ -1,0 +1,41 @@
+{
+  "id": "walters-berakhot61a-b-organs",
+  "aliases": [],
+  "title": "The kidneys give counsel: the full organ teaching",
+  "author": "classical",
+  "authorName": "Sages of the Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, ברכות",
+  "workEnglish": "Babylonian Talmud, Berakhot",
+  "locatorHebrew": "61a:28–61b:1",
+  "locatorEnglish": "61a:28–61b:1",
+  "url": "https://www.sefaria.org/Berakhot_61a",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "Both complete adjacent baraitot about the kidneys and the sequence of bodily organs, across the printed page boundary. The next unit concerns the righteous, wicked and intermediate.",
+  "relation": "Earlier prerelease commentary context: Locates the traditional phrase “kidneys give counsel” used in the earlier prerelease commentary and preserves its complete literary setting.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "תָּנוּ רַבָּנַן: שְׁתֵּי כְּלָיוֹת יֵשׁ בּוֹ בְּאָדָם, אַחַת יוֹעַצְתּוֹ לְטוֹבָה וְאַחַת יוֹעַצְתּוֹ לְרָעָה. וּמִסְתַּבְּרָא דְּטוֹבָה לִימִינוֹ וְרָעָה לִשְׂמֹאלוֹ, דִּכְתִיב: ״לֵב חָכָם לִימִינוֹ וְלֵב כְּסִיל לִשְׂמֹאלוֹ״.",
+      "english": "The Sages taught: A person has two kidneys: One counsels him for good and one for evil. It stands to reason that the good one is on his right and the evil one on his left, for it is written: “A wise person’s heart is to his right, and a fool’s heart to his left.”"
+    },
+    {
+      "id": "p02",
+      "hebrew": "תָּנוּ רַבָּנַן: כְּלָיוֹת יוֹעֲצוֹת, לֵב מֵבִין, לָשׁוֹן מְחַתֵּךְ, פֶּה גּוֹמֵר, וֶשֶׁט מַכְנִיס וּמוֹצִיא כׇּל מִינֵי מַאֲכָל, קָנֶה מוֹצִיא קוֹל,",
+      "english": "The Sages taught: The kidneys give counsel, the heart understands, the tongue articulates, the mouth completes, the gullet admits and brings out all kinds of food, the windpipe produces the voice;"
+    },
+    {
+      "id": "p03",
+      "hebrew": "רֵיאָה שׁוֹאֶבֶת כׇּל מִינֵי מַשְׁקִין, כָּבֵד כּוֹעֵס, מָרָה זוֹרֶקֶת בּוֹ טִפָּה וּמְנִיחָתוֹ, טְחוֹל שׂוֹחֵק, קֻרְקְבָן טוֹחֵן, קֵיבָה יְשֵׁנָה, אַף נֵעוֹר. נֵעוֹר הַיָּשֵׁן יָשֵׁן הַנֵּעוֹר — נִמּוֹק וְהוֹלֵךְ לוֹ. תָּנָא: אִם שְׁנֵיהֶם יְשֵׁנִים אוֹ שְׁנֵיהֶם נֵעוֹרִים — מִיָּד מֵת.",
+      "english": "the lung draws in all kinds of liquids, the liver becomes angry, the gallbladder casts a drop into it and calms it, the spleen laughs, the gizzard grinds, the stomach sleeps, and the nose keeps awake. If the sleeper wakes and the wakeful one sleeps, the person wastes away. It was taught: If both sleep or both stay awake, he dies at once."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "This is a traditional organ teaching, not a modern anatomical or medical account. The earlier prerelease commentary’s later adrenal explanation is a separate explicitly tentative proposal.",
+    "The wording is located exactly, but the earlier prerelease commentary gives no tractate locator; a direct historical borrowing from this particular witness is not demonstrated."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: William Davidson Edition - Vocalized Aramaic, via Sefaria; CC-BY-NC (license version not specified in the preserved metadata). This Hebrew reproduction and this source discussion’s new English translation are supplied for attributed noncommercial reuse under the same terms."
+}

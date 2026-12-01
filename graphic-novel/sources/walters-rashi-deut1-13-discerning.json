@@ -1,0 +1,29 @@
+{
+  "id": "walters-rashi-deut1-13-discerning",
+  "aliases": [],
+  "title": "Wise and discerning: the two money-changers",
+  "author": "classical",
+  "authorName": "Rabbi Shlomo Yitzchaki (Rashi)",
+  "workHebrew": "רש״י לדברים",
+  "workEnglish": "Rashi on Deuteronomy",
+  "locatorHebrew": "דברים א, יג, ד״ה חכמים ונבנים",
+  "locatorEnglish": "1:13, comment on wise and discerning",
+  "url": "https://www.sefaria.org/Rashi_on_Deuteronomy_1:13",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The complete Rashi comment on the headwords wise and discerning, including question, both analogies and source credit. Other comments on different words of verse 13 are outside this unit.",
+  "relation": "Earlier prerelease commentary context: Supplies the exact comparison expressly cited in the earlier prerelease commentary.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "חכמים ונבנים. מְבִינִים דָבָר מִתּוֹךְ דָּבָר; זוֹ הִיא שֶׁשָּׁאַל אֲרִיּוֹס אֶת רַבִּי יוֹסֵי מַה בֵּין חֲכָמִים לִנְבוֹנִים? חָכָם דּוֹמֶה לְשֻׁלְחָנִי עָשִׁיר, כְּשֶׁמְּבִיאִין לוֹ דִּינָרִין לִרְאוֹת רוֹאֶה, וּכְשֶׁאֵין מְבִיאִין לוֹ יוֹשֵׁב וְתוֹהֵא, נָבוֹן דּוֹמֶה לְשֻׁלְחָנִי תַּגָּר, כְּשֶׁמְּבִיאִין לוֹ מָעוֹת לִרְאוֹת רוֹאֶה, וּכְשֶׁאֵין מְבִיאִין לוֹ, הוּא מְחַזֵּר וּמֵבִיא מִשֶּׁלּוֹ (ספרי):",
+      "english": "“Wise and discerning”: understanding one thing from another. This is what Arius asked Rabbi Yose: What distinguishes the wise from the discerning? A wise person resembles a wealthy money-changer: when dinars are brought for inspection, he examines them; when none are brought, he sits wondering. A discerning person resembles a merchant money-changer: when money is brought for inspection, he examines it; when none is brought, he goes around and brings some of his own. (Sifrei.)"
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "The earlier prerelease commentary’s distinction between new subjects and new explanations is its conceptual application; Rashi’s wording is retained independently."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness"
+}

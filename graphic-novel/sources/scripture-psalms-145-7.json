@@ -1,0 +1,29 @@
+{
+  "id": "scripture-psalms-145-7",
+  "aliases": [
+    "psalm145-7-goodness"
+  ],
+  "title": "Psalms 145:7",
+  "author": "scripture",
+  "authorName": "Tanakh · Hebrew Bible",
+  "workHebrew": "תהלים",
+  "workEnglish": "Psalms",
+  "locatorHebrew": "תהלים קמ״ה:ז׳",
+  "locatorEnglish": "Psalms 145:7",
+  "url": "https://www.sefaria.org/Psalms.145.7?lang=he",
+  "status": "Biblical source; the later Chassidic interpretation retains its separate authorship.",
+  "scope": "Complete cited verse, with its clauses preserved. The verse is the source of the cited expression; the accompanying lesson explains the specific later use.",
+  "relation": "Provides the biblical wording cited in the explanatory edition. The application belongs to the Chassidic author.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "זֵ֣כֶר רַב־טוּבְךָ֣ יַבִּ֑יעוּ וְצִדְקָתְךָ֥ יְרַנֵּֽנוּ׃",
+      "english": "They will pour forth the memory of Your abundant goodness, and sing joyfully of Your righteousness."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew witness: Miqra according to the Masorah (MAM), accessed through Sefaria. The digital Hebrew edition is identified by Sefaria as CC BY-SA. The English here is newly translated for this study."
+  ],
+  "limitations": [],
+  "publicationAttribution": "Hebrew/Aramaic: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

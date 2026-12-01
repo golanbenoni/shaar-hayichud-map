@@ -1,0 +1,31 @@
+{
+  "id": "walters-taanit4-8-heart-joy-temple",
+  "aliases": [],
+  "title": "The day of His heart’s joy and the Temple",
+  "author": "rabbinic",
+  "authorName": "Rabban Shimon ben Gamliel, in the Mishnah",
+  "workHebrew": "משנה, תענית",
+  "workEnglish": "Mishnah, Taanit",
+  "locatorHebrew": "משנה תענית ד, ח בשלמותה",
+  "locatorEnglish": "Mishnah Taanit 4:8",
+  "url": "https://www.sefaria.org/Mishnah_Taanit_4:8",
+  "status": "Actual preserved digital Hebrew/Aramaic witness; printed-page collation not claimed",
+  "scope": "The entire closing mishnah, from the two festive days and borrowed garments through the marriage counsel, all prooftexts and the concluding wedding/Torah and heart’s-joy/Temple interpretations.",
+  "relation": "Earlier prerelease commentary context: Supplies the explicit classical interpretation of the day-of-His-heart’s-joy verse as the building of the Temple, invoked in the earlier prerelease commentary.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "אמר רבן שמעון בן גמליאל, לא היו ימים טובים לישראל כחמשה עשר באב וכיום הכפורים, שבהן בנות ירושלים יוצאות בכלי לבן שאולין, שלא לביש את מי שאין לו. כל הכלים טעונין טבילה. ובנות ירושלים יוצאות וחולות בכרמים. ומה היו אומרות, בחור, שא נא עיניך וראה, מה אתה בורר לך. אל תתן עיניך בנוי, תן עיניך במשפחה. שקר החן והבל היפי, אשה יראת ה' היא תתהלל (משלי לא). ואומר, תנו לה מפרי ידיה, ויהללוה בשערים מעשיה. וכן הוא אומר, צאינה וראינה בנות ציון במלך שלמה בעטרה שעטרה לו אמו ביום חתנתו וביום שמחת לבו (שיר השירים ג). ביום חתנתו, זה מתן תורה. וביום שמחת לבו, זה בנין בית המקדש, שיבנה במהרה בימינו. אמן:",
+      "english": "Rabban Shimon ben Gamliel said: Israel had no festive days like the fifteenth of Av and Yom Kippur, when the daughters of Jerusalem would go out in borrowed white garments, so as not to embarrass anyone who had none. All the garments required immersion. The daughters of Jerusalem would go out and dance in the vineyards. What would they say? Young man, lift your eyes and see what you choose for yourself. Do not set your eyes on beauty; set your eyes on family. “Charm is false and beauty is vain; a woman who fears Havayah shall be praised.” And it says: “Give her of the fruit of her hands, and let her deeds praise her in the gates.” Likewise it says: “Go out and see, daughters of Zion, King Solomon wearing the crown with which his mother crowned him on his wedding day and on the day of his heart’s joy.” “On his wedding day”—this is the giving of the Torah. “On the day of his heart’s joy”—this is the building of the Temple, may it be rebuilt speedily in our days. Amen."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the saved Hebrew primary witness, not the manuscript’s English or a modern published English translation.",
+    "Modern vocalization is omitted; source punctuation and explicit reading/writing variants are retained. The complete raw response remains preserved for comparison."
+  ],
+  "limitations": [
+    "The mishnah does not itself connect this interpretation to Solomon’s marriage to Pharaoh’s daughter or argue that the two emotions were simultaneous.",
+    "The verse’s exact underlying biblical location is Song of Songs 3:11; here its complete rabbinic argument is retained."
+  ],
+  "witnessLabel": "Inspect the identified primary witness"
+}

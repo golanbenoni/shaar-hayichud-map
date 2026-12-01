@@ -1,0 +1,43 @@
+{
+  "id": "walters2025-scripture-isa63-abundant-kindness",
+  "aliases": [],
+  "title": "Remembering abundant kindness to Israel",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "ישעיהו",
+  "workEnglish": "Isaiah",
+  "locatorHebrew": "ישעיהו ס״ג:ז׳-ט׳",
+  "locatorEnglish": "Isaiah 63:7-9",
+  "url": "https://www.sefaria.org/Isaiah.63.7-9?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Isaiah 63:7–9, the opening thanksgiving recollecting divine kindness, rescue and compassion, before verse 10 turns to the people’s rebellion.",
+  "relation": "Manuscript paragraph 1028 quotes abundant goodness bestowed upon the house of Israel in explaining Yesod of Arich. Verse 7 is the exact thanksgiving clause.",
+  "paragraphs": [
+    {
+      "id": "v07",
+      "hebrew": "חַֽסְדֵ֨י יְהֹוָ֤ה ׀ אַזְכִּיר֙ תְּהִלֹּ֣ת יְהֹוָ֔ה כְּעַ֕ל כֹּ֥ל אֲשֶׁר־גְּמָלָ֖נוּ יְהֹוָ֑ה וְרַב־טוּב֙ לְבֵ֣ית יִשְׂרָאֵ֔ל אֲשֶׁר־גְּמָלָ֥ם כְּֽרַחֲמָ֖יו וּכְרֹ֥ב חֲסָדָֽיו׃",
+      "english": "I will recount the LORD’s kindnesses, the LORD’s praises, according to all that the LORD has bestowed upon us, and the abundant goodness to the house of Israel that He bestowed upon them according to His compassion and His many kindnesses."
+    },
+    {
+      "id": "v08",
+      "hebrew": "וַיֹּ֙אמֶר֙ אַךְ־עַמִּ֣י הֵ֔מָּה בָּנִ֖ים לֹ֣א יְשַׁקֵּ֑רוּ וַיְהִ֥י לָהֶ֖ם לְמוֹשִֽׁיעַ׃",
+      "english": "He said, “Surely they are My people, children who will not act falsely”; and He became their savior."
+    },
+    {
+      "id": "v09",
+      "hebrew": "בְּֽכׇל־צָרָתָ֣ם ׀ (לא) [ל֣וֹ] צָ֗ר וּמַלְאַ֤ךְ פָּנָיו֙ הוֹשִׁיעָ֔ם בְּאַהֲבָת֥וֹ וּבְחֶמְלָת֖וֹ ה֣וּא גְאָלָ֑ם וַֽיְנַטְּלֵ֥ם וַֽיְנַשְּׂאֵ֖ם כׇּל־יְמֵ֥י עוֹלָֽם׃",
+      "english": "In all their distress He was distressed, and the angel of His presence saved them. In His love and His compassion He redeemed them; He lifted them and carried them all the days of old."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced.",
+    "Verse 9 retains the digital witness’s written/read forms (לא)[לו]. The English follows the read form lo, “to Him, ” rendered “He was distressed.”",
+    "A separate existing source discusses verse 9 alone. This broader thanksgiving unit has its own boundaries; it is not asserted to be an identical edition or argument selection."
+  ],
+  "limitations": [
+    "The identification of abundant goodness with a specific sefirah is a later interpretation, not the literal historical thanksgiving."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

@@ -1,0 +1,94 @@
+{
+  "id": "walters2025-scripture-ruth3-redemption-promise",
+  "aliases": [],
+  "title": "Boaz’s promise concerning the nearer redeemer",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "רות",
+  "workEnglish": "Ruth",
+  "locatorHebrew": "רות ג׳:ו׳-י״ח",
+  "locatorEnglish": "Ruth 3:6-18",
+  "url": "https://www.sefaria.org/Ruth.3.6-18?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Ruth 3:6–18, the complete threshing-floor encounter, promise, departure and report to Naomi. The preceding instructions and following legal resolution are distinct narrative units.",
+  "relation": "Manuscript paragraph 1028 reads if he will redeem you, good as a wordplay associating redemption with good. The actual dialogue identifies a nearer redeemer and Boaz’s conditional promise.",
+  "paragraphs": [
+    {
+      "id": "v06",
+      "hebrew": "וַתֵּ֖רֶד הַגֹּ֑רֶן וַתַּ֕עַשׂ כְּכֹ֥ל אֲשֶׁר־צִוַּ֖תָּה חֲמוֹתָֽהּ׃",
+      "english": "She went down to the threshing floor and did everything her mother-in-law had instructed her."
+    },
+    {
+      "id": "v07",
+      "hebrew": "וַיֹּ֨אכַל בֹּ֤עַז וַיֵּשְׁתְּ֙ וַיִּיטַ֣ב לִבּ֔וֹ וַיָּבֹ֕א לִשְׁכַּ֖ב בִּקְצֵ֣ה הָעֲרֵמָ֑ה וַתָּבֹ֣א בַלָּ֔ט וַתְּגַ֥ל מַרְגְּלֹתָ֖יו וַתִּשְׁכָּֽב׃",
+      "english": "Boaz ate and drank, and his heart was content. He went to lie down at the end of the grain heap. She came quietly, uncovered the place at his feet and lay down."
+    },
+    {
+      "id": "v08",
+      "hebrew": "וַֽיְהִי֙ בַּחֲצִ֣י הַלַּ֔יְלָה וַיֶּחֱרַ֥ד הָאִ֖ישׁ וַיִּלָּפֵ֑ת וְהִנֵּ֣ה אִשָּׁ֔ה שֹׁכֶ֖בֶת מַרְגְּלֹתָֽיו׃",
+      "english": "At midnight the man was startled and turned, and there was a woman lying at his feet."
+    },
+    {
+      "id": "v09",
+      "hebrew": "וַיֹּ֖אמֶר מִי־אָ֑תְּ וַתֹּ֗אמֶר אָֽנֹכִי֙ ר֣וּת אֲמָתֶ֔ךָ וּפָרַשְׂתָּ֤ כְנָפֶ֙ךָ֙ עַל־אֲמָ֣תְךָ֔ כִּ֥י גֹאֵ֖ל אָֽתָּה׃",
+      "english": "He said, “Who are you?” She said, “I am Ruth, your servant. Spread your cloak over your servant, for you are a redeemer.”"
+    },
+    {
+      "id": "v10",
+      "hebrew": "וַיֹּ֗אמֶר בְּרוּכָ֨ה אַ֤תְּ לַֽיהֹוָה֙ בִּתִּ֔י הֵיטַ֛בְתְּ חַסְדֵּ֥ךְ הָאַחֲר֖וֹן מִן־הָרִאשׁ֑וֹן לְבִלְתִּי־לֶ֗כֶת אַֽחֲרֵי֙ הַבַּ֣חוּרִ֔ים אִם־דַּ֖ל וְאִם־עָשִֽׁיר׃",
+      "english": "He said, “May you be blessed by the LORD, my daughter. Your latter kindness is greater than the first, in not going after the young men, whether poor or rich."
+    },
+    {
+      "id": "v11",
+      "hebrew": "וְעַתָּ֗ה בִּתִּי֙ אַל־תִּ֣ירְאִ֔י כֹּ֥ל אֲשֶׁר־תֹּאמְרִ֖י אֶעֱשֶׂה־לָּ֑ךְ כִּ֤י יוֹדֵ֙עַ֙ כׇּל־שַׁ֣עַר עַמִּ֔י כִּ֛י אֵ֥שֶׁת חַ֖יִל אָֽתְּ׃",
+      "english": "Now, my daughter, do not fear. I will do for you everything you ask, for everyone at the gate of my people knows that you are a woman of worth."
+    },
+    {
+      "id": "v12",
+      "hebrew": "וְעַתָּה֙ כִּ֣י אׇמְנָ֔ם כִּ֥י (אם) גֹאֵ֖ל אָנֹ֑כִי וְגַ֛ם יֵ֥שׁ גֹּאֵ֖ל קָר֥וֹב מִמֶּֽנִּי׃",
+      "english": "Now, it is indeed true that I am a redeemer, but there is also a redeemer nearer than I."
+    },
+    {
+      "id": "v13",
+      "hebrew": "לִ֣ינִי ׀ הַלַּ֗יְלָה וְהָיָ֤ה בַבֹּ֙קֶר֙ אִם־יִגְאָלֵ֥ךְ טוֹב֙ יִגְאָ֔ל וְאִם־לֹ֨א יַחְפֹּ֧ץ לְגׇאֳלֵ֛ךְ וּגְאַלְתִּ֥יךְ אָנֹ֖כִי חַי־יְהֹוָ֑ה שִׁכְבִ֖י עַד־הַבֹּֽקֶר׃",
+      "english": "Stay tonight. In the morning, if he will redeem you, good—let him redeem. But if he does not wish to redeem you, I myself will redeem you, as the LORD lives. Lie down until morning.”"
+    },
+    {
+      "id": "v14",
+      "hebrew": "וַתִּשְׁכַּ֤ב מַרְגְּלוֹתָו֙ עַד־הַבֹּ֔קֶר וַתָּ֕קׇם (בטרום) [בְּטֶ֛רֶם] יַכִּ֥יר אִ֖ישׁ אֶת־רֵעֵ֑הוּ וַיֹּ֙אמֶר֙ אַל־יִוָּדַ֔ע כִּי־בָ֥אָה הָאִשָּׁ֖ה הַגֹּֽרֶן׃",
+      "english": "She lay at his feet until morning and rose before one person could recognize another. He said, “It must not become known that the woman came to the threshing floor.”"
+    },
+    {
+      "id": "v15",
+      "hebrew": "וַיֹּ֗אמֶר הָ֠בִ֠י הַמִּטְפַּ֧חַת אֲשֶׁר־עָלַ֛יִךְ וְאֶחֳזִי־בָ֖הּ וַתֹּ֣אחֶז בָּ֑הּ וַיָּ֤מׇד שֵׁשׁ־שְׂעֹרִים֙ וַיָּ֣שֶׁת עָלֶ֔יהָ וַיָּבֹ֖א הָעִֽיר׃",
+      "english": "He said, “Bring the shawl you are wearing and hold it.” She held it, and he measured six measures of barley and put it upon her. Then he went into the city."
+    },
+    {
+      "id": "v16",
+      "hebrew": "וַתָּבוֹא֙ אֶל־חֲמוֹתָ֔הּ וַתֹּ֖אמֶר מִי־אַ֣תְּ בִּתִּ֑י וַתַּ֨גֶּד־לָ֔הּ אֵ֛ת כׇּל־אֲשֶׁ֥ר עָשָׂה־לָ֖הּ הָאִֽישׁ׃",
+      "english": "She came to her mother-in-law, who said, “How did it go, my daughter?” She told her everything the man had done for her."
+    },
+    {
+      "id": "v17",
+      "hebrew": "וַתֹּ֕אמֶר שֵׁשׁ־הַשְּׂעֹרִ֥ים הָאֵ֖לֶּה נָ֣תַן לִ֑י כִּ֚י אָמַ֣ר [אֵלַ֔י] אַל־תָּב֥וֹאִי רֵיקָ֖ם אֶל־חֲמוֹתֵֽךְ׃",
+      "english": "She said, “He gave me these six measures of barley, for he said to me, ‘Do not go empty-handed to your mother-in-law.’”"
+    },
+    {
+      "id": "v18",
+      "hebrew": "וַתֹּ֙אמֶר֙ שְׁבִ֣י בִתִּ֔י עַ֚ד אֲשֶׁ֣ר תֵּֽדְעִ֔ין אֵ֖יךְ יִפֹּ֣ל דָּבָ֑ר כִּ֣י לֹ֤א יִשְׁקֹט֙ הָאִ֔ישׁ כִּֽי־אִם־כִּלָּ֥ה הַדָּבָ֖ר הַיּֽוֹם׃",
+      "english": "She said, “Wait, my daughter, until you know how the matter turns out, for the man will not rest until he has settled the matter today.”"
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced.",
+    "The English “good—let him redeem” preserves tov as an approving response to the nearer redeemer’s willingness. Reading Good as a supernal source is a later homiletic interpretation.",
+    "Verse 16 literally asks “Who are you, my daughter?” The English renders its contextual force as “How did it go?” Written/read variants and the supplied reading-only word in verse 17 remain visible in the Hebrew witness.",
+    "The Hebrew of verse 15 is masculine “he went into the city”; that grammar is retained in the English."
+  ],
+  "limitations": [
+    "This narrative does not by itself assign tov to Yesod of Arich. That correspondence belongs to the manuscript’s interpretive use."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

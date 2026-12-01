@@ -1,0 +1,40 @@
+{
+  "id": "walters-menachot29b-moses-akiva",
+  "aliases": [],
+  "title": "Moses sees Rabbi Akiva’s Torah and reward",
+  "author": "classical",
+  "authorName": "Rav, transmitted by Rav Yehudah in the Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, מנחות",
+  "workEnglish": "Babylonian Talmud, Menachot",
+  "locatorHebrew": "29b:3–5",
+  "locatorEnglish": "29b:3–5",
+  "url": "https://www.sefaria.org/Menachot_29b",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The entire attributed Moses/Rabbi Akiva narrative, from the crowns on letters through both questions and both replies. The following unit returns to scribal letter forms.",
+  "relation": "Earlier prerelease commentary context: Locates the exact silence/thought phrase used in the earlier prerelease commentary, while distinguishing its speaker and narrative from other martyr traditions.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "אָמַר רַב יְהוּדָה, אָמַר רַב: בְּשָׁעָה שֶׁעָלָה מֹשֶׁה לַמָּרוֹם, מְצָאוֹ לְהַקָּדוֹשׁ בָּרוּךְ הוּא שֶׁיּוֹשֵׁב וְקוֹשֵׁר כְּתָרִים לָאוֹתִיּוֹת, אָמַר לְפָנָיו: רִבּוֹנוֹ שֶׁל עוֹלָם, מִי מְעַכֵּב עַל יָדֶךָ? אָמַר לוֹ: אָדָם אֶחָד יֵשׁ שֶׁעָתִיד לִהְיוֹת בְּסוֹף כַּמָּה דּוֹרוֹת וַעֲקִיבָא בֶּן יוֹסֵף שְׁמוֹ, שֶׁעָתִיד לִדְרוֹשׁ עַל כׇּל קוֹץ וָקוֹץ תִּילִּין תִּילִּין שֶׁל הֲלָכוֹת.",
+      "english": "Rav Yehudah said in Rav’s name: When Moses ascended on high, he found the Holy One, blessed be He, sitting and tying crowns to the letters. He said before Him: “Master of the world, who delays You?” He replied: “There is a man who will arise after many generations, named Akiva son of Yosef, who will expound heaps upon heaps of laws from every stroke.”"
+    },
+    {
+      "id": "p02",
+      "hebrew": "אָמַר לְפָנָיו: רִבּוֹנוֹ שֶׁל עוֹלָם, הַרְאֵהוּ לִי, אָמַר לוֹ: חֲזוֹר לַאֲחוֹרֶךָ. הָלַךְ וְיָשַׁב בְּסוֹף שְׁמוֹנֶה שׁוּרוֹת, וְלֹא הָיָה יוֹדֵעַ מָה הֵן אוֹמְרִים, תָּשַׁשׁ כֹּחוֹ. כֵּיוָן שֶׁהִגִּיעַ לְדָבָר אֶחָד, אָמְרוּ לוֹ תַּלְמִידָיו: רַבִּי, מִנַּיִן לָךְ? אָמַר לָהֶן: ״הֲלָכָה לְמֹשֶׁה מִסִּינַי״, נִתְיַישְּׁבָה דַּעְתּוֹ.",
+      "english": "He said before Him: “Master of the world, show him to me.” He replied: “Turn around.” Moses went and sat at the back of eight rows, but did not understand what they were saying, and his strength failed. When they reached a certain matter, his students asked: “Rabbi, from where do you derive this?” He replied: “It is a law given to Moses at Sinai.” His mind was put at ease."
+    },
+    {
+      "id": "p03",
+      "hebrew": "חָזַר וּבָא לִפְנֵי הַקָּדוֹשׁ בָּרוּךְ הוּא, אָמַר לְפָנָיו: רִבּוֹנוֹ שֶׁל עוֹלָם, יֵשׁ לְךָ אָדָם כָּזֶה וְאַתָּה נוֹתֵן תּוֹרָה עַל יָדִי? אָמַר לוֹ: שְׁתוֹק, כָּךְ עָלָה בְּמַחְשָׁבָה לְפָנַי. אָמַר לְפָנָיו: רִבּוֹנוֹ שֶׁל עוֹלָם, הִרְאִיתַנִי תּוֹרָתוֹ, הַרְאֵנִי שְׂכָרוֹ. אָמַר לוֹ: חֲזוֹר. חָזַר לַאֲחוֹרָיו, רָאָה שֶׁשּׁוֹקְלִין בְּשָׂרוֹ בְּמָקוֹלִין. אָמַר לְפָנָיו: רִבּוֹנוֹ שֶׁל עוֹלָם, זוֹ תּוֹרָה וְזוֹ שְׂכָרָהּ? אָמַר לוֹ: שְׁתוֹק, כָּךְ עָלָה בְּמַחְשָׁבָה לְפָנַי.",
+      "english": "Moses returned before the Holy One, blessed be He, and said: “Master of the world, You have such a man, yet give the Torah through me?” He replied: “Be silent; thus it arose in thought before Me.” Moses said: “Master of the world, You have shown me his Torah; show me his reward.” He replied: “Turn around.” Moses turned and saw his flesh being weighed in a butcher’s stall. He said: “Master of the world, this is Torah and this its reward?” He replied: “Be silent; thus it arose in thought before Me.”"
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "Here Moses asks the question. Angels do not ask it, and no threat to undo creation appears in this narrative.",
+    "The earlier prerelease commentary’s account brings this phrase together with motifs located in other martyr traditions; no single exact source for the composite is claimed."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness"
+}

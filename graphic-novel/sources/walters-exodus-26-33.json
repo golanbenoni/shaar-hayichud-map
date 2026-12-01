@@ -1,0 +1,30 @@
+{
+  "id": "walters-exodus-26-33",
+  "aliases": [],
+  "title": "Exodus 26:33",
+  "author": "classical",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "שמות",
+  "workEnglish": "Hebrew Bible",
+  "locatorHebrew": "Exodus 26:33",
+  "locatorEnglish": "Exodus 26:33",
+  "url": "https://www.sefaria.org/Exodus_26:33",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The complete cited verse Exodus 26:33; no surrounding commentary is represented as biblical text.",
+  "relation": "Earlier prerelease commentary context: supplies the biblical wording cited or invoked in the earlier prerelease Walters commentary.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "וְנָתַתָּ֣ה אֶת־הַפָּרֹ֘כֶת֮ תַּ֣חַת הַקְּרָסִים֒ וְהֵבֵאתָ֥ שָׁ֙מָּה֙ מִבֵּ֣ית לַפָּרֹ֔כֶת אֵ֖ת אֲר֣וֹן הָעֵד֑וּת וְהִבְדִּילָ֤ה הַפָּרֹ֙כֶת֙ לָכֶ֔ם בֵּ֣ין הַקֹּ֔דֶשׁ וּבֵ֖ין קֹ֥דֶשׁ הַקֳּדָשִֽׁים׃",
+      "english": "Place the curtain beneath the clasps, and bring the Ark of Testimony there, inside the curtain. The curtain shall divide for you between the holy place and the Holy of Holies."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "The complete cited verse or verse pair is given. The earlier prerelease commentary’s conceptual application is an interpretation, not part of the biblical wording."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

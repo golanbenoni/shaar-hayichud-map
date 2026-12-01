@@ -1,0 +1,35 @@
+{
+  "id": "walters-isaiah55-8-9",
+  "aliases": [],
+  "title": "Isaiah 55:8–9",
+  "author": "classical",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "מקרא",
+  "workEnglish": "Hebrew Bible",
+  "locatorHebrew": "ישעיהו נה, ח–ט",
+  "locatorEnglish": "Isaiah 55:8–9",
+  "url": "https://www.sefaria.org/Isaiah_55:8-9",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The complete two-verse comparison, including the explanatory “for” clause. The divine simplicity argument is the earlier prerelease commentary’s interpretation.",
+  "relation": "Earlier prerelease commentary context: supplies the actual biblical wording quoted in the earlier prerelease Walters commentary, with the stated immediate context.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "כִּ֣י לֹ֤א מַחְשְׁבוֹתַי֙ מַחְשְׁב֣וֹתֵיכֶ֔ם וְלֹ֥א דַרְכֵיכֶ֖ם דְּרָכָ֑י נְאֻ֖ם יְהֹוָֽה׃",
+      "english": "For My thoughts are not your thoughts, and your ways are not My ways—declares Havayah."
+    },
+    {
+      "id": "p02",
+      "hebrew": "כִּֽי־גָבְה֥וּ שָׁמַ֖יִם מֵאָ֑רֶץ כֵּ֣ן גָּבְה֤וּ דְרָכַי֙ מִדַּרְכֵיכֶ֔ם וּמַחְשְׁבֹתַ֖י מִמַּחְשְׁבֹֽתֵיכֶֽם׃",
+      "english": "For as the heavens are higher than the earth, so My ways are higher than your ways and My thoughts than your thoughts."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "No further mystical, historical or medical assertion in the earlier prerelease commentary is treated as part of the quoted biblical wording."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

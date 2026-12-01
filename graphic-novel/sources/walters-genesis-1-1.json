@@ -1,0 +1,30 @@
+{
+  "id": "walters-genesis-1-1",
+  "aliases": [],
+  "title": "Genesis 1:1",
+  "author": "classical",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "בראשית",
+  "workEnglish": "Hebrew Bible",
+  "locatorHebrew": "Genesis 1:1",
+  "locatorEnglish": "Genesis 1:1",
+  "url": "https://www.sefaria.org/Genesis_1:1",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The complete cited verse Genesis 1:1.",
+  "relation": "Earlier prerelease commentary context: supplies the actual biblical wording invoked by the earlier prerelease commentary.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "בְּרֵאשִׁ֖ית בָּרָ֣א אֱלֹהִ֑ים אֵ֥ת הַשָּׁמַ֖יִם וְאֵ֥ת הָאָֽרֶץ׃",
+      "english": "In the beginning God created the heavens and the earth."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "The complete cited verse is supplied. The earlier prerelease commentary’s Chassidic application remains distinguished from the biblical wording."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

@@ -1,0 +1,30 @@
+{
+  "id": "walters-isaiah-40-26",
+  "aliases": [],
+  "title": "Isaiah 40:26",
+  "author": "classical",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "ישעיהו",
+  "workEnglish": "Hebrew Bible",
+  "locatorHebrew": "Isaiah 40:26",
+  "locatorEnglish": "Isaiah 40:26",
+  "url": "https://www.sefaria.org/Isaiah_40:26",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The complete cited verse Isaiah 40:26; no surrounding commentary is represented as biblical text.",
+  "relation": "Earlier prerelease commentary context: supplies the biblical wording cited or invoked in the earlier prerelease Walters commentary.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "שְׂאוּ־מָר֨וֹם עֵינֵיכֶ֤ם וּרְאוּ֙ מִֽי־בָרָ֣א אֵ֔לֶּה הַמּוֹצִ֥יא בְמִסְפָּ֖ר צְבָאָ֑ם לְכֻלָּם֙ בְּשֵׁ֣ם יִקְרָ֔א מֵרֹ֤ב אוֹנִים֙ וְאַמִּ֣יץ כֹּ֔חַ אִ֖ישׁ לֹ֥א נֶעְדָּֽר׃ {ס}",
+      "english": "Raise your eyes on high and see: Who created these? He brings out their host by number and calls them all by name; through the abundance of His power and His mighty strength, not one is missing."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "The complete cited verse or verse pair is given. The earlier prerelease commentary’s conceptual application is an interpretation, not part of the biblical wording."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

@@ -1,0 +1,36 @@
+{
+  "id": "walters2025-scripture-prov26-wise-own-eyes",
+  "aliases": [],
+  "title": "A fool and one wise in his own eyes",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "משלי",
+  "workEnglish": "Proverbs",
+  "locatorHebrew": "משלי כ״ו:י״א-י״ב",
+  "locatorEnglish": "Proverbs 26:11-12",
+  "url": "https://www.sefaria.org/Proverbs.26.11-12?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Proverbs 26:11–12, the two linked folly sayings before the next sequence on the sluggard.",
+  "relation": "Manuscript paragraph 2029 invokes a person wise in his own eyes. The paired proverbs sharpen the warning by contrasting that person with the repeatedly foolish.",
+  "paragraphs": [
+    {
+      "id": "v11",
+      "hebrew": "כְּ֭כֶלֶב שָׁ֣ב עַל־קֵא֑וֹ כְּ֝סִ֗יל שׁוֹנֶ֥ה בְאִוַּלְתּֽוֹ׃",
+      "english": "Like a dog returning to its vomit is a fool repeating his folly."
+    },
+    {
+      "id": "v12",
+      "hebrew": "רָאִ֗יתָ אִ֭ישׁ חָכָ֣ם בְּעֵינָ֑יו תִּקְוָ֖ה לִכְסִ֣יל מִמֶּֽנּוּ׃",
+      "english": "Have you seen a person wise in his own eyes? There is more hope for a fool than for him."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced."
+  ],
+  "limitations": [
+    "The direct concern is conceit and folly. Application to a particular spiritual faculty or level of self-awareness belongs to the manuscript."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

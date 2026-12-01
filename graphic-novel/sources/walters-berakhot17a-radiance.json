@@ -1,0 +1,30 @@
+{
+  "id": "walters-berakhot17a-radiance",
+  "aliases": [],
+  "title": "The righteous delight in the radiance of the Divine Presence",
+  "author": "classical",
+  "authorName": "Rav, as transmitted in the Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, ברכות",
+  "workEnglish": "Babylonian Talmud, Berakhot",
+  "locatorHebrew": "17a:12",
+  "locatorEnglish": "17a:12",
+  "url": "https://www.sefaria.org/Berakhot_17a",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The complete independent saying attributed to Rav, including its scriptural proof. Adjacent material consists of other sages’ prayers and maxims.",
+  "relation": "Earlier prerelease commentary context: identifies the earlier prerelease commentary’s explicit Berakhot 17a reference for delight in the Divine radiance.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "מַרְגְּלָא בְּפוּמֵּיהּ דְּרַב: לֹא כָּעוֹלָם הַזֶּה הָעוֹלָם הַבָּא. הָעוֹלָם הַבָּא אֵין בּוֹ לֹא אֲכִילָה וְלֹא שְׁתִיָּהּ וְלֹא פְּרִיָּה וּרְבִיָּה וְלֹא מַשָּׂא וּמַתָּן וְלֹא קִנְאָה וְלֹא שִׂנְאָה וְלֹא תַּחֲרוּת, אֶלָּא צַדִּיקִים יוֹשְׁבִין וְעַטְרוֹתֵיהֶם בְּרָאשֵׁיהֶם וְנֶהֱנִים מִזִּיו הַשְּׁכִינָה, שֶׁנֶּאֱמַר: ״וַיֶּחֱזוּ אֶת הָאֱלֹהִים וַיֹּאכְלוּ וַיִּשְׁתּוּ״.",
+      "english": "Rav would regularly say: “The World to Come is unlike this world. In the World to Come there is no eating or drinking, no procreation, no business, no jealousy, no hatred and no rivalry. Rather, the righteous sit with their crowns upon their heads and delight in the radiance of the Divine Presence, as it is said: ‘They beheld God, and ate and drank.’”"
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "The distinction between radiance and Essence is the earlier prerelease commentary’s interpretation; it is not made explicit in this short Talmudic saying."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: William Davidson Edition - Vocalized Aramaic, via Sefaria; CC-BY-NC (license version not specified in the preserved metadata). This Hebrew reproduction and this source discussion’s new English translation are supplied for attributed noncommercial reuse under the same terms."
+}

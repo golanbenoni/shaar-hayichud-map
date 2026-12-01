@@ -1,0 +1,37 @@
+{
+  "id": "walters2025-zohar-hidden-light-torah-night",
+  "aliases": [],
+  "title": "The hidden first light and its continuing thread in Torah study",
+  "author": "zohar",
+  "authorName": "Zohar; speakers named in the selected passage",
+  "workHebrew": "זהר",
+  "workEnglish": "Zohar",
+  "locatorHebrew": "II 148b–149a, complete first-light teaching",
+  "locatorEnglish": "II 148b–149a, complete first-light teaching",
+  "url": "https://he.wikisource.org/wiki/זהר_חלק_ב_קמח_ב",
+  "status": "Owning digital text and exact revisions retained; no printed-edition collation claimed.",
+  "scope": "The full local teaching beginning with Genesis 1:3, Rabbi Yosi’s concealment statement, Rabbi Yehudah’s objection and seed/thread answer, and the tabernacle/cloud conclusion. The folio break splits the word-pair entirely and is joined. The next paragraph begins a new study encounter and takes its questions to Rabbi Shimon.",
+  "relation": "Manuscript paragraph 1295 attributes concealment of the original light to Torah. This primary teaching explicitly links the hidden first light with a continuing thread drawn upon nocturnal Torah students.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "כתיב \"ויאמר אלהי\"ם יהי אור ויהי אור\" (בראשית א, ג) -- אמר רבי יוסי, ההוא אור אתגניז, ואיהו אזדמן לגבי צדיקיא לעלמא דאתי, כמה דאוקמוה, דכתיב \"אור זרוע לצדיק\" (תהלים צז, יא) - לצדיק ודאי סתם, וההוא אור לא שימש בעלמא בר יומא קדמאה, ולבתר אתגניז ולא שימש יתיר.",
+      "english": "It is written, “God said: Let there be light, and there was light.” Rabbi Yosi said: That light was hidden away and prepared for the righteous in the world to come, as they have explained, for it is written, “Light is sown for the righteous”—for the righteous, without qualification. That light served in the world only on the first day; afterward it was hidden away and served no more."
+    },
+    {
+      "id": "p02",
+      "hebrew": "רבי יהודה אומר אלמלי אתגניז מכל וכל, לא קאים עלמא אפילו רגעא חדא, אלא אתגניז ואזדרע, כהאי זרעא דעביד תולדין וזרעין ואיבין, ומניה אתקיים עלמא, ולית לך יומא דלא נפיק מניה בעלמא, ומקיים כלא, דביה זן קודשא בריך הוא עלמא. ובכל אתר דלעאן באורייתא בלילא, חד חוטא נפיק מההוא אור גניז, ואתמשיך על אינון דלעאן בה, הדא הוא דכתיב \"יומם יצוה יהו\"ה חסדו ובלילה שירה עמי\" (תהלים מב, ט), והא אוקימנא. יומא דאתקם משכנא לתתא, מה כתיב \"ולא יכול משה לבא אל אהל מועד כי שכן עליו הענן\" (שמות מ, לה) - מאי הענן? חד חוטא הוה (נ\"א עמודא דעננא) מההוא סטרא דאור קדמאה דנפק בחדוה בכולא (דכלה), כד עאלת למשכנא דלתתא, ומההוא יומא (קדמאה) לא אתגלי, אבל שמושא קא משמש בעלמא, ואיהו מחדש בכל יומא עובדא דבראשית.",
+      "english": "Rabbi Yehudah says: Had it been hidden away entirely, the world would not endure even a single moment. Rather, it was hidden and sown, like seed that produces offspring, seeds and fruit. From it the world endures. There is no day on which something from it does not go forth into the world and sustain everything, for through it the Holy One, blessed be He, nourishes the world. Wherever people engage in Torah at night, one thread goes forth from that hidden light and is drawn upon those who engage in it. This is what is written, “By day Havayah commands His kindness, and at night His song is with me”; we have explained it. On the day the tabernacle was established below, what is written? “Moses could not enter the Tent of Meeting because the cloud rested upon it.” What is the cloud? It was one thread (another reading: a pillar of cloud) from the side of the first light that went forth in joy through everything (variant wording retained: of the bride), when she entered the tabernacle below. From that day (variant: the first day) it was not revealed, yet it continues to serve in the world and renews the work of creation each day."
+    }
+  ],
+  "editorialNotes": [
+    "Original-language text: Hebrew Wikisource contributors, from the linked owning source and exact retained parse revision; CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). HTML and reference-callout markup removed; display whitespace normalized. New English adaptation: Shaar Hayichud study project, also CC BY-SA 4.0. Source uncertainties and variants retained. No contributor endorsement is implied."
+  ],
+  "limitations": [
+    "The source distinguishes concealment from total cessation and retains Rabbi Yehudah’s corrective objection. It does not say that no part of this light acts in the present.",
+    "The actual wording is a thread from the hidden light drawn upon people studying Torah at night. It does not literally identify the entire first light with a book or establish the manuscript’s claim that the messianic era has already begun.",
+    "The source’s transmitted wording דכלה and the parenthetical first-day/cloud variants are retained and labelled; their referents are not silently resolved."
+  ],
+  "witnessLabel": "Read the owning original-language witness",
+  "publicationAttribution": "Original-language text: Hebrew Wikisource contributors, from the linked owning source and exact retained parse revision; CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). HTML and reference-callout markup removed; display whitespace normalized. New English adaptation: Shaar Hayichud study project, also CC BY-SA 4.0. Source uncertainties and variants retained. No contributor endorsement is implied."
+}

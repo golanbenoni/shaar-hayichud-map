@@ -1,0 +1,57 @@
+{
+  "id": "walters2025-scripture-zech14-name-one",
+  "aliases": [],
+  "title": "On that day the LORD and His name shall be one",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "זכריה",
+  "workEnglish": "Zechariah",
+  "locatorHebrew": "זכריה י״ד:ו׳-י״א",
+  "locatorEnglish": "Zechariah 14:6-11",
+  "url": "https://www.sefaria.org/Zechariah.14.6-11?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Zechariah 14:6–11, the unusual day, living waters, universal kingship and secure Jerusalem paragraph, before the separate plague oracle.",
+  "relation": "Manuscript paragraph 2078 invokes the LORD is one and His name one in its account of unity through concealment and revelation. This is the complete local future-day oracle.",
+  "paragraphs": [
+    {
+      "id": "v06",
+      "hebrew": "וְהָיָ֖ה בַּיּ֣וֹם הַה֑וּא לֹֽא־יִֽהְיֶ֣ה א֔וֹר יְקָר֖וֹת (יקפאון) [וְקִפָּאֽוֹן]׃",
+      "english": "On that day there shall be no light; the shining lights shall congeal."
+    },
+    {
+      "id": "v07",
+      "hebrew": "וְהָיָ֣ה יוֹם־אֶחָ֗ד ה֛וּא יִוָּדַ֥ע לַיהֹוָ֖ה לֹא־י֣וֹם וְלֹא־לָ֑יְלָה וְהָיָ֥ה לְעֵֽת־עֶ֖רֶב יִֽהְיֶה־אֽוֹר׃",
+      "english": "It shall be a unique day, known to the LORD, neither day nor night; at evening time there shall be light."
+    },
+    {
+      "id": "v08",
+      "hebrew": "וְהָיָ֣ה ׀ בַּיּ֣וֹם הַה֗וּא יֵצְא֤וּ מַֽיִם־חַיִּים֙ מִיר֣וּשָׁלַ֔͏ִם חֶצְיָ֗ם אֶל־הַיָּם֙ הַקַּדְמוֹנִ֔י וְחֶצְיָ֖ם אֶל־הַיָּ֣ם הָאַחֲר֑וֹן בַּקַּ֥יִץ וּבָחֹ֖רֶף יִֽהְיֶֽה׃",
+      "english": "On that day living waters shall flow from Jerusalem, half toward the eastern sea and half toward the western sea; it shall be so in summer and winter."
+    },
+    {
+      "id": "v09",
+      "hebrew": "וְהָיָ֧ה יְהֹוָ֛ה לְמֶ֖לֶךְ עַל־כׇּל־הָאָ֑רֶץ בַּיּ֣וֹם הַה֗וּא יִהְיֶ֧ה יְהֹוָ֛ה אֶחָ֖ד וּשְׁמ֥וֹ אֶחָֽד׃",
+      "english": "The LORD shall be King over all the earth. On that day the LORD shall be one and His name one."
+    },
+    {
+      "id": "v10",
+      "hebrew": "יִסּ֨וֹב כׇּל־הָאָ֤רֶץ כָּֽעֲרָבָה֙ מִגֶּ֣בַע לְרִמּ֔וֹן נֶ֖גֶב יְרוּשָׁלָ֑͏ִם וְֽרָאֲמָה֩ וְיָשְׁבָ֨ה תַחְתֶּ֜יהָ לְמִשַּׁ֣עַר בִּנְיָמִ֗ן עַד־מְק֞וֹם שַׁ֤עַר הָֽרִאשׁוֹן֙ עַד־שַׁ֣עַר הַפִּנִּ֔ים וּמִגְדַּ֣ל חֲנַנְאֵ֔ל עַ֖ד יִקְבֵ֥י הַמֶּֽלֶךְ׃",
+      "english": "All the land shall become like the Arabah, from Geba to Rimmon south of Jerusalem. Jerusalem shall be raised and remain in its place, from the Benjamin Gate to the site of the Former Gate, to the Corner Gate, and from the Tower of Hananel to the king’s winepresses."
+    },
+    {
+      "id": "v11",
+      "hebrew": "וְיָ֣שְׁבוּ בָ֔הּ וְחֵ֖רֶם לֹ֣א יִֽהְיֶה־ע֑וֹד וְיָשְׁבָ֥ה יְרוּשָׁלַ֖͏ִם לָבֶֽטַח׃ {ס}",
+      "english": "People shall dwell in it, there shall no longer be utter destruction, and Jerusalem shall dwell securely."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced.",
+    "Verse 6 is textually and lexically difficult. English follows the written verb yiqpaun, shall congeal, with yeqarot understood as shining lights; the Hebrew also preserves the read noun veQippaon, and congealment. This is an identified reading, not a claim that every interpretation agrees."
+  ],
+  "limitations": [
+    "The verse proclaims universal divine kingship and oneness. It does not itself articulate the manuscript’s technical comparison between divine essence, name and garments."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

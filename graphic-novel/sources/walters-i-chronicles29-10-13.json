@@ -1,0 +1,45 @@
+{
+  "id": "walters-i-chronicles29-10-13",
+  "aliases": [],
+  "title": "I Chronicles 29:10–13",
+  "author": "classical",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "מקרא",
+  "workEnglish": "Hebrew Bible",
+  "locatorHebrew": "דברי הימים א כט, י–יג",
+  "locatorEnglish": "I Chronicles 29:10–13",
+  "url": "https://www.sefaria.org/I_Chronicles_29:10-13",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The full opening doxology of David’s blessing, from the assembly setting through its thanksgiving conclusion. Verse 14 begins a new question about the people’s capacity to give. The mystical identification of the enumerated praises with sefirot is a separate exposition.",
+  "relation": "Earlier prerelease commentary context: supplies the actual biblical wording quoted in the earlier prerelease Walters commentary, with the stated immediate context.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "וַיְבָ֤רֶךְ דָּוִיד֙ אֶת־יְהֹוָ֔ה לְעֵינֵ֖י כׇּל־הַקָּהָ֑ל וַיֹּ֣אמֶר דָּוִ֗יד בָּר֨וּךְ אַתָּ֤ה יְהֹוָה֙ אֱלֹהֵי֙ יִשְׂרָאֵ֣ל אָבִ֔ינוּ מֵעוֹלָ֖ם וְעַד־עוֹלָֽם׃",
+      "english": "David blessed Havayah in the sight of the whole assembly. David said: “Blessed are You, Havayah, God of Israel our father, from eternity to eternity.”"
+    },
+    {
+      "id": "p02",
+      "hebrew": "לְךָ֣ יְ֠הֹוָ֠ה הַגְּדֻלָּ֨ה וְהַגְּבוּרָ֤ה וְהַתִּפְאֶ֙רֶת֙ וְהַנֵּ֣צַח וְהַה֔וֹד כִּי־כֹ֖ל בַּשָּׁמַ֣יִם וּבָאָ֑רֶץ לְךָ֤ יְהֹוָה֙ הַמַּמְלָכָ֔ה וְהַמִּתְנַשֵּׂ֖א לְכֹ֥ל ׀ לְרֹֽאשׁ׃",
+      "english": "“Yours, Havayah, are greatness, might, beauty, victory and splendor, for everything in heaven and earth is Yours. Yours, Havayah, is kingship, and You are exalted as head over all.”"
+    },
+    {
+      "id": "p03",
+      "hebrew": "וְהָעֹ֤שֶׁר וְהַכָּבוֹד֙ מִלְּפָנֶ֔יךָ וְאַתָּה֙ מוֹשֵׁ֣ל בַּכֹּ֔ל וּבְיָדְךָ֖ כֹּ֣חַ וּגְבוּרָ֑ה וּבְיָ֣דְךָ֔ לְגַדֵּ֥ל וּלְחַזֵּ֖ק לַכֹּֽל׃",
+      "english": "“Wealth and honor come from You, and You rule over all. In Your hand are power and might, and in Your hand it is to make great and strengthen everyone.”"
+    },
+    {
+      "id": "p04",
+      "hebrew": "וְעַתָּ֣ה אֱלֹהֵ֔ינוּ מוֹדִ֥ים אֲנַ֖חְנוּ לָ֑ךְ וּֽמְהַלְלִ֖ים לְשֵׁ֥ם תִּפְאַרְתֶּֽךָ׃",
+      "english": "“Now, our God, we thank You and praise Your glorious name.”"
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "No further mystical, historical or medical assertion in the earlier prerelease commentary is treated as part of the quoted biblical wording."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

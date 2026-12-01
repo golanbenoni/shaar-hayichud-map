@@ -1,0 +1,33 @@
+{
+  "id": "walters2025-prayer-akedah-great-goodness",
+  "aliases": [],
+  "title": "After the Akedah: may mercy overcome anger",
+  "author": "liturgy",
+  "authorName": "Traditional Jewish liturgy; Ashkenaz digital witness",
+  "workHebrew": "סידור אשכנז",
+  "workEnglish": "Siddur Ashkenaz",
+  "locatorHebrew": "סידור אשכנז, ימי חול, תפילת שחרית, הכנה לתפילה, עקדה",
+  "locatorEnglish": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Akedah",
+  "url": "https://www.sefaria.org/Siddur_Ashkenaz,_Weekday,_Shacharit,_Preparatory_Prayers,_Akedah?lang=he",
+  "status": "Attributed digital liturgical witness; no Nusach Ari collation claimed.",
+  "scope": "The entire prayer beginning Master of the world after the biblical Akedah reading, through its concluding Leviticus 26:42 covenant quotation. The preceding introduction and Genesis reading are separately delimited source sections.",
+  "relation": "Manuscript paragraph 1029 invokes in Your great goodness return to us. The identified prayer’s actual request is that God’s burning anger turn away from His people, city, land and inheritance; it does not ask goodness itself to return.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "רִבּוֹנוֹ שֶׁל עוֹלָם יְהִי רָצוֹן מִלְּפָנֶֽיךָ יְהֹוָה אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ שֶׁתִּזְכֹּר לָֽנוּ בְּרִית אֲבוֹתֵֽינוּ כְּמוֹ שֶׁכָּבַשׁ אַבְרָהָם אָבִֽינוּ אֶת רַחֲמָיו מִבֶּן יְחִידוֹ וְרָצָה לִשְׁחֹט אוֹתוֹ כְּדֵי לַעֲשׂוֹת רְצוֹנֶֽךָ כֵּן יִכְבְּשׁוּ רַחֲמֶֽיךָ אֶת־כַּעַסְךָ מֵעָלֵֽינוּ וְיָגֹֽלּוּ רַחֲמֶֽיךָ עַל מִדּוֹתֶֽיךָ, וְתִכָּנֵס אִתָּֽנוּ לִפְנִים מִשּׁוּרַת דִּינֶֽךָ וְתִתְנַהֵג עִמָּֽנוּ יְהֹוָה אֱלֹהֵֽינוּ בְּמִדַּת הַחֶֽסֶד וּבְמִדַּת הָרַחֲמִים וּבְטוּבְךָ הַגָּדוֹל יָשׁוּב חֲרוֹן אַפְּ֒ךָ מֵעַמְּ֒ךָ וּמֵעִירְ֒ךָ וּמֵאַרְצְ֒ךָ וּמִנַּחֲלָתֶֽךָ וְקַיֶּם לָֽנוּ יְהֹוָה אֱלֹהֵֽינוּ אֶת־הַדָּבָר שֶׁהִבְטַחְתָּֽנוּ עַל יְדֵי משֶׁה עַבְדֶּֽךָ כָּאָמוּר: וְזָכַרְתִּי אֶת־בְּרִיתִי יַעֲקוֹב וְאַף אֶת־בְּרִיתִי יִצְחָק וְאַף אֶת־בְּרִיתִי אַבְרָהָם אֶזְכֹּר וְהָאָֽרֶץ אֶזְכֹּר:",
+      "english": "Master of the world, may it be Your will, LORD our God and God of our ancestors, to remember for us the covenant of our ancestors. Just as our father Abraham restrained his compassion for his only son and was willing to slaughter him in order to do Your will, so may Your compassion restrain Your anger against us, and may Your compassion prevail over Your attributes. Deal with us beyond the strict measure of Your judgment, and conduct Yourself toward us, LORD our God, with kindness and compassion. In Your great goodness may Your burning anger turn away from Your people, Your city, Your land and Your inheritance. Fulfill for us, LORD our God, the word You promised us through Moses Your servant, as it is said: I shall remember My covenant with Jacob, and also My covenant with Isaac, and also My covenant with Abraham I shall remember, and the land I shall remember."
+    }
+  ],
+  "editorialNotes": [
+    "The selected witness is explicitly Ashkenaz. This reproduces the named liturgical formula without claiming identical wording in every rite.",
+    "Original vowel points and wording are retained; HTML display tags are removed and display whitespace normalized. Modern introductory instructions outside the selected liturgical body are excluded. English is newly translated from the original for this project.",
+    "Hebrew/Aramaic: The Metsudah siddur, 1981, via Sefaria; CC-BY (no license version specified in retained metadata). English: new project translation."
+  ],
+  "limitations": [
+    "The prayer supports the mercy-over-anger theme. It does not itself name Yesod of Arich, Av veEm, or the sefirotic channels specified in the manuscript.",
+    "The manuscript’s abbreviated English return to us differs from the full prayer’s turn away Your burning anger from Your people; this source preserves the full wording."
+  ],
+  "witnessLabel": "Read the attributed Ashkenaz Hebrew/Aramaic witness",
+  "publicationAttribution": "Hebrew/Aramaic: The Metsudah siddur, 1981, via Sefaria; CC-BY (no license version specified in retained metadata). English: new project translation."
+}

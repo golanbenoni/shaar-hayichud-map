@@ -1,0 +1,51 @@
+{
+  "id": "walters2025-scripture-gen22-reumah",
+  "aliases": [],
+  "title": "Reumah in Nahor’s family genealogy",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "בראשית",
+  "workEnglish": "Genesis",
+  "locatorHebrew": "בראשית כ״ב:כ׳-כ״ד",
+  "locatorEnglish": "Genesis 22:20-24",
+  "url": "https://www.sefaria.org/Genesis.22.20-24?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Genesis 22:20–24, the entire Nahor genealogy paragraph after the Akedah narrative.",
+  "relation": "Manuscript paragraph 2030 uses Reumah as a mystical reading of re’u mah, see what. This genealogy supplies the actual biblical name and its family setting.",
+  "paragraphs": [
+    {
+      "id": "v20",
+      "hebrew": "וַיְהִ֗י אַחֲרֵי֙ הַדְּבָרִ֣ים הָאֵ֔לֶּה וַיֻּגַּ֥ד לְאַבְרָהָ֖ם לֵאמֹ֑ר הִ֠נֵּ֠ה יָלְדָ֨ה מִלְכָּ֥ה גַם־הִ֛וא בָּנִ֖ים לְנָח֥וֹר אָחִֽיךָ׃",
+      "english": "After these events Abraham was told: Milcah too has borne sons to your brother Nahor:"
+    },
+    {
+      "id": "v21",
+      "hebrew": "אֶת־ע֥וּץ בְּכֹר֖וֹ וְאֶת־בּ֣וּז אָחִ֑יו וְאֶת־קְמוּאֵ֖ל אֲבִ֥י אֲרָֽם׃",
+      "english": "Uz his firstborn, Buz his brother, and Kemuel, father of Aram;"
+    },
+    {
+      "id": "v22",
+      "hebrew": "וְאֶת־כֶּ֣שֶׂד וְאֶת־חֲז֔וֹ וְאֶת־פִּלְדָּ֖שׁ וְאֶת־יִדְלָ֑ף וְאֵ֖ת בְּתוּאֵֽל׃",
+      "english": "Chesed, Hazo, Pildash, Jidlaph and Bethuel."
+    },
+    {
+      "id": "v23",
+      "hebrew": "וּבְתוּאֵ֖ל יָלַ֣ד אֶת־רִבְקָ֑ה שְׁמֹנָ֥ה אֵ֙לֶּה֙ יָלְדָ֣ה מִלְכָּ֔ה לְנָח֖וֹר אֲחִ֥י אַבְרָהָֽם׃",
+      "english": "Bethuel fathered Rebekah. These eight Milcah bore to Nahor, Abraham’s brother."
+    },
+    {
+      "id": "v24",
+      "hebrew": "וּפִֽילַגְשׁ֖וֹ וּשְׁמָ֣הּ רְאוּמָ֑ה וַתֵּ֤לֶד גַּם־הִוא֙ אֶת־טֶ֣בַח וְאֶת־גַּ֔חַם וְאֶת־תַּ֖חַשׁ וְאֶֽת־מַעֲכָֽה׃ {פ}",
+      "english": "His concubine, whose name was Reumah, also bore Tebah, Gaham, Tahash and Maacah."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced."
+  ],
+  "limitations": [
+    "In its direct setting Reumah is a personal name. Dividing it into see and what is the manuscript’s interpretive wordplay, not the genealogy’s explicit explanation."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

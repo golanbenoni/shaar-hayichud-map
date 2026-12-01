@@ -1,0 +1,33 @@
+{
+  "id": "walters2025-chagigah13b-chashmal",
+  "aliases": [],
+  "title": "Chashmal as fiery speaking beings and alternating silence",
+  "author": "classical",
+  "authorName": "Sages of the Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, חגיגה",
+  "workEnglish": "Babylonian Talmud, Chagigah",
+  "locatorHebrew": "13a:14–13b:1, entire lexical teaching",
+  "locatorEnglish": "13a:14–13b:1, entire lexical teaching",
+  "url": "https://www.sefaria.org.il/Chagigah.13a",
+  "status": "Digital primary text; printed scan not collated.",
+  "scope": "The complete question crossing the folio, Rav Yehudah’s expansion and the baraita’s alternative expansion with both conditions for silence and speech. The next unit turns to the living beings running and returning.",
+  "relation": "Supplies the actual silent/speaking explanation requested by the unfinished annotation in Walters 2025 P1952.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "מאי חשמל אמר רב יהודה חיות אש ממללות במתניתא תנא עתים חשות עתים ממללות בשעה שהדיבור יוצא מפי הקב\"ה חשות ובשעה שאין הדיבור יוצא מפי הקב\"ה ממללות",
+      "english": "What is chashmal? Rav Yehudah said: Living beings of fire that speak. A baraita taught: At times they are silent, at times they speak. When speech goes forth from the mouth of the Holy One, blessed be He, they are silent; when speech does not go forth from the mouth of the Holy One, blessed be He, they speak.",
+      "primaryLocator": "Chagigah.13a:14; Chagigah.13b:1"
+    }
+  ],
+  "editorialNotes": [
+    "The English is newly translated for this project from the preserved primary Hebrew/Aramaic. No modern English translation was copied.",
+    "The supplied manuscript remains unchanged; this separately attributed discussion preserves its own source boundaries.",
+    "Hebrew/Aramaic: Wikisource Talmud Bavli contributors, via Sefaria, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. New English adaptation: Shaar Hayichud study project, also CC BY-SA 4.0. Changes: source passages selected and segmented; markup removed; new English translation and separately labelled editorial explanations added. No endorsement by Wikisource, Sefaria or their contributors is implied."
+  ],
+  "limitations": [
+    "The Talmudic expansion reads chash as silence, not feeling. The manuscript’s “feel and speak” and its catchphrase/philosophy application remain separate explanation; its draft request to explain silence is preserved as a draft even after this source is supplied.",
+    "The two explanations are both retained: fiery speaking beings and alternation between silence and speech. The passage is within the traditional chariot exposition, not an ordinary etymology defining every later use of chashmal."
+  ],
+  "witnessLabel": "Read the preserved primary Hebrew/Aramaic digital witness"
+}

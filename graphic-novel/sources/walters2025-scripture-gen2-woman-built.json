@@ -1,0 +1,52 @@
+{
+  "id": "walters2025-scripture-gen2-woman-built",
+  "aliases": [],
+  "title": "The woman built from the human’s side",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "בראשית",
+  "workEnglish": "Genesis",
+  "locatorHebrew": "בראשית ב׳:כ״א-כ״ה",
+  "locatorEnglish": "Genesis 2:21-25",
+  "url": "https://www.sefaria.org/Genesis.2.21-25?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Genesis 2:21–25, from the deep sleep and taking of the side through the woman’s formation, recognition, union and final unashamed state before the serpent narrative.",
+  "relation": "Manuscript paragraph 2061 invokes God building the rib or side while discussing the construction of Nukvah. This is the full concluding creation-of-woman sequence.",
+  "paragraphs": [
+    {
+      "id": "v21",
+      "hebrew": "וַיַּפֵּל֩ יְהֹוָ֨ה אֱלֹהִ֧ים ׀ תַּרְדֵּמָ֛ה עַל־הָאָדָ֖ם וַיִּישָׁ֑ן וַיִּקַּ֗ח אַחַת֙ מִצַּלְעֹתָ֔יו וַיִּסְגֹּ֥ר בָּשָׂ֖ר תַּחְתֶּֽנָּה׃",
+      "english": "The LORD God caused a deep sleep to fall upon the human, and he slept. He took one of his sides and closed flesh in its place."
+    },
+    {
+      "id": "v22",
+      "hebrew": "וַיִּ֩בֶן֩ יְהֹוָ֨ה אֱלֹהִ֧ים ׀ אֶֽת־הַצֵּלָ֛ע אֲשֶׁר־לָקַ֥ח מִן־הָֽאָדָ֖ם לְאִשָּׁ֑ה וַיְבִאֶ֖הָ אֶל־הָֽאָדָֽם׃",
+      "english": "The LORD God built the side that He had taken from the human into a woman, and brought her to the human."
+    },
+    {
+      "id": "v23",
+      "hebrew": "וַיֹּ֘אמֶר֮ הָֽאָדָם֒ זֹ֣את הַפַּ֗עַם עֶ֚צֶם מֵֽעֲצָמַ֔י וּבָשָׂ֖ר מִבְּשָׂרִ֑י לְזֹאת֙ יִקָּרֵ֣א אִשָּׁ֔ה כִּ֥י מֵאִ֖ישׁ לֻֽקְחָה־זֹּֽאת׃",
+      "english": "The human said: This one at last is bone of my bones and flesh of my flesh. This one shall be called woman, for from man this one was taken."
+    },
+    {
+      "id": "v24",
+      "hebrew": "עַל־כֵּן֙ יַֽעֲזׇב־אִ֔ישׁ אֶת־אָבִ֖יו וְאֶת־אִמּ֑וֹ וְדָבַ֣ק בְּאִשְׁתּ֔וֹ וְהָי֖וּ לְבָשָׂ֥ר אֶחָֽד׃",
+      "english": "Therefore a man leaves his father and his mother and clings to his wife, and they become one flesh."
+    },
+    {
+      "id": "v25",
+      "hebrew": "וַיִּֽהְי֤וּ שְׁנֵיהֶם֙ עֲרוּמִּ֔ים הָֽאָדָ֖ם וְאִשְׁתּ֑וֹ וְלֹ֖א יִתְבֹּשָֽׁשׁוּ׃",
+      "english": "They were both naked, the human and his wife, and they were not ashamed."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced.",
+    "Tzela may be rendered side or rib. Side is used here while retaining the anatomical term’s interpretive range. Ishah and ish are woman and man; the Hebrew sound-play is preserved in this note because ordinary English cannot reproduce it exactly."
+  ],
+  "limitations": [
+    "The text describes the woman’s formation and human union. Its assignment to the construction of Malchut or Nukvah and the transition between configurations belongs to the manuscript’s mystical interpretation."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

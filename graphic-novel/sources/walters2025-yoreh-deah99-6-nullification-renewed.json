@@ -1,0 +1,34 @@
+{
+  "id": "walters2025-yoreh-deah99-6-nullification-renewed",
+  "aliases": [],
+  "title": "Nullification, later addition and an explicitly different milk-water case",
+  "author": "classical",
+  "authorName": "Rabbi Yosef Karo, with gloss by Rabbi Moshe Isserles (Rema)",
+  "workHebrew": "שולחן ערוך, יורה דעה, עם הגהת הרמ״א",
+  "workEnglish": "Shulchan Arukh, Yoreh Deah, with Rema",
+  "locatorHebrew": "99:6, complete paragraph and Rema gloss",
+  "locatorEnglish": "99:6, complete paragraph and Rema gloss",
+  "url": "https://www.sefaria.org.il/Shulchan_Arukh,_Yoreh_Deah.99.6",
+  "status": "Digital primary text; printed scan not collated.",
+  "scope": "The whole numbered paragraph, retaining the base author’s rule, Rema’s disagreement and practice statement, the full later-addition rule and all its explicit distinctions, and the concluding milk-water-meat exception with all source references.",
+  "relation": "Supplies a direct codified later-addition argument relevant to Walters 2025 P935 while retaining conditions beyond the numerical gravy illustration.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "איסור של דבריהם אין מערבין אותו בידים כדי לבטלו ואם עשה כן במזיד אסור אבל אם נפל מעצמו ואין בהיתר כדי לבטלו מרבה עליו ומבטלו: הגה ויש אומרים דאין לבטל איסור דרבנן או להוסיף עליו כמו באיסור דאורייתא וכן נוהגין ואין לשנות (טור בשם הרא\"ש ובת\"ה סימן צ\"ד ובהגהת ש\"ד ורא\"ה בב\"ה ור\"ן ומרדכי ואגודה פ\"ק דביצה) . איסור שנתבטל כגון שהיה ס' כנגדו ונתוסף בו אחר כך מן האיסור הראשון חוזר וניעור ונאסר ל\"ש מין במינו ל\"ש מין בשאינו מינו לא שנא יבש ל\"ש לח לא שנא נודע בינתים או לא נודע בינתים (הגהת ש\"ד סימן נ\"ט) כזית חלב שנפל למים ונתבטל בס' ואח\"כ נפל מן המים לקדירה של בשר מותר אף על פי שאין בבשר ס' נגד החלב שהרי נתבטל במים (בארוך) וכל כיוצא בזה:",
+      "english": "A rabbinically prohibited substance may not be mixed in deliberately in order to nullify it; if someone did so intentionally, it is forbidden. But if it fell in by itself and the permitted substance is insufficient to nullify it, one may add more permitted substance and nullify it. Gloss: Some say that a rabbinic prohibition may not be nullified, nor may more be added to it, just as with a Torah prohibition. This is the practice and should not be changed (Tur in the Rosh’s name; Terumat HaDeshen 94; Hagahot Shaarei Dura; Ra’ah in Bedek HaBayit; Ran, Mordechai and Agudah, first chapter of Beitzah). If a prohibited substance was nullified—for example, there was sixty times its amount—and more of that first prohibited substance was subsequently added, it is reawakened and the mixture becomes forbidden. This applies whether the substances are of the same kind or different kinds, dry or liquid, and whether the mixture’s status became known in the interval or not (Hagahot Shaarei Dura 59). An olive-bulk of milk that fell into water and was nullified in sixty times its amount, after which some of that water fell into a pot of meat, is permitted, even though the meat is not sixty times the milk, since the milk was already nullified in the water (Ba’Arukh). The same applies to comparable cases.",
+      "primaryLocator": "Shulchan_Arukh,_Yoreh_Deah.99.6:1"
+    }
+  ],
+  "editorialNotes": [
+    "The English is newly translated for this project from the preserved primary Hebrew/Aramaic. No modern English translation was copied.",
+    "The supplied manuscript remains unchanged; this separately attributed discussion preserves its own source boundaries."
+  ],
+  "limitations": [
+    "The first rule is Rabbi Yosef Karo’s; the portion beginning “Gloss” is Rabbi Moshe Isserles, the Rema. Their disagreement concerning deliberate rabbinic nullification is retained.",
+    "The later-addition rule supports a cumulative-mixture principle, but the paragraph also gives a distinct milk-water-meat case that remains permitted. The manuscript’s quantities do not by themselves state every condition governing a practical case.",
+    "The source’s own references are retained. “Ba’Arukh” is left as the source’s abbreviated reference without inventing an expanded bibliographical identification.",
+    "This historical source discussion is provided for understanding the manuscript’s analogy, not an individualized food-law ruling."
+  ],
+  "witnessLabel": "Read the preserved primary Hebrew/Aramaic digital witness"
+}

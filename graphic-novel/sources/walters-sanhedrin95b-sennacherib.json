@@ -1,0 +1,41 @@
+{
+  "id": "walters-sanhedrin95b-sennacherib",
+  "aliases": [],
+  "title": "How Sennacherib’s force was struck: the different accounts",
+  "author": "classical",
+  "authorName": "Sages of the Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, סנהדרין",
+  "workEnglish": "Babylonian Talmud, Sanhedrin",
+  "locatorHebrew": "95b:10–12",
+  "locatorEnglish": "95b:10–12",
+  "url": "https://www.sefaria.org/Sanhedrin_95b",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The complete “with what did He strike them?” question and all the answers, through the song account. The next unit asks the separate question of how many survived.",
+  "relation": "Earlier prerelease commentary context: Locates the Gabriel/Sennacherib and death-through-hearing components of the earlier prerelease commentary, without merging distinct opinions.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "בַּמֶּה הִכָּם? רַבִּי אֱלִיעֶזֶר אוֹמֵר: בַּיָּד הִכָּם, שֶׁנֶּאֱמַר: ״וַיַּרְא יִשְׂרָאֵל אֶת הַיָּד הַגְּדֹלָה״. הַיָּד שֶׁעֲתִידָה לִיפָּרַע מִסַּנְחֵרִיב. רַבִּי יְהוֹשֻׁעַ אוֹמֵר: בְּאֶצְבַּע הִכָּם, שֶׁנֶּאֱמַר: ״וַיֹּאמְרוּ הַחַרְטֻמִּים אֶל פַּרְעֹה אֶצְבַּע אֱלֹהִים הִיא״. הִיא אֶצְבַּע שֶׁעֲתִידָה לִיפָּרַע מִסַּנְחֵרִיב. רַבִּי אֱלִיעֶזֶר בְּנוֹ שֶׁל רַבִּי יוֹסֵי הַגְּלִילִי אוֹמֵר: אָמַר לוֹ הַקָּדוֹשׁ בָּרוּךְ הוּא לְגַבְרִיאֵל: מַגָּלְךָ נְטוּשָׁה? אָמַר לְפָנָיו: רִבּוֹנוֹ שֶׁל עוֹלָם, נְטוּשָׁה וְעוֹמֶדֶת מִשֵּׁשֶׁת יְמֵי בְּרֵאשִׁית, שֶׁנֶּאֱמַר: ״[מִפְּנֵי חֶרֶב נְטוּשָׁה מִפְּנֵי קֶשֶׁת דְּרוּכָה מִפְּנֵי כּוֹבֶד מִלְחָמָה] (וְגוֹ)״.",
+      "english": "With what did He strike them? Rabbi Eliezer says: He struck them with the hand, as it is said: “Israel saw the great hand”—the hand destined to exact punishment from Sennacherib. Rabbi Yehoshua says: He struck them with the finger, as it is said: “The magicians said to Pharaoh: It is the finger of God”—the finger destined to exact punishment from Sennacherib. Rabbi Eliezer son of Rabbi Yosei HaGelili says: The Holy One, blessed be He, said to Gabriel: “Is your sickle sharpened?” He replied: “Master of the world, it has stood sharpened since the six days of Creation,” as it is said: “[Before the sharpened sword, before the drawn bow, and before the weight of battle],” and so forth."
+    },
+    {
+      "id": "p02",
+      "hebrew": "רַבִּי שִׁמְעוֹן בֶּן יוֹחַי אוֹמֵר: אוֹתוֹ הַפֶּרֶק זְמַן בִּישּׁוּל פֵּירוֹת הָיָה. אָמַר לוֹ הַקָּדוֹשׁ בָּרוּךְ הוּא לְגַבְרִיאֵל: כְּשֶׁאַתָּה יוֹצֵא לְבַשֵּׁל פֵּירוֹת, הִזָּקֵק לָהֶם, שֶׁנֶּאֱמַר: ״מִדֵּי עׇבְרוֹ יִקַּח אֶתְכֶם כִּי בַבֹּקֶר בַּבֹּקֶר יַעֲבֹר בַּיּוֹם וּבַלָּיְלָה וְהָיָה רַק זְוָעָה הָבִין שְׁמוּעָה וְגוֹ׳״. אָמַר רַב פָּפָּא: הַיְינוּ דְּאָמְרִי אִינָשֵׁי, אַגַּב אוֹרְחָךְ, לִבְעֵל דְּבָבָךְ אִישְׁתְּמַע.",
+      "english": "Rabbi Shimon son of Yochai says: It was the season for ripening fruit. The Holy One, blessed be He, said to Gabriel: “When you go out to ripen the fruit, attend to them,” as it is said: “Whenever it passes, it shall take you; morning after morning it shall pass, by day and by night, and merely understanding the report shall be terror,” and so forth. Rav Pappa said: This is what people say: “Along your way, make yourself heard by your enemy.”"
+    },
+    {
+      "id": "p03",
+      "hebrew": "וְיֵשׁ אוֹמְרִים: בְּחוֹטְמָן נָשַׁף בָּהֶן וָמֵתוּ, שֶׁנֶּאֱמַר: ״וְגַם נָשַׁף בָּהֶם וַיִּבָשׁוּ״. רַבִּי יִרְמְיָה בַּר אַבָּא אָמַר: כַּפַּיִים סָפַק לָהֶם וָמֵתוּ, שֶׁנֶּאֱמַר: ״וְגַם אֲנִי אַכֶּה כַפִּי אֶל כַּפִּי וַהֲנִחֹתִי חֲמָתִי״. רַבִּי יִצְחָק נַפָּחָא אָמַר: אׇזְנַיִם גָּלָה לָהֶם וְשָׁמְעוּ שִׁירָה מִפִּי חַיּוֹת וָמֵתוּ, שֶׁנֶּאֱמַר: ״מֵרוֹמְמֻתֶךָ נָפְצוּ גּוֹיִם״.",
+      "english": "Some say: He blew into their noses and they died, as it is said: “He also blew upon them, and they withered.” Rabbi Yirmeyah bar Abba says: He clapped His hands at them and they died, as it is said: “I too shall strike My hand against My hand and assuage My wrath.” Rabbi Yitzchak Nappacha says: He uncovered their ears, and they heard song from the mouths of the holy living creatures and died, as it is said: “From Your exaltation nations were scattered.”"
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "The source transmits several opinions. The Gabriel/fruit account and the hearing-of-song account are not stated as a single report by the same sage.",
+    "The earlier prerelease commentary’s formulation as a great revelation of Godliness is an attributed conceptual explanation, not the Talmud’s literal wording."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: William Davidson Edition - Vocalized Aramaic, via Sefaria; CC-BY-NC (license version not specified in the preserved metadata). This Hebrew reproduction and this source discussion’s new English translation are supplied for attributed noncommercial reuse under the same terms."
+}

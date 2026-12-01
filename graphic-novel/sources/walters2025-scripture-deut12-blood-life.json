@@ -1,0 +1,43 @@
+{
+  "id": "walters2025-scripture-deut12-blood-life",
+  "aliases": [],
+  "title": "Blood, life and the prohibition of eating blood",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "דברים",
+  "workEnglish": "Deuteronomy",
+  "locatorHebrew": "דברים י״ב:כ״ג-כ״ה",
+  "locatorEnglish": "Deuteronomy 12:23-25",
+  "url": "https://www.sefaria.org/Deuteronomy.12.23-25?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Deuteronomy 12:23–25, the complete repeated blood prohibition, disposal instruction and concluding purpose. The preceding meat-permission unit is supplied separately in the project.",
+  "relation": "Manuscript paragraphs 1143, 1162 and 1274 quote blood as nefesh and use it in the body–soul correspondence. Verse 23 supplies the exact clause within the prohibition on eating blood.",
+  "paragraphs": [
+    {
+      "id": "v23",
+      "hebrew": "רַ֣ק חֲזַ֗ק לְבִלְתִּי֙ אֲכֹ֣ל הַדָּ֔ם כִּ֥י הַדָּ֖ם ה֣וּא הַנָּ֑פֶשׁ וְלֹא־תֹאכַ֥ל הַנֶּ֖פֶשׁ עִם־הַבָּשָֽׂר׃",
+      "english": "Only be steadfast in not eating the blood, for the blood is the life; you shall not eat the life with the flesh."
+    },
+    {
+      "id": "v24",
+      "hebrew": "לֹ֖א תֹּאכְלֶ֑נּוּ עַל־הָאָ֥רֶץ תִּשְׁפְּכֶ֖נּוּ כַּמָּֽיִם׃",
+      "english": "You shall not eat it; pour it upon the earth like water."
+    },
+    {
+      "id": "v25",
+      "hebrew": "לֹ֖א תֹּאכְלֶ֑נּוּ לְמַ֨עַן יִיטַ֤ב לְךָ֙ וּלְבָנֶ֣יךָ אַחֲרֶ֔יךָ כִּֽי־תַעֲשֶׂ֥ה הַיָּשָׁ֖ר בְּעֵינֵ֥י יְהֹוָֽה׃",
+      "english": "You shall not eat it, so that it may be well with you and your children after you, when you do what is right in the LORD’s eyes."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced.",
+    "Nefesh is translated life here in its immediate dietary context. The manuscript’s soul-language is retained as its subsequent interpretive use.",
+    "A prior short source quotes verse 23 alone; this unit preserves the full prohibition sequence and does not claim identical boundaries."
+  ],
+  "limitations": [
+    "These verses do not mention DNA, chemical signals, dreaming or reflex mechanisms. Those are the manuscript’s added physiological explanations."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

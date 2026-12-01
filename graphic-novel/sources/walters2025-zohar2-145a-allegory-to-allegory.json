@@ -1,0 +1,78 @@
+{
+  "id": "walters2025-zohar2-145a-allegory-to-allegory",
+  "aliases": [],
+  "title": "Solomon’s three thousand allegories: this is an allegory for that",
+  "author": "zohar",
+  "authorName": "Zohar; Rav Hamnuna the Elder is quoted in the teaching",
+  "workHebrew": "זהר",
+  "workEnglish": "Zohar",
+  "locatorHebrew": "חלק ב קמה, א–ב, משל לדא ושלשת אלפים משל",
+  "locatorEnglish": "II 145a–145b, whole three-thousand-allegories argument",
+  "url": "https://he.wikisource.org/wiki/זהר_חלק_ב_קמה_א",
+  "status": "Actual contributor digital witness; owning page marked unchecked. No printed-edition collation claimed.",
+  "scope": "The complete argument from the three-thousand-allegories verse through Rav Hamnuna’s question, the Ecclesiastes/Genesis comparison, all five corresponding phrases, the rhetorical question and the complete cross-folio conclusion. Stops before the distinct explanation of a thousand and five songs.",
+  "relation": "Manuscript paragraphs 1964 and 2078 discuss Solomon’s three thousand allegories and allegory to allegory. This actual passage explicitly supplies those formulations and a worked comparison.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "כתיב \"וידבר שלשת אלפים משל, ויהי שירו חמשה ואלף\" (מ\"א ה, יב) -- האי קרא אוקמוה חברייא, אבל וידבר שלשת אלפים משל, ודאי על כל מלה ומלה דאיהו הוה אמר, הוו ביה תלת אלף משלי, כגון ספרא דקהלת דאיהו ברזא עלאה, ואיהו בארח משל, דלית ביה קרא דלאו איהו בחכמתא עלאה ובארח משל, אפילו קרא זעירא דביה.",
+      "english": "It is written: “He spoke three thousand allegories, and his song was a thousand and five” (I Kings 5:12). The companions have explained this verse. But “He spoke three thousand allegories”: certainly, in every single matter he said there were three thousand allegories. For example, the book of Ecclesiastes is in a supernal mystery and proceeds by way of allegory. There is no verse in it that is not in supernal wisdom and by way of allegory, even its smallest verse."
+    },
+    {
+      "id": "p02",
+      "hebrew": "דכד הוה מטי רב המנונא סבא קדמאה להאי קרא \"שמח בחור בילדותך ויטיבך לבך בימי בחורותך\" (קהלת יא ט) - הוה בכי ואמר ודאי האי קרא יאות הוא, ואיהו בארח משל, ומאן יכיל למעבד דרשא במשל דא, ואי איהו דרשא, לית ביה דרשא אלא כמה דחמינן בעיינין, ואי חכמתא איהו, מאן יכיל למנדע לה.",
+      "english": "When the first Rav Hamnuna the Elder would reach this verse, “Rejoice, young man, in your youth, and let your heart gladden you in the days of your youthful vigor” (Ecclesiastes 11:9), he would weep and say: Certainly this verse is fitting, and it is by way of allegory. Who can expound this allegory? If it is an exposition, there is no exposition in it beyond what we see with our eyes. And if it is wisdom, who can know it?"
+    },
+    {
+      "id": "p03",
+      "hebrew": "מיד הוה תב ואמר כתיב \"אלה תולדות יעקב יוסף בן שבע עשרה שנה וגו'\" (בראשית לז, ב). האי קרא דקהלת איהו משל לחכמתא דקרא דא דאורייתא, ודא משל לדא.",
+      "english": "Immediately he would return and say: It is written, “These are the generations of Jacob: Joseph, seventeen years old,” and so forth (Genesis 37:2). This verse of Ecclesiastes is an allegory for the wisdom in this verse of Torah: this is an allegory for that."
+    },
+    {
+      "id": "p04",
+      "hebrew": "\"שמח בחור בילדותך\" - \"והוא נער\",",
+      "english": "“Rejoice, young man, in your youth”—“and he was a youth.”"
+    },
+    {
+      "id": "p05",
+      "hebrew": "\"ויטיבך לבך\" - \"היה רעה את אחיו בצאן\",",
+      "english": "“And let your heart gladden you”—“he was tending the flock with his brothers.”"
+    },
+    {
+      "id": "p06",
+      "hebrew": "\"בימי בחורותיך\" - \"את בני בלהה ואת בני זלפה נשי אביו\",",
+      "english": "“In the days of your youthful vigor”—“with the sons of Bilhah and the sons of Zilpah, his father’s wives.”"
+    },
+    {
+      "id": "p07",
+      "hebrew": "\"ודע כי על כל אלה\" - \"ויבא יוסף את דבתם רעה\",",
+      "english": "“And know that for all these”—“Joseph brought their evil report.”"
+    },
+    {
+      "id": "p08",
+      "hebrew": "\"יביאך אלהי\"ם במשפט\" - \"אלה תולדות יעקב יוסף\" - יוסף אתכליל ביעקב.",
+      "english": "“God will bring you into judgment”—“These are the generations of Jacob: Joseph.” Joseph was included in Jacob."
+    },
+    {
+      "id": "p09",
+      "hebrew": "ורזין דסתרי תורה מאן יכיל למנדע לון.",
+      "english": "And who can know the mysteries of the Torah’s secrets?"
+    },
+    {
+      "id": "p10",
+      "hebrew": "והאי משל אתפשט לתלת אלף משלים, וכלהו בהאי משל, בשעתא דיוסף אתכליל ביעקב, תלת אלף אינון באברהם יצחק ויעקב, דכלהו בהאי משל ברזא דחכמתא. וכאן כמה טייעין אינון בטוענין דטמירו, בהו דיירי תריסין, דלית להון חושבנא לטמירין דחכמתא.",
+      "english": "This allegory extends to three thousand allegories, and they are all within this allegory. When Joseph is included in Jacob, the three thousand are in Abraham, Isaac and Jacob, for they are all within this allegory in the mystery of wisdom. Here there are so many travelers bearing concealed burdens; within them dwell champions, without number for the concealed matters of wisdom."
+    }
+  ],
+  "editorialNotes": [
+    "Aramaic: Hebrew Wikisource contributors, Zohar II 145a–145b, under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Complete local argument selected across the folio boundary; display markup and whitespace normalized. English: new Shaar Hayichud study-project translation, shared under CC BY-SA 4.0. No contributor endorsement is implied.",
+    "The source’s Hebrew Bible locator I Kings 5:12 is retained; many English Bibles number the verse 4:32.",
+    "The final travelers/burdens/champions imagery is retained as esoteric metaphor; no historical or organizational identification of those figures is asserted."
+  ],
+  "limitations": [
+    "The source attributes three thousand allegories to each matter and relates that number to Abraham, Isaac and Jacob. It does not enumerate three thousand successive steps or prove that each is one of a specified three thousand historical worlds.",
+    "The manuscript’s more extensive account of endless ascent, turtle biology or garments is not the wording of this bounded source argument."
+  ],
+  "witnessLabel": "Read the owning Aramaic source; conclusion continues on the next folio",
+  "publicationAttribution": "Aramaic: Hebrew Wikisource contributors, Zohar II 145a–145b, under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Complete local argument selected across the folio boundary; display markup and whitespace normalized. English: new Shaar Hayichud study-project translation, shared under CC BY-SA 4.0. No contributor endorsement is implied."
+}

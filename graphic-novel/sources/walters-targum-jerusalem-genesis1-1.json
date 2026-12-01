@@ -1,0 +1,30 @@
+{
+  "id": "walters-targum-jerusalem-genesis1-1",
+  "aliases": [],
+  "title": "Targum Jerusalem on the beginning",
+  "author": "classical",
+  "authorName": "Targum tradition; exact witness attribution retained",
+  "workHebrew": "תרגום ירושלמי",
+  "workEnglish": "Targum Jerusalem",
+  "locatorHebrew": "Genesis 1:1",
+  "locatorEnglish": "Genesis 1:1",
+  "url": "https://www.sefaria.org/Targum_Jerusalem,_Genesis_1:1",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The entire Genesis 1:1 entry in the named digital witness.",
+  "relation": "Earlier prerelease commentary context: Checks the distinct Targum names and renderings in the earlier prerelease commentary.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "בראשׁית בְּחוּכְמָא בְּרָא יְיָ:",
+      "english": "“In the beginning”: With wisdom Havayah created."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "This digital witness preserves a short Palestinian-Targum fragment, not a complete translation of the whole verse. Its complete extant entry is reproduced.",
+    "The earlier prerelease commentary names Targum Yonasan; this wisdom wording is located here under Targum Jerusalem. No identity of the two titles is inferred."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness"
+}

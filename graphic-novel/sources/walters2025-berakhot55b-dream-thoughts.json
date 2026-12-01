@@ -1,0 +1,33 @@
+{
+  "id": "walters2025-berakhot55b-dream-thoughts",
+  "aliases": [],
+  "title": "Dreams from waking thoughts and the elephant illustration",
+  "author": "classical",
+  "authorName": "Sages of the Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, ברכות",
+  "workEnglish": "Babylonian Talmud, Berakhot",
+  "locatorHebrew": "55b:21, entire saying, proofs and illustration",
+  "locatorEnglish": "55b:21, entire saying, proofs and illustration",
+  "url": "https://www.sefaria.org.il/Berakhot.55b",
+  "status": "Digital primary text; printed scan not collated.",
+  "scope": "The whole waking-thought claim, both Daniel proofs and both of Rava’s impossible/unfamiliar illustrations. It ends at the folio’s close before the following dream narratives.",
+  "relation": "Supplies the actual elephant/needle statement quoted in Walters 2025 P1741.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "אמר ר' שמואל בר נחמני א\"ר יונתן אין מראין לו לאדם אלא מהרהורי לבו שנאמר (דניאל ב, כט) אנת מלכא רעיונך על משכבך סליקו ואיבעית אימא מהכא (דניאל ב, ל) ורעיוני לבבך תנדע אמר רבא תדע דלא מחוו ליה לאינש לא דקלא דדהבא ולא פילא דעייל בקופא דמחטא:",
+      "english": "Rabbi Shmuel bar Nachmani said in Rabbi Yonatan’s name: A person is shown only what comes from the thoughts of his heart, as it is said, “You, O king, your thoughts arose upon your bed.” If you wish, derive it from here: “And you will know the thoughts of your heart.” Rava said: Know that this is so, for a person is not shown a golden date palm or an elephant entering the eye of a needle.",
+      "primaryLocator": "Berakhot.55b:21"
+    }
+  ],
+  "editorialNotes": [
+    "The English is newly translated for this project from the preserved primary Hebrew/Aramaic. No modern English translation was copied.",
+    "The supplied manuscript remains unchanged; this separately attributed discussion preserves its own source boundaries.",
+    "Hebrew/Aramaic: Wikisource Talmud Bavli contributors, via Sefaria, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. New English adaptation: Shaar Hayichud study project, also CC BY-SA 4.0. Changes: source passages selected and segmented; markup removed; new English translation and separately labelled editorial explanations added. No endorsement by Wikisource, Sefaria or their contributors is implied."
+  ],
+  "limitations": [
+    "The statement includes both a golden palm and an elephant entering a needle’s eye. The manuscript’s Divine-knowledge/sinner reading and pila/pela/machta wordplay are Chassidic application, not this local Talmudic wording.",
+    "The source states its own general relationship between dreams and thoughts; it is not being certified here as a comprehensive modern theory of dreaming."
+  ],
+  "witnessLabel": "Read the preserved primary Hebrew/Aramaic digital witness"
+}

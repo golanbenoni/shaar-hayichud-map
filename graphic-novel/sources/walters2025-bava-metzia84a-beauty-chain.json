@@ -1,0 +1,42 @@
+{
+  "id": "walters2025-bava-metzia84a-beauty-chain",
+  "aliases": [],
+  "title": "The beauty comparison and Rabbi Yochanan’s omission",
+  "author": "classical",
+  "authorName": "Sages of the Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, בבא מציעא",
+  "workEnglish": "Babylonian Talmud, Bava Metzia",
+  "locatorHebrew": "84a:7–8",
+  "locatorEnglish": "84a:7–8",
+  "url": "https://www.sefaria.org.il/Bava_Metzia.84a",
+  "status": "Digital primary text; printed scan not collated.",
+  "scope": "The complete Rabbi Yochanan beauty comparison, objection from the transmitted chain and answer explaining his omission. The following narrative shifts to his sitting at the immersion gates.",
+  "relation": "Walters 2025 P1521 invokes a sequence of reflected beauty from Joseph to Jacob to Adam. This Talmudic passage supplies the Jacob–Adam comparison, not the Joseph–Jacob link.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "אמר רבי יוחנן אנא אישתיירי משפירי ירושלים האי מאן דבעי מחזי שופריה דרבי יוחנן נייתי כסא דכספא מבי סלקי ונמלייה פרצידיא דרומנא סומקא ונהדר ליה כלילא דוורדא סומקא לפומיה ונותביה בין שמשא לטולא ההוא זהרורי מעין שופריה דר' יוחנן",
+      "english": "Rabbi Yochanan said: I remain from the beautiful people of Jerusalem. One who wishes to see something of Rabbi Yochanan’s beauty should bring a silver cup from the silversmith’s house, fill it with the seeds of a red pomegranate, surround its rim with a wreath of red roses, and place it between sunshine and shade. That radiance is something of Rabbi Yochanan’s beauty.",
+      "primaryLocator": "Bava_Metzia.84a:7"
+    },
+    {
+      "id": "p02",
+      "hebrew": "איני והאמר מר שופריה דרב כהנא מעין שופריה דרבי אבהו שופריה דר' אבהו מעין שופריה דיעקב אבינו שופריה דיעקב אבינו מעין שופריה דאדם הראשון ואילו ר' יוחנן לא קא חשיב ליה שאני ר' יוחנן דהדרת פנים לא הויא ליה",
+      "english": "Is that so? Did the Master not say: Rav Kahana’s beauty was something of Rabbi Abbahu’s beauty; Rabbi Abbahu’s beauty was something of our father Jacob’s beauty; our father Jacob’s beauty was something of Adam the first man’s beauty? Yet Rabbi Yochanan is not included! Rabbi Yochanan was different, because he did not have the adornment of the face.",
+      "primaryLocator": "Bava_Metzia.84a:8"
+    }
+  ],
+  "editorialNotes": [
+    "The English is newly translated for this project from the preserved primary Hebrew/Aramaic. No modern English translation was copied.",
+    "The supplied manuscript remains unchanged; this separately attributed discussion preserves its own source boundaries.",
+    "Hebrew/Aramaic: Wikisource Talmud Bavli contributors, via Sefaria, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. New English adaptation: Shaar Hayichud study project, also CC BY-SA 4.0. Changes: source passages selected and segmented; markup removed; new English translation and separately labelled editorial explanations added. No endorsement by Wikisource, Sefaria or their contributors is implied."
+  ],
+  "limitations": [
+    "Joseph does not appear in this transmitted beauty chain. Rashi on Genesis 37:2 separately supplies Joseph’s resemblance to Jacob and retains its own boundaries.",
+    "Me’ein means something of or resembling. The source does not literally use the word shadow; that is the manuscript’s explanatory image.",
+    "The identification of Adam the first man with Adam Kadmon and Arich Anpin is the manuscript’s mystical application, not an identification stated in this Talmudic discussion.",
+    "The adornment of the face is left close to the original expression; no further physical detail is inserted into the source’s wording."
+  ],
+  "witnessLabel": "Read the preserved primary Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: Wikisource Talmud Bavli contributors, via Sefaria, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. New English adaptation: Shaar Hayichud study project, also CC BY-SA 4.0. Changes: source passages selected and segmented; markup removed; new English translation and separately labelled editorial explanations added. No endorsement by Wikisource, Sefaria or their contributors is implied."
+}

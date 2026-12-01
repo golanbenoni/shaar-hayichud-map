@@ -1,0 +1,84 @@
+{
+  "id": "walters2025-scripture-ps32-forgiveness-refuge",
+  "aliases": [],
+  "title": "Confession, forgiveness and God as refuge",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "תהילים",
+  "workEnglish": "Psalms",
+  "locatorHebrew": "תהילים ל״ב",
+  "locatorEnglish": "Psalms 32",
+  "url": "https://www.sefaria.org/Psalms.32?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Psalm 32 in full, including its superscription and final call to rejoice.",
+  "relation": "Manuscript paragraph 1253 uses You conceal and reverses the letters for beginning/middle/end. The actual wording at verse 7 is You are a hiding place for me, a noun phrase within a psalm of confession, rescue and guidance.",
+  "paragraphs": [
+    {
+      "id": "v01",
+      "hebrew": "לְדָוִ֗ד מַ֫שְׂכִּ֥יל אַשְׁרֵ֥י נְֽשׂוּי־פֶּ֗שַׁע כְּס֣וּי חֲטָאָֽה׃",
+      "english": "Of David. A maskil. Happy is one whose transgression is lifted, whose sin is covered."
+    },
+    {
+      "id": "v02",
+      "hebrew": "אַ֥שְֽׁרֵי־אָדָ֗ם לֹ֤א יַחְשֹׁ֬ב יְהֹוָ֣ה ל֣וֹ עָוֺ֑ן וְאֵ֖ין בְּרוּח֣וֹ רְמִיָּֽה׃",
+      "english": "Happy is the person to whom the LORD does not reckon iniquity, and in whose spirit there is no deceit."
+    },
+    {
+      "id": "v03",
+      "hebrew": "כִּֽי־הֶ֭חֱרַשְׁתִּי בָּל֣וּ עֲצָמָ֑י בְּ֝שַׁאֲגָתִ֗י כׇּל־הַיּֽוֹם׃",
+      "english": "When I kept silent, my bones wasted away through my groaning all day."
+    },
+    {
+      "id": "v04",
+      "hebrew": "כִּ֤י ׀ יוֹמָ֣ם וָלַיְלָה֮ תִּכְבַּ֥ד עָלַ֗י יָ֫דֶ֥ךָ נֶהְפַּ֥ךְ לְשַׁדִּ֑י בְּחַרְבֹ֖נֵי קַ֣יִץ סֶֽלָה׃",
+      "english": "For day and night Your hand weighed heavily upon me; my vitality turned to summer’s dryness. Selah."
+    },
+    {
+      "id": "v05",
+      "hebrew": "חַטָּאתִ֨י אוֹדִ֪יעֲךָ֡ וַעֲ֘וֺנִ֤י לֹֽא־כִסִּ֗יתִי אָמַ֗רְתִּי אוֹדֶ֤ה עֲלֵ֣י פְ֭שָׁעַי לַיהֹוָ֑ה וְאַתָּ֨ה נָ֘שָׂ֤אתָ עֲוֺ֖ן חַטָּאתִ֣י סֶֽלָה׃",
+      "english": "I made my sin known to You and did not conceal my iniquity. I said, “I will confess my transgressions to the LORD,” and You lifted the guilt of my sin. Selah."
+    },
+    {
+      "id": "v06",
+      "hebrew": "עַל־זֹ֡את יִתְפַּלֵּ֬ל כׇּל־חָסִ֨יד ׀ אֵלֶיךָ֮ לְעֵ֢ת מְ֫צֹ֥א רַ֗ק לְ֭שֵׁטֶף מַ֣יִם רַבִּ֑ים אֵ֝לָ֗יו לֹ֣א יַגִּֽיעוּ׃",
+      "english": "Therefore let every faithful one pray to You at a time of finding; surely when mighty waters flood, they will not reach him."
+    },
+    {
+      "id": "v07",
+      "hebrew": "אַתָּ֤ה ׀ סֵ֥תֶר לִי֮ מִצַּ֢ר תִּ֫צְּרֵ֥נִי רׇנֵּ֥י פַלֵּ֑ט תְּס֖וֹבְבֵ֣נִי סֶֽלָה׃",
+      "english": "You are a hiding place for me; You guard me from distress; You surround me with songs of deliverance. Selah."
+    },
+    {
+      "id": "v08",
+      "hebrew": "אַשְׂכִּֽילְךָ֨ ׀ וְֽאוֹרְךָ֗ בְּדֶֽרֶךְ־ז֥וּ תֵלֵ֑ךְ אִיעֲצָ֖ה עָלֶ֣יךָ עֵינִֽי׃",
+      "english": "I will give you understanding and teach you the way you should go; I will counsel you with my eye upon you."
+    },
+    {
+      "id": "v09",
+      "hebrew": "אַל־תִּהְי֤וּ ׀ כְּס֥וּס כְּפֶרֶד֮ אֵ֤ין הָ֫בִ֥ין בְּמֶתֶג־וָרֶ֣סֶן עֶדְי֣וֹ לִבְל֑וֹם בַּ֝֗ל קְרֹ֣ב אֵלֶֽיךָ׃",
+      "english": "Do not be like a horse or mule without understanding, whose gear needs bit and bridle for restraint; it does not draw near you."
+    },
+    {
+      "id": "v10",
+      "hebrew": "רַבִּ֥ים מַכְאוֹבִ֗ים לָ֫רָשָׁ֥ע וְהַבּוֹטֵ֥חַ בַּֽיהֹוָ֑ה חֶ֝֗סֶד יְסוֹבְבֶֽנּוּ׃",
+      "english": "Many are the sorrows of the wicked, but kindness surrounds the one who trusts in the LORD."
+    },
+    {
+      "id": "v11",
+      "hebrew": "שִׂמְח֬וּ בַיהֹוָ֣ה וְ֭גִילוּ צַדִּיקִ֑ים וְ֝הַרְנִ֗ינוּ כׇּל־יִשְׁרֵי־לֵֽב׃ {פ}",
+      "english": "Rejoice in the LORD and exult, righteous ones; sing out, all who are upright in heart."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced.",
+    "Maskil and Selah are retained as Hebrew superscription/musical terms without a single asserted historical interpretation.",
+    "Verse 8 shifts into an instructing first-person voice; the translation does not insert a named speaker absent from the Hebrew."
+  ],
+  "limitations": [
+    "The reversal of the letters of seter into the initials end–middle–beginning is a later homiletic reading. It is not the literal grammar of You are a hiding place for me.",
+    "The unidentified private-use characters in the supplied commentary are preserved in that manuscript; this biblical witness does not establish what their original font was intended to display."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

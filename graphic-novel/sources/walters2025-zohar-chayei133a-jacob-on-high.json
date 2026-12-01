@@ -1,0 +1,42 @@
+{
+  "id": "walters2025-zohar-chayei133a-jacob-on-high",
+  "aliases": [],
+  "title": "Jacob’s service on high and the two daily prayers",
+  "author": "zohar",
+  "authorName": "Zohar; teachings attributed in the text to Rabbi Shimon bar Yochai and his companions",
+  "workHebrew": "זהר",
+  "workEnglish": "Zohar",
+  "locatorHebrew": "חלק א קלג, א, חיי שרה; שאלת תפלת יעקב ותשובתה",
+  "locatorEnglish": "I 133a, Chayei Sarah; complete daily-prayers question and answer",
+  "url": "https://he.wikisource.org/wiki/זהר_חלק_א_קלג_א",
+  "status": "Actual owning digital Aramaic checked; no printed-edition collation claimed.",
+  "scope": "The complete local road-teaching beginning with prayers corresponding to daily offerings, the objection concerning Jacob’s optional prayer, Rabbi Shimon’s symbolic answer and the listeners’ explicit acknowledgment. The preceding fragment completes a different night-song teaching; the next heading begins Isaac bringing Rebecca into Sarah’s tent.",
+  "relation": "Supplies the actual Jacob-serves-on-high formula in paragraph 1488, separately from the Chullin thigh narrative and Berakhot knowledge saying.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "קם רבי שמעון ואזלו, אזל ההוא בר נש בהדיה עד טבריה, עד דהוו אזלו, אמר רבי שמעון, תא חזי תפלות כנגד תמידין תקנום רבנן דאנשי כנסת הגדולה, בגין דאשכחן תרי, דכתיב (במדבר כח ד) את הכבש אחד תעשה בבקר ואת הכבש השני תעשה בין הערבים, ואינון מתקרבין בהני תרי זמני דיומא, דאינון זמנין לצלותא.",
+      "english": "Rabbi Shimon rose and they went on. That man accompanied him as far as Tiberias. As they walked, Rabbi Shimon said: Come and see: the sages of the Great Assembly instituted the prayers corresponding to the daily offerings, for we find two, as it is written: “The one lamb you shall offer in the morning, and the second lamb you shall offer toward evening.” They are offered at these two times of day, which are the times for prayer."
+    },
+    {
+      "id": "p02",
+      "hebrew": "אמר ההוא גברא, הא בקדמיתא אבות תקנום להני צלותי, ומה דאתקינו אברהם ויצחק הוא עקרא, ומה דאתקין יעקב דאיהו שבחא דאבהן אמאי איהו רשות ולא עקרא כהני.",
+      "english": "That man said: But originally the patriarchs instituted these prayers. What Abraham and Isaac instituted is obligatory. Why, then, is what Jacob instituted—Jacob, the glory of the patriarchs—optional, rather than obligatory like these?"
+    },
+    {
+      "id": "p03",
+      "hebrew": "אמר רבי שמעון, הא אתמר, אבל תא חזי, הני תרי זמני דתרי צלותי, לאו אינון אלא לחברא ליעקב בעדביה כיון דאתחברו דא בדא, אנן לא צריכין יתיר, דכיון דאתיהיבת אתתא בין תרין דרועין, ואתחברת בגופא, לא אצטריך יתיר, ועל דא אנן בעינן לאתערא תרין דרועין בגין דאתיהיבת בינייהו, כיון דאיהו בינייהו, גופא ואתתא מלייהו בלחישו דלא לאדכרא ובגין כך יעקב משמש במרום תנינן, מאי במרום, כמה דאת אמר (תהלים צב ט) ואתה מרום לעולם יהו\"ה, וכלא איהו רזא לידעי מדין, אתו רבי אבא וההוא יודאי ונשקו ידוי, אמר רבי אבא, עד יומא דין לא קאימנא במלה דא בר השתא, זכאה חולקי דזכינא למשמע ליה:",
+      "english": "Rabbi Shimon said: This has been explained. But come and see: these two times, these two prayers, serve only to unite Jacob with his portion. Once they have been united with each other, we need no more. For once the woman has been placed between the two arms and joined with the body, nothing more is needed. We must therefore arouse the two arms, so that she is placed between them. Once he is between them, the affairs of the body and the woman proceed in a whisper, without being mentioned. We therefore learned: “Jacob serves on high.” What is “on high”? As you say: “And You are on high forever, Havayah.” All this is a mystery for those who know the measures. Rabbi Abba and that Jew came and kissed his hands. Rabbi Abba said: “Until this day I had not understood this matter—only now. Happy is my portion, that I merited hearing it!”"
+    }
+  ],
+  "editorialNotes": [
+    "Aramaic/Hebrew: Wikisource contributors, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Source passages selected and segmented; HTML and reference-callout markup removed, source variants retained. English newly translated by the Shaar Hayichud study project and shared under CC BY-SA 4.0. No contributor endorsement is implied.",
+    "The source’s visionary, sexual and bodily images are its religious symbolism, not independently verified modern anatomy or health guidance."
+  ],
+  "limitations": [
+    "The source’s immediate argument concerns prayers, patriarchal symbolism and union. It does not explicitly identify this phrase with the manuscript’s complete Chochmah/Binah-above-the-chest account.",
+    "The manuscript’s stress, illness and death generalization is not stated or medically established by this source."
+  ],
+  "witnessLabel": "Read the owning Wikisource folio",
+  "publicationAttribution": "Aramaic/Hebrew: Wikisource contributors, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Source passages selected and segmented; HTML and reference-callout markup removed, source variants retained. English newly translated by the Shaar Hayichud study project and shared under CC BY-SA 4.0. No contributor endorsement is implied."
+}

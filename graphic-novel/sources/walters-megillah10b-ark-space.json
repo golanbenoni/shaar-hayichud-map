@@ -1,0 +1,37 @@
+{
+  "id": "walters-megillah10b-ark-space",
+  "aliases": [],
+  "title": "The Ark and the measurement of the Holy of Holies",
+  "author": "classical",
+  "authorName": "Sages of the Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, מגילה",
+  "workEnglish": "Babylonian Talmud, Megillah",
+  "locatorHebrew": "10b:16–17",
+  "locatorEnglish": "10b:16–17",
+  "url": "https://www.sefaria.org/Megillah_10b",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The entire Rabbi Levi Ark-space tradition and its supporting baraita, measurements and conclusion, between unrelated sayings and the next Esther exposition.",
+  "relation": "Earlier prerelease commentary context: Supplies the complete measurement argument invoked by the earlier prerelease commentary.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "וְאָמַר רַבִּי לֵוִי, דָּבָר זֶה מָסוֹרֶת בְּיָדֵינוּ מֵאֲבוֹתֵינוּ: מְקוֹם אָרוֹן אֵינוֹ מִן הַמִּדָּה.",
+      "english": "Rabbi Levi also said: We possess this tradition from our ancestors: The place of the Ark is not included in the measurement."
+    },
+    {
+      "id": "p02",
+      "hebrew": "תַּנְיָא נָמֵי הָכִי: אָרוֹן שֶׁעָשָׂה מֹשֶׁה יֵשׁ לוֹ עֶשֶׂר אַמּוֹת לְכׇל רוּחַ, וּכְתִיב: ״וְלִפְנֵי הַדְּבִיר עֶשְׂרִים אַמָּה אוֹרֶךְ״, וּכְתִיב: ״כְּנַף הַכְּרוּב הָאֶחָד עֶשֶׂר אַמּוֹת וּכְנַף הַכְּרוּב הָאֶחָד עֶשֶׂר אַמּוֹת״, אָרוֹן גּוּפֵיהּ הֵיכָא הֲוָה קָאֵי? אֶלָּא לָאו שְׁמַע מִינַּהּ: בְּנֵס הָיָה עוֹמֵד.",
+      "english": "It was also taught in this way: The Ark made by Moses had ten cubits on every side. Yet it is written: “Before the inner sanctuary, twenty cubits in length”; and it is written: “The wing of the one cherub was ten cubits, and the wing of the other cherub was ten cubits.” Where, then, did the Ark itself stand? Must one not conclude from this that it stood miraculously?"
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "This Temple argument has ten cubits on each side within twenty cubits, not the earlier prerelease commentary’s five on each side within ten.",
+    "The quoted cherub-wing wording is transmitted as it stands in the Talmud; it is not silently rewritten as a verbatim biblical verse.",
+    "The earlier prerelease commentary’s further account of divine freedom and the purpose of the Ark is an interpretation beyond this Talmudic argument."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: William Davidson Edition - Vocalized Aramaic, via Sefaria; CC-BY-NC (license version not specified in the preserved metadata). This Hebrew reproduction and this source discussion’s new English translation are supplied for attributed noncommercial reuse under the same terms."
+}

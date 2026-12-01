@@ -1,0 +1,39 @@
+{
+  "id": "opening-relative-labels",
+  "aliases": [],
+  "title": "The frame of comparison determines Yachid and Echad",
+  "author": "rashab",
+  "authorName": "Rabbi Shalom Dovber Schneersohn, the Rebbe Rashab",
+  "workHebrew": "המשך תער״ב",
+  "workEnglish": "Hemshech Ayin Beis",
+  "locatorHebrew": "חלק ראשון / בס\"ד. ש\"פ נשא, תרד\"ע / תצז",
+  "locatorEnglish": "Part I, Shabbat Naso5674, reader p497",
+  "url": "https://www.chabadlibrary.org/books/3601330684",
+  "status": "authorial text",
+  "scope": "Continuous argument from reader p.497 into498 comparing the usages in this continuation, Imrei Binah, and Shaar Hayichud. Begins with the higher Name and concludes the Yachid–Echad qualification before a new scriptural application.",
+  "relation": "Directly discusses Shaar Hayichud and shows why labels cannot be assigned one fixed level without specifying the frame, while preserving the stricter placement of Yachid in that work.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "אמנם ש' הוי' דלעילא הוא בחי' עצמות אוא\"ס שלמע' מהשתל' דאינו שייך שם שום מדה והגבלה כלל ה\"ז בחי' יחיד שמיוחד בעצם כו', והגם דגם שם יש ד' אותיות וכמ\"ש במ\"א שגם בהש' הוי' שברצון יש הד' צמצומים בכח כו', זה יובן ע\"פ משנת\"ל פ\"ל בג' מדרי' שבאור דהאור כמו שהוא במקורו הוא בבחי' חד ממש כו', ועיין משנת\"ל פי\"ט דע\"ס הגנוזות הן בבחי' פשיטות ממש כו',",
+      "english": "The higher Name Havayah, however, is the Essence of the Infinite light beyond the ordered descent, where no measure or limitation is applicable at all. This is Yachid, essentially united. Although there too there are four letters, as explained elsewhere that even the Name Havayah within will contains the four contractions potentially, this is understood through the three levels of light explained above in chapter30: light as it is within its source is truly one. See above in chapter19, where the hidden ten sefirot are explained as utterly simple."
+    },
+    {
+      "id": "p02",
+      "hebrew": "ובאמ\"ב שער הק\"ש פ\"ח שגם ע\"ס הגנוזות הן בחי' אחד, והיינו כמו שנת\"ל פט\"ז דע\"ס הגנוזות הן בבחי' עלות הרצון וש' הוי' דלעילא הוא בבחי' אוא\"ס שקודם עלות הרצון כו',",
+      "english": "In Imrei Binah, Gate of the Shema, chapter8, even the hidden ten sefirot are called Echad. This accords with chapter16 above, where the hidden ten sefirot are the arising of will, while the higher Name Havayah is the Infinite light before the arising of will."
+    },
+    {
+      "id": "p03",
+      "hebrew": "ולפמ\"ש בשער היחוד בהג' מדרגות דיחיד אחד וקדמון באוא\"ס שלפה\"צ, בחי' יחיד הוא בחי' עצם האור שלמע' גם מקודם בחי' עלות הרצון, דבבחי' קודם עלות הרצון ג\"כ שייך ספי' רק שאין מספר לספי' וכמ\"ש בהבי' דקול דודי כת\"י הר\"פ ז\"ל, והו\"ע הוא ושמו אחד בחי' אחד כו', ויחיד הוא בחי' עצם האור שאינו שייך שם ענין הספי' כלל כו', וכמ\"ש השל\"ה דהוא ר\"ת הוא ושמו אחד והיינו דהוא שמו ושמו הוא כולא חד ממש כו'.",
+      "english": "According to Shaar Hayichud’s explanation of the three levels of Yachid, Echad, and Kadmon within the Infinite light before the contraction, however, Yachid is the light’s essential core, above even what precedes the arising of will. For even before the arising of will, sefirot are applicable, though the sefirot have no number, as explained in the handwritten explanation of Kol Dodi cited here with the abbreviation הר״פ ז״ל. This is “He and His Name are one,” the level of Echad. Yachid is the light’s essential core, where the subject of sefirot is altogether inapplicable. As the Shalah writes, hu, He, is an acronym for “He and His Name are one”: He is His Name and His Name is He, all truly one."
+    }
+  ],
+  "editorialNotes": [
+    "The handwritten Kol Dodi citation retains the source abbreviation הר״פ ז״ל without expanding the person’s identity, which has not been independently established here."
+  ],
+  "limitations": [
+    "This is a complete selected terminological comparison, not the full Shabbat Naso discourse.",
+    "Terms such as Essence of the Infinite light are translated as the source uses them. The argument concerns levels within light and does not establish physical composition or change in Divine essence."
+  ]
+}

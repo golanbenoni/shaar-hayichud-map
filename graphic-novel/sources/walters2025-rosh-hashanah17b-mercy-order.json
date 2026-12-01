@@ -1,0 +1,45 @@
+{
+  "id": "walters2025-rosh-hashanah17b-mercy-order",
+  "aliases": [],
+  "title": "The order of prayer and the covenant of the thirteen attributes",
+  "author": "classical",
+  "authorName": "Rabbi Yochanan and Rav Yehudah, in the Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, ראש השנה",
+  "workEnglish": "Babylonian Talmud, Rosh Hashanah",
+  "locatorHebrew": "יז, ב, ויעבור עד הנה אנכי כורת ברית",
+  "locatorEnglish": "17b:5–7, complete local prayer-order/name/covenant unit",
+  "url": "https://www.sefaria.org.il/Rosh_Hashanah.17b",
+  "status": "Identified digital version; no printed-edition collation claimed.",
+  "scope": "The complete local three-part teaching on Exodus 34:6 and 34:10: Rabbi Yochanan’s scripture/objection and prayer-order explanation, the two Divine names with explicit repentance, and Rav Yehudah’s covenant conclusion. The preceding paragraph contrasts kindness/truth; the next begins a separate question about repentance tearing a decree.",
+  "relation": "Manuscript paragraph 1025 adds that God told Moses merely to recall the mercy attributes and he would be answered. This complete rabbinic unit, rather than the bare Exodus quotation, supplies the actual prayer instruction and its stated terms.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "ויעבור ה' על פניו ויקרא א\"ר יוחנן אלמלא מקרא כתוב אי אפשר לאומרו מלמד שנתעטף הקב\"ה כשליח צבור והראה לו למשה סדר תפלה אמר לו כל זמן שישראל חוטאין יעשו לפני כסדר הזה ואני מוחל להם",
+      "english": "“Havayah passed before him and called.” Rabbi Yochanan said: Had Scripture not written it, it would be impossible to say this. It teaches that the Holy One, blessed be He, wrapped Himself like a prayer leader and showed Moses an order of prayer. He said to him: Whenever Israel sins, let them perform before Me in accordance with this order, and I forgive them.",
+      "primaryLocator": "Rosh Hashanah 17b:5"
+    },
+    {
+      "id": "p02",
+      "hebrew": "ה' ה' אני הוא קודם שיחטא האדם ואני הוא לאחר שיחטא האדם ויעשה תשובה אל רחום וחנון",
+      "english": "“Havayah, Havayah”: I am He before a person sins, and I am He after a person sins and repents. “A God compassionate and gracious.”",
+      "primaryLocator": "Rosh Hashanah 17b:6"
+    },
+    {
+      "id": "p03",
+      "hebrew": "אמר רב יהודה ברית כרותה לי\"ג מדות שאינן חוזרות ריקם שנאמר (שמות לד, י) הנה אנכי כורת ברית",
+      "english": "Rav Yehudah said: A covenant is made with the thirteen attributes, that they do not return empty, as it is said, “Behold, I make a covenant.”",
+      "primaryLocator": "Rosh Hashanah 17b:7"
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew/Aramaic: Wikisource Talmud Bavli contributors, via Sefaria, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as specified by the owning Wikisource rights response. Complete local unit selected and segmented; display markup removed. New English adaptation: Shaar Hayichud study project, also CC BY-SA 4.0. No supplied modern English translation copied and no contributor endorsement implied."
+  ],
+  "limitations": [
+    "The actual instruction is let them perform before Me in accordance with this order, with forgiveness as its conclusion; the next paragraph explicitly says sins and repents. It does not simply say that mentally recalling thirteen words mechanically guarantees every requested result.",
+    "The image of God wrapping Himself like a prayer leader is Rabbi Yochanan’s scriptural exposition, introduced by his own would-be-impossible-to-say qualification; it is not a project assertion of divine physical form.",
+    "The source does not itself provide the manuscript’s entire thirteen-beard-rectifications/hidden-intellect interpretation."
+  ],
+  "witnessLabel": "Read the actual selected primary Hebrew/Aramaic witness",
+  "publicationAttribution": "Hebrew/Aramaic: Wikisource Talmud Bavli contributors, via Sefaria, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as specified by the owning Wikisource rights response. Complete local unit selected and segmented; display markup removed. New English adaptation: Shaar Hayichud study project, also CC BY-SA 4.0. No supplied modern English translation copied and no contributor endorsement implied."
+}

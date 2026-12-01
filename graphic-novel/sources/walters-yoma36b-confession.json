@@ -1,0 +1,50 @@
+{
+  "id": "walters-yoma36b-confession",
+  "aliases": [],
+  "title": "Rebellion, intentional sin and inadvertent sin",
+  "author": "classical",
+  "authorName": "Sages of the Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, יומא",
+  "workEnglish": "Babylonian Talmud, Yoma",
+  "locatorHebrew": "36b:5–9",
+  "locatorEnglish": "36b:5–9",
+  "url": "https://www.sefaria.org/Yoma_36b",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "Complete confession-order dispute and immediate ruling/application, 36b:5–9. The preceding unit concerns a different prohibition; the following unit begins a new derivation about verbal atonement.",
+  "relation": "Earlier prerelease commentary context: supplies the cited classification of pesha as rebellion, while retaining the full dispute and its legal conclusion.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "תָּנוּ רַבָּנַן: כֵּיצַד מִתְוַדֶּה? ״עָוִיתִי פָּשַׁעְתִּי וְחָטָאתִי״, וְכֵן בְּשָׂעִיר הַמִּשְׁתַּלֵּחַ הוּא אוֹמֵר: ״וְהִתְוַדָּה עָלָיו אֶת כׇּל עֲוֹנוֹת בְּנֵי יִשְׂרָאֵל וְאֶת כׇּל פִּשְׁעֵיהֶם לְכׇל חַטֹּאתָם״, וְכֵן בְּמֹשֶׁה הוּא אוֹמֵר: ״נוֹשֵׂא עָוֹן וָפֶשַׁע וְחַטָּאָה״, דִּבְרֵי רַבִּי מֵאִיר. וַחֲכָמִים אוֹמְרִים: עֲוֹנוֹת אֵלּוּ הַזְּדוֹנוֹת, וְכֵן הוּא אוֹמֵר: ״הִכָּרֵת תִּכָּרֵת הַנֶּפֶשׁ הָהִיא עֲוֹנָה בָּהּ״.",
+      "english": "The Sages taught: How does one confess? “I have committed iniquity, rebelled and sinned.” Likewise, concerning the sent-away goat it says: “He shall confess over it all the iniquities of the children of Israel and all their rebellions, for all their sins”; and concerning Moses it says: “Bearing iniquity, rebellion and sin.” These are Rabbi Meir’s words. The Sages say: Iniquities are intentional sins, as it says: “That soul shall surely be cut off; its iniquity is upon it.”"
+    },
+    {
+      "id": "p02",
+      "hebrew": "פְּשָׁעִים אֵלּוּ הַמְּרָדִים, וְכֵן הוּא אוֹמֵר: ״מֶלֶךְ מוֹאָב פָּשַׁע בִּי״, וְאוֹמֵר: ״אָז תִּפְשַׁע לִבְנָה בָּעֵת הַהִיא״. ״לְכׇל חַטֹּאתָם״ אֵלּוּ הַשְּׁגָגוֹת, וְכֵן הוּא אוֹמֵר: ״נֶפֶשׁ כִּי תֶחֱטָא בִשְׁגָגָה״. וּמֵאַחַר שֶׁהִתְוַדָּה עַל הַזְּדוֹנוֹת וְעַל הַמְּרָדִים חוֹזֵר וּמִתְוַדֶּה עַל הַשְּׁגָגוֹת?!",
+      "english": "Rebellions are acts of revolt, as it says: “The king of Moab rebelled against me,” and: “Then Libnah rebelled at that time.” “All their sins” refers to inadvertent sins, as it says: “When a soul sins inadvertently.” Once one has confessed intentional sins and rebellions, would one return to confess inadvertent sins?"
+    },
+    {
+      "id": "p03",
+      "hebrew": "אֶלָּא כָּךְ הָיָה מִתְוַדֶּה: חָטָאתִי וְעָוִיתִי וּפָשַׁעְתִּי לְפָנֶיךָ אֲנִי וּבֵיתִי וְכוּ׳. וְכֵן בְּדָוִד הוּא אוֹמֵר: ״חָטָאנוּ עִם אֲבוֹתֵינוּ הֶעֱוִינוּ הִרְשָׁעְנוּ״, וְכֵן בִּשְׁלֹמֹה הוּא אוֹמֵר: ״חָטָאנוּ (וְהִרְשַׁעְנוּ וּמָרָדְנוּ)״, וְכֵן בְּדָנִיֵּאל הוּא אוֹמֵר: ״חָטָאנוּ (וְהֶעֱוִינוּ) וְהִרְשַׁעְנוּ וּמָרָדְנוּ״. אֶלָּא מַהוּ שֶׁאָמַר מֹשֶׁה ״נוֹשֵׂא עָוֹן וָפֶשַׁע וְחַטָּאָה״? אָמַר מֹשֶׁה לִפְנֵי הַקָּדוֹשׁ בָּרוּךְ הוּא: רִבּוֹנוֹ שֶׁל עוֹלָם, בְּשָׁעָה שֶׁיִּשְׂרָאֵל חוֹטְאִין לְפָנֶיךָ וְעוֹשִׂין תְּשׁוּבָה עֲשֵׂה לָהֶם זְדוֹנוֹת כִּשְׁגָגוֹת.",
+      "english": "Rather, this was his confession: “I have sinned, committed iniquity and rebelled before You, I and my household,” and so forth. Likewise, David says: “We have sinned with our fathers; we have committed iniquity and acted wickedly.” Solomon similarly says: “We have sinned, acted wickedly and rebelled”; Daniel likewise says: “We have sinned, committed iniquity, acted wickedly and rebelled.” Why then did Moses say “Bearing iniquity, rebellion and sin”? Moses said before the Holy One, blessed be He: “Master of the world, when Israel sins before You and repents, treat their intentional sins as inadvertent sins.”"
+    },
+    {
+      "id": "p04",
+      "hebrew": "אָמַר רַבָּה בַּר שְׁמוּאֵל אָמַר רַב: הֲלָכָה כְּדִבְרֵי חֲכָמִים. פְּשִׁיטָא: יָחִיד וְרַבִּים הֲלָכָה כְּרַבִּים! מַהוּ דְּתֵימָא, מִסְתַּבֵּר טַעְמֵיהּ דְּרַבִּי מֵאִיר דְּקָמְסַיַּיע לֵיהּ קְרָא דְּמֹשֶׁה, קָא מַשְׁמַע לַן.",
+      "english": "Rabbah bar Shmuel said in Rav’s name: The law follows the Sages. Is that not obvious? The law follows the many against an individual. One might have thought Rabbi Meir’s reasoning persuasive because Moses’s verse supports him; therefore this teaches otherwise."
+    },
+    {
+      "id": "p05",
+      "hebrew": "הַהוּא דִּנְחֵית קַמֵּיהּ דְּרַבָּה וַעֲבַד כְּרַבִּי מֵאִיר, אֲמַר לֵיהּ: שָׁבְקַתְּ רַבָּנַן וְעָבְדַתְּ כְּרַבִּי מֵאִיר?! אֲמַר לֵיהּ: כְּרַבִּי מֵאִיר סְבִירָא לִי, כְּדִכְתִיב בְּסֵפֶר אוֹרָיְיתָא דְּמֹשֶׁה.",
+      "english": "Someone led the service before Rabbah and followed Rabbi Meir. Rabbah asked: “Have you abandoned the Sages to follow Rabbi Meir?” He replied: “I hold with Rabbi Meir, as it is written in Moses’s Torah scroll.”"
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "The source defines categories of sin. Its use for the earlier prerelease commentary’s inward psychology is an attributed interpretation, not the wording of the Talmud."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: William Davidson Edition - Vocalized Aramaic, via Sefaria; CC-BY-NC (license version not specified in the preserved metadata). This Hebrew reproduction and this source discussion’s new English translation are supplied for attributed noncommercial reuse under the same terms."
+}

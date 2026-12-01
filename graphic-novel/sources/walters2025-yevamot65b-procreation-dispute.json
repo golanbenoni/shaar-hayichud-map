@@ -1,0 +1,125 @@
+{
+  "id": "walters2025-yevamot65b-procreation-dispute",
+  "aliases": [],
+  "title": "Procreation, the conquest phrase and women’s claims",
+  "author": "classical",
+  "authorName": "Sages of the Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, יבמות",
+  "workEnglish": "Babylonian Talmud, Yevamot",
+  "locatorHebrew": "65b:3–18, entire Mishnah and its discussion",
+  "locatorEnglish": "65b:3–18, entire Mishnah and its discussion",
+  "url": "https://www.sefaria.org.il/Yevamot.65b",
+  "status": "Digital primary text; printed scan not collated.",
+  "scope": "The whole new Mishnah and continuous Gemara: majority view and dissent; conquest and grammatical derivations; the interposed sayings about rebuke and peace; the disputed ruling and its inconclusive attribution evidence; women’s personal claims; and Yehudit’s childbirth-pain narrative. It ends at the unit’s closing family statement.",
+  "relation": "Provides the actual legal-literary setting for the “man’s way to conquer” formula in Walters 2025 P1360/P1394/P1396 and the associated refinement application.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "מתני׳ האיש מצווה על פריה ורביה אבל לא האשה רבי יוחנן בן ברוקה אומר על שניהם הוא אומר (בראשית א, כח) ויברך אותם אלהים ויאמר להם [אלהים] פרו ורבו:",
+      "english": "Mishnah: A man is commanded concerning procreation, but a woman is not. Rabbi Yochanan ben Berokah says: Concerning both of them it says, “God blessed them, and God said to them: Be fruitful and multiply.”",
+      "primaryLocator": "Yevamot.65b:3"
+    },
+    {
+      "id": "p02",
+      "hebrew": "גמ׳ מנא הני מילי אמר ר' אילעא משום ר' אלעזר בר' שמעון אמר קרא (בראשית א, כח) ומלאו את הארץ וכבשוה איש דרכו לכבש ואין אשה דרכה לכבש",
+      "english": "Gemara: From where are these matters derived? Rabbi Ila’a said in the name of Rabbi Elazar son of Rabbi Shimon: Scripture says, “Fill the earth and conquer it.” It is a man’s way to conquer, but it is not a woman’s way to conquer.",
+      "primaryLocator": "Yevamot.65b:4"
+    },
+    {
+      "id": "p03",
+      "hebrew": "אדרבה וכבשוה תרתי משמע אמר רב נחמן בר יצחק וכבשה כתיב רב יוסף אמר מהכא (בראשית לה, יא) אני אל שדי פרה ורבה ולא קאמר פרו ורבו",
+      "english": "On the contrary, “conquer it” is plural and implies both! Rav Nachman bar Yitzchak said: It is written vekhivshah, in the singular form. Rav Yosef said: It is derived from here: “I am God Almighty; be fruitful and multiply,” in the singular, rather than “be fruitful and multiply” in the plural.",
+      "primaryLocator": "Yevamot.65b:5"
+    },
+    {
+      "id": "p04",
+      "hebrew": "ואמר רבי אילעא משום ר' אלעזר בר' שמעון כשם שמצוה על אדם לומר דבר הנשמע כך מצוה על אדם שלא לומר דבר שאינו נשמע רבי אבא אומר חובה שנאמר (משלי ט, ח) אל תוכח לץ פן ישנאך הוכח לחכם ויאהבך",
+      "english": "Rabbi Ila’a also said in Rabbi Elazar son of Rabbi Shimon’s name: Just as it is a commandment to say something that will be heard, so it is a commandment not to say something that will not be heard. Rabbi Abba says: It is an obligation, as it is said, “Do not rebuke a scoffer, lest he hate you; rebuke a wise person, and he will love you.”",
+      "primaryLocator": "Yevamot.65b:6"
+    },
+    {
+      "id": "p05",
+      "hebrew": "וא\"ר אילעא משום רבי אלעזר בר' שמעון מותר לו לאדם לשנות בדבר השלום שנאמר (בראשית נ, טז) אביך צוה וגו כה תאמרו ליוסף אנא שא נא וגו'",
+      "english": "Rabbi Ila’a also said in Rabbi Elazar son of Rabbi Shimon’s name: A person may vary his words for the sake of peace, as it is said, “Your father commanded,” and so forth, “Thus shall you say to Joseph: Please forgive,” and so forth.",
+      "primaryLocator": "Yevamot.65b:7"
+    },
+    {
+      "id": "p06",
+      "hebrew": "ר' נתן אומר מצוה שנאמר (שמואל א טז, ב) ויאמר שמואל איך אלך ושמע שאול והרגני וגו'",
+      "english": "Rabbi Natan says: It is a commandment, as it is said, “Samuel said: How can I go? Saul will hear and kill me,” and so forth.",
+      "primaryLocator": "Yevamot.65b:8"
+    },
+    {
+      "id": "p07",
+      "hebrew": "דבי רבי ישמעאל תנא גדול השלום שאף הקדוש ברוך הוא שינה בו דמעיקרא כתיב (בראשית יח, יב) ואדוני זקן ולבסוף כתיב ואני זקנתי:",
+      "english": "The school of Rabbi Yishmael taught: Great is peace, for even the Holy One, blessed be He, varied words for its sake. Initially it is written, “And my lord is old,” and afterward it is written, “And I have grown old.”",
+      "primaryLocator": "Yevamot.65b:9"
+    },
+    {
+      "id": "p08",
+      "hebrew": "רבי יוחנן בן ברוקה אומר: אתמר רבי יוחנן ור' יהושע בן לוי חד אמר הלכה כרבי יוחנן בן ברוקה וחד אמר אין הלכה כרבי יוחנן בן ברוקה",
+      "english": "“Rabbi Yochanan ben Berokah says”: It was stated: Rabbi Yochanan and Rabbi Yehoshua ben Levi differed. One said the halakhah follows Rabbi Yochanan ben Berokah, and one said the halakhah does not follow him.",
+      "primaryLocator": "Yevamot.65b:10"
+    },
+    {
+      "id": "p09",
+      "hebrew": "תסתיים דרבי יוחנן הוא דאמר אין הלכה דיתיב ר' אבהו וקאמר משמיה דרבי יוחנן הלכה ואהדרינהו רבי אמי ורבי אסי לאפייהו",
+      "english": "Let it be established that Rabbi Yochanan is the one who said the halakhah does not follow him. For Rabbi Abbahu sat and said in Rabbi Yochanan’s name that the halakhah does follow him, and Rabbi Ami and Rabbi Asi turned their faces away.",
+      "primaryLocator": "Yevamot.65b:11"
+    },
+    {
+      "id": "p10",
+      "hebrew": "ואיכא דאמרי רבי חייא בר אבא אמר ואהדרינהו רבי אמי ורבי אסי לאפייהו אמר רב פפא בשלמא למאן דאמר רבי אבהו אמרה משום כבוד בי קיסר לא אמרו ליה ולא מידי אלא למאן דאמר רבי חייא בר אבא אמרה לימרו ליה לא אמר רבי יוחנן הכי",
+      "english": "Some say Rabbi Chiyya bar Abba said it, and Rabbi Ami and Rabbi Asi turned their faces away. Rav Pappa said: According to the version that Rabbi Abbahu said it, it is understandable that they said nothing to him out of respect for the imperial house. But according to the version that Rabbi Chiyya bar Abba said it, they should have told him, “Rabbi Yochanan did not say that!”",
+      "primaryLocator": "Yevamot.65b:12"
+    },
+    {
+      "id": "p11",
+      "hebrew": "מאי הוה עלה ת\"ש דאמר ר' אחא בר חנינא אמר ר' אבהו אמר ר' אסי עובדא הוה קמיה דרבי יוחנן בכנישתא דקיסרי ואמר יוציא ויתן כתובה ואי ס\"ד לא מפקדה כתובה מאי עבידתה",
+      "english": "What was the outcome? Come and hear: Rabbi Acha bar Chanina said that Rabbi Abbahu said that Rabbi Asi said: A case came before Rabbi Yochanan in the synagogue of Caesarea, and he said that the husband must divorce and pay the marriage settlement. If you think she is not commanded, what is the basis of her marriage-settlement claim?",
+      "primaryLocator": "Yevamot.65b:13"
+    },
+    {
+      "id": "p12",
+      "hebrew": "דלמא בבאה מחמת טענה",
+      "english": "Perhaps it was a case where she came with a personal claim.",
+      "primaryLocator": "Yevamot.65b:14"
+    },
+    {
+      "id": "p13",
+      "hebrew": "כי ההיא דאתאי לקמיה דר' אמי אמרה ליה הב לי כתובה אמר לה זיל לא מיפקדת אמרה ליה מסיבו דילה מאי תיהוי עלה דהך אתתא אמר כי הא ודאי כפינן",
+      "english": "It is like the woman who came before Rabbi Ami and said, “Give me my marriage settlement.” He told her, “Go; you are not commanded.” She said, “In her old age, what will become of this woman?” He said: “In such a case, we certainly compel him.”",
+      "primaryLocator": "Yevamot.65b:15"
+    },
+    {
+      "id": "p14",
+      "hebrew": "ההיא דאתאי לקמיה דרב נחמן אמר לה לא מיפקדת אמרה ליה לא בעיא הך אתתא חוטרא לידה ומרה לקבורה אמר כי הא ודאי כפינן",
+      "english": "A woman came before Rav Nachman. He told her, “You are not commanded.” She said, “Does this woman not need a staff for her hand and a hoe for her burial?” He said: “In such a case, we certainly compel him.”",
+      "primaryLocator": "Yevamot.65b:16"
+    },
+    {
+      "id": "p15",
+      "hebrew": "יהודה וחזקיה תאומים היו אחד נגמרה צורתו לסוף תשעה ואחד נגמרה צורתו לתחלת שבעה יהודית דביתהו דר' חייא הוה לה צער לידה שנאי מנא ואתיא לקמיה דר' חייא ואמרה אתתא מפקדא אפריה ורביה אמר לה לא אזלא אשתיא סמא דעקרתא",
+      "english": "Yehudah and Chizkiyah were twins. One’s form was completed at the end of nine months, and the other’s at the beginning of seven. Yehudit, Rabbi Chiyya’s wife, suffered pain in childbirth. She changed her clothing, came before Rabbi Chiyya and asked: “Is a woman commanded concerning procreation?” He told her, “No.” She went and drank a sterilizing potion.",
+      "primaryLocator": "Yevamot.65b:17"
+    },
+    {
+      "id": "p16",
+      "hebrew": "לסוף איגלאי מילתא אמר לה איכו ילדת לי חדא כרסא אחריתא דאמר מר יהודה וחזקיה אחי פזי וטוי",
+      "english": "Eventually the matter became known. He told her, “If only you had borne me one more pregnancy!” For the Master said: Yehudah and Chizkiyah were brothers of Pazi and Tavi.",
+      "primaryLocator": "Yevamot.65b:18"
+    }
+  ],
+  "editorialNotes": [
+    "The English is newly translated for this project from the preserved primary Hebrew/Aramaic. No modern English translation was copied.",
+    "The supplied manuscript remains unchanged; this separately attributed discussion preserves its own source boundaries.",
+    "Hebrew/Aramaic: Wikisource Talmud Bavli contributors, via Sefaria, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. New English adaptation: Shaar Hayichud study project, also CC BY-SA 4.0. Changes: source passages selected and segmented; markup removed; new English translation and separately labelled editorial explanations added. No endorsement by Wikisource, Sefaria or their contributors is implied."
+  ],
+  "limitations": [
+    "The formula is a Talmudic exposition of Genesis, not itself a verse. Its immediate question is who bears the procreation commandment, and the Mishnah preserves a dissenting view applying the command to both.",
+    "The source does not identify male human beings with Chochmah/MAH or female human beings with BAN. Those symbolic assignments and metaphysical refinement claims belong to the manuscript’s Chassidic application.",
+    "The full discussion preserves women’s personal claims and the childbirth-pain narrative; its opening gender distinction is not presented as a general denial of women’s agency or needs.",
+    "The source’s ancient reproductive account, coercive divorce language and medical potion remain historical source content, not current medical or individualized legal instructions."
+  ],
+  "witnessLabel": "Read the preserved primary Hebrew/Aramaic digital witness"
+}

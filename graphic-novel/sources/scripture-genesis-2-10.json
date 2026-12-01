@@ -1,0 +1,28 @@
+{
+  "id": "scripture-genesis-2-10",
+  "aliases": [
+    "ch01-reference-eden"
+  ],
+  "title": "Genesis 2:10",
+  "author": "scripture",
+  "authorName": "Tanakh · Hebrew Bible",
+  "workHebrew": "בראשית",
+  "workEnglish": "Genesis",
+  "locatorHebrew": "בראשית ב׳:י׳",
+  "locatorEnglish": "Genesis 2:10",
+  "url": "https://www.sefaria.org/Genesis.2.10",
+  "status": "Biblical source; the later Chassidic interpretation retains its separate authorship.",
+  "scope": "Complete cited verse, with its clauses preserved. The verse is the source of the cited expression; the accompanying lesson explains the specific later use.",
+  "relation": "The Hebrew target was retrieved and read. Its wording confirms this source identification; the book’s interpretation is treated in its own context.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "וְנָהָר֙ יֹצֵ֣א מֵעֵ֔דֶן לְהַשְׁק֖וֹת אֶת־הַגָּ֑ן וּמִשָּׁם֙ יִפָּרֵ֔ד וְהָיָ֖ה לְאַרְבָּעָ֥ה רָאשִֽׁים׃",
+      "english": "A river goes out from Eden to water the garden, and from there it divides and becomes four headwaters."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew witness: Miqra according to the Masorah (MAM), accessed through Sefaria. The digital Hebrew edition is identified by Sefaria as CC BY-SA. The English here is newly translated for this study."
+  ],
+  "limitations": []
+}

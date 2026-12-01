@@ -1,0 +1,31 @@
+{
+  "id": "chapter-additional-sukkah28b-study",
+  "aliases": [],
+  "title": "Studying in the sukkah: the apparent contradiction and distinction",
+  "author": "classical",
+  "authorName": "Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, סוכה",
+  "workEnglish": "Babylonian Talmud, Sukkah",
+  "locatorHebrew": "כח,ב, ישיבת סוכה ולימוד",
+  "locatorEnglish": "28b:9–10",
+  "url": "https://www.sefaria.org/Sukkah.28b",
+  "status": "Primary authorial text; the later Chassidic application remains separately attributed.",
+  "scope": "The complete dwelling/study statement and its apparent contradiction with Rava’s practice, ending in the explicit distinction between review and analytical inquiry. The separately incorporated consecutive Rashi comments explain the provisional and final readings.",
+  "relation": "Provides the complete relevant primary argument for the cited expression. The Chassidic interpretation is distinguished from the source’s own wording.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "גְּמָ׳ תָּנוּ רַבָּנַן: כׇּל שִׁבְעַת הַיָּמִים אָדָם עוֹשֶׂה סוּכָּתוֹ קֶבַע וּבֵיתוֹ עֲרַאי, כֵּיצַד? הָיוּ לוֹ כֵּלִים נָאִים מַעֲלָן לַסּוּכָּה, מַצָּעוֹת נָאוֹת — מַעֲלָן לַסּוּכָּה, אוֹכֵל וְשׁוֹתֶה וּמְטַיֵּיל בַּסּוּכָּה. מְנָא הָנֵי מִילֵּי? דְּתָנוּ רַבָּנַן: ״תֵּשְׁבוּ״ — כְּעֵין תָּדוּרוּ, מִכָּאן אָמְרוּ: כׇּל שִׁבְעַת הַיָּמִים עוֹשֶׂה אָדָם סוּכָּתוֹ קֶבַע וּבֵיתוֹ עֲרַאי. כֵּיצַד? הָיוּ לוֹ כֵּלִים נָאִים — מַעֲלָן לַסּוּכָּה, מַצָּעוֹת נָאוֹת — מַעֲלָן לַסּוּכָּה, אוֹכֵל וְשׁוֹתֶה וּמְטַיֵּיל בַּסּוּכָּה וּמְשַׁנֵּן בַּסּוּכָּה.",
+      "english": "Gemara: The rabbis taught: Throughout the seven days, a person makes the sukkah the permanent dwelling and the house temporary. How? If one has fine utensils, one takes them up to the sukkah; fine bedding, one takes it up to the sukkah. One eats, drinks, and spends leisure time in the sukkah. From where is this derived? The rabbis taught: “You shall dwell”—as you ordinarily reside. Hence they said: Throughout the seven days, a person makes the sukkah the permanent dwelling and the house temporary. How? If one has fine utensils, one takes them up to the sukkah; fine bedding, one takes it up to the sukkah. One eats, drinks, spends leisure time, and studies in the sukkah."
+    },
+    {
+      "id": "p02",
+      "hebrew": "אִינִי?! וְהָאָמַר רָבָא: מִקְרָא וּמִתְנֵא בִּמְטַלַּלְתָּא, וְתַנּוֹיֵי בַּר מִמְּטַלַּלְתָּא! לָא קַשְׁיָא: הָא — בְּמִגְרַס, הָא — בְּעַיּוֹנֵי.",
+      "english": "Is that so? Rava said: Reading Scripture and studying Mishnah are done in the shelter, but studying Talmud outside the shelter! There is no contradiction: this concerns reviewing, and that concerns analytical inquiry."
+    }
+  ],
+  "editorialNotes": [
+    "The chapter’s quotation is a contextual paraphrase of the Gemara together with Rashi. Its Rashi formulation is not a verbatim single comment under לעיוני. Read both complete discussions through the composite reference."
+  ],
+  "limitations": []
+}

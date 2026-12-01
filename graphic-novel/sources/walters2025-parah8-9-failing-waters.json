@@ -1,0 +1,33 @@
+{
+  "id": "walters2025-parah8-9-failing-waters",
+  "aliases": [],
+  "title": "Waters that fail: the full rule and its drought dispute",
+  "author": "classical",
+  "authorName": "Mishnah, Parah",
+  "workHebrew": "משנה פרה",
+  "workEnglish": "Mishnah Parah",
+  "locatorHebrew": "משנה פרה ח׳:ט׳",
+  "locatorEnglish": "Mishnah Parah 8:9",
+  "url": "https://www.sefaria.org/Mishnah_Parah_8:9?lang=he",
+  "status": "Attributed digital source; supplied version label retained without claiming physical-edition collation.",
+  "scope": "The entire independently numbered Mishnah Parah 8:9, including the distinction between impaired and failing waters and the concluding dispute over wartime and drought.",
+  "relation": "Manuscript paragraphs 1427–1428 explain failing waters through an ever-flowing spring. The actual Mishnah specifies a seven-year ordinary-failure test and expressly records a lenient first view for war/drought, opposed by Rabbi Yehudah.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "הַמַּיִם הַמֻּכִּים, פְּסוּלִים. אֵלּוּ הֵן הַמֻּכִּים, הַמְּלוּחִים וְהַפּוֹשְׁרִים. הַמַּיִם הַמְכַזְּבִים, פְּסוּלִין. אֵלּוּ הֵם הַמַּיִם הַמְכַזְּבִים, הַמְכַזְּבִים אֶחָד בַּשָּׁבוּעַ. הַמְכַזְּבִים בְּפֻלְמְסָיוֹת וּבִשְׁנֵי בִצָּרוֹן, כְּשֵׁרִים. רַבִּי יְהוּדָה פוֹסֵל:",
+      "english": "Impaired waters are unfit. These are impaired waters: salty or lukewarm waters. Waters that fail are unfit. These are waters that fail: those that fail once in a seven-year cycle. Those that fail during military campaigns or in years of drought are fit; Rabbi Yehudah declares them unfit."
+    }
+  ],
+  "editorialNotes": [
+    "All original-language wording, vowel points, substantive parentheses and textual alternatives are retained. HTML display tags, reading-schedule overlays and display whitespace are normalized; no modern supplied English is reproduced.",
+    "Shavua here is a seven-year cycle, not an ordinary seven-day week. The traditional reading of the qualifying wartime/drought cases is retained with its disagreement.",
+    "Original language: Torat Emet 357, via Sefaria; identified as Public Domain in the preserved witness metadata. English: new project translation."
+  ],
+  "limitations": [
+    "Parah concerns water used with the red-heifer ashes. This Mishnah is not by itself a blanket rule invalidating every river mikveh whenever it dries up in any drought. The manuscript’s general mikveh explanation must remain separately qualified.",
+    "The source gives legal classifications, not a hydrological proof that every never-drying river is primarily spring-fed."
+  ],
+  "witnessLabel": "Read the attributed original-language digital witness",
+  "publicationAttribution": "Original language: Torat Emet 357, via Sefaria; identified as Public Domain in the preserved witness metadata. English: new project translation."
+}

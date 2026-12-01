@@ -1,0 +1,36 @@
+{
+  "id": "walters2025-scripture-prov4-righteous-light",
+  "aliases": [],
+  "title": "The brightening righteous path and the dark wicked path",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "משלי",
+  "workEnglish": "Proverbs",
+  "locatorHebrew": "משלי ד׳:י״ח-י״ט",
+  "locatorEnglish": "Proverbs 4:18-19",
+  "url": "https://www.sefaria.org/Proverbs.4.18-19?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Proverbs 4:18–19, the complete antithetical pair ending at the Hebrew paragraph break.",
+  "relation": "Manuscript paragraph 2018 invokes nogah, the shining light of the righteous path. The paired contrast supplies its immediate moral setting.",
+  "paragraphs": [
+    {
+      "id": "v18",
+      "hebrew": "וְאֹ֣רַח צַ֭דִּיקִים כְּא֣וֹר נֹ֑גַהּ הוֹלֵ֥ךְ וָ֝א֗וֹר עַד־נְכ֥וֹן הַיּֽוֹם׃",
+      "english": "The path of the righteous is like shining light, growing brighter until the day is established."
+    },
+    {
+      "id": "v19",
+      "hebrew": "דֶּ֣רֶךְ רְ֭שָׁעִים כָּאֲפֵלָ֑ה לֹ֥א יָ֝דְע֗וּ בַּמֶּ֥ה יִכָּשֵֽׁלוּ׃ {פ}",
+      "english": "The way of the wicked is like darkness; they do not know over what they stumble."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced."
+  ],
+  "limitations": [
+    "The direct contrast concerns moral paths. Identification of nogah with Binah or a specific stage of illumination is interpretive."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

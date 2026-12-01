@@ -1,0 +1,58 @@
+{
+  "id": "walters2025-scripture-isa26-dead-awaken",
+  "aliases": [],
+  "title": "The dead awakening in the prophet’s prayer and assurance",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "ישעיהו",
+  "workEnglish": "Isaiah",
+  "locatorHebrew": "ישעיהו כ״ו:ט״ז-כ״א",
+  "locatorEnglish": "Isaiah 26:16-21",
+  "url": "https://www.sefaria.org/Isaiah.26.16-21?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Isaiah 26:16–21, the distress-and-birth prayer, awakening declaration and complete instruction to take shelter with its explanation.",
+  "relation": "Manuscript paragraph 1477 calls a proposed regenerative fluid dew of resurrection. Verse 19 supplies the actual dew-and-awakening imagery in a prayer followed by assurance and judgment.",
+  "paragraphs": [
+    {
+      "id": "v16",
+      "hebrew": "יְהֹוָ֖ה בַּצַּ֣ר פְּקָד֑וּךָ צָק֣וּן לַ֔חַשׁ מוּסָרְךָ֖ לָֽמוֹ׃",
+      "english": "LORD, in distress they sought You; they poured out a whispered prayer when Your discipline was upon them."
+    },
+    {
+      "id": "v17",
+      "hebrew": "כְּמ֤וֹ הָרָה֙ תַּקְרִ֣יב לָלֶ֔דֶת תָּחִ֥יל תִּזְעַ֖ק בַּחֲבָלֶ֑יהָ כֵּ֛ן הָיִ֥ינוּ מִפָּנֶ֖יךָ יְהֹוָֽה׃",
+      "english": "As a pregnant woman nearing birth writhes and cries in her pangs, so were we before You, LORD."
+    },
+    {
+      "id": "v18",
+      "hebrew": "הָרִ֣ינוּ חַ֔לְנוּ כְּמ֖וֹ יָלַ֣דְנוּ ר֑וּחַ יְשׁוּעֹת֙ בַּל־נַ֣עֲשֶׂה אֶ֔רֶץ וּבַֽל־יִפְּל֖וּ יֹשְׁבֵ֥י תֵבֵֽל׃",
+      "english": "We conceived, we writhed, but it was as though we gave birth to wind. We have not brought deliverance to the earth, nor have the world’s inhabitants fallen."
+    },
+    {
+      "id": "v19",
+      "hebrew": "יִֽחְי֣וּ מֵתֶ֔יךָ נְבֵלָתִ֖י יְקוּמ֑וּן הָקִ֨יצוּ וְרַנְּנ֜וּ שֹׁכְנֵ֣י עָפָ֗ר כִּ֣י טַ֤ל אוֹרֹת֙ טַלֶּ֔ךָ וָאָ֖רֶץ רְפָאִ֥ים תַּפִּֽיל׃ {פ}",
+      "english": "Your dead shall live; my dead shall rise. Awake and sing, dwellers in the dust, for Your dew is a dew of lights, and the earth will cast forth the shades."
+    },
+    {
+      "id": "v20",
+      "hebrew": "לֵ֤ךְ עַמִּי֙ בֹּ֣א בַחֲדָרֶ֔יךָ וּֽסְגֹ֥ר (דלתיך) [דְּלָֽתְךָ֖] בַּעֲדֶ֑ךָ חֲבִ֥י כִמְעַט־רֶ֖גַע עַד־(יעבור)־[יַעֲבׇר־]זָֽעַם׃",
+      "english": "Go, My people, enter your chambers and close your door behind you. Hide for a little moment, until wrath passes."
+    },
+    {
+      "id": "v21",
+      "hebrew": "כִּֽי־הִנֵּ֤ה יְהֹוָה֙ יֹצֵ֣א מִמְּקוֹמ֔וֹ לִפְקֹ֛ד עֲוֺ֥ן יֹֽשֵׁב־הָאָ֖רֶץ עָלָ֑יו וְגִלְּתָ֤ה הָאָ֙רֶץ֙ אֶת־דָּמֶ֔יהָ וְלֹא־תְכַסֶּ֥ה ע֖וֹד עַל־הֲרוּגֶֽיהָ׃ {פ}",
+      "english": "For the LORD is coming forth from His place to call the earth’s inhabitant to account for iniquity. The earth will disclose its blood and no longer cover its slain."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced.",
+    "The Hebrew נבלתי literally evokes my corpse; English my dead preserves its first-person collective force alongside the plural verb rise.",
+    "Dew of lights follows one traditional reading of טל אורות. The poetic expression is not treated as a chemical identification. Written/read variants in the following verse remain visible in the Hebrew."
+  ],
+  "limitations": [
+    "These verses do not mention a membrane over the brain, a luz bone, DNA, a rejuvenating liquid or a mechanism that regenerates a deceased body. Those are the manuscript’s added explanations; this biblical poetry does not certify them."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

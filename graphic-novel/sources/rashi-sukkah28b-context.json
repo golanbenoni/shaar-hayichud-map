@@ -1,0 +1,56 @@
+{
+  "id": "rashi-sukkah28b-context",
+  "aliases": [],
+  "title": "Rashi on review and analytical inquiry",
+  "author": "classical",
+  "authorName": "Rashi",
+  "workHebrew": "רש״י על סוכה",
+  "workEnglish": "Rashi on Sukkah",
+  "locatorHebrew": "כח, ב, ד״ה ומשנן בסוכה עד ד״ה לעיוני",
+  "locatorEnglish": "28b, comments from ומשנן בסוכה through לעיוני",
+  "url": "https://www.sefaria.org/Rashi_on_Sukkah.28b?lang=he",
+  "status": "Classical primary text; later interpretations retain their own attribution.",
+  "scope": "The complete consecutive set of Rashi comments explaining the study/review distinction, including the provisional reading and its final distinction.",
+  "relation": "Provides the original wording cited by the Mitteler Rebbe; its application is explained separately.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "גמ' ומשנן בסוכה - סובר למודו ומחתכו על בוריו לעמוד דהיינו שמעתא דאמוראי וסברא של טעמי משנה וברייתא מה טעם זה חייב וזה פטור זה אסור וזה מותר:",
+      "english": "“And studies in depth in the sukkah”: He reasons through what he learns and analyzes it thoroughly in order to grasp it. This is the teaching of the Amoraim and the reasoning behind the Mishnah and the baraita: why this person is liable and that person exempt, why this is forbidden and that permitted."
+    },
+    {
+      "id": "p02",
+      "hebrew": "מקרי ומתני - לקרות שבכתב ולשנות משניות הערוכות ושגורות בפה:",
+      "english": "“Reads Scripture and studies Mishnah”: To read the written text and repeat the ordered teachings of the Mishnah that are fluent in his mouth."
+    },
+    {
+      "id": "p03",
+      "hebrew": "במטללתא - בסוכה:",
+      "english": "“In the shelter”: In the sukkah."
+    },
+    {
+      "id": "p04",
+      "hebrew": "ותנוי - הש\"ס דהוא סברא לטרוח ולשנן וכן שמעתא דאמוראי שאינן באות אלא מכלל דקדוקי שהן למדין מתוך דברי משנה דמדמו מלתא למלתא:",
+      "english": "“And studies Talmud”: The Talmud, which involves reasoning, effort, and careful study, as well as the teachings of the Amoraim, which emerge only from the precise distinctions they derive from the Mishnah by comparing one case with another."
+    },
+    {
+      "id": "p05",
+      "hebrew": "בר ממטללא - אם ירצה דמצטער הוא ומצטער פטור מן הסוכה והאויר יפה לו להרחיב דעתו קא סלקא דעתיה תנוי היינו משנן:",
+      "english": "“Outside the shelter”: If he wishes, because he experiences discomfort, and someone who experiences discomfort is exempt from the sukkah; the open air helps broaden his mind. At this stage the discussion assumes that “studies Talmud” means the same as “studies in depth.”"
+    },
+    {
+      "id": "p06",
+      "hebrew": "הא למיגרס כו' - כלומר תרי גווני שינון הוו למיגרס גמרא הברורה לו כבר והיינו שמעתא צריך סוכה והיינו משנן:",
+      "english": "“This is for reviewing, and so forth”: There are two kinds of study. Reviewing a Talmudic teaching that is already clear to him, the teaching in question here, requires the sukkah; this is what “studies in depth” refers to [in the earlier statement as now distinguished]."
+    },
+    {
+      "id": "p07",
+      "hebrew": "לעיוני - בר ממטללתא:",
+      "english": "“For analytical inquiry”: Outside the shelter."
+    }
+  ],
+  "editorialNotes": [
+    "The Mitteler Rebbe gives a contextual paraphrase. The words quoted in Shaar Hayichud are not a verbatim single Rashi comment under the heading לעיוני."
+  ],
+  "limitations": []
+}

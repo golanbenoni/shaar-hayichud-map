@@ -1,0 +1,82 @@
+{
+  "id": "walters2025-scripture-gen31-heap-witness",
+  "aliases": [],
+  "title": "This heap is a witness: Jacob and Laban’s covenant",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "בראשית",
+  "workEnglish": "Genesis",
+  "locatorHebrew": "בראשית ל״א:מ״ד-נ״ד",
+  "locatorEnglish": "Genesis 31:44-54",
+  "url": "https://www.sefaria.org/Genesis.31.44-54?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Genesis 31:44–54, the complete covenant, witness naming, non-harm conditions, oath and covenant meal before Laban’s departure.",
+  "relation": "Manuscript paragraph 2078 invokes this heap as a witness to explain a boundary or partition. This narrative supplies the actual covenantal heap and its stipulated function.",
+  "paragraphs": [
+    {
+      "id": "v44",
+      "hebrew": "וְעַתָּ֗ה לְכָ֛ה נִכְרְתָ֥ה בְרִ֖ית אֲנִ֣י וָאָ֑תָּה וְהָיָ֥ה לְעֵ֖ד בֵּינִ֥י וּבֵינֶֽךָ׃",
+      "english": "Now come, let us make a covenant, you and I, and let it be a witness between me and you."
+    },
+    {
+      "id": "v45",
+      "hebrew": "וַיִּקַּ֥ח יַעֲקֹ֖ב אָ֑בֶן וַיְרִימֶ֖הָ מַצֵּבָֽה׃",
+      "english": "Jacob took a stone and raised it as a pillar."
+    },
+    {
+      "id": "v46",
+      "hebrew": "וַיֹּ֨אמֶר יַעֲקֹ֤ב לְאֶחָיו֙ לִקְט֣וּ אֲבָנִ֔ים וַיִּקְח֥וּ אֲבָנִ֖ים וַיַּֽעֲשׂוּ־גָ֑ל וַיֹּ֥אכְלוּ שָׁ֖ם עַל־הַגָּֽל׃",
+      "english": "Jacob said to his kinsmen: Gather stones. They took stones and made a heap, and they ate there upon the heap."
+    },
+    {
+      "id": "v47",
+      "hebrew": "וַיִּקְרָא־ל֣וֹ לָבָ֔ן יְגַ֖ר שָׂהֲדוּתָ֑א וְיַֽעֲקֹ֔ב קָ֥רָא ל֖וֹ גַּלְעֵֽד׃",
+      "english": "Laban called it Yegar-sahaduta, while Jacob called it Galeed."
+    },
+    {
+      "id": "v48",
+      "hebrew": "וַיֹּ֣אמֶר לָבָ֔ן הַגַּ֨ל הַזֶּ֥ה עֵ֛ד בֵּינִ֥י וּבֵינְךָ֖ הַיּ֑וֹם עַל־כֵּ֥ן קָרָֽא־שְׁמ֖וֹ גַּלְעֵֽד׃",
+      "english": "Laban said: This heap is a witness between me and you today. Therefore he called its name Galeed,"
+    },
+    {
+      "id": "v49",
+      "hebrew": "וְהַמִּצְפָּה֙ אֲשֶׁ֣ר אָמַ֔ר יִ֥צֶף יְהֹוָ֖ה בֵּינִ֣י וּבֵינֶ֑ךָ כִּ֥י נִסָּתֵ֖ר אִ֥ישׁ מֵרֵעֵֽהוּ׃",
+      "english": "And Mizpah, because he said: May the LORD watch between me and you when we are hidden from one another."
+    },
+    {
+      "id": "v50",
+      "hebrew": "אִם־תְּעַנֶּ֣ה אֶת־בְּנֹתַ֗י וְאִם־תִּקַּ֤ח נָשִׁים֙ עַל־בְּנֹתַ֔י אֵ֥ין אִ֖ישׁ עִמָּ֑נוּ רְאֵ֕ה אֱלֹהִ֥ים עֵ֖ד בֵּינִ֥י וּבֵינֶֽךָ׃",
+      "english": "If you afflict my daughters or take wives in addition to my daughters, no one is with us; see, God is a witness between me and you."
+    },
+    {
+      "id": "v51",
+      "hebrew": "וַיֹּ֥אמֶר לָבָ֖ן לְיַעֲקֹ֑ב הִנֵּ֣ה ׀ הַגַּ֣ל הַזֶּ֗ה וְהִנֵּה֙ הַמַּצֵּבָ֔ה אֲשֶׁ֥ר יָרִ֖יתִי בֵּינִ֥י וּבֵינֶֽךָ׃",
+      "english": "Laban said to Jacob: Here is this heap and here the pillar that I have set between me and you."
+    },
+    {
+      "id": "v52",
+      "hebrew": "עֵ֚ד הַגַּ֣ל הַזֶּ֔ה וְעֵדָ֖ה הַמַּצֵּבָ֑ה אִם־אָ֗נִי לֹֽא־אֶעֱבֹ֤ר אֵלֶ֙יךָ֙ אֶת־הַגַּ֣ל הַזֶּ֔ה וְאִם־אַ֠תָּ֠ה לֹא־תַעֲבֹ֨ר אֵלַ֜י אֶת־הַגַּ֥ל הַזֶּ֛ה וְאֶת־הַמַּצֵּבָ֥ה הַזֹּ֖את לְרָעָֽה׃",
+      "english": "This heap is a witness, and the pillar is a witness, that I shall not pass this heap toward you, and you shall not pass this heap and this pillar toward me, for harm."
+    },
+    {
+      "id": "v53",
+      "hebrew": "אֱלֹהֵ֨י אַבְרָהָ֜ם וֵֽאלֹהֵ֤י נָחוֹר֙ יִשְׁפְּט֣וּ בֵינֵ֔ינוּ אֱלֹהֵ֖י אֲבִיהֶ֑ם וַיִּשָּׁבַ֣ע יַעֲקֹ֔ב בְּפַ֖חַד אָבִ֥יו יִצְחָֽק׃",
+      "english": "May the God of Abraham and the god of Nahor, the god of their father, judge between us. Jacob swore by the Fear of his father Isaac."
+    },
+    {
+      "id": "v54",
+      "hebrew": "וַיִּזְבַּ֨ח יַעֲקֹ֥ב זֶ֙בַח֙ בָּהָ֔ר וַיִּקְרָ֥א לְאֶחָ֖יו לֶאֱכׇל־לָ֑חֶם וַיֹּ֣אכְלוּ לֶ֔חֶם וַיָּלִ֖ינוּ בָּהָֽר׃",
+      "english": "Jacob offered a sacrifice on the mountain and called his kinsmen to eat. They ate and spent the night on the mountain."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced.",
+    "Yegar-sahaduta is the Aramaic name and Galeed its Hebrew counterpart, both expressing heap of witness. Fear of Isaac is retained as the narrative’s divine epithet in Jacob’s oath."
+  ],
+  "limitations": [
+    "The covenant marks boundaries between human families. Its application to divine concealment is an analogy; the narrative does not itself define a metaphysical screen."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

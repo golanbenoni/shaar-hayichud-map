@@ -1,0 +1,47 @@
+{
+  "id": "walters2025-scripture-eccl8-royal-word",
+  "aliases": [],
+  "title": "The word of a king has authority",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "קהלת",
+  "workEnglish": "Ecclesiastes",
+  "locatorHebrew": "קהלת ח׳:ב׳-ה׳",
+  "locatorEnglish": "Ecclesiastes 8:2-5",
+  "url": "https://www.sefaria.org/Ecclesiastes.8.2-5?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Ecclesiastes 8:2–5, the complete royal-command counsel with its concluding wise-heart qualification.",
+  "relation": "Manuscript paragraph 2061 invokes the word of the king rules. The direct passage concerns conduct before a human king and the authority of his command.",
+  "paragraphs": [
+    {
+      "id": "v02",
+      "hebrew": "אֲנִי֙ פִּי־מֶ֣לֶךְ שְׁמֹ֔ר וְעַ֕ל דִּבְרַ֖ת שְׁבוּעַ֥ת אֱלֹהִֽים׃",
+      "english": "I say: Keep the king’s command, and do so on account of the oath to God."
+    },
+    {
+      "id": "v03",
+      "hebrew": "אַל־תִּבָּהֵ֤ל מִפָּנָיו֙ תֵּלֵ֔ךְ אַֽל־תַּעֲמֹ֖ד בְּדָבָ֣ר רָ֑ע כִּ֛י כׇּל־אֲשֶׁ֥ר יַחְפֹּ֖ץ יַעֲשֶֽׂה׃",
+      "english": "Do not hasten to leave his presence; do not persist in an evil matter, for he does whatever he desires."
+    },
+    {
+      "id": "v04",
+      "hebrew": "בַּאֲשֶׁ֥ר דְּבַר־מֶ֖לֶךְ שִׁלְט֑וֹן וּמִ֥י יֹֽאמַר־ל֖וֹ מַֽה־תַּעֲשֶֽׂה׃",
+      "english": "For the word of a king has authority, and who can say to him: What are you doing?"
+    },
+    {
+      "id": "v05",
+      "hebrew": "שׁוֹמֵ֣ר מִצְוָ֔ה לֹ֥א יֵדַ֖ע דָּבָ֣ר רָ֑ע וְעֵ֣ת וּמִשְׁפָּ֔ט יֵדַ֖ע לֵ֥ב חָכָֽם׃",
+      "english": "One who keeps a command will know no evil thing, and a wise heart knows the time and judgment."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced.",
+    "The opening I say supplies the force of the elliptical Hebrew ani before the command."
+  ],
+  "limitations": [
+    "The direct royal setting does not itself identify speech with Malchut of Atzilut. That is the manuscript’s analogue."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

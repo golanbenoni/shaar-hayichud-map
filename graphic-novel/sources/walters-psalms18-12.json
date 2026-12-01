@@ -1,0 +1,30 @@
+{
+  "id": "walters-psalms18-12",
+  "aliases": [],
+  "title": "Psalms 18:12",
+  "author": "classical",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "תהילים",
+  "workEnglish": "Hebrew Bible",
+  "locatorHebrew": "Psalms 18:12",
+  "locatorEnglish": "Psalms 18:12",
+  "url": "https://www.sefaria.org/Psalms_18:12",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The full darkness/shelter verse, Hebrew numbering 18:12.",
+  "relation": "Earlier prerelease commentary context: locates a biblical quotation or allusion in the earlier prerelease Walters commentary.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "יָ֤שֶׁת־חֹ֨שֶׁךְ ׀ סִתְר֗וֹ סְבִֽיבוֹתָ֥יו סֻכָּת֑וֹ חֶשְׁכַת־מַ֝֗יִם עָבֵ֥י שְׁחָקִֽים׃",
+      "english": "He made darkness His hiding place, His shelter around Him: darkness of waters, thick clouds of the skies."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "Many English Bibles number this 18:11. No silent numbering equivalence is assumed."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

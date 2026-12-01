@@ -1,0 +1,49 @@
+{
+  "id": "walters-bereshit-rabbah38-13-abraham",
+  "aliases": [],
+  "title": "Abraham, the idols and the furnace: the complete midrash",
+  "author": "classical",
+  "authorName": "Bereshit Rabbah; the unit attributes its teaching to Rabbi Chiyya, grandson of Rav Ada of Jaffa",
+  "workHebrew": "בראשית רבה",
+  "workEnglish": "Bereshit Rabbah",
+  "locatorHebrew": "פרשה לח, סימן יג, כולו",
+  "locatorEnglish": "38:13, complete",
+  "url": "https://he.wikisource.org/w/index.php?title=%D7%91%D7%A8%D7%90%D7%A9%D7%99%D7%AA%20%D7%A8%D7%91%D7%94%20%D7%9C%D7%97%20%D7%99%D7%92",
+  "status": "Unpointed Hebrew/Aramaic digital transcription on Hebrew Wikisource; printed witness not independently collated",
+  "scope": "The complete unit: the idol shop, dialogue with Terah, dialogue with Nimrod, Abraham’s rescue and Haran’s death.",
+  "relation": "Earlier prerelease commentary context: The identifiable episode retold in the earlier prerelease commentary. In this source the idol/club dialogue is with Terah, followed by a separate fire/water/cloud/wind dialogue with Nimrod. The earlier prerelease commentary combines parts of those exchanges and adds a longer monotheistic speech. The Gabriel request is a separate Talmudic account, supplied in the existing Pesachim 118 discussion.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "וימת הרן על פני תרח אביו. רבי חייא בר בריה דרב אדא דיפו: תרח עובד צלמים היה. חד זמן נפיק לאתר, הושיב לאברהם מוכר תחתיו. הוה אתי בר אינש בעי דיזבן, והוה א\"ל: בר כמה שנין את? והוה א\"ל בר חמשין או שיתין, והוה א\"ל: ווי ליה לההוא גברא דהוה בר שיתין ובעי למסגד לבר יומי, והוה מתבייש והולך לו. חד זמן אתא חד איתתא טעינה בידה חדא פינך דסולת, אמרה ליה: הא לך, קרב קודמיהון. קם נסיב בוקלסא בידיה ותבריהון לכולהון פסיליא ויהב בוקלסא בידא דרבה דהוה ביניהון.",
+      "english": "“Haran died in the presence of Terah his father.” Rabbi Chiyya, grandson of Rav Ada of Jaffa, said: Terah was a maker and worshipper of idols. Once he went away somewhere and seated Abraham to sell in his place. When someone came wishing to buy, Abraham would ask: How old are you? He would answer: Fifty or sixty. Abraham would say: Woe to a sixty-year-old man who wishes to bow to something a day old! The man would be ashamed and leave. Once a woman came carrying a dish of fine flour. She said: Here, offer it before them. He took a club in his hand, broke all the idols and placed the club in the hand of the largest one among them."
+    },
+    {
+      "id": "p02",
+      "hebrew": "כיון דאתא אבוה א\"ל: מאן עביד להון כדין? א\"ל: מה נכפר מינך? אתת חדא איתתא טעינה לה חדא פינך דסולת ואמרת לי: הא לך קריב קודמיהון. קריבת לקדמיהון, הוה דין אמר: אנא איכול קדמאי, ודין אמר: אנא איכול קדמאי, קם הדין רבה דהוה ביניהון נסב בוקלסא ותברינון. א\"ל: מה אתה מפלה בי? וידעין אינון? א\"ל ולא ישמעו אזניך מה שפיך אומר.",
+      "english": "When his father returned, he asked: Who did this to them? Abraham said: Why should I hide anything from you? A woman came carrying a dish of fine flour and told me to offer it before them. I brought it before them. This one said, “I will eat first,” and that one said, “I will eat first.” The largest among them rose, took the club and smashed them. His father said: Why are you mocking me? Do they know anything? Abraham replied: Should your ears not hear what your mouth is saying?"
+    },
+    {
+      "id": "p03",
+      "hebrew": "נסביה ומסריה לנמרוד, א\"ל נסגוד לנורא. א\"ל אברהם, ונסגוד למיא דמטפין נורא. א\"ל נמרוד, נסגוד למיא. א\"ל אם כן נסגוד לעננא דטעין מיא. א\"ל נסגוד לעננא. א\"ל אם כן נסגוד לרוחא דמבדר עננא. א\"ל נסגוד לרוחא. א\"ל ונסגוד לבר אינשא דסביל רוחא. א\"ל מילין את משתעי, אני איני משתחוה אלא לאור, הרי אני משליכך בתוכו ויבא אלוה שאתה משתחוה לו ויצילך הימנו.",
+      "english": "He took him and handed him over to Nimrod. Nimrod said: Let us bow to fire. Abraham said: Then let us bow to water, which extinguishes fire. Nimrod said: Let us bow to water. Abraham said: If so, let us bow to the cloud that bears water. He said: Let us bow to the cloud. Abraham said: If so, let us bow to the wind that scatters the cloud. He said: Let us bow to the wind. Abraham said: Then let us bow to a human being who withstands the wind. Nimrod said: You are merely speaking words! I bow only to fire. I will throw you into it; let the god to whom you bow come and save you from it."
+    },
+    {
+      "id": "p04",
+      "hebrew": "הוה תמן הרן קאים פלוג, אמר: מה נפשך, אם נצח אברהם אנא אמר מן דאברהם אנא, ואם נצח נמרוד אנא אמר דנמרוד אנא. כיון שירד אברהם לכבשן האש וניצול אמרין ליה דמאן את, אמר להון: מן אברהם אנא. נטלוהו והשליכוהו לאור ונחמרו בני מעיו ויצא ומת על פני תרח אביו, הה\"ד (שם יב): \"וימת הרן על פני תרח\" וגו':",
+      "english": "Haran was standing there undecided. He said: Either way—if Abraham wins, I will say I am on Abraham’s side; if Nimrod wins, I will say I am on Nimrod’s side. When Abraham entered the fiery furnace and was saved, they asked Haran: Whose side are you on? He said: Abraham’s. They took him and threw him into the fire. His internal organs were scorched, and he came out and died in the presence of Terah his father. This is what is written: “Haran died in the presence of Terah,” and so forth. The retained digital witness inserts the reference “there, 12” at this concluding quotation; the narrative’s opening verse is Genesis 11:28."
+    }
+  ],
+  "editorialNotes": [
+    "English newly translated for this project from the retained original-language text. No modern English translation was copied.",
+    "All four consecutive portions belong to the one complete 38:13 unit. Haran’s undecided allegiance and death are retained as its actual conclusion.",
+    "The source does not name Gabriel as Abraham’s rescuer here, and does not supply the earlier prerelease commentary’s claim that Abraham was a child in this episode.",
+    "Terah’s עובד צלמים carries both idol-work and worship associations in this Hebrew/Aramaic narrative; maker and worshipper makes that ambiguity explicit.",
+    "Digital transcription credit: Hebrew Wikisource contributors, at the linked source page. The host identifies Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0) for its contributions and formatting. This discussion retains classical wording and newly authored English; no particular printed edition is inferred."
+  ],
+  "limitations": [
+    "The digital source is marked unproofread and does not identify a printed edition for this unit. No independent printed collation or historical verification is claimed.",
+    "The source is retained as a primary literary/theological text; its particular claims are distinguished from the supplied commentary’s additional explanations."
+  ],
+  "witnessLabel": "Inspect the retained digital primary text"
+}

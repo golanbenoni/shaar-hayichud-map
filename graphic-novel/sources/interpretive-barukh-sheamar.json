@@ -1,0 +1,32 @@
+{
+  "id": "interpretive-barukh-sheamar",
+  "aliases": [],
+  "title": "Barukh Sheamar: creation, praise, and kingship",
+  "author": "liturgy",
+  "authorName": "Traditional Jewish liturgy",
+  "workHebrew": "סידור תהלת ה׳, נוסח האר״י",
+  "workEnglish": "Siddur Tehillat Hashem, Nusach Ari",
+  "locatorHebrew": "ברוך שאמר, מהדורת קה״ת הקלאסית, דפי הקובץ מב–מג",
+  "locatorEnglish": "Barukh Sheamar, Kehot Classic edition, PDF pp. 42–43",
+  "url": "https://www.chabad.org/library/article_cdo/aid/3796901/jewish/Siddur-App-Classic-Hebrew-Edition.htm",
+  "status": "Liturgical text; manually transcribed from the Kehot Classic Siddur PDF, individually inspected.",
+  "scope": "[Complete blessing, from its initial formula through its concluding benediction. The prefatory modern rubric is excluded.]",
+  "relation": "[The prayer witness establishes the wording interpreted in Shaar Hayichud; its mystical interpretation belongs to the author’s exposition.]",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "ברוך שאמר והיה העולם ברוך הוא. ברוך אומר ועושה ברוך גוזר ומקיים ברוך עושה בראשית ברוך מרחם על הארץ ברוך מרחם על הבריות ברוך משלם שכר טוב ליראיו ברוך חי לעד וקיים לנצח ברוך פודה ומציל ברוך שמו. ברוך אתה יי אלהינו מלך העולם האל אב הרחמן המהולל בפה עמו משובח ומפואר בלשון חסידיו ועבדיו ובשירי דוד עבדך. נהללך יי אלהינו בשבחות ובזמירות נגדלך ונשבחך ונפארך ונמליכך ונזכיר שמך מלכנו אלהינו יחיד חי העולמים מלך משובח ומפואר עדי עד שמו הגדול. ברוך אתה יי מלך מהולל בתשבחות.",
+      "english": "Blessed is He who spoke and the world came to be; blessed is He. Blessed is He who speaks and acts. Blessed is He who decrees and fulfills. Blessed is He who makes creation’s beginning. Blessed is He who has compassion on the earth. Blessed is He who has compassion on created beings. Blessed is He who gives good reward to those who fear Him. Blessed is He who lives forever and endures eternally. Blessed is He who redeems and rescues. Blessed is His name. Blessed are You, Lord our God, King of the world, God, the compassionate Father, praised in the mouth of His people, lauded and glorified in the language of His devoted ones and servants, and in the songs of David Your servant. We shall praise You, Lord our God, with praises and songs; we shall magnify You, praise You, glorify You, proclaim You King, and mention Your name, our King and our God, the only One, the life of the worlds; King, whose great name is praised and glorified forever. Blessed are You, Lord, King praised with praises."
+    }
+  ],
+  "editorialNotes": [
+    "[Transcribed without vowel points or cantillation. Divine-name typography is represented by יי. Asterisks indicating the edition’s pronunciation aids are omitted; they are not prayer words.]",
+    "[The checked Kehot Nusach Ari witness places “speaks and acts” and “decrees and fulfills” before “makes creation’s beginning.” The Ashkenaz Metsudah witness checked during research places the creation clause earlier. This unit follows the Chabad witness and does not claim that the author consulted this later edition.]",
+    "[Hebrew witness: Kehot Publication Society, Siddur Tehillat Hashem Classic edition, PDF supplied within the official Kehot Siddur Classic application. English is newly translated here.]",
+    "[The edition link identifies the Classic Hebrew Siddur application. The inspected Hebrew witness is the PDF supplied inside that application, not a PDF offered on the linked information page.]"
+  ],
+  "limitations": [
+    "[The prayer’s wording is identified. Its Kabbalistic interpretation is supplied by Shaar Hayichud and the separately cited Chassidic discussions, not stated by this liturgical text itself.]"
+  ],
+  "witnessLabel": "About the inspected prayer-book edition"
+}

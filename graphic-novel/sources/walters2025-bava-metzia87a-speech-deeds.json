@@ -1,0 +1,39 @@
+{
+  "id": "walters2025-bava-metzia87a-speech-deeds",
+  "aliases": [],
+  "title": "Speaking little and doing much: Abraham and Ephron",
+  "author": "classical",
+  "authorName": "Sages of the Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, בבא מציעא",
+  "workEnglish": "Babylonian Talmud, Bava Metzia",
+  "locatorHebrew": "87a:2–3",
+  "locatorEnglish": "87a:2–3",
+  "url": "https://www.sefaria.org.il/Bava_Metzia.87a",
+  "status": "Digital primary text; printed scan not collated.",
+  "scope": "The complete saying, both Abraham quotations, the question about its negative half and the whole Ephron payment proof. The following unit starts the separate flour/fine-flour interpretation.",
+  "relation": "Locates the says-much/does-little formula in Walters 2025 P1452.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "כתיב (בראשית יח, ה) ואקחה פת לחם וכתיב (בראשית יח, ז) ואל הבקר רץ אברהם אמר רבי אלעזר מכאן שצדיקים אומרים מעט ועושים הרבה רשעים אומרים הרבה ואפילו מעט אינם עושים",
+      "english": "It is written, “I will take a morsel of bread,” and it is written, “Abraham ran to the cattle.” Rabbi Elazar said: From here we learn that the righteous say little and do much; the wicked say much and do not do even a little.",
+      "primaryLocator": "Bava_Metzia.87a:2"
+    },
+    {
+      "id": "p02",
+      "hebrew": "מנלן מעפרון מעיקרא כתיב (בראשית כג, טו) ארץ ארבע מאות שקל כסף ולבסוף כתיב (בראשית כג, טז) וישמע אברהם אל עפרון וישקל אברהם לעפרון את הכסף אשר דבר באזני בני חת ארבע מאות שקל כסף עובר לסוחר דלא שקל מיניה אלא קנטרי דאיכא דוכתא דקרי ליה לתיקלא קנטירא",
+      "english": "From where do we learn the latter? From Ephron. Initially it is written, “Land worth four hundred shekels of silver,” and finally it is written, “Abraham listened to Ephron, and Abraham weighed out for Ephron the silver he had spoken of in the hearing of the Hittites: four hundred shekels of silver, current with merchants.” He accepted from him only large qentarin, for there are places where a shekel is called a qentar.",
+      "primaryLocator": "Bava_Metzia.87a:3"
+    }
+  ],
+  "editorialNotes": [
+    "The English is newly translated for this project from the preserved primary Hebrew/Aramaic. No modern English translation was copied.",
+    "The supplied manuscript remains unchanged; this separately attributed discussion preserves its own source boundaries.",
+    "Hebrew/Aramaic: Wikisource Talmud Bavli contributors, via Sefaria, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. New English adaptation: Shaar Hayichud study project, also CC BY-SA 4.0. Changes: source passages selected and segmented; markup removed; new English translation and separately labelled editorial explanations added. No endorsement by Wikisource, Sefaria or their contributors is implied."
+  ],
+  "limitations": [
+    "The source’s negative example is Ephron, not Ishmael. The manuscript’s portrait of Ishmael and account of ego-driven hospitality are not narrated in this unit.",
+    "The wording about what was promised and the size of the payment is retained as the source’s own exposition; the source is not simply Avot’s distinct normative instruction to say little and do much."
+  ],
+  "witnessLabel": "Read the preserved primary Hebrew/Aramaic digital witness"
+}

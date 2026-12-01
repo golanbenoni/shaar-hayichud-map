@@ -1,0 +1,40 @@
+{
+  "id": "walters2025-shabbat11a-torah-occupation",
+  "aliases": [],
+  "title": "Whose Torah is their occupation: interruptions for Shema and prayer",
+  "author": "classical",
+  "authorName": "Sages of the Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, שבת",
+  "workEnglish": "Babylonian Talmud, Shabbat",
+  "locatorHebrew": "11a:8–9",
+  "locatorEnglish": "11a:8–9",
+  "url": "https://www.sefaria.org.il/Shabbat.11a",
+  "status": "Digital primary text; printed scan not collated.",
+  "scope": "The entire study-interruption question, distinction between Shimon ben Yochai’s circle and ordinary scholars, apparent contrary baraita and its complete year-intercalation resolution. The next Mishnah begins a different Sabbath-preparation topic.",
+  "relation": "Walters 2025 P1392 glosses his learning is his profession in terms of craft or business support. This is the named Talmudic formula’s actual legal setting.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "ואם התחילו אין מפסיקין מפסיקין לק\"ש: הא תנא ליה רישא אין מפסיקין סיפא אתאן לדברי תורה דתניא חברים שהיו עוסקין בתורה מפסיקין לק\"ש ואין מפסיקין לתפלה א\"ר יוחנן לא שנו אלא כגון ר\"ש בן יוחי וחביריו שתורתן אומנותן אבל כגון אנו מפסיקין לק\"ש ולתפלה",
+      "english": "“If they have begun, they do not interrupt; they interrupt for reciting the Shema.” Was it not already taught in the first clause that they do not interrupt? The latter clause concerns words of Torah. For it was taught: Colleagues engaged in Torah interrupt for reciting the Shema, but do not interrupt for prayer. Rabbi Yochanan said: They taught this only concerning people such as Rabbi Shimon ben Yochai and his colleagues, whose Torah is their occupation. People such as ourselves, however, interrupt both for reciting the Shema and for prayer.",
+      "primaryLocator": "Shabbat.11a:8"
+    },
+    {
+      "id": "p02",
+      "hebrew": "והתניא כשם שאין מפסיקין לתפלה כך אין מפסיקין לק\"ש כי תני ההיא בעיבור שנה דאמר רב אדא בר אהבה וכן תנו סבי דהגרוניא אמר רבי אלעזר בר צדוק כשהיינו עוסקין בעיבור השנה ביבנה לא היינו מפסיקין לא לקריאת שמע ולא לתפלה:",
+      "english": "But was it not taught: Just as they do not interrupt for prayer, so they do not interrupt for reciting the Shema? That teaching concerns intercalating the year. For Rav Adda bar Ahavah said, and the elders of Hegronya likewise taught, that Rabbi Elazar ben Tzadok said: When we were engaged in intercalating the year at Yavneh, we would not interrupt either for reciting the Shema or for prayer.",
+      "primaryLocator": "Shabbat.11a:9"
+    }
+  ],
+  "editorialNotes": [
+    "The English is newly translated for this project from the preserved primary Hebrew/Aramaic. No modern English translation was copied.",
+    "The supplied manuscript remains unchanged; this separately attributed discussion preserves its own source boundaries.",
+    "Hebrew/Aramaic: Wikisource Talmud Bavli contributors, via Sefaria, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. New English adaptation: Shaar Hayichud study project, also CC BY-SA 4.0. Changes: source passages selected and segmented; markup removed; new English translation and separately labelled editorial explanations added. No endorsement by Wikisource, Sefaria or their contributors is implied."
+  ],
+  "limitations": [
+    "Here Torah as occupation describes a specific degree of continuous Torah study and its interruption rules. It does not mean wisdom supporting a person through some secular craft or successful business; that is the manuscript’s distinct use of the phrase.",
+    "The exception concerning intercalating the year is retained. This historical discussion is not an individualized instruction to omit required prayer."
+  ],
+  "witnessLabel": "Read the preserved primary Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: Wikisource Talmud Bavli contributors, via Sefaria, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. New English adaptation: Shaar Hayichud study project, also CC BY-SA 4.0. Changes: source passages selected and segmented; markup removed; new English translation and separately labelled editorial explanations added. No endorsement by Wikisource, Sefaria or their contributors is implied."
+}

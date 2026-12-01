@@ -1,0 +1,69 @@
+{
+  "id": "walters2025-sanhedrin31a-two-hundred-hundred",
+  "aliases": [],
+  "title": "Two hundred includes one hundred: the actual testimony dispute",
+  "author": "classical",
+  "authorName": "Sages of the Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, סנהדרין",
+  "workEnglish": "Babylonian Talmud, Sanhedrin",
+  "locatorHebrew": "31a:2–9, whole local Nehardean testimony argument",
+  "locatorEnglish": "31a:2–9, whole local Nehardean testimony argument",
+  "url": "https://www.sefaria.org.il/Sanhedrin.31a",
+  "status": "Identified digital original-language witness; no printed-edition or manuscript collation claimed.",
+  "scope": "The full local Nehardean assertion, challenge from contradictory testimony, two-group and single-group distinction, wine/oil objection and monetary-value qualification, and concluding upper/lower-story case. Ends before the new discussion of a dissenting judge’s confidentiality.",
+  "relation": "Walters 2025 P2060 uses the maxim that two hundred includes one hundred. Here the actual maxim is preserved in its qualified testimony dispute; the manuscript applies it to inclusion of Malchut within preceding sefirot.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "נהרדעי אמרי אפילו אחד אומר מנה שחור ואחד אומר מנה לבן מצטרפים",
+      "english": "The Nehardeans say: Even if one witness says a black maneh and another a white maneh, their testimony is combined."
+    },
+    {
+      "id": "p02",
+      "hebrew": "כמאן כרבי יהושע בן קרחה אימר דשמעת ליה לרבי יהושע בן קרחה היכא דלא מכחשו אהדדי היכא דמכחשי אהדדי מי אמר",
+      "english": "In accordance with whom—Rabbi Yehoshua ben Korcha? You heard Rabbi Yehoshua ben Korcha say this where they do not contradict one another. Did he say so where they contradict one another?"
+    },
+    {
+      "id": "p03",
+      "hebrew": "אלא הוא דאמר כי האי תנא דתניא אמר ר' שמעון בן אלעזר לא נחלקו בית שמאי ובית הלל על שתי כיתי עדים שאחת אומרת מאתים ואחת אומרת מנה שיש בכלל מאתים מנה",
+      "english": "Rather, he follows this tanna, as it was taught: Rabbi Shimon ben Elazar said: The schools of Shammai and Hillel did not disagree concerning two sets of witnesses, one saying two hundred and one saying one hundred, for two hundred includes one hundred."
+    },
+    {
+      "id": "p04",
+      "hebrew": "על מה נחלקו על כת אחת שבית שמאי אומרים נחלקה עדותן ובית הלל אומרים יש בכלל מאתים מנה",
+      "english": "About what did they disagree? One set of witnesses: the school of Shammai says their testimony is divided, while the school of Hillel says two hundred includes one hundred."
+    },
+    {
+      "id": "p05",
+      "hebrew": "אחד אומר חבית של יין ואחד אומר חבית של שמן הוה עובדא ואתי לקמיה דרבי אמי חייביה רבי אמי לשלומי ליה חביתא דחמרא מיגו חביתא דמשחא",
+      "english": "One witness said a barrel of wine and another a barrel of oil. The case came before Rabbi Ami, who required him to pay a barrel of wine out of a barrel of oil."
+    },
+    {
+      "id": "p06",
+      "hebrew": "כמאן כר\"ש בן אלעזר אימר דאמר ר\"ש [ב\"א] היכא דיש בכלל מאתים מנה כי האי גוונא מי אמר",
+      "english": "According to whom—Rabbi Shimon ben Elazar? Rabbi Shimon ben Elazar said this where two hundred includes one hundred; did he say so in a case like this?"
+    },
+    {
+      "id": "p07",
+      "hebrew": "לא צריכא לדמי",
+      "english": "No; it was needed for their monetary value."
+    },
+    {
+      "id": "p08",
+      "hebrew": "אחד אומר בדיוטא העליונה ואחד אומר בדיוטא התחתונה אמר רבי חנינא מעשה בא לפני רבי וצירף עדותן:",
+      "english": "One witness said on the upper story and another on the lower story. Rabbi Chanina said: A case came before Rabbi, and he combined their testimony."
+    }
+  ],
+  "editorialNotes": [
+    "New English translation by the Shaar Hayichud study project, made directly from the retained original Hebrew/Aramaic/Yiddish; no supplied modern English translation reused.",
+    "Paragraph alignment is editorial. Display markup and source-reference callouts are removed, with exact raw witnesses retained.",
+    "Original Hebrew/Aramaic: Wikisource Talmud Bavli contributors, via Sefaria (https://www.sefaria.org.il/Sanhedrin.31a), selected version explicitly labelled CC-BY-SA; Wikisource’s retained first-party rights response identifies CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Complete local argument selected; markup removed; new English translation and separately labelled notes by the Shaar Hayichud study project, also CC BY-SA 4.0. No contributor endorsement is implied."
+  ],
+  "limitations": [
+    "The monetary maxim does not erase every contradiction: the baraita distinguishes two groups from a single group and records the schools’ disagreement. The oil/wine case is expressly limited to monetary value.",
+    "This legal use does not by itself prove a metaphysical identity of a higher faculty with its external expression; that remains the manuscript’s application.",
+    "Black and white maneh are retained as the source’s contrasting descriptions; no particular numismatic reconstruction is imposed."
+  ],
+  "witnessLabel": "Read the identified primary witness",
+  "publicationAttribution": "Original Hebrew/Aramaic: Wikisource Talmud Bavli contributors, via Sefaria (https://www.sefaria.org.il/Sanhedrin.31a), selected version explicitly labelled CC-BY-SA; Wikisource’s retained first-party rights response identifies CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Complete local argument selected; markup removed; new English translation and separately labelled notes by the Shaar Hayichud study project, also CC BY-SA 4.0. No contributor endorsement is implied."
+}

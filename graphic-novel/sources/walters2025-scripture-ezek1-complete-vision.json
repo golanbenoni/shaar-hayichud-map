@@ -1,0 +1,170 @@
+{
+  "id": "walters2025-scripture-ezek1-complete-vision",
+  "aliases": [],
+  "title": "Ezekiel’s vision of living beings, wheels and the throne likeness",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "יחזקאל",
+  "workEnglish": "Ezekiel",
+  "locatorHebrew": "יחזקאל א׳",
+  "locatorEnglish": "Ezekiel 1",
+  "url": "https://www.sefaria.org/Ezekiel.1?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Ezekiel 1 in full, from the dated prophetic introduction to the prophet’s falling upon his face and hearing a speaking voice. The following commission begins a new scene.",
+  "relation": "Manuscript paragraphs 1298, 1304 and 1574 invoke the lion on the right, the human likeness upon the throne and running/returning. Later chapters invoke the ice-like expanse and rainbow radiance. The complete opening vision preserves the relations and its repeated appearance/likeness qualifications.",
+  "paragraphs": [
+    {
+      "id": "v01",
+      "hebrew": "וַיְהִ֣י ׀ בִּשְׁלֹשִׁ֣ים שָׁנָ֗ה בָּֽרְבִיעִי֙ בַּחֲמִשָּׁ֣ה לַחֹ֔דֶשׁ וַאֲנִ֥י בְתֽוֹךְ־הַגּוֹלָ֖ה עַל־נְהַר־כְּבָ֑ר נִפְתְּחוּ֙ הַשָּׁמַ֔יִם וָאֶרְאֶ֖ה מַרְא֥וֹת אֱלֹהִֽים׃",
+      "english": "In the thirtieth year, in the fourth month, on the fifth of the month, while I was among the exiles beside the River Chebar, the heavens opened and I saw visions of God."
+    },
+    {
+      "id": "v02",
+      "hebrew": "בַּחֲמִשָּׁ֖ה לַחֹ֑דֶשׁ הִ֚יא הַשָּׁנָ֣ה הַחֲמִישִׁ֔ית לְגָל֖וּת הַמֶּ֥לֶךְ יוֹיָכִֽין׃",
+      "english": "On the fifth of the month—it was the fifth year of King Jehoiachin’s exile—"
+    },
+    {
+      "id": "v03",
+      "hebrew": "הָיֹ֣ה הָיָ֣ה דְבַר־יְ֠הֹוָ֠ה אֶל־יְחֶזְקֵ֨אל בֶּן־בּוּזִ֧י הַכֹּהֵ֛ן בְּאֶ֥רֶץ כַּשְׂדִּ֖ים עַל־נְהַר־כְּבָ֑ר וַתְּהִ֥י עָלָ֛יו שָׁ֖ם יַד־יְהֹוָֽה׃",
+      "english": "the word of the LORD came to Ezekiel son of Buzi, the priest, in the land of the Chaldeans beside the River Chebar, and the LORD’s hand was upon him there."
+    },
+    {
+      "id": "v04",
+      "hebrew": "וָאֵ֡רֶא וְהִנֵּה֩ ר֨וּחַ סְעָרָ֜ה בָּאָ֣ה מִן־הַצָּפ֗וֹן עָנָ֤ן גָּדוֹל֙ וְאֵ֣שׁ מִתְלַקַּ֔חַת וְנֹ֥גַֽהּ־ל֖וֹ סָבִ֑יב וּמִ֨תּוֹכָ֔הּ כְּעֵ֥ין הַחַשְׁמַ֖ל מִתּ֥וֹךְ הָאֵֽשׁ׃",
+      "english": "I looked: a storm wind was coming from the north, a great cloud and flashing fire, with radiance around it; from within it, from within the fire, was something like chashmal."
+    },
+    {
+      "id": "v05",
+      "hebrew": "וּמִ֨תּוֹכָ֔הּ דְּמ֖וּת אַרְבַּ֣ע חַיּ֑וֹת וְזֶה֙ מַרְאֵיהֶ֔ן דְּמ֥וּת אָדָ֖ם לָהֵֽנָּה׃",
+      "english": "From within it was the likeness of four living beings. This was their appearance: they had a human likeness."
+    },
+    {
+      "id": "v06",
+      "hebrew": "וְאַרְבָּעָ֥ה פָנִ֖ים לְאֶחָ֑ת וְאַרְבַּ֥ע כְּנָפַ֖יִם לְאַחַ֥ת לָהֶֽם׃",
+      "english": "Each had four faces, and each of them had four wings."
+    },
+    {
+      "id": "v07",
+      "hebrew": "וְרַגְלֵיהֶ֖ם רֶ֣גֶל יְשָׁרָ֑ה וְכַ֣ף רַגְלֵיהֶ֗ם כְּכַף֙ רֶ֣גֶל עֵ֔גֶל וְנֹ֣צְצִ֔ים כְּעֵ֖ין נְחֹ֥שֶׁת קָלָֽל׃",
+      "english": "Their legs were straight, and the soles of their feet were like the sole of a calf’s foot, sparkling like burnished copper."
+    },
+    {
+      "id": "v08",
+      "hebrew": "(וידו) [וִידֵ֣י] אָדָ֗ם מִתַּ֙חַת֙ כַּנְפֵיהֶ֔ם עַ֖ל אַרְבַּ֣עַת רִבְעֵיהֶ֑ם וּפְנֵיהֶ֥ם וְכַנְפֵיהֶ֖ם לְאַרְבַּעְתָּֽם׃",
+      "english": "Human hands were beneath their wings on their four sides; the four of them had their faces and wings."
+    },
+    {
+      "id": "v09",
+      "hebrew": "חֹ֥בְרֹ֛ת אִשָּׁ֥ה אֶל־אֲחוֹתָ֖הּ כַּנְפֵיהֶ֑ם לֹא־יִסַּ֣בּוּ בְלֶכְתָּ֔ן אִ֛ישׁ אֶל־עֵ֥בֶר פָּנָ֖יו יֵלֵֽכוּ׃",
+      "english": "Their wings joined one another. They did not turn as they went; each went straight ahead."
+    },
+    {
+      "id": "v10",
+      "hebrew": "וּדְמ֣וּת פְּנֵיהֶם֮ פְּנֵ֣י אָדָם֒ וּפְנֵ֨י אַרְיֵ֤ה אֶל־הַיָּמִין֙ לְאַרְבַּעְתָּ֔ם וּפְנֵי־שׁ֥וֹר מֵהַשְּׂמֹ֖אול לְאַרְבַּעְתָּ֑ן וּפְנֵי־נֶ֖שֶׁר לְאַרְבַּעְתָּֽן׃",
+      "english": "The likeness of their faces was a human face; the four had a lion’s face on the right, the four had an ox’s face on the left, and the four had an eagle’s face."
+    },
+    {
+      "id": "v11",
+      "hebrew": "וּפְנֵיהֶ֕ם וְכַנְפֵיהֶ֥ם פְּרֻד֖וֹת מִלְמָ֑עְלָה לְאִ֗ישׁ שְׁ֚תַּיִם חֹבְר֣וֹת אִ֔ישׁ וּשְׁתַּ֣יִם מְכַסּ֔וֹת אֵ֖ת גְּוִיֹּתֵיהֶֽנָה׃",
+      "english": "Their faces and wings were separated above; each had two wings touching another and two covering its body."
+    },
+    {
+      "id": "v12",
+      "hebrew": "וְאִ֛ישׁ אֶל־עֵ֥בֶר פָּנָ֖יו יֵלֵ֑כוּ אֶ֣ל אֲשֶׁר֩ יִֽהְיֶה־שָּׁ֨מָּה הָר֤וּחַ לָלֶ֙כֶת֙ יֵלֵ֔כוּ לֹ֥א יִסַּ֖בּוּ בְּלֶכְתָּֽן׃",
+      "english": "Each went straight ahead. They went wherever the spirit was to go, without turning as they went."
+    },
+    {
+      "id": "v13",
+      "hebrew": "וּדְמ֨וּת הַחַיּ֜וֹת מַרְאֵיהֶ֣ם כְּגַחֲלֵי־אֵ֗שׁ בֹּֽעֲרוֹת֙ כְּמַרְאֵ֣ה הַלַּפִּדִ֔ים הִ֕יא מִתְהַלֶּ֖כֶת בֵּ֣ין הַחַיּ֑וֹת וְנֹ֣גַהּ לָאֵ֔שׁ וּמִן־הָאֵ֖שׁ יוֹצֵ֥א בָרָֽק׃",
+      "english": "The appearance of the likeness of the living beings was like burning coals of fire, like torches. It moved among the living beings; the fire had radiance, and lightning came from the fire."
+    },
+    {
+      "id": "v14",
+      "hebrew": "וְהַחַיּ֖וֹת רָצ֣וֹא וָשׁ֑וֹב כְּמַרְאֵ֖ה הַבָּזָֽק׃",
+      "english": "The living beings ran and returned like the appearance of a flash."
+    },
+    {
+      "id": "v15",
+      "hebrew": "וָאֵ֖רֶא הַחַיּ֑וֹת וְהִנֵּה֩ אוֹפַ֨ן אֶחָ֥ד בָּאָ֛רֶץ אֵ֥צֶל הַחַיּ֖וֹת לְאַרְבַּ֥עַת פָּנָֽיו׃",
+      "english": "I looked at the living beings: there was a wheel on the earth beside them, at their four faces."
+    },
+    {
+      "id": "v16",
+      "hebrew": "מַרְאֵ֨ה הָאוֹפַנִּ֤ים וּמַֽעֲשֵׂיהֶם֙ כְּעֵ֣ין תַּרְשִׁ֔ישׁ וּדְמ֥וּת אֶחָ֖ד לְאַרְבַּעְתָּ֑ן וּמַרְאֵיהֶם֙ וּמַ֣עֲשֵׂיהֶ֔ם כַּאֲשֶׁ֛ר יִהְיֶ֥ה הָאוֹפַ֖ן בְּת֥וֹךְ הָאוֹפָֽן׃",
+      "english": "The wheels’ appearance and workmanship were like tarshish; the four had one likeness. Their appearance and workmanship were as though a wheel were within a wheel."
+    },
+    {
+      "id": "v17",
+      "hebrew": "עַל־אַרְבַּ֥עַת רִבְעֵיהֶ֖ן בְּלֶכְתָּ֣ם יֵלֵ֑כוּ לֹ֥א יִסַּ֖בּוּ בְּלֶכְתָּֽן׃",
+      "english": "They went in their four directions as they moved, without turning as they went."
+    },
+    {
+      "id": "v18",
+      "hebrew": "וְגַ֨בֵּיהֶ֔ן וְגֹ֥בַהּ לָהֶ֖ם וְיִרְאָ֣ה לָהֶ֑ם וְגַבֹּתָ֗ם מְלֵאֹ֥ת עֵינַ֛יִם סָבִ֖יב לְאַרְבַּעְתָּֽן׃",
+      "english": "Their rims were high and fearsome, and the rims of all four were full of eyes all around."
+    },
+    {
+      "id": "v19",
+      "hebrew": "וּבְלֶ֙כֶת֙ הַחַיּ֔וֹת יֵלְכ֥וּ הָאוֹפַנִּ֖ים אֶצְלָ֑ם וּבְהִנָּשֵׂ֤א הַחַיּוֹת֙ מֵעַ֣ל הָאָ֔רֶץ יִנָּשְׂא֖וּ הָאוֹפַנִּֽים׃",
+      "english": "When the living beings went, the wheels went beside them; when the living beings rose above the earth, the wheels rose."
+    },
+    {
+      "id": "v20",
+      "hebrew": "עַ֣ל אֲשֶׁר֩ יִֽהְיֶה־שָּׁ֨ם הָר֤וּחַ לָלֶ֙כֶת֙ יֵלֵ֔כוּ שָׁ֥מָּה הָר֖וּחַ לָלֶ֑כֶת וְהָאוֹפַנִּ֗ים יִנָּֽשְׂאוּ֙ לְעֻמָּתָ֔ם כִּ֛י ר֥וּחַ הַחַיָּ֖ה בָּאוֹפַנִּֽים׃",
+      "english": "Wherever the spirit was to go, they went, where the spirit would go; the wheels rose alongside them, for the spirit of the living being was in the wheels."
+    },
+    {
+      "id": "v21",
+      "hebrew": "בְּלֶכְתָּ֣ם יֵלֵ֔כוּ וּבְעׇמְדָ֖ם יַעֲמֹ֑דוּ וּֽבְהִנָּשְׂאָ֞ם מֵעַ֣ל הָאָ֗רֶץ יִנָּשְׂא֤וּ הָאֽוֹפַנִּים֙ לְעֻמָּתָ֔ם כִּ֛י ר֥וּחַ הַחַיָּ֖ה בָּאוֹפַנִּֽים׃",
+      "english": "When those went, these went; when those stood still, these stood still; and when those rose above the earth, the wheels rose alongside them, for the spirit of the living being was in the wheels."
+    },
+    {
+      "id": "v22",
+      "hebrew": "וּדְמ֞וּת עַל־רָאשֵׁ֤י הַחַיָּה֙ רָקִ֔יעַ כְּעֵ֖ין הַקֶּ֣רַח הַנּוֹרָ֑א נָט֥וּי עַל־רָאשֵׁיהֶ֖ם מִלְמָֽעְלָה׃",
+      "english": "Above the heads of the living beings was the likeness of an expanse, like awesome ice, stretched above their heads."
+    },
+    {
+      "id": "v23",
+      "hebrew": "וְתַ֙חַת֙ הָרָקִ֔יעַ כַּנְפֵיהֶ֣ם יְשָׁר֔וֹת אִשָּׁ֖ה אֶל־אֲחוֹתָ֑הּ לְאִ֗ישׁ שְׁתַּ֤יִם מְכַסּוֹת֙ לָהֵ֔נָּה וּלְאִ֗ישׁ שְׁתַּ֤יִם מְכַסּוֹת֙ לָהֵ֔נָּה אֵ֖ת גְּוִיֹּתֵיהֶֽם׃",
+      "english": "Beneath the expanse their wings extended straight toward one another. Each had two covering it, and each had two covering its body."
+    },
+    {
+      "id": "v24",
+      "hebrew": "וָאֶשְׁמַ֣ע אֶת־ק֣וֹל כַּנְפֵיהֶ֡ם כְּקוֹל֩ מַ֨יִם רַבִּ֤ים כְּקוֹל־שַׁדַּי֙ בְּלֶכְתָּ֔ם ק֥וֹל הֲמֻלָּ֖ה כְּק֣וֹל מַחֲנֶ֑ה בְּעׇמְדָ֖ם תְּרַפֶּ֥ינָה כַנְפֵיהֶֽן׃",
+      "english": "I heard the sound of their wings like the sound of mighty waters, like the voice of Shaddai as they went: a tumultuous sound like the sound of an army. When they stood still, they lowered their wings."
+    },
+    {
+      "id": "v25",
+      "hebrew": "וַיְהִי־ק֕וֹל מֵעַ֕ל לָרָקִ֖יעַ אֲשֶׁ֣ר עַל־רֹאשָׁ֑ם בְּעׇמְדָ֖ם תְּרַפֶּ֥ינָה כַנְפֵיהֶֽן׃",
+      "english": "A voice came from above the expanse over their heads; when they stood still, they lowered their wings."
+    },
+    {
+      "id": "v26",
+      "hebrew": "וּמִמַּ֗עַל לָרָקִ֙יעַ֙ אֲשֶׁ֣ר עַל־רֹאשָׁ֔ם כְּמַרְאֵ֥ה אֶבֶן־סַפִּ֖יר דְּמ֣וּת כִּסֵּ֑א וְעַל֙ דְּמ֣וּת הַכִּסֵּ֔א דְּמ֞וּת כְּמַרְאֵ֥ה אָדָ֛ם עָלָ֖יו מִלְמָֽעְלָה׃",
+      "english": "Above the expanse over their heads was something like a sapphire stone, the likeness of a throne. Upon the likeness of the throne was a likeness like the appearance of a human, above it."
+    },
+    {
+      "id": "v27",
+      "hebrew": "וָאֵ֣רֶא ׀ כְּעֵ֣ין חַשְׁמַ֗ל כְּמַרְאֵה־אֵ֤שׁ בֵּֽית־לָהּ֙ סָבִ֔יב מִמַּרְאֵ֥ה מׇתְנָ֖יו וּלְמָ֑עְלָה וּמִמַּרְאֵ֤ה מׇתְנָיו֙ וּלְמַ֔טָּה רָאִ֙יתִי֙ כְּמַרְאֵה־אֵ֔שׁ וְנֹ֥גַֽהּ ל֖וֹ סָבִֽיב׃",
+      "english": "I saw something like chashmal, like the appearance of fire enclosed all around, from what appeared to be his waist upward; from what appeared to be his waist downward I saw something like the appearance of fire, with radiance around it."
+    },
+    {
+      "id": "v28",
+      "hebrew": "כְּמַרְאֵ֣ה הַקֶּ֡שֶׁת אֲשֶׁר֩ יִהְיֶ֨ה בֶעָנָ֜ן בְּי֣וֹם הַגֶּ֗שֶׁם כֵּ֣ן מַרְאֵ֤ה הַנֹּ֙גַהּ֙ סָבִ֔יב ה֕וּא מַרְאֵ֖ה דְּמ֣וּת כְּבוֹד־יְהֹוָ֑ה וָֽאֶרְאֶה֙ וָאֶפֹּ֣ל עַל־פָּנַ֔י וָאֶשְׁמַ֖ע ק֥וֹל מְדַבֵּֽר׃ {פ}",
+      "english": "Like the appearance of a rainbow in a cloud on a rainy day, so was the appearance of the radiance all around. This was the appearance of the likeness of the LORD’s glory. I saw, fell upon my face, and heard a voice speaking."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced.",
+    "Chashmal and tarshish are retained as Hebrew terms rather than assigning a disputed material identification. Shaddai is retained as the divine name in verse 24.",
+    "The repeated words likeness and appearance are essential qualifications in the vision and are preserved rather than treating the described human form as a literal body of God.",
+    "Existing source discussions quote individual portions of this vision. This complete narrative has its own boundaries and is not an alias claiming that those shorter selections were identical."
+  ],
+  "limitations": [
+    "The vision does not itself assign each figure to a fixed sefirah or world, nor state the manuscript’s rule about an angel’s inability to exchange missions. Those are later interpretive discussions.",
+    "The running-and-returning image does not itself establish the manuscript’s electrochemical or cardiovascular explanation."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

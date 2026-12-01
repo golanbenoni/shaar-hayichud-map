@@ -1,0 +1,68 @@
+{
+  "id": "walters2025-zohar-idra18-torah-scroll-mazal",
+  "aliases": [],
+  "title": "Even a Torah scroll in its sanctuary depends on mazal",
+  "author": "zohar",
+  "authorName": "Zohar; teachings attributed in the text to Rabbi Shimon bar Yochai and his companions",
+  "workHebrew": "זהר",
+  "workEnglish": "Zohar",
+  "locatorHebrew": "חלק ג קלד, א, אדרא רבא; התיקון השמיני בשלמותו",
+  "locatorEnglish": "III 134a, Idra Rabba; entire eighth beard-rectification argument",
+  "url": "https://he.wikisource.org/wiki/זהר_חלק_ג_קלד_א",
+  "status": "Digital Aramaic/Hebrew text checked in the actual owning page; no printed-edition collation claimed.",
+  "scope": "The full eighth-rectification unit, from its defining hair thread and invitation to Rabbi Elazar, through objection and resolution of the Torah-scroll/mazal formula, to the concluding sins-subdued verse and Rabbi Shimon’s blessing. Ends before the ninth rectification.",
+  "relation": "Supplies the direct original Torah-scroll/mazal argument cited in manuscript paragraph 1026, keeping its actual sacred-flow account distinct from an unrelated Talmudic life/children/livelihood formula.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "תקונא תמינאה - נפיק חד חוטא דשערי סוחרניה דדיקנא, ותליין בשקולא עד טבורא.",
+      "english": "The eighth rectification: One thread of hair emerges around the beard, and they hang evenly as far as the navel."
+    },
+    {
+      "id": "p02",
+      "hebrew": "\"קום אלעזר ברי - אתקין תקונא דא!\"",
+      "english": "“Rise, Elazar my son, and establish this rectification!”"
+    },
+    {
+      "id": "p03",
+      "hebrew": "קם רבי אלעזר. פתח ואמר: \"הכל תלוי במזל ואפילו ספר תורה שבהיכל\". מלה דא אוקימנא בספרא דצניעותא. והכא אית לאסתכלא.",
+      "english": "Rabbi Elazar arose and began: “Everything depends on mazal, even the Torah scroll in the sanctuary.” We established this matter in Sifra diTzniuta, but it requires examination here."
+    },
+    {
+      "id": "p04",
+      "hebrew": "וכי הכל תלוי במזל?! ותנינן ספר תורה קדש ונרתקו קדש וההיכל קדש. וכתיב \"וקרא זה אל זה ואמר קדוש קדוש קדוש\" (ישעיה ו, ג) - הא תלת אינון. וספר תורה לקבליהון - נרתקו קדש, וההיכל קדש, והוא קדוש. והתורה נִתנה בשלש קדושות, בשלש מעלות, בימים שלשה. שכינה בשלש - לוחות וארון והיכל. והכל בספר תורה תליא! ואיהו תליא במזל!? וכתיב \"ומאותות השמים אל תחתו\" (ירמיהו י, ב)! מאן דאיהו בקדושות הללו להוי תליא במזלא?!",
+      "english": "Does everything indeed depend on mazal? We learned that a Torah scroll is holy, its case holy, and the sanctuary holy. It is written: “One called to the other and said: Holy, holy, holy”—there are three. Corresponding to them, the Torah scroll’s case is holy, the sanctuary is holy, and it is holy. The Torah was given with three sanctities, in three degrees, in three days. The Shechinah is in three: tablets, ark and sanctuary. Everything depends upon the Torah scroll—and it depends upon mazal? Yet it is written: “Do not be dismayed by the signs of heaven”! Should one possessing these sanctities depend upon mazal?"
+    },
+    {
+      "id": "p05",
+      "hebrew": "אלא הכי אוקימנא בספרא דצניעותא, האי חוטא יקירא קדישא דכל שערי דדיקנא תליין ביה אתקרי מזל. מאי טעמא? משום דכל קדשי קודשין דקודשיא בהאי מזלא תליין. וספר תורה - אע\"ג דאיהו קדוש - לא חל עליה עשר קדושין עד דעייל להיכל. כיון דעייל להיכל - אתקרי קדוש בעשר קדושות. כגוונא דלעילא דלא אתקרי היכל אלא כד אתחברן עשר קדושות.",
+      "english": "Rather, we established it thus in Sifra diTzniuta: This precious, holy thread upon which all the beard’s hairs depend is called mazal. Why? Because all the holy of holies depend upon this mazal. Although a Torah scroll is holy, ten sanctities do not rest upon it until it enters the sanctuary. Once it enters the sanctuary, it is called holy with ten sanctities, like above, where it is not called a sanctuary until ten sanctities unite."
+    },
+    {
+      "id": "p06",
+      "hebrew": "ותאנא: \"הכל תלוי במזל\" - דאיהו האי חוטא יקירא קדישא - דכל שערין תליין ביה. אמאי אקרי \"מזל\"? משום דמניה תליין מזלי, ומזלי מניה עלאין ותתאין. ובגין כך איהי תלייא. וביה תליין כל מלי דעלמא עלאין ותתאין. ואפילו \"ספר תורה שבהיכל\" דמתעטר בעשר קדושות - לא נפיק מכלליה עם שאר קדושין. וכלהו תליין בהאי!",
+      "english": "It was taught: “Everything depends on mazal,” namely this precious, holy thread upon which all the hairs depend. Why is it called mazal? Because flows hang from it and flow from it, upper and lower. Therefore it depends upon it. All matters in the world, upper and lower, depend upon it. Even “the Torah scroll in the sanctuary,” crowned with ten sanctities, does not leave the general rule with the other sanctities. They all depend upon this!"
+    },
+    {
+      "id": "p07",
+      "hebrew": "ומאן דחמי להאי תקונא - אתכבשן חוביהון מקמיה ומתכפיין. הדא הוא דכתיב \"יכבוש עונותינו\".",
+      "english": "Before one who beholds this rectification, sins are subdued and brought low. This is what is written: “He will subdue our iniquities.”"
+    },
+    {
+      "id": "p08",
+      "hebrew": "אמר ליה ר' שמעון: \"בריך ברי לקודשא דקדישין עתיק מכלא!\"",
+      "english": "Rabbi Shimon said to him: “My son, be blessed to the Holy of holies, more ancient than all!”"
+    }
+  ],
+  "editorialNotes": [
+    "English is newly translated from the actually preserved Wikisource Aramaic/Hebrew. Its wording sometimes differs from the vocalized 2013 Sefaria version used only as a research locator; the present primary wording follows Wikisource.",
+    "The source’s symbolic bodily, sexual and physiological images remain the source’s historical religious account. They are not independently verified modern anatomy or health guidance.",
+    "Aramaic/Hebrew: Wikisource contributors, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Source passages selected and segmented; HTML and reference-callout markup removed; numeric source glosses, where present, retained. English newly translated by the Shaar Hayichud study project and shared under CC BY-SA 4.0. No contributor endorsement is implied."
+  ],
+  "limitations": [
+    "The source itself distinguishes its sacred flowing-thread meaning of mazal from the feared signs of heaven raised in the objection. It should not be reduced to ordinary astrological fatalism.",
+    "The point-of-Chochmah/room-of-Binah interpretation is the manuscript’s Chassidic application; these exact terms do not appear in this selected original unit."
+  ],
+  "witnessLabel": "Read the owning Wikisource folio",
+  "publicationAttribution": "Aramaic/Hebrew: Wikisource contributors, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Source passages selected and segmented; HTML and reference-callout markup removed; numeric source glosses, where present, retained. English newly translated by the Shaar Hayichud study project and shared under CC BY-SA 4.0. No contributor endorsement is implied."
+}

@@ -1,0 +1,52 @@
+{
+  "id": "walters2025-scripture-ps69-parched-throat",
+  "aliases": [],
+  "title": "The cry from deep waters and the parched throat",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "תהילים",
+  "workEnglish": "Psalms",
+  "locatorHebrew": "תהילים ס״ט:א׳-ה׳",
+  "locatorEnglish": "Psalms 69:1-5",
+  "url": "https://www.sefaria.org/Psalms.69.1-5?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Psalm 69:1–5, the superscription and complete opening complaint of drowning, weary calling and wrongful enmity. The next verse begins a confession and further petition; the whole psalm is not claimed here.",
+  "relation": "Manuscript paragraph 1571 uses my voice was dry in a discussion of vocal qualities. Verse 4 actually says my throat is parched, within the psalmist’s exhausted cry for rescue.",
+  "paragraphs": [
+    {
+      "id": "v01",
+      "hebrew": "לַמְנַצֵּ֬חַ ׀ עַֽל־שׁוֹשַׁנִּ֬ים לְדָוִֽד׃",
+      "english": "For the leader; on Shoshannim. Of David."
+    },
+    {
+      "id": "v02",
+      "hebrew": "הוֹשִׁיעֵ֥נִי אֱלֹהִ֑ים כִּ֤י בָ֖אוּ מַ֣יִם עַד־נָֽפֶשׁ׃",
+      "english": "Save me, God, for the waters have reached my very life."
+    },
+    {
+      "id": "v03",
+      "hebrew": "טָבַ֤עְתִּי ׀ בִּיוֵ֣ן מְ֭צוּלָה וְאֵ֣ין מׇעֳמָ֑ד בָּ֥אתִי בְמַעֲמַקֵּי־מַ֝֗יִם וְשִׁבֹּ֥לֶת שְׁטָפָֽתְנִי׃",
+      "english": "I have sunk into deep mire where there is no footing. I have entered deep waters, and the current has swept over me."
+    },
+    {
+      "id": "v04",
+      "hebrew": "יָגַ֣עְתִּי בְקׇרְאִי֮ נִחַ֢ר גְּר֫וֹנִ֥י כָּל֥וּ עֵינַ֑י מְ֝יַחֵ֗ל לֵאלֹהָֽי׃",
+      "english": "I am weary with calling; my throat is parched. My eyes fail as I wait for my God."
+    },
+    {
+      "id": "v05",
+      "hebrew": "רַבּ֤וּ ׀ מִשַּׂעֲר֣וֹת רֹאשִׁי֮ שֹׂנְאַ֢י חִ֫נָּ֥ם עָצְמ֣וּ מַ֭צְמִיתַי אֹיְבַ֣י שֶׁ֑קֶר אֲשֶׁ֥ר לֹֽא־גָ֝זַ֗לְתִּי אָ֣ז אָשִֽׁיב׃",
+      "english": "Those who hate me without cause are more numerous than the hairs of my head. Mighty are those who would destroy me, my enemies through falsehood. Must I now restore what I did not steal?"
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced.",
+    "Shoshannim is retained as the superscription’s musical designation."
+  ],
+  "limitations": [
+    "The psalm does not explain dryness through a physical element of fire, classify voices by fire/water, or identify a particular vocal style as most popular or rare. Those are the manuscript’s explanatory additions."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

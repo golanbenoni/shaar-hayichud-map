@@ -1,0 +1,59 @@
+{
+  "id": "walters2025-scripture-isa9-lmarbeh-closed-mem",
+  "aliases": [],
+  "title": "Unending government and peace: the spelling of leMarbeh",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "ישעיהו",
+  "workEnglish": "Isaiah",
+  "locatorHebrew": "ישעיהו ט׳:א׳-ו׳",
+  "locatorEnglish": "Isaiah 9:1-6",
+  "url": "https://www.sefaria.org/Isaiah.9.1-6?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Isaiah 9:1–6 in Hebrew numbering, the whole light-and-liberation oracle ending in justice, peace and the zeal of the LORD.",
+  "relation": "Manuscript paragraphs 1890 and 1899 invoke the closed mem within leMarbeh haMisrah. This oracle supplies the exact written form in its royal-peace context.",
+  "paragraphs": [
+    {
+      "id": "v01",
+      "hebrew": "הָעָם֙ הַהֹלְכִ֣ים בַּחֹ֔שֶׁךְ רָא֖וּ א֣וֹר גָּד֑וֹל יֹֽשְׁבֵי֙ בְּאֶ֣רֶץ צַלְמָ֔וֶת א֖וֹר נָגַ֥הּ עֲלֵיהֶֽם׃",
+      "english": "The people walking in darkness saw a great light; upon those dwelling in a land of deep darkness, light shone."
+    },
+    {
+      "id": "v02",
+      "hebrew": "הִרְבִּ֣יתָ הַגּ֔וֹי (לא) [ל֖וֹ] הִגְדַּ֣לְתָּ הַשִּׂמְחָ֑ה שָׂמְח֤וּ לְפָנֶ֙יךָ֙ כְּשִׂמְחַ֣ת בַּקָּצִ֔יר כַּאֲשֶׁ֥ר יָגִ֖ילוּ בְּחַלְּקָ֥ם שָׁלָֽל׃",
+      "english": "You multiplied the nation and increased its joy. They rejoiced before You like the joy at harvest, as people exult when dividing spoil."
+    },
+    {
+      "id": "v03",
+      "hebrew": "כִּ֣י ׀ אֶת־עֹ֣ל סֻבֳּל֗וֹ וְאֵת֙ מַטֵּ֣ה שִׁכְמ֔וֹ שֵׁ֖בֶט הַנֹּגֵ֣שׂ בּ֑וֹ הַחִתֹּ֖תָ כְּי֥וֹם מִדְיָֽן׃",
+      "english": "For the yoke of its burden, the staff upon its shoulder and the rod of its oppressor You shattered, as on the day of Midian."
+    },
+    {
+      "id": "v04",
+      "hebrew": "כִּ֤י כׇל־סְאוֹן֙ סֹאֵ֣ן בְּרַ֔עַשׁ וְשִׂמְלָ֖ה מְגוֹלָלָ֣ה בְדָמִ֑ים וְהָיְתָ֥ה לִשְׂרֵפָ֖ה מַאֲכֹ֥לֶת אֵֽשׁ׃",
+      "english": "For every boot that tramples noisily and every garment rolled in blood shall be for burning, fuel for fire."
+    },
+    {
+      "id": "v05",
+      "hebrew": "כִּֽי־יֶ֣לֶד יֻלַּד־לָ֗נוּ בֵּ֚ן נִתַּן־לָ֔נוּ וַתְּהִ֥י הַמִּשְׂרָ֖ה עַל־שִׁכְמ֑וֹ וַיִּקְרָ֨א שְׁמ֜וֹ פֶּ֠לֶא יוֹעֵץ֙ אֵ֣ל גִּבּ֔וֹר אֲבִי־עַ֖ד שַׂר־שָׁלֽוֹם׃",
+      "english": "For a child has been born to us, a son has been given to us, and government is upon his shoulder; and he called his name Pele-yoetz, El-gibbor, Avi-ad, Sar-shalom."
+    },
+    {
+      "id": "v06",
+      "hebrew": "(לם רבה) [לְמַרְבֵּ֨ה] הַמִּשְׂרָ֜ה וּלְשָׁל֣וֹם אֵֽין־קֵ֗ץ עַל־כִּסֵּ֤א דָוִד֙ וְעַל־מַמְלַכְתּ֔וֹ לְהָכִ֤ין אֹתָהּ֙ וּֽלְסַעֲדָ֔הּ בְּמִשְׁפָּ֖ט וּבִצְדָקָ֑ה מֵֽעַתָּה֙ וְעַד־עוֹלָ֔ם קִנְאַ֛ת יְהֹוָ֥ה צְבָא֖וֹת תַּעֲשֶׂה־זֹּֽאת׃ {פ}",
+      "english": "For the increase of government and for peace without end, upon David’s throne and over his kingdom, to establish it and uphold it through justice and righteousness from now and forever—the zeal of the LORD of hosts shall do this."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced.",
+    "The digital witness preserves the written form לם רבה alongside the read form לְמַרְבֵּה in verse 6. This is the closed mem discussed in the manuscript.",
+    "The four titles in verse 5 are transliterated to avoid silently deciding their grammatical assignment. Their lexical senses are wondrous counselor, mighty God, father of perpetuity, prince of peace. The identities and syntax are subjects of interpretation.",
+    "Verse 2’s English follows the read form lo, to it, rather than the written lo, not; both Hebrew forms remain visible."
+  ],
+  "limitations": [
+    "The oracle does not itself equate the closed mem with a closed utterance, a womb or a particular partzuf. Those are later interpretive uses."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

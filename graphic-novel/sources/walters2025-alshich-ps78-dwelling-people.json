@@ -1,0 +1,43 @@
+{
+  "id": "walters2025-alshich-ps78-dwelling-people",
+  "aliases": [],
+  "title": "Alshich: the divine dwelling is in worthy people",
+  "author": "classical",
+  "authorName": "Rabbi Moshe Alshich",
+  "workHebrew": "אלשיך על תהלים",
+  "workEnglish": "Alshich on Psalms",
+  "locatorHebrew": "תהלים עח, נח–ס, הפירוש בשלמותו",
+  "locatorEnglish": "Psalms 78:58–60, entire owning commentary passage; transcluded at verse 60",
+  "url": "https://he.wikisource.org/wiki/אלשיך_על_תהלים_עח_נח",
+  "status": "Contributor digital transcription; containing host page marked unchecked. No printed-edition collation claimed.",
+  "scope": "All three explanations in the owning commentary unit for verses 58–60, including the sanctuary-among-people argument, the alternative spared-Israel argument and the distinction between the lower and upper Tabernacles.",
+  "relation": "Manuscript paragraph 1082 invokes the interpretation not within it but within them. Alshich explicitly gives that reading, with the condition that the people are whole and worthy. This is an identified later classical homiletic parallel, not proof of the manuscript’s attribution of this specific wording to the sages.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "(נח - ס) \"ויכעיסוהו בבמותם\" כו'. תחלה הכעיסוהו \"בבמותם\"להקריב בם לשמים אחר איסור הבמות בזמן משכן שילה, ומזה נמשכו כי \"בפסיליהם יקניאוהו\"עשו שיהיה מקנא במה שהמה הבל. אז \"שמע אלקים\"היא שכינה השורה במשכן שילה \"ויתעבר וימאס מאד בישראל\"ועל כן \"ויטוש משכן שילה\"להיות שורה שם. ואם יאמר איש האם יאבד משכנו מפני השוטים כי אם מאס בישראל שחטאו, משכנו מה חטא להחריבו, לזה אומר אל יעלה על רוחך כי הוא יתברך מכין מושבו בבית או באהל כי אם \"באדם\" כי היכל ה' המה. וזה מאמרו יתב' באומרו ועשו לי מקדש ושכנתי בתוכם (שמות כה ח) כי בתוכו לא נאמר אלא בתוכם, כי לא באהל ובמשכן עושה ית' מושב לו, כי אם באנשים אם שלמים וראויים המה, אך אם יעברו רצונו יטוש בית מקדשו כי גם בעשותם רצונו לא מהמשכן עושה מושב כי אם מהאדם. וזהו אומרו \"ויטוש משכן שלו\"תדע למה הלא הוא כי \"אהל שכן באדם\"הוא ולא בעצים ובאבנים:",
+      "english": "(Verses 58–60.) They angered Him with their high places, and so forth. First they angered Him with their high places, sacrificing there to Heaven after the high places had been prohibited in the time of the Tabernacle at Shiloh. From this they were drawn onward, for with their graven images they made Him jealous: they made Him jealous through things that are vanity. Then God heard—the Divine Presence dwelling in the Tabernacle at Shiloh—and became enraged and greatly rejected Israel. Therefore He abandoned the Tabernacle at Shiloh, ceasing to dwell there. Someone might ask: Would He destroy His dwelling because of fools? If He rejected Israel, who sinned, what sin had His dwelling committed that He should destroy it? The answer says: Do not imagine that He prepares His dwelling in a house or tent, but rather in a human being, for they are the temple of the LORD. This is His saying, Let them make Me a sanctuary, and I shall dwell among them: it does not say within it, but among them. He does not make His dwelling in a tent or Tabernacle, but in people, if they are whole and worthy. If they transgress His will, however, He will abandon His sanctuary, for even when they perform His will He makes His dwelling not from the Tabernacle, but from the human being. This is He abandoned the Tabernacle of Shiloh. Know why: because it is a tent He established among humanity, not among wood and stones."
+    },
+    {
+      "id": "p02",
+      "hebrew": "[נט - ס] או יאמר כי על שוימאס מאד בישראל היה מקום לעשות כליה ח\"ו לולא שהטיל כעסו במשכן כי \"ויטוש משכן שילו\", והטעם הוא כי ישראל חשובים לפניו יתברך מהמשכן, כי אם \"אהל שכן\"היה \"באדם\"שהוא בעבור האדם, ועל כן טוב הוא כי המשכן יכפר בעד עמו בל יכלו:",
+      "english": "(Verses 59–60.) Alternatively, because He greatly rejected Israel, there would have been grounds to bring about annihilation, Heaven forbid, had He not cast His anger upon the Tabernacle: He abandoned the Tabernacle at Shiloh. The reason is that Israel is more precious before Him than the Tabernacle, for if He established a tent among humanity, it was for the sake of humanity. It is therefore better that the Tabernacle atone on behalf of His people, so that they not be annihilated."
+    },
+    {
+      "id": "p03",
+      "hebrew": "[ס] והנה במדבר רבה (יב יב) אמרו רז\"ל כי כאשר הוקם משכן למטה הקים הקב\"ה משכן למעלה הוא משכן הנער. ובזה יאמר \"ויטש משכן שילו\"לא המשכן המכוון נגדו למעלה הרוחני של מטטרון כי אם \"אהל שכן באדם\"שהוא של מטה:",
+      "english": "(Verse 60.) In Numbers Rabbah 12:12, the sages said that when the Tabernacle below was erected, the Holy One, blessed be He, erected a Tabernacle above: the Tabernacle of the Youth. Accordingly, He abandoned the Tabernacle at Shiloh does not mean its spiritually corresponding Tabernacle above, that of Metatron, but the tent He established among humanity, the one below."
+    }
+  ],
+  "editorialNotes": [
+    "The page at Psalm 78:60 transcludes the owning commentary page for verse 58. Both the pointer and the complete owning text are preserved, so the explanation is not cut off at a later verse label.",
+    "Wikitext verse-highlighting templates become quotation marks; authorial wording and alternative readings are retained. The noinclude navigation template is excluded. English is newly translated here.",
+    "Hebrew: Hebrew Wikisource contributors, Alshich on Psalms 78:58–60, owning-page revision 1326954; CC BY-SA 4.0. New project English translation is shared under the same attribution and share-alike terms."
+  ],
+  "limitations": [
+    "The first explanation specifically concerns people who are whole and worthy, and explains sanctuary abandonment when they transgress. It is not an unconditional promise that every human action constitutes an appropriate divine dwelling.",
+    "The final paragraph expressly attributes the upper/lower Tabernacle teaching to Numbers Rabbah. That is a different claim from the within-them homily in the first paragraph; its sages attribution is not automatically transferred to that earlier sentence."
+  ],
+  "witnessLabel": "Read the attributed owning Hebrew commentary",
+  "publicationAttribution": "Hebrew: Hebrew Wikisource contributors, Alshich on Psalms 78:58–60, owning-page revision 1326954; CC BY-SA 4.0. New project English translation is shared under the same attribution and share-alike terms."
+}

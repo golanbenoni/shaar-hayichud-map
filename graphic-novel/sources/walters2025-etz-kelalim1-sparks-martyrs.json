@@ -1,0 +1,38 @@
+{
+  "id": "walters2025-etz-kelalim1-sparks-martyrs",
+  "aliases": [],
+  "title": "Fallen sparks, arousal from below and the ten martyrs",
+  "author": "vital",
+  "authorName": "Rabbi Chaim Vital, transmitting teachings of Rabbi Isaac Luria",
+  "workHebrew": "עץ חיים",
+  "workEnglish": "Etz Chaim",
+  "locatorHebrew": "שער הכללים, פרק א, מניצוצות הכלים עד בונה עולמות ומחריבן",
+  "locatorEnglish": "Gate of General Principles, chapter 1, complete fallen-sparks/martyrs explanation",
+  "url": "https://he.wikisource.org/wiki/עץ_חיים/שער_הכללים/א",
+  "status": "Actual owning digital text checked; no printed-edition collation claimed.",
+  "scope": "The complete two-paragraph local explanation from the definition of the kings’ breaking and retained sparks through prayer/departing souls, the ten martyrs, Abba and Imma, Rabbi Akiva’s thus-it-arose-in-thought formula and the worlds-building conclusion. The preceding paragraphs describe the individual vessels’ breaking; the next begins a separate return to why Chochmah and Binah also required repair.",
+  "relation": "Provides an actual explicit Etz Chaim account linking the ten martyrs, Abba and Imma and the Rabbi Akiva formula, relevant to manuscript paragraph 1085. It is kept separate from Menachot 29b’s narrative and the manuscript’s additional analogy of healthy-body self-disregard.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "ופירוש מה שאמרנו שנשברו המלכים - פירושו כי האורות נסתלקו למעלה למקומן ועם כל זה עדיין נשארו קצת ניצוצי קדושה בכלים, ונפלו באלו \"מאנין תבירי\" למטה, ומהם נתהוו שורש הקליפות. ואע\"פ שנתברר האוכל מהפסולת ועלה למעלה -- עם כל זה עדיין ניצוצי הקדושה נשארו בתוכם. וזהו מה שנשאר לנו לתקן ע\"י תפלה ומעשים טובים. וכן על ידי נשמות הצדיקים כשהם נפטרים מעוה\"ז - עוברים בעולם העשיה ומעלין מהם(?) ניצוצי קדושה שבקליפה ליצירה. וכן על דרך זה בעלותם מיצירה לבריאה, ומבריאה לאצילות. ומחזירין האור הגדול למקומם. וזהו סוד \"מיין נוקבין\".",
+      "english": "The meaning of our statement that the kings broke is that the lights withdrew upward to their places. Nevertheless, some sparks of holiness remained within the vessels and fell below within these “broken vessels”; from them the roots of the kelipot came into being. Although the food was separated from the refuse and rose above, sparks of holiness still remained within them. This is what remains for us to repair through prayer and good deeds. Likewise, when the souls of the righteous depart this world, they pass through Asiyah and raise from them (?) sparks of holiness within kelipah to Yetzirah. The same occurs in their ascent from Yetzirah to Beriah and from Beriah to Atzilut, restoring the great light to its place. This is the mystery of “female waters,” mayin nukvin."
+    },
+    {
+      "id": "p02",
+      "hebrew": "וזהו סוד עשרה הרוגי מלוכה שהיו בזמן החרבן. והעונות גרמו שאז גברה הקליפה ולא היה כח להעלות מיין נוקבין (שהם הניצוצין ההם). והיה העולם שמם ומתמוטט. לכן מסרו גופם למלכות והיו מיין נוקבין למלכות. ונפשותם העלו למיין נוקבין לאבא ואמא אותן הניצוצין שבתוך הקליפה. וזהו סוד \"כך עלה במחשבה לפני\" הנזכר אצל רבי עקיבא. וזהו סוד גם כן סבת המלכים שמלכו ומתו. וזהו סוד \"בונה עולמות ומחריבן\" (בראשית רבה ג, ז).",
+      "english": "This is the mystery of the ten martyrs of royal persecution who were at the time of the Destruction. Sins caused kelipah then to grow strong, and there was no power to raise female waters, those sparks. The world was desolate and tottering. They therefore surrendered their bodies to the kingdom and became female waters for Malchut. Their souls raised those sparks within kelipah as female waters to Abba and Imma. This is the mystery of “Thus it arose in thought before Me,” said concerning Rabbi Akiva. This is also the mystery of the cause of the kings who reigned and died, and of “He builds worlds and destroys them.”"
+    }
+  ],
+  "editorialNotes": [
+    "Original-language text: Hebrew Wikisource contributors, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), from the linked owning source page. Complete local argument selected and segmented; display markup and whitespace normalized, original wording and variants retained. English: new Shaar Hayichud study-project translation, shared under CC BY-SA 4.0. No contributor endorsement is implied.",
+    "The original verse locators and any transmitted textual uncertainty remain part of the source witness; they are not silently corrected into a critical edition."
+  ],
+  "limitations": [
+    "The source presents a religious explanation of past martyrdom and a sefirotic account of sparks and arousal from below. Its chronology and causal interpretation remain attributed to this text.",
+    "This does not equate every physical death or illness with such an interpretation, or establish the manuscript’s added body-awareness analogy as the literal wording of Etz Chaim.",
+    "The actual owning Hebrew places (?) after מהם, from them. That uncertainty is retained in both languages rather than guessed away."
+  ],
+  "witnessLabel": "Read the owning original-language source page",
+  "publicationAttribution": "Original-language text: Hebrew Wikisource contributors, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), from the linked owning source page. Complete local argument selected and segmented; display markup and whitespace normalized, original wording and variants retained. English: new Shaar Hayichud study-project translation, shared under CC BY-SA 4.0. No contributor endorsement is implied."
+}

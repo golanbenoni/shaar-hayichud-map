@@ -1,0 +1,30 @@
+{
+  "id": "walters-deuteronomy-6-4",
+  "aliases": [],
+  "title": "Deuteronomy 6:4",
+  "author": "classical",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "דברים",
+  "workEnglish": "Hebrew Bible",
+  "locatorHebrew": "Deuteronomy 6:4",
+  "locatorEnglish": "Deuteronomy 6:4",
+  "url": "https://www.sefaria.org/Deuteronomy_6:4",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The complete cited verse Deuteronomy 6:4; no surrounding commentary is represented as biblical text.",
+  "relation": "Earlier prerelease commentary context: supplies the biblical wording cited or invoked in the earlier prerelease Walters commentary.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "שְׁמַ֖ע יִשְׂרָאֵ֑ל יְהֹוָ֥ה אֱלֹהֵ֖ינוּ יְהֹוָ֥ה ׀ אֶחָֽד׃",
+      "english": "Hear, Israel: Havayah is our God; Havayah is One."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "The complete cited verse or verse pair is given. The earlier prerelease commentary’s conceptual application is an interpretation, not part of the biblical wording."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

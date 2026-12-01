@@ -1,0 +1,56 @@
+{
+  "id": "walters2025-scripture-ps126-dreamers-return",
+  "aliases": [],
+  "title": "Psalm 126: like dreamers at the return to Zion",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "תהילים",
+  "workEnglish": "Psalms",
+  "locatorHebrew": "תהילים קכ״ו",
+  "locatorEnglish": "Psalms 126",
+  "url": "https://www.sefaria.org/Psalms.126?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "All six verses of Psalm 126.",
+  "relation": "Manuscript paragraph 1740 uses we were like dreamers to explain exile as confused sleep. The psalm’s immediate scene is the astonishment and joy of restoration, followed by prayer for renewed restoration.",
+  "paragraphs": [
+    {
+      "id": "v01",
+      "hebrew": "שִׁ֗יר הַֽמַּ֫עֲל֥וֹת בְּשׁ֣וּב יְ֭הֹוָה אֶת־שִׁיבַ֣ת צִיּ֑וֹן הָ֝יִ֗ינוּ כְּחֹלְמִֽים׃",
+      "english": "A song of ascents. When the LORD restored Zion’s fortunes, we were like dreamers."
+    },
+    {
+      "id": "v02",
+      "hebrew": "אָ֤ז יִמָּלֵ֪א שְׂח֡וֹק פִּינוּ֮ וּלְשׁוֹנֵ֢נוּ רִ֫נָּ֥ה אָ֭ז יֹאמְר֣וּ בַגּוֹיִ֑ם הִגְדִּ֥יל יְ֝הֹוָ֗ה לַעֲשׂ֥וֹת עִם־אֵֽלֶּה׃",
+      "english": "Then our mouth was filled with laughter and our tongue with joyful song. Then they said among the nations: The LORD has done great things for these people."
+    },
+    {
+      "id": "v03",
+      "hebrew": "הִגְדִּ֣יל יְ֭הֹוָה לַעֲשׂ֥וֹת עִמָּ֗נוּ הָיִ֥ינוּ שְׂמֵחִֽים׃",
+      "english": "The LORD has done great things for us; we were joyful."
+    },
+    {
+      "id": "v04",
+      "hebrew": "שׁוּבָ֣ה יְ֭הֹוָה אֶת־[שְׁבִיתֵ֑נוּ] (שבותנו) כַּאֲפִיקִ֥ים בַּנֶּֽגֶב׃",
+      "english": "Restore our fortunes, LORD, like streams in the Negev."
+    },
+    {
+      "id": "v05",
+      "hebrew": "הַזֹּרְעִ֥ים בְּדִמְעָ֗ה בְּרִנָּ֥ה יִקְצֹֽרוּ׃",
+      "english": "Those who sow in tears shall reap in joyful song."
+    },
+    {
+      "id": "v06",
+      "hebrew": "הָ֘ל֤וֹךְ יֵלֵ֨ךְ ׀ וּבָכֹה֮ נֹשֵׂ֢א מֶשֶׁךְ־הַ֫זָּ֥רַע בֹּא־יָבֹ֥א בְרִנָּ֑ה נֹ֝שֵׂ֗א אֲלֻמֹּתָֽיו׃ {פ}",
+      "english": "He goes along weeping, carrying the seed to be sown; he shall surely return with joyful song, carrying his sheaves."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced."
+  ],
+  "limitations": [
+    "Reading the dream as the contradictions of exile is an interpretive use. The opening verse directly places the dreamlike experience at the restoration of Zion’s fortunes."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

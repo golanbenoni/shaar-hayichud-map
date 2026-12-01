@@ -1,0 +1,31 @@
+{
+  "id": "walters2025-hayom-yom-9-elul-personal-concern",
+  "aliases": [],
+  "title": "Personal concern and deeply engaged understanding",
+  "author": "chabad",
+  "authorName": "Rabbi Yosef Yitzchak Schneersohn, reporting his grandfather; compiled by Rabbi Menachem Mendel Schneerson",
+  "workHebrew": "היום יום",
+  "workEnglish": "Hayom Yom",
+  "locatorHebrew": "ט אלול, הפתגם היומי בשלמותו",
+  "locatorEnglish": "9 Elul, complete daily teaching",
+  "url": "https://www.chabad.org/dailystudy/hayomyom.asp?auto=video&tdate=9/2/2025",
+  "status": "Owning digital Hebrew text; no printed-edition collation claimed.",
+  "scope": "The entire daily teaching, from the grandfather’s reported statement through the conclusion that personal concern enables profound reasoning. Calendar study assignments, modern English translation, explanatory English footnote and host biography are outside this primary unit.",
+  "relation": "The new manuscript paragraph77 names Day to Day and links personal concern with understanding. This entry supplies that actual teaching. It discusses women’s legal arguments generally; it does not tell the manuscript’s particular chicken-ruling anecdote.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "אאזמו\"ר [אדוני אבי זקני מורי ורבי] אמר - ביחס להתבוננות בהעמקת הדעת בענין קשה ההשגה: אם הענין נוגע אזי מבינים ומשיגים בכי טוב, וראיה מן התורה בדיני נשים וכו' וטענותיהן שיכולות לטעון. ומדברים בזה תנאים ואמוראים והגאונים שכולם הם בעלי השכלה מופלגה, והתורה היא תורת אמת, והלא האשה אינה בערך לטעון טענות אלו. אבל האמת הוא, דכאשר הענין נוגע הנה גם חלושי הדעת ממציאים שכליים עמוקים.",
+      "english": "My revered grandfather said—concerning contemplation with deeply engaged daat on a subject difficult to grasp: When the matter concerns one personally, one understands and grasps it very well. The proof comes from the Torah, in the laws concerning women and so forth, and the arguments they can advance. Tannaim, Amoraim and Geonim discuss these matters; all possess exceptional intellectual ability, and the Torah is a Torah of truth. Yet the woman is not on a level to devise these arguments. But the truth is that when the matter concerns a person, even those of limited daat devise profound intellectual arguments."
+    }
+  ],
+  "editorialNotes": [
+    "The Hebrew is the complete owning digital daily entry. The square-bracketed expansion of the opening abbreviation is present in that digital witness. English is newly translated from the Hebrew; the host’s modern English is not reproduced.",
+    "The source is a reported teaching and retains its historical language about women and intellectual capacity. The manuscript’s specific chicken narrative is not in this entry."
+  ],
+  "limitations": [
+    "The entry does not give a Talmud tractate or tell a story about a poor woman, a chicken, or a rabbi’s kashrut ruling. Those narrative particulars remain separately unverified.",
+    "Digital date metadata identifies 9 Elul. The original printed volume and underlying reported discourse have not been collated."
+  ],
+  "witnessLabel": "Read the owning Hebrew daily entry"
+}

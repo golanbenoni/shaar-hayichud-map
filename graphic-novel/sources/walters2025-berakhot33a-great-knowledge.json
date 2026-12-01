@@ -1,0 +1,64 @@
+{
+  "id": "walters2025-berakhot33a-great-knowledge",
+  "aliases": [],
+  "title": "Knowledge between Divine names, and the objection from vengeance",
+  "author": "classical",
+  "authorName": "Sages of the Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, ברכות",
+  "workEnglish": "Babylonian Talmud, Berakhot",
+  "locatorHebrew": "33a:18–23",
+  "locatorEnglish": "33a:18–23",
+  "url": "https://www.sefaria.org.il/Berakhot.33a",
+  "status": "Digital primary text; printed scan not collated.",
+  "scope": "The whole knowledge/Temple sequence, including the severe no-compassion saying, the knowledge/Temple comparison, the objection from vengeance and the complete contextual answer. The following unit returns to the Mishnah’s liturgical placement of Havdalah.",
+  "relation": "Supplies the actual great-is-knowledge formula in Walters 2025 P1488.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "א\"ר אמי גדולה דעה שנתנה בתחלת ברכה של חול",
+      "english": "Rabbi Ami said: Great is knowledge, for it was placed at the beginning of the weekday blessings.",
+      "primaryLocator": "Berakhot.33a:18"
+    },
+    {
+      "id": "p02",
+      "hebrew": "וא\"ר אמי גדולה דעה שנתנה בין שתי אותיות שנאמר (שמואל א ב, ג) כי אל דעות ה' וכל מי שאין בו דעה אסור לרחם עליו שנאמר (ישעיהו כז, יא) כי לא עם בינות הוא על כן לא ירחמנו עושהו",
+      "english": "Rabbi Ami also said: Great is knowledge, for it was placed between two Divine names, as it is said, “For a God of knowledge is Havayah.” And anyone who has no knowledge—it is forbidden to have compassion on him, as it is said, “For it is not a people of understanding; therefore its Maker will not have compassion on it.”",
+      "primaryLocator": "Berakhot.33a:19"
+    },
+    {
+      "id": "p03",
+      "hebrew": "אמר רבי אלעזר גדול מקדש שנתן בין ב' אותיות שנאמר (שמות טו, יז) פעלת ה' מקדש ה'",
+      "english": "Rabbi Elazar said: Great is the Temple, for it was placed between two Divine names, as it is said, “You have made, Havayah, a sanctuary, my Lord.”",
+      "primaryLocator": "Berakhot.33a:20"
+    },
+    {
+      "id": "p04",
+      "hebrew": "וא\"ר אלעזר כל אדם שיש בו דעה כאילו נבנה בית המקדש בימיו דעה נתנה בין שתי אותיות מקדש נתן בין שתי אותיות",
+      "english": "Rabbi Elazar also said: Anyone who has knowledge is as though the Temple were built in his days. Knowledge was placed between two Divine names, and the Temple was placed between two Divine names.",
+      "primaryLocator": "Berakhot.33a:21"
+    },
+    {
+      "id": "p05",
+      "hebrew": "מתקיף לה רב אחא קרחינאה אלא מעתה גדולה נקמה שנתנה בין שתי אותיות שנאמר (תהלים צד, א) אל נקמות ה'",
+      "english": "Rav Acha Karchina objected: If so, vengeance too must be great, for it was placed between two Divine names, as it is said, “God of vengeance, Havayah!”",
+      "primaryLocator": "Berakhot.33a:22"
+    },
+    {
+      "id": "p06",
+      "hebrew": "אמר ליה אין במילתה מיהא גדולה היא והיינו דאמר עולא שתי נקמות הללו למה אחת לטובה ואחת לרעה לטובה דכתיב (דברים לג, ב) הופיע מהר פארן לרעה דכתיב אל נקמות ה' אל נקמות הופיע:",
+      "english": "He told him: Yes; in its proper circumstance, it is indeed great. This is what Ulla said: Why are these two expressions of vengeance written? One for good and one for evil. For good, as it is written, “He shone forth from Mount Paran”; for evil, as it is written, “God of vengeance, Havayah; God of vengeance, shine forth.”",
+      "primaryLocator": "Berakhot.33a:23"
+    }
+  ],
+  "editorialNotes": [
+    "The English is newly translated for this project from the preserved primary Hebrew/Aramaic. No modern English translation was copied.",
+    "The supplied manuscript remains unchanged; this separately attributed discussion preserves its own source boundaries.",
+    "Hebrew/Aramaic: Wikisource Talmud Bavli contributors, via Sefaria, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. New English adaptation: Shaar Hayichud study project, also CC BY-SA 4.0. Changes: source passages selected and segmented; markup removed; new English translation and separately labelled editorial explanations added. No endorsement by Wikisource, Sefaria or their contributors is implied."
+  ],
+  "limitations": [
+    "This unit praises daat and makes a liturgical/scriptural comparison; it does not say that knowledge eliminates every form of ego, stress, illness or death.",
+    "The severe statement about compassion and the vengeance objection are source content retained in their actual argument. They are not broadened here into a practical instruction to withhold care or seek revenge.",
+    "The manuscript’s identification of Yaakov with the middle line and its medical causal claims are separate Chassidic and modern applications, not literal clauses of this source."
+  ],
+  "witnessLabel": "Read the preserved primary Hebrew/Aramaic digital witness"
+}

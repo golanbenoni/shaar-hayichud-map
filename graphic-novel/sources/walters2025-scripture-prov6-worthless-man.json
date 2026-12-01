@@ -1,0 +1,68 @@
+{
+  "id": "walters2025-scripture-prov6-worthless-man",
+  "aliases": [],
+  "title": "Adam beliyaal: the destructive person and seven hated acts",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "משלי",
+  "workEnglish": "Proverbs",
+  "locatorHebrew": "משלי ו׳:י״ב-י״ט",
+  "locatorEnglish": "Proverbs 6:12-19",
+  "url": "https://www.sefaria.org/Proverbs.6.12-19?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Proverbs 6:12–19, the complete worthless-person portrait and connected six/seven list, each ending at a Hebrew paragraph break.",
+  "relation": "Manuscript paragraph 2088 invokes adam beliyaal, a person without a yoke or a wicked man, for an opposing spiritual configuration. This primary passage supplies that exact phrase and defines its destructive conduct.",
+  "paragraphs": [
+    {
+      "id": "v12",
+      "hebrew": "אָדָ֣ם בְּ֭לִיַּעַל אִ֣ישׁ אָ֑וֶן ה֝וֹלֵ֗ךְ עִקְּשׁ֥וּת פֶּֽה׃",
+      "english": "A worthless person, a man of iniquity, goes about with a crooked mouth,"
+    },
+    {
+      "id": "v13",
+      "hebrew": "קֹרֵ֣ץ בְּ֭עֵינָו מֹלֵ֣ל בְּרַגְלָ֑ו מֹ֝רֶ֗ה בְּאֶצְבְּעֹתָֽיו׃",
+      "english": "Winking with his eyes, shuffling with his feet, pointing with his fingers."
+    },
+    {
+      "id": "v14",
+      "hebrew": "תַּ֥הְפֻּכ֨וֹת ׀ בְּלִבּ֗וֹ חֹרֵ֣שׁ רָ֣ע בְּכׇל־עֵ֑ת (מדנים) [מִדְיָנִ֥ים] יְשַׁלֵּֽחַ׃",
+      "english": "Perversity is in his heart; he devises evil continually and spreads quarrels."
+    },
+    {
+      "id": "v15",
+      "hebrew": "עַל־כֵּ֗ן פִּ֭תְאֹם יָב֣וֹא אֵיד֑וֹ פֶּ֥תַע יִ֝שָּׁבֵ֗ר וְאֵ֣ין מַרְפֵּֽא׃ {פ}",
+      "english": "Therefore his calamity shall come suddenly; in an instant he shall be broken, with no healing."
+    },
+    {
+      "id": "v16",
+      "hebrew": "שֶׁשׁ־הֵ֭נָּה שָׂנֵ֣א יְהֹוָ֑ה וְ֝שֶׁ֗בַע (תועבות) [תּוֹעֲבַ֥ת] נַפְשֽׁוֹ׃",
+      "english": "These six the LORD hates; seven are an abomination to Him:"
+    },
+    {
+      "id": "v17",
+      "hebrew": "עֵינַ֣יִם רָ֭מוֹת לְשׁ֣וֹן שָׁ֑קֶר וְ֝יָדַ֗יִם שֹׁפְכ֥וֹת דָּם־נָקִֽי׃",
+      "english": "Haughty eyes, a lying tongue, and hands that shed innocent blood;"
+    },
+    {
+      "id": "v18",
+      "hebrew": "לֵ֗ב חֹ֭רֵשׁ מַחְשְׁב֣וֹת אָ֑וֶן רַגְלַ֥יִם מְ֝מַהֲר֗וֹת לָר֥וּץ לָרָעָֽה׃",
+      "english": "A heart devising wicked plans, feet hastening to run toward evil;"
+    },
+    {
+      "id": "v19",
+      "hebrew": "יָפִ֣יחַ כְּ֭זָבִים עֵ֣ד שָׁ֑קֶר וּמְשַׁלֵּ֥חַ מְ֝דָנִ֗ים בֵּ֣ין אַחִֽים׃ {פ}",
+      "english": "A false witness who breathes lies, and one who spreads quarrels among brothers."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced.",
+    "Beliyaal can mean worthlessness or wickedness. Reading it as beli ol, without a yoke, is interpretive word division rather than an explicit etymology in these verses.",
+    "Related worthless-person language occurs elsewhere in the Bible. This is an identified complete primary use, not a claim that the manuscript uniquely points to this occurrence."
+  ],
+  "limitations": [
+    "The direct passage describes human conduct. A cosmic counterpart to Adam of holiness is the manuscript’s mystical application."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

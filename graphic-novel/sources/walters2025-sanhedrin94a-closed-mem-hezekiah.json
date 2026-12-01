@@ -1,0 +1,64 @@
+{
+  "id": "walters2025-sanhedrin94a-closed-mem-hezekiah",
+  "aliases": [],
+  "title": "The closed mem, Hezekiah and the unsung song",
+  "author": "classical",
+  "authorName": "Sages of the Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, סנהדרין",
+  "workEnglish": "Babylonian Talmud, Sanhedrin",
+  "locatorHebrew": "94a:4–9",
+  "locatorEnglish": "94a:4–9",
+  "url": "https://www.sefaria.org.il/Sanhedrin.94a",
+  "status": "Digital primary text; printed scan not collated.",
+  "scope": "The complete closed-mem/Hezekiah argument and its aftermath: intended Messiah, judgment’s objection, earth’s offered song, withheld disclosure and plunderers, the interposed Dumah/night exposition, and the explicit later return to Hezekiah’s unsung song with the Jethro parallel. The next lemma interprets Jethro’s rejoicing.",
+  "relation": "Provides an actual rabbinic closed-mem argument relevant to Walters 2025 P1890/P1899, without conflating it with the separate Zohar square-encompassment explanation.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "(ישעיהו ט, ו) למרבה המשרה ולשלום אין קץ וגו' א\"ר תנחום דרש בר קפרא בציפורי מפני מה כל מ\"ם שבאמצע תיבה פתוח וזה סתום ביקש הקב\"ה לעשות חזקיהו משיח וסנחריב גוג ומגוג",
+      "english": "“Of the increase of government and peace there will be no end,” and so forth. Rabbi Tanchum said: Bar Kappara expounded in Sepphoris: Why is every mem in the middle of a word open, while this one is closed? The Holy One, blessed be He, sought to make Hezekiah the Messiah and Sennacherib Gog and Magog.",
+      "primaryLocator": "Sanhedrin.94a:4"
+    },
+    {
+      "id": "p02",
+      "hebrew": "אמרה מדת הדין לפני הקב\"ה רבש\"ע ומה דוד מלך ישראל שאמר כמה שירות ותשבחות לפניך לא עשיתו משיח חזקיה שעשית לו כל הנסים הללו ולא אמר שירה לפניך תעשהו משיח לכך נסתתם",
+      "english": "The attribute of judgment said before the Holy One, blessed be He: “Master of the world! You did not make David, king of Israel, the Messiah, although he said so many songs and praises before You. Will You make Hezekiah the Messiah, when You performed all these miracles for him and he did not sing before You?” Therefore it was closed.",
+      "primaryLocator": "Sanhedrin.94a:5"
+    },
+    {
+      "id": "p03",
+      "hebrew": "מיד פתחה הארץ ואמרה לפניו רבש\"ע אני אומרת לפניך שירה תחת צדיק זה ועשהו משיח פתחה ואמרה שירה לפניו שנאמר (ישעיהו כד, טז) מכנף הארץ זמירות שמענו צבי לצדיק וגו'",
+      "english": "Immediately the earth opened and said before Him: “Master of the world, I will sing before You instead of this righteous man, and make him the Messiah.” It opened and sang before Him, as it is said, “From the wing of the earth we heard songs: Glory to the righteous,” and so forth.",
+      "primaryLocator": "Sanhedrin.94a:6"
+    },
+    {
+      "id": "p04",
+      "hebrew": "אמר שר העולם לפניו רבש\"ע צביונו עשה לצדיק זה יצאה בת קול ואמרה רזי לי רזי לי אמר נביא אוי לי אוי לי עד מתי יצאה בת קול ואמרה (ישעיהו כד, טז) בוגדים בגדו ובגד בוגדים בגדו ואמר רבא ואיתימא ר' יצחק עד דאתו בזוזי ובזוזי דבזוזי",
+      "english": "The prince of the world said before Him: “Fulfill the desire of this righteous man.” A heavenly voice went out and said: “My secret is Mine; My secret is Mine.” The prophet said, “Woe to me, woe to me! Until when?” A heavenly voice went out and said: “Traitors have betrayed, and with treachery traitors have betrayed.” Rava said, and some say Rabbi Yitzchak: Until plunderers come, and plunderers of plunderers.",
+      "primaryLocator": "Sanhedrin.94a:7"
+    },
+    {
+      "id": "p05",
+      "hebrew": "(ישעיהו כא, יא) משא דומה אלי קורא משעיר שומר מה מלילה שומר מה מליל וגו' א\"ר יוחנן אותו מלאך הממונה על הרוחות דומה שמו נתקבצו כל הרוחות אצל דומה אמרו לו שומר מה מלילה שומר מה מליל אמר שומר אתא בקר וגם לילה אם תבעיון בעיו שובו אתיו",
+      "english": "“The burden of Dumah: One calls to me from Seir, ‘Watchman, what of the night? Watchman, what of the night?’” Rabbi Yochanan said: The angel appointed over spirits is named Dumah. All the spirits gathered around Dumah and said, “Watchman, what of the night? Watchman, what of the night?” The watchman said, “Morning has come, and also night. If you would inquire, inquire; return, come.”",
+      "primaryLocator": "Sanhedrin.94a:8"
+    },
+    {
+      "id": "p06",
+      "hebrew": "תנא משום רבי פפייס גנאי הוא לחזקיה וסייעתו שלא אמרו שירה עד שפתחה הארץ ואמרה שירה שנא' מכנף הארץ זמירות שמענו צבי לצדיק וגו' כיוצא בדבר אתה אומר (שמות יח, י) ויאמר יתרו ברוך ה' אשר הציל אתכם תנא משום רבי פפייס גנאי הוא למשה וששים ריבוא שלא אמרו ברוך עד שבא יתרו ואמר ברוך ה'",
+      "english": "It was taught in Rabbi Pappias’s name: It is a reproach to Hezekiah and his company that they did not sing until the earth opened and sang, as it is said, “From the wing of the earth we heard songs: Glory to the righteous,” and so forth. Similarly, “Jethro said: Blessed is Havayah, who rescued you.” It was taught in Rabbi Pappias’s name: It is a reproach to Moses and the six hundred thousand that they did not say “Blessed” until Jethro came and said, “Blessed is Havayah.”",
+      "primaryLocator": "Sanhedrin.94a:9"
+    }
+  ],
+  "editorialNotes": [
+    "The English is newly translated for this project from the preserved primary Hebrew/Aramaic. No modern English translation was copied.",
+    "The supplied manuscript remains unchanged; this separately attributed discussion preserves its own source boundaries.",
+    "Hebrew/Aramaic: Wikisource Talmud Bavli contributors, via Sefaria, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. New English adaptation: Shaar Hayichud study project, also CC BY-SA 4.0. Changes: source passages selected and segmented; markup removed; new English translation and separately labelled editorial explanations added. No endorsement by Wikisource, Sefaria or their contributors is implied."
+  ],
+  "limitations": [
+    "The verse has an exceptional closed mem in the middle of lemarbeh. This Talmudic interpretation relates that closure to Hezekiah’s unrealized messianic prospect and failure to sing; it does not itself explain Binah’s encompassing light as square.",
+    "The manuscript explicitly attributes a formulation to the Zohar. This Talmudic parallel is separately attributed and does not by itself establish that exact Zohar quotation or its full later interpretation.",
+    "The passage includes the judgment objection and withheld-redemption answer. It is not abbreviated into a simple statement that Hezekiah definitively became Messiah."
+  ],
+  "witnessLabel": "Read the preserved primary Hebrew/Aramaic digital witness"
+}

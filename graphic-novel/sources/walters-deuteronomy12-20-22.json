@@ -1,0 +1,41 @@
+{
+  "id": "walters-deuteronomy12-20-22",
+  "aliases": [],
+  "title": "Deuteronomy 12:20–22",
+  "author": "classical",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "מקרא",
+  "workEnglish": "Hebrew Bible",
+  "locatorHebrew": "דברים יב, כ–כב",
+  "locatorEnglish": "Deuteronomy 12:20–22",
+  "url": "https://www.sefaria.org/Deuteronomy_12:20-22",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The complete immediate permission and qualification, verses 20–22, including “as I have commanded you.” The separately supplied Chullin teaching explains the oral-command inference; the verse alone does not spell it out.",
+  "relation": "Earlier prerelease commentary context: supplies the actual biblical wording quoted in the earlier prerelease Walters commentary, with the stated immediate context.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "כִּֽי־יַרְחִיב֩ יְהֹוָ֨ה אֱלֹהֶ֥יךָ אֶֽת־גְּבֻלְךָ֮ כַּאֲשֶׁ֣ר דִּבֶּר־לָךְ֒ וְאָמַרְתָּ֙ אֹכְלָ֣ה בָשָׂ֔ר כִּֽי־תְאַוֶּ֥ה נַפְשְׁךָ֖ לֶאֱכֹ֣ל בָּשָׂ֑ר בְּכׇל־אַוַּ֥ת נַפְשְׁךָ֖ תֹּאכַ֥ל בָּשָֽׂר׃",
+      "english": "When Havayah your God enlarges your territory as He promised you, and you say, “I will eat meat,” because you desire to eat meat, you may eat meat according to all your desire."
+    },
+    {
+      "id": "p02",
+      "hebrew": "כִּֽי־יִרְחַ֨ק מִמְּךָ֜ הַמָּק֗וֹם אֲשֶׁ֨ר יִבְחַ֜ר יְהֹוָ֣ה אֱלֹהֶ֘יךָ֮ לָשׂ֣וּם שְׁמ֣וֹ שָׁם֒ וְזָבַחְתָּ֞ מִבְּקָרְךָ֣ וּמִצֹּֽאנְךָ֗ אֲשֶׁ֨ר נָתַ֤ן יְהֹוָה֙ לְךָ֔ כַּאֲשֶׁ֖ר צִוִּיתִ֑ךָ וְאָֽכַלְתָּ֙ בִּשְׁעָרֶ֔יךָ בְּכֹ֖ל אַוַּ֥ת נַפְשֶֽׁךָ׃",
+      "english": "If the place that Havayah your God chooses to set His name there is far from you, you may slaughter from your cattle and flock that Havayah has given you, as I have commanded you, and eat within your gates according to all your desire."
+    },
+    {
+      "id": "p03",
+      "hebrew": "אַ֗ךְ כַּאֲשֶׁ֨ר יֵאָכֵ֤ל אֶֽת־הַצְּבִי֙ וְאֶת־הָ֣אַיָּ֔ל כֵּ֖ן תֹּאכְלֶ֑נּוּ הַטָּמֵא֙ וְהַטָּה֔וֹר יַחְדָּ֖ו יֹאכְלֶֽנּוּ׃",
+      "english": "Only, as the gazelle and the deer are eaten, so shall you eat it; the ritually impure and the pure may eat it together."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "No further mystical, historical or medical assertion in the earlier prerelease commentary is treated as part of the quoted biblical wording.",
+    "The subsequent prohibition on eating blood, Deuteronomy 12:23–25, lies outside this selected 20–22 permission unit. The discussion does not claim to reproduce every surrounding dietary qualification."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

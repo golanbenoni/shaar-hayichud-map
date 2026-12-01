@@ -1,0 +1,62 @@
+{
+  "id": "walters2025-scripture-isa58-unfailing-waters",
+  "aliases": [],
+  "title": "An unfailing spring in the prophet’s account of true fasting",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "ישעיהו",
+  "workEnglish": "Isaiah",
+  "locatorHebrew": "ישעיהו נ״ח:ו׳-י״ב",
+  "locatorEnglish": "Isaiah 58:6-12",
+  "url": "https://www.sefaria.org/Isaiah.58.6-12?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Isaiah 58:6–12, the complete positive account of the chosen fast and its promised restoration, before the next section turns to Sabbath conduct.",
+  "relation": "Manuscript paragraphs 1427–1428 and 1431 use waters that betray or do not betray as an image of interruption and enduring truth. Verse 11 supplies the unfailing-water phrase within the prophet’s ethical answer about the fast God chooses.",
+  "paragraphs": [
+    {
+      "id": "v06",
+      "hebrew": "הֲל֣וֹא זֶה֮ צ֣וֹם אֶבְחָרֵ֒הוּ֒ פַּתֵּ֙חַ֙ חַרְצֻבּ֣וֹת רֶ֔שַׁע הַתֵּ֖ר אֲגֻדּ֣וֹת מוֹטָ֑ה וְשַׁלַּ֤ח רְצוּצִים֙ חׇפְשִׁ֔ים וְכׇל־מוֹטָ֖ה תְּנַתֵּֽקוּ׃",
+      "english": "Is not this the fast I choose: loosen the bonds of wickedness, undo the straps of the yoke, send the oppressed free and break every yoke?"
+    },
+    {
+      "id": "v07",
+      "hebrew": "הֲל֨וֹא פָרֹ֤ס לָרָעֵב֙ לַחְמֶ֔ךָ וַעֲנִיִּ֥ים מְרוּדִ֖ים תָּ֣בִיא בָ֑יִת כִּֽי־תִרְאֶ֤ה עָרֹם֙ וְכִסִּית֔וֹ וּמִבְּשָׂרְךָ֖ לֹ֥א תִתְעַלָּֽם׃",
+      "english": "Is it not to share your bread with the hungry and bring the homeless poor into your house? When you see the naked, clothe him, and do not hide yourself from your own flesh."
+    },
+    {
+      "id": "v08",
+      "hebrew": "אָ֣ז יִבָּקַ֤ע כַּשַּׁ֙חַר֙ אוֹרֶ֔ךָ וַאֲרֻֽכָתְךָ֖ מְהֵרָ֣ה תִצְמָ֑ח וְהָלַ֤ךְ לְפָנֶ֙יךָ֙ צִדְקֶ֔ךָ כְּב֥וֹד יְהֹוָ֖ה יַאַסְפֶֽךָ׃",
+      "english": "Then your light will break forth like dawn, and your healing will quickly spring up. Your righteousness will go before you; the LORD’s glory will gather you behind."
+    },
+    {
+      "id": "v09",
+      "hebrew": "אָ֤ז תִּקְרָא֙ וַיהֹוָ֣ה יַעֲנֶ֔ה תְּשַׁוַּ֖ע וְיֹאמַ֣ר הִנֵּ֑נִי אִם־תָּסִ֤יר מִתּֽוֹכְךָ֙ מוֹטָ֔ה שְׁלַ֥ח אֶצְבַּ֖ע וְדַבֶּר־אָֽוֶן׃",
+      "english": "Then you will call and the LORD will answer; you will cry out and He will say, “Here I am”—if you remove from your midst the yoke, the pointing finger and wrongful speech;"
+    },
+    {
+      "id": "v10",
+      "hebrew": "וְתָפֵ֤ק לָֽרָעֵב֙ נַפְשֶׁ֔ךָ וְנֶ֥פֶשׁ נַעֲנָ֖ה תַּשְׂבִּ֑יעַ וְזָרַ֤ח בַּחֹ֙שֶׁךְ֙ אוֹרֶ֔ךָ וַאֲפֵלָתְךָ֖ כַּֽצׇּהֳרָֽיִם׃",
+      "english": "if you give of yourself to the hungry and satisfy the afflicted soul, your light will shine in darkness and your gloom will be like midday."
+    },
+    {
+      "id": "v11",
+      "hebrew": "וְנָחֲךָ֣ יְהֹוָה֮ תָּמִיד֒ וְהִשְׂבִּ֤יעַ בְּצַחְצָחוֹת֙ נַפְשֶׁ֔ךָ וְעַצְמֹתֶ֖יךָ יַחֲלִ֑יץ וְהָיִ֙יתָ֙ כְּגַ֣ן רָוֶ֔ה וּכְמוֹצָ֣א מַ֔יִם אֲשֶׁ֥ר לֹֽא־יְכַזְּב֖וּ מֵימָֽיו׃",
+      "english": "The LORD will guide you continually, satisfy your soul in parched places and strengthen your bones. You will be like a watered garden and a spring of water whose waters do not fail."
+    },
+    {
+      "id": "v12",
+      "hebrew": "וּבָנ֤וּ מִמְּךָ֙ חׇרְב֣וֹת עוֹלָ֔ם מוֹסְדֵ֥י דוֹר־וָד֖וֹר תְּקוֹמֵ֑ם וְקֹרָ֤א לְךָ֙ גֹּדֵ֣ר פֶּ֔רֶץ מְשֹׁבֵ֥ב נְתִיב֖וֹת לָשָֽׁבֶת׃",
+      "english": "Your people will build ancient ruins; you will raise foundations of generation upon generation. You will be called Repairer of the Breach, Restorer of Paths for Dwelling."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced."
+  ],
+  "limitations": [
+    "The verse is a prophetic promise, not a definition of legal fitness for a mikvah or water used with purification ashes. The Mishnah’s distinct legal argument must be supplied and read separately.",
+    "The identification of unfailing water with the middle line of sefirot is the commentary’s later application."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

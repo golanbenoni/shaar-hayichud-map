@@ -1,0 +1,76 @@
+{
+  "id": "walters2025-scripture-deut30-near-choice",
+  "aliases": [],
+  "title": "The near commandment and the choice of life",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "דברים",
+  "workEnglish": "Deuteronomy",
+  "locatorHebrew": "דברים ל׳:י״א-כ׳",
+  "locatorEnglish": "Deuteronomy 30:11-20",
+  "url": "https://www.sefaria.org/Deuteronomy.30.11-20?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Deuteronomy 30:11–20, the complete near-commandment paragraph and concluding life/death choice exhortation.",
+  "relation": "Manuscript paragraphs 292–293 quote life/good and death/evil and apply them to pleasure in Godliness and rejection of divine service. Verse 15 is the exact biblical pairing; the passage itself sets it within loving, listening, acting and choosing life.",
+  "paragraphs": [
+    {
+      "id": "v11",
+      "hebrew": "כִּ֚י הַמִּצְוָ֣ה הַזֹּ֔את אֲשֶׁ֛ר אָנֹכִ֥י מְצַוְּךָ֖ הַיּ֑וֹם לֹא־נִפְלֵ֥את הִוא֙ מִמְּךָ֔ וְלֹ֥א רְחֹקָ֖ה הִֽוא׃",
+      "english": "For this commandment that I command you today is not beyond your reach, nor is it far away."
+    },
+    {
+      "id": "v12",
+      "hebrew": "לֹ֥א בַשָּׁמַ֖יִם הִ֑וא לֵאמֹ֗ר מִ֣י יַעֲלֶה־לָּ֤נוּ הַשָּׁמַ֙יְמָה֙ וְיִקָּחֶ֣הָ לָּ֔נוּ וְיַשְׁמִעֵ֥נוּ אֹתָ֖הּ וְנַעֲשֶֽׂנָּה׃",
+      "english": "It is not in heaven, that you should say, “Who will go up to heaven for us, take it for us, and make us hear it, so that we may do it?”"
+    },
+    {
+      "id": "v13",
+      "hebrew": "וְלֹא־מֵעֵ֥בֶר לַיָּ֖ם הִ֑וא לֵאמֹ֗ר מִ֣י יַעֲבׇר־לָ֜נוּ אֶל־עֵ֤בֶר הַיָּם֙ וְיִקָּחֶ֣הָ לָּ֔נוּ וְיַשְׁמִעֵ֥נוּ אֹתָ֖הּ וְנַעֲשֶֽׂנָּה׃",
+      "english": "Nor is it across the sea, that you should say, “Who will cross the sea for us, take it for us, and make us hear it, so that we may do it?”"
+    },
+    {
+      "id": "v14",
+      "hebrew": "כִּֽי־קָר֥וֹב אֵלֶ֛יךָ הַדָּבָ֖ר מְאֹ֑ד בְּפִ֥יךָ וּבִֽלְבָבְךָ֖ לַעֲשֹׂתֽוֹ׃ {ס}",
+      "english": "Rather, the matter is very near you, in your mouth and in your heart, so that you may do it."
+    },
+    {
+      "id": "v15",
+      "hebrew": "רְאֵ֨ה נָתַ֤תִּי לְפָנֶ֙יךָ֙ הַיּ֔וֹם אֶת־הַֽחַיִּ֖ים וְאֶת־הַטּ֑וֹב וְאֶת־הַמָּ֖וֶת וְאֶת־הָרָֽע׃",
+      "english": "See: I have placed before you today life and good, and death and evil."
+    },
+    {
+      "id": "v16",
+      "hebrew": "אֲשֶׁ֨ר אָנֹכִ֣י מְצַוְּךָ֮ הַיּוֹם֒ לְאַהֲבָ֞ה אֶת־יְהֹוָ֤ה אֱלֹהֶ֙יךָ֙ לָלֶ֣כֶת בִּדְרָכָ֔יו וְלִשְׁמֹ֛ר מִצְוֺתָ֥יו וְחֻקֹּתָ֖יו וּמִשְׁפָּטָ֑יו וְחָיִ֣יתָ וְרָבִ֔יתָ וּבֵֽרַכְךָ֙ יְהֹוָ֣ה אֱלֹהֶ֔יךָ בָּאָ֕רֶץ אֲשֶׁר־אַתָּ֥ה בָא־שָׁ֖מָּה לְרִשְׁתָּֽהּ׃",
+      "english": "For I command you today to love the LORD your God, to walk in His ways, and to keep His commandments, statutes and judgments, so that you may live and increase, and the LORD your God may bless you in the land you are entering to possess."
+    },
+    {
+      "id": "v17",
+      "hebrew": "וְאִם־יִפְנֶ֥ה לְבָבְךָ֖ וְלֹ֣א תִשְׁמָ֑ע וְנִדַּחְתָּ֗ וְהִֽשְׁתַּחֲוִ֛יתָ לֵאלֹהִ֥ים אֲחֵרִ֖ים וַעֲבַדְתָּֽם׃",
+      "english": "But if your heart turns away and you do not listen, and you are drawn away to bow to other gods and serve them,"
+    },
+    {
+      "id": "v18",
+      "hebrew": "הִגַּ֤דְתִּי לָכֶם֙ הַיּ֔וֹם כִּ֥י אָבֹ֖ד תֹּאבֵד֑וּן לֹא־תַאֲרִיכֻ֤ן יָמִים֙ עַל־הָ֣אֲדָמָ֔ה אֲשֶׁ֨ר אַתָּ֤ה עֹבֵר֙ אֶת־הַיַּרְדֵּ֔ן לָב֥וֹא שָׁ֖מָּה לְרִשְׁתָּֽהּ׃",
+      "english": "I declare to you today that you will surely perish. You will not remain long upon the soil that you are crossing the Jordan to enter and possess."
+    },
+    {
+      "id": "v19",
+      "hebrew": "הַעִדֹ֨תִי בָכֶ֣ם הַיּוֹם֮ אֶת־הַשָּׁמַ֣יִם וְאֶת־הָאָ֒רֶץ֒ הַחַיִּ֤ים וְהַמָּ֙וֶת֙ נָתַ֣תִּי לְפָנֶ֔יךָ הַבְּרָכָ֖ה וְהַקְּלָלָ֑ה וּבָֽחַרְתָּ֙ בַּחַיִּ֔ים לְמַ֥עַן תִּֽחְיֶ֖ה אַתָּ֥ה וְזַרְעֶֽךָ׃",
+      "english": "I call heaven and earth to witness against you today: I have placed life and death before you, blessing and curse. Choose life, so that you and your descendants may live,"
+    },
+    {
+      "id": "v20",
+      "hebrew": "לְאַֽהֲבָה֙ אֶת־יְהֹוָ֣ה אֱלֹהֶ֔יךָ לִשְׁמֹ֥עַ בְּקֹל֖וֹ וּלְדׇבְקָה־ב֑וֹ כִּ֣י ה֤וּא חַיֶּ֙יךָ֙ וְאֹ֣רֶךְ יָמֶ֔יךָ לָשֶׁ֣בֶת עַל־הָאֲדָמָ֗ה אֲשֶׁר֩ נִשְׁבַּ֨ע יְהֹוָ֧ה לַאֲבֹתֶ֛יךָ לְאַבְרָהָ֛ם לְיִצְחָ֥ק וּֽלְיַעֲקֹ֖ב לָתֵ֥ת לָהֶֽם׃ {פ}",
+      "english": "by loving the LORD your God, listening to His voice and holding fast to Him, for He is your life and the length of your days, to dwell upon the soil that the LORD swore to give your ancestors, Abraham, Isaac and Jacob."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced."
+  ],
+  "limitations": [
+    "The identification of life/good with a specific contemplative joy, and of death/evil with casting off the yoke in the manuscript, is its interpretive application. The verse does not itself supply those technical definitions."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

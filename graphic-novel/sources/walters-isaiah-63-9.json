@@ -1,0 +1,30 @@
+{
+  "id": "walters-isaiah-63-9",
+  "aliases": [],
+  "title": "Isaiah 63:9",
+  "author": "classical",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "ישעיהו",
+  "workEnglish": "Hebrew Bible",
+  "locatorHebrew": "Isaiah 63:9",
+  "locatorEnglish": "Isaiah 63:9",
+  "url": "https://www.sefaria.org/Isaiah_63:9",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The complete cited verse Isaiah 63:9; no surrounding commentary is represented as biblical text.",
+  "relation": "Earlier prerelease commentary context: supplies the biblical wording cited or invoked in the earlier prerelease Walters commentary.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "בְּֽכׇל־צָרָתָ֣ם ׀ (לא) [ל֣וֹ] צָ֗ר וּמַלְאַ֤ךְ פָּנָיו֙ הוֹשִׁיעָ֔ם בְּאַהֲבָת֥וֹ וּבְחֶמְלָת֖וֹ ה֣וּא גְאָלָ֑ם וַֽיְנַטְּלֵ֥ם וַֽיְנַשְּׂאֵ֖ם כׇּל־יְמֵ֥י עוֹלָֽם׃",
+      "english": "In all their distress He was distressed [following the reading lo, “to Him”; the written form is lo, “not”], and the angel of His presence saved them. In His love and compassion He redeemed them; He lifted and carried them through all the days of old."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "The complete cited verse or verse pair is given. The earlier prerelease commentary’s conceptual application is an interpretation, not part of the biblical wording."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

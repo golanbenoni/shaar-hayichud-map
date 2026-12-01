@@ -1,0 +1,30 @@
+{
+  "id": "walters-exodus25-10-ark-dimensions",
+  "aliases": [],
+  "title": "The Ark’s prescribed dimensions",
+  "author": "classical",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "שמות",
+  "workEnglish": "Exodus",
+  "locatorHebrew": "25:10",
+  "locatorEnglish": "25:10",
+  "url": "https://www.sefaria.org/Exodus_25:10",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The complete dimension specification, Exodus 25:10. The following verses give its gold, rings, poles and cover.",
+  "relation": "Earlier prerelease commentary context: Checks the numerical description added in the earlier prerelease commentary.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "וְעָשׂ֥וּ אֲר֖וֹן עֲצֵ֣י שִׁטִּ֑ים אַמָּתַ֨יִם וָחֵ֜צִי אׇרְכּ֗וֹ וְאַמָּ֤ה וָחֵ֙צִי֙ רׇחְבּ֔וֹ וְאַמָּ֥ה וָחֵ֖צִי קֹמָתֽוֹ׃",
+      "english": "They shall make an ark of acacia wood: two and a half cubits its length, one and a half cubits its width, and one and a half cubits its height."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "The earlier prerelease commentary instead says 2.5 wide, 2.5 tall, 1.5 long. Its English is preserved, with the discrepancy identified separately."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

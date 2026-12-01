@@ -1,0 +1,53 @@
+{
+  "id": "walters-yotzer-or-weekday",
+  "aliases": [],
+  "title": "The King exalted alone: the complete weekday Yotzer Or blessing",
+  "author": "liturgy",
+  "authorName": "Traditional Jewish liturgy",
+  "workHebrew": "סידור תהלת ה׳, נוסח האר״י",
+  "workEnglish": "Siddur Tehillat Hashem, Nusach Ari",
+  "locatorHebrew": "ברכת יוצר אור ליום חול; מהדורת קה״ת הקלאסית, דפי הקובץ נח, ס–סא",
+  "locatorEnglish": "Weekday morning, Yotzer Or; Kehot Classic PDF pages 58, 60–61",
+  "url": "https://www.chabad.org/library/article_cdo/aid/3796901/jewish/Siddur-App-Classic-Hebrew-Edition.htm",
+  "status": "Original Hebrew manually transcribed from individually inspected Kehot Classic Siddur pages",
+  "scope": "The complete first blessing before the morning Shema, from the opening benediction through “who forms the luminaries.” PDF page 59 is an optional Ten Days of Repentance insertion, not a missing part of the normal weekday blessing; the following Ahavat Olam blessing begins below the conclusion on page 61 and is excluded.",
+  "relation": "Earlier prerelease commentary context: Supplies the actual liturgical “King exalted alone” and “raised high from the days of the world” phrases interpreted in the earlier prerelease commentary.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "ברוך אתה יי אלהינו מלך העולם, יוצר אור ובורא חשך, עשה שלום ובורא את הכל.",
+      "english": "Blessed are You, Havayah our God, King of the world, who forms light and creates darkness, makes peace and creates everything."
+    },
+    {
+      "id": "p02",
+      "hebrew": "המאיר לארץ ולדרים עליה ברחמים, ובטובו מחדש בכל יום תמיד מעשה בראשית. מה רבו מעשיך יי, כלם בחכמה עשית, מלאה הארץ קנינך. המלך המרומם לבדו מאז, המשבח והמפאר והמתנשא מימות עולם. אלהי עולם, ברחמיך הרבים רחם עלינו, אדון עזנו צור משגבנו, מגן ישענו משגב בעדנו. אל ברוך גדול דעה, הכין ופעל זהרי חמה. טוב יצר כבוד לשמו, מאורות נתן סביבות עזו, פנות צבאיו קדושים, רוממי שדי, תמיד מספרים, כבוד אל וקדשתו. תתברך יי אלהינו בשמים ממעל ועל הארץ מתחת, על כל שבח מעשה ידיך. ועל מאורי אור שיצרת יפארוך סלה.",
+      "english": "He illuminates the earth and those who dwell upon it with compassion, and in His goodness continually renews the work of creation each day. How many are Your works, Havayah! You made them all with wisdom; the earth is full of Your possessions. The King, exalted alone since aforetime, praised, glorified and raised high from the days of the world. Eternal God, in Your abundant compassion have compassion upon us: Master of our strength, Rock of our stronghold, Shield of our salvation, a stronghold for us. The blessed God, great in knowledge, prepared and made the sun’s rays. The Good One fashioned honor for His name; He placed luminaries around His might. The leaders of His hosts are holy ones, exalters of Shaddai, who continually recount God’s glory and holiness. Be blessed, Havayah our God, in heaven above and on earth below, for all the praise of Your handiwork. For the radiant lights You created, may they glorify You forever."
+    },
+    {
+      "id": "p03",
+      "hebrew": "תתברך לנצח צורנו מלכנו וגואלנו בורא קדושים, ישתבח שמך לעד מלכנו יוצר משרתים, ואשר משרתיו, כלם עומדים ברום עולם. ומשמיעים ביראה יחד בקול, דברי אלהים חיים ומלך עולם. כלם אהובים, כלם ברורים, כלם גבורים, כלם קדושים, וכלם עושים באימה וביראה רצון קונם. וכלם פותחים את פיהם בקדשה ובטהרה, בשירה ובזמרה, ומברכים ומשבחים, ומפארים ומעריצים, ומקדישים וממליכים:",
+      "english": "Be blessed eternally, our Rock, our King and Redeemer, Creator of holy ones. May Your name be praised forever, our King, Maker of ministering beings. All His ministers stand at the world’s height, and together, with awe, proclaim aloud the words of the living God and eternal King. All are beloved, all are pure, all are mighty, all are holy; all perform their Maker’s will with dread and awe. All open their mouths in holiness and purity, with song and melody, blessing and praising, glorifying and venerating, sanctifying and proclaiming as King—"
+    },
+    {
+      "id": "p04",
+      "hebrew": "את שם האל, המלך הגדול, הגבור והנורא קדוש הוא: וכלם מקבלים עליהם על מלכות שמים זה מזה, ונותנים באהבה רשות זה לזה, להקדיש ליוצרם בנחת רוח בשפה ברורה ובנעימה קדושה, כלם כאחד עונים ואומרים ביראה: קדוש קדוש קדוש יי צבאות, מלא כל הארץ כבודו. והאופנים וחיות הקדש ברעש גדול מתנשאים לעמת השרפים, לעמתם משבחים ואומרים: ברוך כבוד יי ממקומו.",
+      "english": "the name of God, the great, mighty and awesome King; holy is He. All accept upon themselves the yoke of heavenly kingship from one another, lovingly granting one another permission to sanctify their Maker with tranquility, clear speech and holy melody. All together answer with awe: “Holy, holy, holy is Havayah of Hosts; the whole earth is full of His glory.” The ofanim and holy living beings rise with a great tumult toward the seraphim; facing them, they praise and say: “Blessed is the glory of Havayah from His place.”"
+    },
+    {
+      "id": "p05",
+      "hebrew": "לאל ברוך נעימות יתנו, למלך אל חי וקים זמרות יאמרו ותשבחות ישמיעו, כי הוא לבדו מרום וקדוש, פועל גבורות, עושה חדשות, בעל מלחמות, זורע צדקות, מצמיח ישועות, בורא רפואות, נורא תהלות, אדון הנפלאות, המחדש בטובו בכל יום תמיד מעשה בראשית. כאמור: לעשה אורים גדלים, כי לעולם חסדו. ברוך אתה יי יוצר המאורות.",
+      "english": "To the blessed God they offer melodies; to the King, the living and enduring God, they say songs and sound praises. For He alone is exalted and holy, performs mighty deeds, makes new things, masters wars, sows righteousness, brings forth salvations, creates remedies, is awesome in praises, and is Master of wonders. In His goodness He continually renews the work of creation each day, as it is said: “To Him who makes great lights, for His kindness is everlasting.” Blessed are You, Havayah, who forms the luminaries."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the saved Hebrew primary witness, not the manuscript’s English or a modern published English translation.",
+    "Vowel points, pronunciation asterisks and page typography are omitted; divine-name typography is represented by יי. OCR was used only to locate candidate pages; the actual images were individually read and the Hebrew was manually transcribed.",
+    "Paragraphs 3–4 deliberately divide a continuous sentence at the page break; the English punctuation preserves that continuity. No modern English Siddur translation is copied."
+  ],
+  "limitations": [
+    "The prayer’s wording is established in the checked Chabad Nusach Ari witness. Its assignment to Malchut of Ein Sof, Atik or particular worlds is the earlier prerelease commentary’s separate interpretation.",
+    "This is a later checked prayer-book witness, not a claim that the earlier prerelease commentary’s author consulted this digital edition.",
+    "The full blessing includes the angelic responses and divine sovereignty context; it does not assert any modern astronomical or medical model."
+  ],
+  "witnessLabel": "Inspect the Kehot prayer-book edition"
+}

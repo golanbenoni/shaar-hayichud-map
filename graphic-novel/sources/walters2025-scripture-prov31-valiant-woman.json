@@ -1,0 +1,137 @@
+{
+  "id": "walters2025-scripture-prov31-valiant-woman",
+  "aliases": [],
+  "title": "The complete Eshet Chayil poem: doing good and not harm",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "משלי",
+  "workEnglish": "Proverbs",
+  "locatorHebrew": "משלי ל״א:י׳-ל״א",
+  "locatorEnglish": "Proverbs 31:10-31",
+  "url": "https://www.sefaria.org/Proverbs.31.10-31?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Proverbs 31:10–31, the complete twenty-two-letter acrostic Eshet Chayil poem ending the book.",
+  "relation": "Manuscript paragraph 2066 quotes she deals him good and not harm while interpreting Malchut. This is the whole poem in which that statement describes a capable, generous and God-fearing woman.",
+  "paragraphs": [
+    {
+      "id": "v10",
+      "hebrew": "אֵֽשֶׁת־חַ֭יִל מִ֣י יִמְצָ֑א וְרָחֹ֖ק מִפְּנִינִ֣ים מִכְרָֽהּ׃",
+      "english": "A woman of valor—who can find her? Her value is far beyond pearls."
+    },
+    {
+      "id": "v11",
+      "hebrew": "בָּ֣טַח בָּ֭הּ לֵ֣ב בַּעְלָ֑הּ וְ֝שָׁלָ֗ל לֹ֣א יֶחְסָֽר׃",
+      "english": "Her husband’s heart trusts in her, and he will not lack gain."
+    },
+    {
+      "id": "v12",
+      "hebrew": "גְּמָלַ֣תְהוּ ט֣וֹב וְלֹא־רָ֑ע כֹּ֝֗ל יְמֵ֣י חַיֶּֽיהָ׃",
+      "english": "She deals him good and not harm all the days of her life."
+    },
+    {
+      "id": "v13",
+      "hebrew": "דָּ֭רְשָׁה צֶ֣מֶר וּפִשְׁתִּ֑ים וַ֝תַּ֗עַשׂ בְּחֵ֣פֶץ כַּפֶּֽיהָ׃",
+      "english": "She seeks wool and flax and works willingly with her hands."
+    },
+    {
+      "id": "v14",
+      "hebrew": "הָ֭יְתָה כׇּאֳנִיּ֣וֹת סוֹחֵ֑ר מִ֝מֶּרְחָ֗ק תָּבִ֥יא לַחְמָֽהּ׃",
+      "english": "She is like merchant ships; she brings her food from afar."
+    },
+    {
+      "id": "v15",
+      "hebrew": "וַתָּ֤קׇם ׀ בְּע֬וֹד לַ֗יְלָה וַתִּתֵּ֣ן טֶ֣רֶף לְבֵיתָ֑הּ וְ֝חֹ֗ק לְנַעֲרֹתֶֽיהָ׃",
+      "english": "She rises while it is still night and gives food to her household and an allotted portion to her young women."
+    },
+    {
+      "id": "v16",
+      "hebrew": "זָמְמָ֣ה שָׂ֭דֶה וַתִּקָּחֵ֑הוּ מִפְּרִ֥י כַ֝פֶּ֗יהָ (נטע) [נָ֣טְעָה] כָּֽרֶם׃",
+      "english": "She considers a field and acquires it; from the fruit of her hands she plants a vineyard."
+    },
+    {
+      "id": "v17",
+      "hebrew": "חָֽגְרָ֣ה בְע֣וֹז מׇתְנֶ֑יהָ וַ֝תְּאַמֵּ֗ץ זְרוֹעֹתֶֽיהָ׃",
+      "english": "She girds her waist with strength and makes her arms firm."
+    },
+    {
+      "id": "v18",
+      "hebrew": "טָ֭עֲמָה כִּי־ט֣וֹב סַחְרָ֑הּ לֹא־יִכְבֶּ֖ה (בליל) [בַלַּ֣יְלָה] נֵרָֽהּ׃",
+      "english": "She perceives that her trade is good; her lamp does not go out at night."
+    },
+    {
+      "id": "v19",
+      "hebrew": "יָ֭דֶיהָ שִׁלְּחָ֣ה בַכִּישׁ֑וֹר וְ֝כַפֶּ֗יהָ תָּ֣מְכוּ פָֽלֶךְ׃",
+      "english": "She puts her hands to the distaff, and her palms hold the spindle."
+    },
+    {
+      "id": "v20",
+      "hebrew": "כַּ֭פָּהּ פָּֽרְשָׂ֣ה לֶעָנִ֑י וְ֝יָדֶ֗יהָ שִׁלְּחָ֥ה לָאֶבְיֽוֹן׃",
+      "english": "She spreads her palm to the poor and stretches her hands to the needy."
+    },
+    {
+      "id": "v21",
+      "hebrew": "לֹא־תִירָ֣א לְבֵיתָ֣הּ מִשָּׁ֑לֶג כִּ֥י כׇל־בֵּ֝יתָ֗הּ לָבֻ֥שׁ שָׁנִֽים׃",
+      "english": "She does not fear snow for her household, for all her household is clothed in scarlet."
+    },
+    {
+      "id": "v22",
+      "hebrew": "מַרְבַדִּ֥ים עָֽשְׂתָה־לָּ֑הּ שֵׁ֖שׁ וְאַרְגָּמָ֣ן לְבוּשָֽׁהּ׃",
+      "english": "She makes coverings for herself; fine linen and purple are her clothing."
+    },
+    {
+      "id": "v23",
+      "hebrew": "נוֹדָ֣ע בַּשְּׁעָרִ֣ים בַּעְלָ֑הּ בְּ֝שִׁבְתּ֗וֹ עִם־זִקְנֵי־אָֽרֶץ׃",
+      "english": "Her husband is known at the gates when he sits with the elders of the land."
+    },
+    {
+      "id": "v24",
+      "hebrew": "סָדִ֣ין עָ֭שְׂתָה וַתִּמְכֹּ֑ר וַ֝חֲג֗וֹר נָתְנָ֥ה לַֽכְּנַעֲנִֽי׃",
+      "english": "She makes linen garments and sells them; she supplies sashes to the merchant."
+    },
+    {
+      "id": "v25",
+      "hebrew": "עֹז־וְהָדָ֥ר לְבוּשָׁ֑הּ וַ֝תִּשְׂחַ֗ק לְי֣וֹם אַחֲרֽוֹן׃",
+      "english": "Strength and splendor are her clothing, and she laughs at the day to come."
+    },
+    {
+      "id": "v26",
+      "hebrew": "פִּ֭יהָ פָּתְחָ֣ה בְחׇכְמָ֑ה וְת֥וֹרַת חֶ֝֗סֶד עַל־לְשׁוֹנָֽהּ׃",
+      "english": "She opens her mouth with wisdom, and a teaching of kindness is upon her tongue."
+    },
+    {
+      "id": "v27",
+      "hebrew": "צ֭וֹפִיָּה (הילכות) [הֲלִיכ֣וֹת] בֵּיתָ֑הּ וְלֶ֥חֶם עַ֝צְל֗וּת לֹ֣א תֹאכֵֽל׃",
+      "english": "She watches the ways of her household and does not eat the bread of idleness."
+    },
+    {
+      "id": "v28",
+      "hebrew": "קָ֣מוּ בָ֭נֶיהָ וַֽיְאַשְּׁר֑וּהָ בַּ֝עְלָ֗הּ וַֽיְהַלְלָֽהּ׃",
+      "english": "Her children rise and call her fortunate; her husband praises her:"
+    },
+    {
+      "id": "v29",
+      "hebrew": "רַבּ֣וֹת בָּ֭נוֹת עָ֣שׂוּ חָ֑יִל וְ֝אַ֗תְּ עָלִ֥ית עַל־כֻּלָּֽנָה׃",
+      "english": "Many women have acted valiantly, but you surpass them all."
+    },
+    {
+      "id": "v30",
+      "hebrew": "שֶׁ֣קֶר הַ֭חֵן וְהֶ֣בֶל הַיֹּ֑פִי אִשָּׁ֥ה יִרְאַת־יְ֝הֹוָ֗ה הִ֣יא תִתְהַלָּֽל׃",
+      "english": "Charm is deceptive and beauty is fleeting; a woman who fears the LORD shall be praised."
+    },
+    {
+      "id": "v31",
+      "hebrew": "תְּנוּ־לָ֭הּ מִפְּרִ֣י יָדֶ֑יהָ וִיהַלְל֖וּהָ בַשְּׁעָרִ֣ים מַֽעֲשֶֽׂיהָ׃",
+      "english": "Give her of the fruit of her hands, and let her deeds praise her at the gates."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced.",
+    "Some ancient textile and tool terms admit alternative renderings. The poem is reproduced in its ancient household and commercial setting; it is not offered as an exhaustive modern prescription for every woman."
+  ],
+  "limitations": [
+    "The woman’s identification with Malchut and the husband’s with a higher divine level are mystical interpretations, not names of sefirot in the poem itself."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

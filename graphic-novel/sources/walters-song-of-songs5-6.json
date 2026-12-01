@@ -1,0 +1,30 @@
+{
+  "id": "walters-song-of-songs5-6",
+  "aliases": [],
+  "title": "Song of Songs 5:6",
+  "author": "classical",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "מקרא",
+  "workEnglish": "Hebrew Bible",
+  "locatorHebrew": "שיר השירים ה, ו",
+  "locatorEnglish": "Song of Songs 5:6",
+  "url": "https://www.sefaria.org/Song_of_Songs_5:6",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The complete cited verse, retaining the search and unanswered call following “my soul went out.” The earlier prerelease commentary’s pleasure/desire explanation is an interpretation.",
+  "relation": "Earlier prerelease commentary context: supplies the actual biblical wording quoted in the earlier prerelease Walters commentary, with the stated immediate context.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "פָּתַ֤חְתִּֽי אֲנִי֙ לְדוֹדִ֔י וְדוֹדִ֖י חָמַ֣ק עָבָ֑ר נַפְשִׁי֙ יָֽצְאָ֣ה בְדַבְּר֔וֹ בִּקַּשְׁתִּ֙יהוּ֙ וְלֹ֣א מְצָאתִ֔יהוּ קְרָאתִ֖יו וְלֹ֥א עָנָֽנִי׃",
+      "english": "I opened to my beloved, but my beloved had turned away and gone. My soul went out when he spoke. I sought him but did not find him; I called him but he did not answer me."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "No further mystical, historical or medical assertion in the earlier prerelease commentary is treated as part of the quoted biblical wording."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

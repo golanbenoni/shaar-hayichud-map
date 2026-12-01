@@ -1,0 +1,29 @@
+{
+  "id": "walters-mishnah-ketubot9-2",
+  "aliases": [],
+  "title": "Mercy and the allocation of an estate",
+  "author": "classical",
+  "authorName": "Sages of the Mishnah",
+  "workHebrew": "משנה, כתובות",
+  "workEnglish": "Mishnah, Ketubot",
+  "locatorHebrew": "פרק ט, משנה ב",
+  "locatorEnglish": "9:2",
+  "url": "https://www.sefaria.org/Mishnah_Ketubot_9:2",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The complete mishnah, including Rabbi Tarfon’s alternative and Rabbi Akiva’s stated reason. The next mishnah treats a different estate scenario.",
+  "relation": "Earlier prerelease commentary context: Supplies the actual maxim quoted in the earlier prerelease commentary together with its legal case, opposing view and rationale.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "מִי שֶׁמֵּת וְהִנִּיחַ אִשָּׁה וּבַעַל חוֹב וְיוֹרְשִׁין, וְהָיָה לוֹ פִקָּדוֹן אוֹ מִלְוֶה בְּיַד אֲחֵרִים, רַבִּי טַרְפוֹן אוֹמֵר, יִנָּתְנוּ לַכּוֹשֵׁל שֶׁבָּהֶן. רַבִּי עֲקִיבָא אוֹמֵר, אֵין מְרַחֲמִין בַּדִּין, אֶלָּא יִנָּתְנוּ לַיּוֹרְשִׁין, שֶׁכֻּלָּן צְרִיכִין שְׁבוּעָה וְאֵין הַיּוֹרְשִׁין צְרִיכִין שְׁבוּעָה:",
+      "english": "If a person died and left a wife, a creditor and heirs, and he had a deposit or a loan in the hands of others, Rabbi Tarfon says: It should be given to the weakest among them. Rabbi Akiva says: One does not show mercy in judgment; rather, it should be given to the heirs, because all the others require an oath, whereas the heirs do not require an oath."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "The source is a dispute over allocating an estate, not a free-standing universal instruction to disregard compassion in every judicial context. The earlier prerelease commentary’s divine-attribute application is its mystical interpretation."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "walters-tamid32a-wisdom-strength-wealth",
+  "aliases": [],
+  "title": "Wisdom, strength and wealth: three completed definitions",
+  "author": "rabbinic",
+  "authorName": "Babylonian Talmud; dialogue with the elders of the South",
+  "workHebrew": "תלמוד בבלי, תמיד",
+  "workEnglish": "Babylonian Talmud, Tamid",
+  "locatorHebrew": "תמיד לב ע״א, שלוש השאלות על חכם, גיבור ועשיר",
+  "locatorEnglish": "Tamid 32a:7",
+  "url": "https://www.sefaria.org/Tamid_32a:7",
+  "status": "Actual preserved digital Hebrew/Aramaic witness; printed-page collation not claimed",
+  "scope": "The complete consecutive triad of independently answered questions defining wisdom, strength and wealth within Alexander’s longer dialogue with the elders of the South. Earlier cosmological questions and the subsequent separate life/death question are outside this triad.",
+  "relation": "Earlier prerelease commentary context: Supplies the actual wise-sees-what-is-to-be-born formula in the earlier prerelease commentary.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "אמר להם: אידין מתקרי חכים? אמרו ליה: איזהו חכם – הרואה את הנולד. אמר להם: אידין מתקרי גבור? אמרו לו: איזהו גבור – הכובש את יצרו. אמר להן: אידין מתקרי עשיר? אמרו ליה: איזהו עשיר – השמח בחלקו.",
+      "english": "He asked them: Who is called wise? They answered him: Who is wise? One who sees what is to be born. He asked them: Who is called strong? They answered him: Who is strong? One who masters his inclination. He asked them: Who is called wealthy? They answered him: Who is wealthy? One who rejoices in his portion."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the saved Hebrew primary witness, not the manuscript’s English or a modern published English translation.",
+    "Modern vocalization is omitted; source punctuation and explicit reading/writing variants are retained. The complete raw response remains preserved for comparison."
+  ],
+  "limitations": [
+    "The earlier prerelease commentary’s criminal-justice, rehabilitation and contemporary social examples are additional explanatory applications, absent from this teaching.",
+    "This is the full three-definition unit, not the entire surrounding Alexander narrative."
+  ],
+  "witnessLabel": "Inspect the identified primary witness",
+  "publicationAttribution": "Hebrew/Aramaic: William Davidson Edition - Vocalized Aramaic, via Sefaria; CC-BY-NC (license version not specified in the preserved metadata). This Hebrew reproduction and this source discussion’s new English translation are supplied for attributed noncommercial reuse under the same terms."
+}

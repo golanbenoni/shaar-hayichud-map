@@ -1,0 +1,46 @@
+{
+  "id": "walters2025-sanhedrin97a-six-thousand",
+  "aliases": [],
+  "title": "Six thousand years, desolation and the unfulfilled messianic span",
+  "author": "classical",
+  "authorName": "Sages of the Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, סנהדרין",
+  "workEnglish": "Babylonian Talmud, Sanhedrin",
+  "locatorHebrew": "97a:12–97b:1",
+  "locatorEnglish": "97a:12–97b:1",
+  "url": "https://www.sefaria.org.il/Sanhedrin.97a",
+  "status": "Digital primary text; printed scan not collated.",
+  "scope": "The complete six-thousand-years cluster: Rav Katina and Abaye’s different desolation periods, the supporting sabbatical analogy and verses, then the school of Elijah’s three ages with its essential continuation across the folio about elapsed unfulfilled years. The next Elijah dialogue introduces a different jubilee calculation.",
+  "relation": "Provides the actual six-millennia teaching invoked in Walters 2025 P2075.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "אמר רב קטינא שית אלפי שני הוו עלמא וחד חרוב שנאמר (ישעיהו ב, יא) ונשגב ה' לבדו ביום ההוא אביי אמר תרי חרוב שנאמר (הושע ו, ב) יחיינו מיומים ביום השלישי יקימנו ונחיה לפניו",
+      "english": "Rav Katina said: The world lasts six thousand years, and for one it is desolate, as it is said, “The LORD alone shall be exalted on that day.” Abaye said: For two it is desolate, as it is said, “He will revive us after two days; on the third day He will raise us, and we shall live before Him.”",
+      "primaryLocator": "Sanhedrin.97a:12"
+    },
+    {
+      "id": "p02",
+      "hebrew": "תניא כותיה דרב קטינא כשם שהשביעית משמטת שנה אחת לז' שנים כך העולם משמט אלף שנים לשבעת אלפים שנה שנאמר ונשגב ה' לבדו ביום ההוא ואומר (תהלים צב, א) מזמור שיר ליום השבת יום שכולו שבת ואומר (תהלים צ, ד) כי אלף שנים בעיניך כיום אתמול כי יעבור",
+      "english": "A baraita supports Rav Katina: Just as the sabbatical year releases one year in seven, so the world releases one thousand years in seven thousand years, as it is said, “The LORD alone shall be exalted on that day.” It also says, “A psalm, a song for the Sabbath day”—a day entirely Sabbath. It also says, “For a thousand years in Your eyes are like yesterday when it passes.”",
+      "primaryLocator": "Sanhedrin.97a:13"
+    },
+    {
+      "id": "p03",
+      "hebrew": "תנא דבי אליהו ששת אלפים שנה הוי עלמא שני אלפים תוהו שני אלפים תורה שני אלפים ימות המשיח ובעונותינו שרבו יצאו מהם מה שיצאו",
+      "english": "The school of Elijah taught: The world lasts six thousand years: two thousand of tohu, two thousand of Torah and two thousand of the days of the Messiah. But because our sins have multiplied, of these [years] whatever has already passed has passed.",
+      "primaryLocator": "Sanhedrin.97a:14; Sanhedrin.97b:1"
+    }
+  ],
+  "editorialNotes": [
+    "The English is newly translated for this project from the preserved primary Hebrew/Aramaic. No modern English translation was copied.",
+    "The supplied manuscript remains unchanged; this separately attributed discussion preserves its own source boundaries.",
+    "Hebrew/Aramaic: Wikisource Talmud Bavli contributors, via Sefaria, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. New English adaptation: Shaar Hayichud study project, also CC BY-SA 4.0. Changes: source passages selected and segmented; markup removed; new English translation and separately labelled editorial explanations added. No endorsement by Wikisource, Sefaria or their contributors is implied."
+  ],
+  "limitations": [
+    "The text preserves differing schemes and the explicit statement about messianic years that have already elapsed. It is not reduced to an unqualified modern prediction or a date calculated by the project.",
+    "The one-day-per-sefirah construction, particular Malchut combinations and comprehensive contemplation are the manuscript’s mystical application, not all stated in this local rabbinic cluster."
+  ],
+  "witnessLabel": "Read the preserved primary Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: Wikisource Talmud Bavli contributors, via Sefaria, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. New English adaptation: Shaar Hayichud study project, also CC BY-SA 4.0. Changes: source passages selected and segmented; markup removed; new English translation and separately labelled editorial explanations added. No endorsement by Wikisource, Sefaria or their contributors is implied."
+}

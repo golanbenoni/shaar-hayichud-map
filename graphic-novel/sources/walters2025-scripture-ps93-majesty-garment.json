@@ -1,0 +1,51 @@
+{
+  "id": "walters2025-scripture-ps93-majesty-garment",
+  "aliases": [],
+  "title": "Psalm 93: the LORD reigns, clothed in majesty",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "תהילים",
+  "workEnglish": "Psalms",
+  "locatorHebrew": "תהילים צ״ג",
+  "locatorEnglish": "Psalms 93",
+  "url": "https://www.sefaria.org/Psalms.93?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "All five verses of Psalm 93.",
+  "relation": "Manuscript paragraphs 2065 and 2066 quote the LORD reigning and wearing majesty to discuss the exercise of kingship. This is the complete psalm containing that garment image.",
+  "paragraphs": [
+    {
+      "id": "v01",
+      "hebrew": "יְהֹוָ֣ה מָלָךְ֮ גֵּא֢וּת לָ֫בֵ֥שׁ לָבֵ֣שׁ יְ֭הֹוָה עֹ֣ז הִתְאַזָּ֑ר אַף־תִּכּ֥וֹן תֵּ֝בֵ֗ל בַּל־תִּמּֽוֹט׃",
+      "english": "The LORD reigns, clothed in majesty; the LORD is clothed, girded with strength. The world too is established, so that it cannot totter."
+    },
+    {
+      "id": "v02",
+      "hebrew": "נָכ֣וֹן כִּסְאֲךָ֣ מֵאָ֑ז מֵעוֹלָ֣ם אָֽתָּה׃",
+      "english": "Your throne is established from of old; You are from eternity."
+    },
+    {
+      "id": "v03",
+      "hebrew": "נָשְׂא֤וּ נְהָר֨וֹת ׀ יְֽהֹוָ֗ה נָשְׂא֣וּ נְהָר֣וֹת קוֹלָ֑ם יִשְׂא֖וּ נְהָר֣וֹת דׇּכְיָֽם׃",
+      "english": "The rivers have lifted up, LORD; the rivers have lifted up their voice; the rivers lift up their crashing waves."
+    },
+    {
+      "id": "v04",
+      "hebrew": "מִקֹּל֨וֹת ׀ מַ֤יִם רַבִּ֗ים אַדִּירִ֣ים מִשְׁבְּרֵי־יָ֑ם אַדִּ֖יר בַּמָּר֣וֹם יְהֹוָֽה׃",
+      "english": "Above the voices of mighty waters, the breakers of the sea, mighty on high is the LORD."
+    },
+    {
+      "id": "v05",
+      "hebrew": "עֵֽדֹתֶ֨יךָ ׀ נֶאֶמְנ֬וּ מְאֹ֗ד לְבֵיתְךָ֥ נַאֲוָה־קֹ֑דֶשׁ יְ֝הֹוָ֗ה לְאֹ֣רֶךְ יָמִֽים׃ {פ}",
+      "english": "Your testimonies are exceedingly faithful; holiness befits Your house, LORD, for length of days."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced."
+  ],
+  "limitations": [
+    "The poetic clothing is not a claim that God has a physical garment. The psalm does not itself describe a new deficiency or loss in the Divine essence that requires annual repair."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

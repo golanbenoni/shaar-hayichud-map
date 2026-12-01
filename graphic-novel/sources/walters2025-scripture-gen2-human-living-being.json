@@ -1,0 +1,48 @@
+{
+  "id": "walters2025-scripture-gen2-human-living-being",
+  "aliases": [],
+  "title": "The formation of the human and the breath of life",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "בראשית",
+  "workEnglish": "Genesis",
+  "locatorHebrew": "בראשית ב׳:ד׳-ז׳",
+  "locatorEnglish": "Genesis 2:4-7",
+  "url": "https://www.sefaria.org/Genesis.2.4-7?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Genesis 2:4–7, the creation-account heading and initial earth, water and human-formation sequence, before the planting of the garden.",
+  "relation": "Manuscript paragraphs 2061, 2070 and 2075 invoke the human becoming a living soul and compare the Targum’s speaking spirit. This supplies the biblical Hebrew wording and its immediate formation setting.",
+  "paragraphs": [
+    {
+      "id": "v04",
+      "hebrew": "אֵ֣לֶּה תוֹלְד֧וֹת הַשָּׁמַ֛יִם וְהָאָ֖רֶץ בְּהִבָּֽרְאָ֑ם בְּי֗וֹם עֲשׂ֛וֹת יְהֹוָ֥ה אֱלֹהִ֖ים אֶ֥רֶץ וְשָׁמָֽיִם׃",
+      "english": "These are the generations of the heavens and the earth when they were created, on the day the LORD God made earth and heavens."
+    },
+    {
+      "id": "v05",
+      "hebrew": "וְכֹ֣ל ׀ שִׂ֣יחַ הַשָּׂדֶ֗ה טֶ֚רֶם יִֽהְיֶ֣ה בָאָ֔רֶץ וְכׇל־עֵ֥שֶׂב הַשָּׂדֶ֖ה טֶ֣רֶם יִצְמָ֑ח כִּי֩ לֹ֨א הִמְטִ֜יר יְהֹוָ֤ה אֱלֹהִים֙ עַל־הָאָ֔רֶץ וְאָדָ֣ם אַ֔יִן לַֽעֲבֹ֖ד אֶת־הָֽאֲדָמָֽה׃",
+      "english": "No shrub of the field was yet in the earth, and no plant of the field had yet sprouted, for the LORD God had not sent rain upon the earth, and there was no human to work the ground."
+    },
+    {
+      "id": "v06",
+      "hebrew": "וְאֵ֖ד יַֽעֲלֶ֣ה מִן־הָאָ֑רֶץ וְהִשְׁקָ֖ה אֶֽת־כׇּל־פְּנֵ֥י הָֽאֲדָמָֽה׃",
+      "english": "A mist would rise from the earth and water the entire surface of the ground."
+    },
+    {
+      "id": "v07",
+      "hebrew": "וַיִּ֩יצֶר֩ יְהֹוָ֨ה אֱלֹהִ֜ים אֶת־הָֽאָדָ֗ם עָפָר֙ מִן־הָ֣אֲדָמָ֔ה וַיִּפַּ֥ח בְּאַפָּ֖יו נִשְׁמַ֣ת חַיִּ֑ים וַיְהִ֥י הָֽאָדָ֖ם לְנֶ֥פֶשׁ חַיָּֽה׃",
+      "english": "The LORD God formed the human, dust from the ground, and breathed into his nostrils the breath of life; the human became a living being."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced.",
+    "Nefesh chayyah is rendered living being. Onkelos’ speaking spirit is a distinct Aramaic interpretive rendering, supplied in its own complete source discussion.",
+    "Ed in verse 6 has differing interpretations, including mist or water flow; mist is a conventional rendering rather than a claim to settle ancient hydrology."
+  ],
+  "limitations": [
+    "The biblical verse does not itself say speaking spirit or distinguish the manuscript’s levels of thought-speech. These arise in the Targum and the later mystical exposition."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

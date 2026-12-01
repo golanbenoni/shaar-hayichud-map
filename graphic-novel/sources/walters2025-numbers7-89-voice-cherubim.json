@@ -1,0 +1,33 @@
+{
+  "id": "walters2025-numbers7-89-voice-cherubim",
+  "aliases": [],
+  "title": "Moses hears the voice in the Tent of Meeting",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "מקרא",
+  "workEnglish": "Hebrew Bible",
+  "locatorHebrew": "במדבר ז׳:פ״ט",
+  "locatorEnglish": "Numbers 7:89",
+  "url": "https://www.sefaria.org.il/Numbers.7.89",
+  "status": "Digital Hebrew witness identified; no printed-edition collation claimed.",
+  "scope": "The entire concluding voice-and-location sentence, Numbers 7:89, following the completed altar-dedication totals and before the next Divine-command section. No part of its speech/location conclusion is omitted.",
+  "relation": "Manuscript paragraph 872 places the hearing between poles in the Temple’s outer courtyard. The actual complete verse specifies Moses entering the Tent of Meeting and the voice from above the Ark-cover, between the cherubim.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "וּבְבֹ֨א מֹשֶׁ֜ה אֶל־אֹ֣הֶל מוֹעֵד֮ לְדַבֵּ֣ר אִתּוֹ֒ וַיִּשְׁמַ֨ע אֶת־הַקּ֜וֹל מִדַּבֵּ֣ר אֵלָ֗יו מֵעַ֤ל הַכַּפֹּ֙רֶת֙ אֲשֶׁר֙ עַל־אֲרֹ֣ן הָעֵדֻ֔ת מִבֵּ֖ין שְׁנֵ֣י הַכְּרֻבִ֑ים וַיְדַבֵּ֖ר אֵלָֽיו׃ {פ}",
+      "english": "When Moses entered the Tent of Meeting to speak with Him, he heard the voice speaking to him from above the cover upon the Ark of the Testimony, from between the two cherubim. And He spoke to him.",
+      "primaryLocator": "Numbers 7:89, selected verse 1"
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew: Miqra according to the Masorah (MAM) contributors, via Sefaria; selected Hebrew version explicitly labelled CC-BY-SA, with no license version stated in the retained API metadata. Source: https://he.wikisource.org/wiki/משתמש:Dovi/מקרא_על_פי_המסורה . HTML markup and display spacing removed; vowels, cantillation, reading brackets and section markers retained. New English adaptation: Shaar Hayichud study project, shared under the same attribution and share-alike terms. No modern supplied English translation copied; no contributor endorsement implied.",
+    "Hebrew {פ} is a source section marker; square brackets retain the selected witness’s reading annotation. They are not invented source words."
+  ],
+  "limitations": [
+    "The verse says cherubim, not the carrying poles, and Tent of Meeting, not an outer Temple courtyard. The manuscript’s physical-location retelling remains unchanged and separately qualified.",
+    "The source does not itself give the manuscript’s whole concealment/curtain analogy."
+  ],
+  "witnessLabel": "Read the actual selected Hebrew Bible witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah (MAM) contributors, via Sefaria; selected Hebrew version explicitly labelled CC-BY-SA, with no license version stated in the retained API metadata. Source: https://he.wikisource.org/wiki/משתמש:Dovi/מקרא_על_פי_המסורה . HTML markup and display spacing removed; vowels, cantillation, reading brackets and section markers retained. New English adaptation: Shaar Hayichud study project, shared under the same attribution and share-alike terms. No modern supplied English translation copied; no contributor endorsement implied."
+}

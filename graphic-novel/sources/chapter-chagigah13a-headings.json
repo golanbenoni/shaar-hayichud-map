@@ -1,0 +1,32 @@
+{
+  "id": "chapter-chagigah13a-headings",
+  "aliases": [],
+  "title": "Who receives the headings and secrets of Torah",
+  "author": "classical",
+  "authorName": "Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, חגיגה",
+  "workEnglish": "Babylonian Talmud, Chagigah",
+  "locatorHebrew": "יג,א, ראשי פרקים וסתרי תורה",
+  "locatorEnglish": "13 a:5–6, the qualification statements",
+  "url": "https://www.sefaria.org/Chagigah.13a",
+  "status": "Primary authorial text; the later Chassidic application remains separately attributed.",
+  "scope": "The complete consecutive qualification statements on chapter headings and secrets, including the alternate version of RabbiZeira’s condition. Ends before RabbiAmmi’s separate dictum on teaching Torah to a gentile.",
+  "relation": "Provides the complete relevant primary argument for the cited expression. The Chassidic interpretation is distinguished from the source’s own wording.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "וְלֹא בַּמֶּרְכָּבָה בְּיָחִיד. תָּנֵי רַבִּי חִיָּיא: אֲבָל מוֹסְרִין לוֹ רָאשֵׁי פְרָקִים. אָמַר רַבִּי זֵירָא: אֵין מוֹסְרִין רָאשֵׁי פְרָקִים אֶלָּא לְאַב בֵּית דִּין, וּלְכׇל מִי שֶׁלִּבּוֹ דּוֹאֵג בְּקִרְבּוֹ. אִיכָּא דְּאָמְרִי, וְהוּא שֶׁלִּבּוֹ דּוֹאֵג בְּקִרְבּוֹ.",
+      "english": "“Nor [does one expound] the Chariot to an individual.” Rabbi Chiyya taught: One may, however, transmit chapter headings to him. Rabbi Zeira said: Chapter headings are transmitted only to the head of a court and to anyone whose heart is anxious within him. Some state the version: provided that his heart is anxious within him."
+    },
+    {
+      "id": "p02",
+      "hebrew": "אָמַר רַבִּי אַמֵּי: אֵין מוֹסְרִין סִתְרֵי תוֹרָה אֶלָּא לְמִי שֶׁיֵּשׁ בּוֹ חֲמִשָּׁה דְבָרִים: ״שַׂר חֲמִשִּׁים, וּנְשׂוּא פָנִים, וְיוֹעֵץ, וַחֲכַם חֲרָשִׁים, וּנְבוֹן לָחַשׁ״.",
+      "english": "Rabbi Ammi said: Secrets of Torah are transmitted only to someone possessing five things: “a captain of fifty, an honored person, a counselor, one wise in skilled arts, and understanding in whispered speech.”"
+    }
+  ],
+  "editorialNotes": [
+    "The chapter’s combination of concern, wisdom, and qualification should not be flattened into a claim that ordinary emotional distress alone grants access to secrets.",
+    "Primary Hebrew/Aramaic witness: WilliamDavidsonEdition, accessed through Sefaria; no existing English translation reused."
+  ],
+  "limitations": []
+}

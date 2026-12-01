@@ -1,0 +1,136 @@
+{
+  "id": "walters2025-scripture-ps33-creative-word",
+  "aliases": [],
+  "title": "Psalm 33: creation through the word and breath of God",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "תהילים",
+  "workEnglish": "Psalms",
+  "locatorHebrew": "תהילים ל״ג",
+  "locatorEnglish": "Psalms 33",
+  "url": "https://www.sefaria.org/Psalms.33?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "The entire twenty-two-verse Psalm 33.",
+  "relation": "Manuscript paragraph 2058 invokes the heavens made by the divine word and the breath of His mouth. This full psalm also contains He spoke and it came to be, used elsewhere in the manuscript.",
+  "paragraphs": [
+    {
+      "id": "v01",
+      "hebrew": "רַנְּנ֣וּ צַ֭דִּיקִים בַּֽיהֹוָ֑ה לַ֝יְשָׁרִ֗ים נָאוָ֥ה תְהִלָּֽה׃",
+      "english": "Sing joyfully to the LORD, righteous ones; praise befits the upright."
+    },
+    {
+      "id": "v02",
+      "hebrew": "הוֹד֣וּ לַיהֹוָ֣ה בְּכִנּ֑וֹר בְּנֵ֥בֶל עָ֝שׂ֗וֹר זַמְּרוּ־לֽוֹ׃",
+      "english": "Thank the LORD with the lyre; make music to Him on the ten-stringed harp."
+    },
+    {
+      "id": "v03",
+      "hebrew": "שִֽׁירוּ־ל֭וֹ שִׁ֣יר חָדָ֑שׁ הֵיטִ֥יבוּ נַ֝גֵּ֗ן בִּתְרוּעָֽה׃",
+      "english": "Sing Him a new song; play skillfully with a joyful shout."
+    },
+    {
+      "id": "v04",
+      "hebrew": "כִּֽי־יָשָׁ֥ר דְּבַר־יְהֹוָ֑ה וְכׇל־מַ֝עֲשֵׂ֗הוּ בֶּאֱמוּנָֽה׃",
+      "english": "For the word of the LORD is upright, and all His work is faithful."
+    },
+    {
+      "id": "v05",
+      "hebrew": "אֹ֭הֵב צְדָקָ֣ה וּמִשְׁפָּ֑ט חֶ֥סֶד יְ֝הֹוָ֗ה מָלְאָ֥ה הָאָֽרֶץ׃",
+      "english": "He loves righteousness and justice; the earth is full of the LORD’s kindness."
+    },
+    {
+      "id": "v06",
+      "hebrew": "בִּדְבַ֣ר יְ֭הֹוָה שָׁמַ֣יִם נַעֲשׂ֑וּ וּבְר֥וּחַ פִּ֝֗יו כׇּל־צְבָאָֽם׃",
+      "english": "By the word of the LORD the heavens were made, and by the breath of His mouth all their host."
+    },
+    {
+      "id": "v07",
+      "hebrew": "כֹּנֵ֣ס כַּ֭נֵּד מֵ֣י הַיָּ֑ם נֹתֵ֖ן בְּאוֹצָר֣וֹת תְּהוֹמֽוֹת׃",
+      "english": "He gathers the waters of the sea like a heap, placing the depths in storehouses."
+    },
+    {
+      "id": "v08",
+      "hebrew": "יִֽירְא֣וּ מֵ֭יְהֹוָה כׇּל־הָאָ֑רֶץ מִמֶּ֥נּוּ יָ֝ג֗וּרוּ כׇּל־יֹשְׁבֵ֥י תֵבֵֽל׃",
+      "english": "Let all the earth fear the LORD; let all the world’s inhabitants stand in awe of Him."
+    },
+    {
+      "id": "v09",
+      "hebrew": "כִּ֤י ה֣וּא אָמַ֣ר וַיֶּ֑הִי הֽוּא־צִ֝וָּ֗ה וַֽיַּעֲמֹֽד׃",
+      "english": "For He spoke and it came to be; He commanded and it stood."
+    },
+    {
+      "id": "v10",
+      "hebrew": "יְֽהֹוָ֗ה הֵפִ֥יר עֲצַת־גּוֹיִ֑ם הֵ֝נִ֗יא מַחְשְׁב֥וֹת עַמִּֽים׃",
+      "english": "The LORD frustrates the counsel of nations; He thwarts the thoughts of peoples."
+    },
+    {
+      "id": "v11",
+      "hebrew": "עֲצַ֣ת יְ֭הֹוָה לְעוֹלָ֣ם תַּעֲמֹ֑ד מַחְשְׁב֥וֹת לִ֝בּ֗וֹ לְדֹ֣ר וָדֹֽר׃",
+      "english": "The counsel of the LORD stands forever, the thoughts of His heart through every generation."
+    },
+    {
+      "id": "v12",
+      "hebrew": "אַשְׁרֵ֣י הַ֭גּוֹי אֲשֶׁר־יְהֹוָ֣ה אֱלֹהָ֑יו הָעָ֓ם ׀ בָּחַ֖ר לְנַחֲלָ֣ה לֽוֹ׃",
+      "english": "Happy is the nation whose God is the LORD, the people He chose as His inheritance."
+    },
+    {
+      "id": "v13",
+      "hebrew": "מִ֭שָּׁמַיִם הִבִּ֣יט יְהֹוָ֑ה רָ֝אָ֗ה אֶֽת־כׇּל־בְּנֵ֥י הָאָדָֽם׃",
+      "english": "From heaven the LORD looks; He sees all humanity."
+    },
+    {
+      "id": "v14",
+      "hebrew": "מִֽמְּכוֹן־שִׁבְתּ֥וֹ הִשְׁגִּ֑יחַ אֶ֖ל כׇּל־יֹשְׁבֵ֣י הָאָֽרֶץ׃",
+      "english": "From the place of His dwelling He observes all the earth’s inhabitants,"
+    },
+    {
+      "id": "v15",
+      "hebrew": "הַיֹּצֵ֣ר יַ֣חַד לִבָּ֑ם הַ֝מֵּבִ֗ין אֶל־כׇּל־מַעֲשֵׂיהֶֽם׃",
+      "english": "He who forms the hearts of them all, who understands all their deeds."
+    },
+    {
+      "id": "v16",
+      "hebrew": "אֵֽין־הַ֭מֶּלֶךְ נוֹשָׁ֣ע בְּרׇב־חָ֑יִל גִּ֝בּ֗וֹר לֹא־יִנָּצֵ֥ל בְּרׇב־כֹּֽחַ׃",
+      "english": "A king is not saved by a great army; a mighty warrior is not rescued by great strength."
+    },
+    {
+      "id": "v17",
+      "hebrew": "שֶׁ֣קֶר הַ֭סּוּס לִתְשׁוּעָ֑ה וּבְרֹ֥ב חֵ֝יל֗וֹ לֹ֣א יְמַלֵּֽט׃",
+      "english": "A horse is a false hope for salvation; despite its great power it cannot deliver."
+    },
+    {
+      "id": "v18",
+      "hebrew": "הִנֵּ֤ה עֵ֣ין יְ֭הֹוָה אֶל־יְרֵאָ֑יו לַֽמְיַחֲלִ֥ים לְחַסְדּֽוֹ׃",
+      "english": "Behold, the eye of the LORD is upon those who fear Him, upon those who hope for His kindness,"
+    },
+    {
+      "id": "v19",
+      "hebrew": "לְהַצִּ֣יל מִמָּ֣וֶת נַפְשָׁ֑ם וּ֝לְחַיּוֹתָ֗ם בָּרָעָֽב׃",
+      "english": "To rescue their soul from death and sustain them in famine."
+    },
+    {
+      "id": "v20",
+      "hebrew": "נַ֭פְשֵׁנוּ חִכְּתָ֣ה לַֽיהֹוָ֑ה עֶזְרֵ֖נוּ וּמָגִנֵּ֣נוּ הֽוּא׃",
+      "english": "Our soul waits for the LORD; He is our help and shield."
+    },
+    {
+      "id": "v21",
+      "hebrew": "כִּי־ב֭וֹ יִשְׂמַ֣ח לִבֵּ֑נוּ כִּ֤י בְשֵׁ֖ם קׇדְשׁ֣וֹ בָטָֽחְנוּ׃",
+      "english": "For in Him our heart rejoices, for we have trusted in His holy name."
+    },
+    {
+      "id": "v22",
+      "hebrew": "יְהִי־חַסְדְּךָ֣ יְהֹוָ֣ה עָלֵ֑ינוּ כַּ֝אֲשֶׁ֗ר יִחַ֥לְנוּ לָֽךְ׃ {פ}",
+      "english": "May Your kindness, LORD, be upon us, as we have hoped for You."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced."
+  ],
+  "limitations": [
+    "Word and breath are the psalm’s images for divine creation. The psalm does not explicitly state the manuscript’s theory of physical breath, five articulations or letters as vessels."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

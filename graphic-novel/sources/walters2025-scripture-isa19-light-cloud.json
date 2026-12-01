@@ -1,0 +1,46 @@
+{
+  "id": "walters2025-scripture-isa19-light-cloud",
+  "aliases": [],
+  "title": "The LORD riding on a swift cloud toward Egypt",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "ישעיהו",
+  "workEnglish": "Isaiah",
+  "locatorHebrew": "ישעיהו י״ט:א׳-ד׳",
+  "locatorEnglish": "Isaiah 19:1-4",
+  "url": "https://www.sefaria.org/Isaiah.19.1-4?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Isaiah 19:1–4, the oracle’s complete opening judgment sequence: divine arrival, trembling idols, civil division, failed counsel and harsh rule. The subsequent Nile-collapse movement begins at verse 5.",
+  "relation": "Manuscript paragraph 2085 invokes God riding a light cloud while discussing angels and divine intermediaries. The actual verse introduces judgment upon Egypt.",
+  "paragraphs": [
+    {
+      "id": "v01",
+      "hebrew": "מַשָּׂ֖א מִצְרָ֑יִם הִנֵּ֨ה יְהֹוָ֜ה רֹכֵ֨ב עַל־עָ֥ב קַל֙ וּבָ֣א מִצְרַ֔יִם וְנָע֞וּ אֱלִילֵ֤י מִצְרַ֙יִם֙ מִפָּנָ֔יו וּלְבַ֥ב מִצְרַ֖יִם יִמַּ֥ס בְּקִרְבּֽוֹ׃",
+      "english": "An oracle concerning Egypt. Behold, the LORD rides upon a swift cloud and comes to Egypt. Egypt’s idols tremble before Him, and Egypt’s heart melts within it."
+    },
+    {
+      "id": "v02",
+      "hebrew": "וְסִכְסַכְתִּ֤י מִצְרַ֙יִם֙ בְּמִצְרַ֔יִם וְנִלְחֲמ֥וּ אִישׁ־בְּאָחִ֖יו וְאִ֣ישׁ בְּרֵעֵ֑הוּ עִ֣יר בְּעִ֔יר מַמְלָכָ֖ה בְּמַמְלָכָֽה׃",
+      "english": "I shall stir Egypt against Egypt, and they shall fight, each against his brother and each against his neighbor, city against city, kingdom against kingdom."
+    },
+    {
+      "id": "v03",
+      "hebrew": "וְנָבְקָ֤ה רוּחַ־מִצְרַ֙יִם֙ בְּקִרְבּ֔וֹ וַעֲצָת֖וֹ אֲבַלֵּ֑עַ וְדָרְשׁ֤וּ אֶל־הָֽאֱלִילִים֙ וְאֶל־הָ֣אִטִּ֔ים וְאֶל־הָאֹב֖וֹת וְאֶל־הַיִּדְּעֹנִֽים׃",
+      "english": "Egypt’s spirit shall be emptied within it, and I shall confound its counsel. They shall consult idols, whisperers, mediums and spirit-knowers."
+    },
+    {
+      "id": "v04",
+      "hebrew": "וְסִכַּרְתִּי֙ אֶת־מִצְרַ֔יִם בְּיַ֖ד אֲדֹנִ֣ים קָשֶׁ֑ה וּמֶ֤לֶךְ עַז֙ יִמְשׇׁל־בָּ֔ם נְאֻ֥ם הָאָד֖וֹן יְהֹוָ֥ה צְבָאֽוֹת׃",
+      "english": "I shall deliver Egypt into the hand of a harsh master, and a fierce king shall rule over them—declares the Lord, the LORD of hosts."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced."
+  ],
+  "limitations": [
+    "Kal can mean light or swift; swift cloud fits the movement toward Egypt. The verse does not identify the cloud as a particular angel or a specific divine-name filling."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

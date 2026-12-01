@@ -1,0 +1,30 @@
+{
+  "id": "walters-shulchan-arukh-harav61-6",
+  "aliases": [],
+  "title": "Lengthening Echad and its intended contemplation",
+  "author": "classical",
+  "authorName": "Rabbi Shneur Zalman of Liadi",
+  "workHebrew": "שולחן ערוך הרב, אורח חיים",
+  "workEnglish": "Shulchan Arukh Ha Rav, Orach Chayim",
+  "locatorHebrew": "61:6",
+  "locatorEnglish": "61:6",
+  "url": "https://www.sefaria.org/Shulchan_Arukh_HaRav,_Orach_Chayim_61:6",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "Complete paragraph 61:6, including the restriction on excess lengthening and the final report of a custom. Neighboring paragraphs concern other details of recitation.",
+  "relation": "Earlier prerelease commentary context: Supplies the actual Alter Rebbe code passage cited in the earlier prerelease commentary.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "כָּל הַמַּאֲרִיךְ בדלי\"ת שֶׁל \"אֶחָד\" — מַאֲרִיכִין לוֹ יָמָיו וּשְׁנוֹתָיו. וְגַם לֹא יַחֲטֹף בְּחי\"ת אֶלָּא יַאֲרִיךְ בָּהּ קְצָת, כְּדֵי שֶׁיַּמְלִיךְ הַקָּדוֹשׁ בָּרוּךְ הוּא בַּשָּׁמַיִם וּבָאָרֶץ, שֶׁז' רְקִיעִים וְהָאָרֶץ כְּמִנְיָן חי\"ת. וּלְזֶה רִמֵּז הַחֲטוֹטֶרֶת שֶׁבְּאֶמְצַע הַגָּג שֶׁל חי\"ת, כְּלוֹמַר חַי הוּא בְּרוּמוֹ שֶׁל עוֹלָם. אֲבָל בְּדלי\"ת צָרִיךְ לְהַאֲרִיךְ יוֹתֵר, כְּדֵי שִׁעוּר שֶׁיַּחְשֹׁב שֶׁהַקָּדוֹשׁ בָּרוּךְ הוּא יָחִיד בְּעוֹלָמוֹ וּמוֹשֵׁל בְּד' רוּחוֹת הָעוֹלָם, וְאֵין צָרִיךְ לְהַאֲרִיךְ יוֹתֵר מִכְּשִׁעוּר זֶה. וְיֵשׁ נוֹהֲגִין לְהַטּוֹת הָרֹאשׁ כְּפִי הַמַּחֲשָׁבָה, מַעְלָה וָמַטָּה וּלְד' רוּחוֹת:",
+      "english": "Whoever lengthens the dalet of “Echad” is granted length of days and years. He must also avoid hurrying through the chet; rather, he should lengthen it a little, long enough to accept the Holy One, blessed be He, as King in heaven and earth, for the seven heavens and the earth equal the numerical value of chet. The raised stroke in the middle of the chet’s roof hints at this: He lives at the world’s height. But the dalet must be lengthened more, long enough to think that the Holy One, blessed be He, is singular in His world and rules its four directions. There is no need to lengthen beyond this measure. Some have the custom of inclining the head in accordance with the thought, upward and downward and toward the four directions."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "This presents the source’s instructions as cited. The earlier prerelease commentary’s claim about pausing after pronunciation is not inserted into the code’s own wording."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: Vocalized Edition - Kehot Publication Society, via Sefaria; CC-BY-NC (license version not specified in the preserved metadata). This Hebrew reproduction and this source discussion’s new English translation are supplied for attributed noncommercial reuse under the same terms."
+}

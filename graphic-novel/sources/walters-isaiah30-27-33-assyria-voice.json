@@ -1,0 +1,63 @@
+{
+  "id": "walters-isaiah30-27-33-assyria-voice",
+  "aliases": [],
+  "title": "The Divine voice and Assyria’s defeat",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "ישעיהו",
+  "workEnglish": "Isaiah",
+  "locatorHebrew": "ישעיהו ל, כז–לג",
+  "locatorEnglish": "Isaiah 30:27-33",
+  "url": "https://www.sefaria.org/Isaiah_30:27-33",
+  "status": "Actual preserved digital Hebrew/Aramaic witness; printed-page collation not claimed",
+  "scope": "The complete closing Assyria-judgment oracle, from the approaching Divine name through contrasting song, the majesty of the voice, Assyria’s defeat and the prepared burning place. It ends at the chapter’s closing section break.",
+  "relation": "Earlier prerelease commentary context: Locates the majesty-of-His-voice/Assyria wording in the earlier prerelease commentary, alongside the distinct rabbinic accounts.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "הנה שם־יהוה בא ממרחק בער אפו וכבד משאה שפתיו מלאו זעם ולשונו כאש אכלת׃",
+      "english": "Behold, the name of Havayah comes from afar, His anger burning and its burden heavy. His lips are full of wrath, and His tongue is like a consuming fire."
+    },
+    {
+      "id": "p02",
+      "hebrew": "ורוחו כנחל שוטף עד־צואר יחצה להנפה גוים בנפת שוא ורסן מתעה על לחיי עמים׃",
+      "english": "His breath is like a flooding stream reaching up to the neck, to sift nations in a sieve of destruction; a misleading bridle is upon the jaws of peoples."
+    },
+    {
+      "id": "p03",
+      "hebrew": "השיר יהיה לכם כליל התקדש־חג ושמחת לבב כהולך בחליל לבוא בהר־יהוה אל־צור ישראל׃",
+      "english": "You will have a song as on the night when a festival is sanctified, and gladness of heart like one who goes with a flute to come to the mountain of Havayah, to the Rock of Israel."
+    },
+    {
+      "id": "p04",
+      "hebrew": "והשמיע יהוה את־הוד קולו ונחת זרועו יראה בזעף אף ולהב אש אוכלה נפץ וזרם ואבן ברד׃",
+      "english": "Havayah will make the majesty of His voice heard, and show the descent of His arm, with furious anger and a consuming fiery flame, with smashing, a downpour and hailstones."
+    },
+    {
+      "id": "p05",
+      "hebrew": "כי־מקול יהוה יחת אשור בשבט יכה׃",
+      "english": "For at the voice of Havayah Assyria will be shattered; He strikes with a rod."
+    },
+    {
+      "id": "p06",
+      "hebrew": "והיה כל מעבר מטה מוסדה אשר יניח יהוה עליו בתפים ובכנרות ובמלחמות תנופה נלחם־[בם] (בה)׃",
+      "english": "Every passage of the appointed rod that Havayah brings down upon him will be accompanied by tambourines and lyres, and with brandished battles He will fight against them [written: against her]."
+    },
+    {
+      "id": "p07",
+      "hebrew": "כי־ערוך מאתמול תפתה גם־[היא] (הוא) למלך הוכן העמיק הרחב מדרתה אש ועצים הרבה נשמת יהוה כנחל גפרית בערה בה׃",
+      "english": "For Tophet was arranged long ago; it too [written: he] was prepared for the king. He made its fire-pit deep and wide, with fire and abundant wood; the breath of Havayah, like a stream of sulfur, burns within it."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the saved Hebrew primary witness, not the manuscript’s English or a modern published English translation.",
+    "Modern vocalization is omitted; source punctuation and explicit reading/writing variants are retained. The complete raw response remains preserved for comparison."
+  ],
+  "limitations": [
+    "The earlier prerelease commentary’s combined “within the camp of Sennacherib” wording is not a verbatim quotation of verse 30. The oracle names Assyria in verse 31.",
+    "This oracle does not identify its voice with an overwhelming mystical revelation that recipients cannot contain; that explanation belongs to the earlier prerelease commentary.",
+    "The source’s explicit qere/ketiv forms in verses 32–33 are retained in Hebrew and signaled in the English. This is not a medical description of death."
+  ],
+  "witnessLabel": "Inspect the identified primary witness",
+  "publicationAttribution": "Hebrew/Aramaic: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

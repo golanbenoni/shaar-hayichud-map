@@ -1,0 +1,90 @@
+{
+  "id": "walters2025-yetzirah4-rulership-permutations",
+  "aliases": [],
+  "title": "Sefer Yetzirah chapter 4: letter rulership and stones building houses",
+  "author": "classical",
+  "authorName": "Sefer Yetzirah; no historical author asserted",
+  "workHebrew": "ספר יצירה",
+  "workEnglish": "Sefer Yetzirah",
+  "locatorHebrew": "ספר יצירה ד׳",
+  "locatorEnglish": "Sefer Yetzirah 4",
+  "url": "https://www.sefaria.org/Sefer_Yetzirah_4?lang=he",
+  "status": "Attributed digital source; supplied version label retained without claiming physical-edition collation.",
+  "scope": "The entire twelve-paragraph chapter 4 in the selected general Sefer Yetzirah digital text, version-labelled Warsaw 1884: double letters, opposites, sevenfold structure, every letter-rulership correspondence and the whole stones/houses calculation.",
+  "relation": "Manuscript paragraphs 1879 and 2075 invoke stones and houses, factorial permutations and making a letter rule. This complete chapter supplies the actual continuous argument rather than an isolated numerical phrase.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "שבע כפולות בג\"ד כפר\"ת (מתנהגות בשתי לשונות), יסודן חיים ושלום וחכמה ועושר חן וזרע וממשלה, ומתנהגות בשתי לשונות ב\"בּ ג\"גּ ד\"דּ כ\"כּ פ\"פּ ר\"רּ ת\"תּ תבנית רך וקשה תבנית גבור וחלש כפולות שהן תמורות. תמורת חיים מות תמורת שלום רע תמורת חכמה אולת תמורת עושר עוני תמורת חן כיעור תמורת זרע שממה תמורת ממשלה עבדות:",
+      "english": "Seven double letters, bet, gimel, dalet, kaf, peh, resh and tav (conducted in two pronunciations): their foundation is life, peace, wisdom, wealth, grace, seed and dominion. They operate in two pronunciations: bet/bet, gimel/gimel, dalet/dalet, kaf/kaf, peh/peh, resh/resh, tav/tav—a form of soft and hard, a form of strong and weak, doubles that are opposites. The opposite of life is death; of peace, evil; of wisdom, folly; of wealth, poverty; of grace, ugliness; of seed, desolation; of dominion, servitude."
+    },
+    {
+      "id": "p02",
+      "hebrew": "שבע כפולות בג\"ד כפר\"ת שבע ולא שש שבע ולא שמונה בחון בהן וחקור מהן (וצור וחשוב) והעמד דבר על בוריו והשב יוצר על מכונו:",
+      "english": "Seven doubles, bet, gimel, dalet, kaf, peh, resh and tav: seven and not six, seven and not eight. Examine through them and investigate from them (form and think); establish the matter clearly and restore the Maker to His place."
+    },
+    {
+      "id": "p03",
+      "hebrew": "שבע כפולות בג\"ד כפר\"ת כנגד ז' קצוות מהם ו' קצוות מעלה ומטה מזרח ומערב צפון ודרום והיכל הקדש מכוון באמצע והוא נושא את כולן:",
+      "english": "Seven doubles, bet, gimel, dalet, kaf, peh, resh and tav, correspond to seven extremities: six extremities—above and below, east and west, north and south—and the holy palace aligned in the middle, bearing them all."
+    },
+    {
+      "id": "p04",
+      "hebrew": "שבע כפולות בג\"ד כפר\"ת חקקן חצבן צרפן וצר בהם כוכבים בעולם וימים בשנה ושערים בנפש ומהן חקק שבעה רקיעים ושבע אדמות ושבע שבתות לפיכך חבב שביעי תחת כל השמים:",
+      "english": "Seven doubles, bet, gimel, dalet, kaf, peh, resh and tav: He engraved them, hewed them, combined them and formed through them stars in the world, days in the year and gates in the person. From them He engraved seven heavens, seven earths and seven Sabbaths; therefore He cherished the seventh beneath all the heavens."
+    },
+    {
+      "id": "p05",
+      "hebrew": "כיצד המליך אות ב' בחיים וקשר לו כתר וצר בו שבתי בעולם ויום ראשון בשנה ועין ימין בנפש:",
+      "english": "How? He made the letter bet reign over life, bound a crown to it, and formed through it Saturn in the world, the first day in the year, and the right eye in the person."
+    },
+    {
+      "id": "p06",
+      "hebrew": "המליך אות ג' וקשר לו כתר וצר בו צדק בעולם יום שני בשנה ועין שמאל בנפש:",
+      "english": "He made the letter gimel reign, bound a crown to it, and formed through it Jupiter in the world, the second day in the year, and the left eye in the person."
+    },
+    {
+      "id": "p07",
+      "hebrew": "המליך אות ד' וקשר לו כתר וצר בו מאדים בעולם ויום ג' בשנה ואוזן ימין בנפש:",
+      "english": "He made the letter dalet reign, bound a crown to it, and formed through it Mars in the world, the third day in the year, and the right ear in the person."
+    },
+    {
+      "id": "p08",
+      "hebrew": "המליך אות כ' וקשר לו כתר וצר בו חמה בעולם ויום ד' בשנה ואזן שמאל בנפש:",
+      "english": "He made the letter kaf reign, bound a crown to it, and formed through it the sun in the world, the fourth day in the year, and the left ear in the person."
+    },
+    {
+      "id": "p09",
+      "hebrew": "המליך אות פ' וקשר לו כתר וצר בו נוגה בעולם ויום ה' בשנה ונחיר ימין בנפש:",
+      "english": "He made the letter peh reign, bound a crown to it, and formed through it Venus in the world, the fifth day in the year, and the right nostril in the person."
+    },
+    {
+      "id": "p10",
+      "hebrew": "המליך אות ר' וקשר לו כתר וצר בו כוכב בעולם ויום ששי בשנה ונחיר שמאל בנפש:",
+      "english": "He made the letter resh reign, bound a crown to it, and formed through it Mercury in the world, the sixth day in the year, and the left nostril in the person."
+    },
+    {
+      "id": "p11",
+      "hebrew": "המליך אות ת' וקשר לו כתר וצר בו לבנה בעולם ויום שבת בשנה ופה בנפש:",
+      "english": "He made the letter tav reign, bound a crown to it, and formed through it the moon in the world, the Sabbath day in the year, and the mouth in the person."
+    },
+    {
+      "id": "p12",
+      "hebrew": "שבע כפולות כיצד צרפן. שתי אבנים בונות שני בתים. שלש בונות ששה בתים. ארבע בונות ארבעה ועשרים בתים. חמש בונות מאה ועשרים בתים. שש בונות שבע מאות ועשרים בתים. שבע בונות חמשת אלפים וארבעים בתים. מכאן ואילך צא וחשוב מה שאין הפה יכול לדבר ואין האוזן יכולה לשמוע. ואלו הן שבעה כוכבים בעולם חמה נוגה כוכב לבנה שבתאי צדק מאדים. ואלו הן ז' ימים בשנה שבעה ימי בראשית. ושבעה שערים בנפש שתי עינים שתי אזנים ושני נקבי האף והפה. ובהן נחקקו שבעה רקיעים ושבע ארצות ושבע שעות. לפיכך חבב שביעי לכל חפץ תחת השמים:",
+      "english": "Seven doubles—how did He combine them? Two stones build two houses; three build six houses; four build twenty-four houses; five build one hundred and twenty houses; six build seven hundred and twenty houses; seven build five thousand and forty houses. From here onward, go and calculate what the mouth cannot speak and the ear cannot hear. These are the seven stars in the world: sun, Venus, Mercury, moon, Saturn, Jupiter and Mars. These are the seven days in the year: the seven days of creation. And seven gates in the person: two eyes, two ears, two openings of the nose and the mouth. Through them were engraved seven heavens, seven earths and seven hours. Therefore He cherished the seventh for every purpose beneath the heavens."
+    }
+  ],
+  "editorialNotes": [
+    "All original-language wording, vowel points, substantive parentheses and textual alternatives are retained. HTML display tags, reading-schedule overlays and display whitespace are normalized; no modern supplied English is reproduced.",
+    "The selected text is the general Sefer Yetzirah recension, digitally labelled Sefer Yetzirah, Warsaw 1884. The manuscript does not identify its recension. This source is not silently labelled the Gra text.",
+    "In this witness stones and houses occur at 4:12; the separately retained Gra-recension chapter 4 places the sequence at 4:16. Both checked sequences begin with two stones, not one stone. The manuscript’s one-stone/one-house clause is a valid simple numerical extension, but not part of this checked quotation.",
+    "The n-factorial calculation concerns permutations of distinct letters or labelled positions. Repeated identical letters can yield repeated word forms, so n! is not automatically the number of distinct written words for every spelling.",
+    "Original language: Sefer Yetzirah, Warsaw 1884, via Sefaria; identified as Public Domain in the preserved witness metadata. English: new project translation."
+  ],
+  "limitations": [
+    "The astronomical, bodily and calendrical correspondences are the source’s traditional scheme, not an independently established modern scientific model. Different recensions assign some correspondences differently.",
+    "The text’s numbers illustrate combinations; it does not state the manuscript’s complete metaphysical account of every word housing one idea."
+  ],
+  "witnessLabel": "Read the attributed original-language digital witness",
+  "publicationAttribution": "Original language: Sefer Yetzirah, Warsaw 1884, via Sefaria; identified as Public Domain in the preserved witness metadata. English: new project translation."
+}

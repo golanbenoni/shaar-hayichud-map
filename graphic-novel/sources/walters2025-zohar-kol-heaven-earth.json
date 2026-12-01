@@ -1,0 +1,77 @@
+{
+  "id": "walters2025-zohar-kol-heaven-earth",
+  "aliases": [],
+  "title": "The Zohar’s quoted Targum: holding heaven and earth together",
+  "author": "classical",
+  "authorName": "Zohar",
+  "workHebrew": "זהר, פרשת בראשית",
+  "workEnglish": "Zohar, Bereshit",
+  "locatorHebrew": "חלק א לא, א–ב, בית דבראשית עד וכלהו חד",
+  "locatorEnglish": "I 31a–31b, complete large-bet/six-days/kol-to-Yesod creation argument",
+  "url": "https://he.wikisource.org/wiki/זהר_חלק_א_לא_א",
+  "status": "Digital contributor original-language witness; no printed-edition collation claimed.",
+  "scope": "Full local Bereshit-six-days/kol-to-Yesod/creation-and-praise argument across actual Wikisource 31a–31b, ending all are one before the separately marked gloss and new Let there be light exposition.",
+  "relation": "Manuscript paragraphs 1504–1505, 1512 and 1554 call kol a translation uniting heaven and earth. This exact Zohar argument explicitly says as its Targum and gives di achid biShemayya uveAra, then identifies the foundation with the Righteous One joining Tiferet and the Congregation of Israel.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "בית דבראשית רברבא, רבי יוסי שאיל ליה ואמר, האי שיתא יומי בראשית דקא תנינן, מאן אינון, אמר ליה היינו דכתיב (תהלים קד טז) ארזי לבנון אשר נטע, כמה דאלין ארזין נפקין מן לבנון, הכי נמי אינון שיתא יומין נפקין מן בראשית,",
+      "english": "The bet of Bereshit is large. Rabbi Yosi asked him: These six days of creation that we have learned about—what are they? He answered him: This is what is written, The cedars of Lebanon that He planted. Just as these cedars emerge from Lebanon, so these six days emerge from Bereshit."
+    },
+    {
+      "id": "p02",
+      "hebrew": "ואלין שיתא יומין עלאין קרא פריש לון, דכתיב (ד\"ה א כט יא) לך יהו\"ה הגדולה והגבורה והתפארת וגו', כי כל דא צדיק, בשמים דא תפארת, ובארץ דא כנסת ישראל, כתרגומו די אחיד בשמיא ובארעא, כלומר דיסודא דעלמא דאקרי כל, איהו אחיד בתפארת דאקרי שמים, ובארץ דאקרי כנסת ישראל.",
+      "english": "Scripture specifies these six upper days: Yours, LORD, are greatness, might and splendor, and so forth. For all—this is the Righteous One; in the heavens—this is Tiferet; and on the earth—this is the Congregation of Israel. As its Targum says: Which holds together heaven and earth. That is, the world’s foundation, called all, holds to Tiferet, called heavens, and to earth, called the Congregation of Israel."
+    },
+    {
+      "id": "p03",
+      "hebrew": "ועל דא בראשית ב' ראשית (היא חכמה, כמה דתרגם יונתן, בראשית בחכמתא), בגין דאיהי תניינא לחושבנא ואקרי ראשית, בגין דהאי כתרא עלאה טמירא היא קדמאה, ועל דלא עייל בחושבנא תניינא הוי ראשית בגין דא ב' ראשית ועוד כמה דחכמה עלאה איהי ראשית, חכמה תתאה ראשית נמי הויא ועל דא לית לאפרשא ב' מן ראשית.",
+      "english": "Therefore Bereshit is bet-reshit: the second is beginning. (This is Wisdom, as Jonathan translated, In the beginning—with wisdom.) Because it is second in the count, it is called beginning. For this concealed supernal Crown is first; since it does not enter the count, the second becomes beginning—thus bet-reshit. Furthermore, just as upper Wisdom is beginning, lower Wisdom is also beginning. Therefore the bet must not be separated from reshit."
+    },
+    {
+      "id": "p04",
+      "hebrew": "בראשית מאמר קרינן ליה, והכי הוא, ושיתא יומין נפקין מניה ואתכלילן ביה, ואלין אקרון כגוונא דאלין אחרנין.",
+      "english": "We call Bereshit an utterance, and so it is. The six days emerge from it and are included within it, and these are named in the likeness of those others."
+    },
+    {
+      "id": "p05",
+      "hebrew": "ברא אלהי\"ם, הה\"ד ונהר יוצא מעדן להשקות את הגן, מאי להשקות את הגן, לאשקאה ולקיימא ליה, ולאסתכלא ביה בכל מה דאצטריך.",
+      "english": "Created Elohim: this is what is written, A river goes out from Eden to water the garden. What does to water the garden mean? To water and sustain it, and attend to it in everything it needs."
+    },
+    {
+      "id": "p06",
+      "hebrew": "אלהי\"ם, אלהי\"ם חיים, דמשמע בראשית ברא אלהי\"ם, ודאי על ידא דההוא נהרא בגין לאפקא כלא ולאשקאה כלא, את השמים, חבורא דכר ונוקבא כדקא חזי, לבתר האי, ביה אתברי עלמא לתתא, ביה יהיב חילא לכלא, א\"ת השמים, דמשמע דשמים אפיקו את בחילא דרזא דאלהי\"ם חיים, בתר דראשית אפיק ליה.",
+      "english": "Elohim—living Elohim. This implies In the beginning created Elohim: certainly through that river, to bring everything forth and water everything. The heavens: the union of male and female as is fitting. After this, through it the world below was created; through it He gives strength to everything. Et the heavens implies that heavens brought forth Et through the power of the mystery of living Elohim, after Reshit brought it forth."
+    },
+    {
+      "id": "p07",
+      "hebrew": "כיון דהאי אפיק כלא, וכלא אתיישב בדוכתיה, כחד עזקא דא בתרייתא, אתעבידת ראשית ובהאי ראשית אפיק נהורין עלאין, ושרי נהרא, ושרי מיא לנגדא לקבלא לתתא, ועל דא בראשית ודאי ברא אלהי\"ם, ביה ברא עלמא תתאה, ביה אפיק נהורין, ביה יהיב חילא לכלא.",
+      "english": "Once this had brought everything forth and everything had settled together in its place, this last ring became beginning. Through this beginning it brought forth upper lights; the river began, and the waters began to flow to be received below. Therefore certainly In the beginning created Elohim: through it He created the lower world, through it He brought forth lights, and through it He gave strength to everything."
+    },
+    {
+      "id": "p08",
+      "hebrew": "רבי יהודה אמר, על דא כתיב (ישעיה י טו) היתפאר הגרזן על החוצב בו, שבחא דמאן לאו דאומנא הוא, כך בהאי ראשית ברא אלהי\"ם עלאה, את השמים, שבחא דמאן דאלהי\"ם הוא.",
+      "english": "Rabbi Yehudah said: Concerning this it is written, Shall the axe boast over the one who hews with it? To whom does the praise belong—is it not to the craftsman? So through this beginning upper Elohim created the heavens. To whom does the praise belong? To Elohim."
+    },
+    {
+      "id": "p09",
+      "hebrew": "אמר רבי יוסי האי דכתיב (דברים ד ז) אשר לו אלהי\"ם קרובים אליו, קרובים, קרוב מבעי ליה, אלא אלהי\"ם עלאה, אלהי\"ם דפחד יצחק, אלהי\"ם בתראה, ובגיני כך קרובים, וגבורות סגיאין אינון דנפקין מחד, וכלהו חד.",
+      "english": "Rabbi Yosi said: Concerning the verse Who has Elohim near to him—the plural near is used; should it not have said the singular near? Rather, there is upper Elohim, Elohim of the Fear of Isaac, and final Elohim. Therefore it says near in the plural. Many powers issue from One, and all of them are one."
+    }
+  ],
+  "editorialNotes": [
+    "Aramaic is reproduced from the preserved unpointed Wikisource pages, not from the separately consulted pointed modern edition with unresolved reuse metadata. Divine-name spellings and parenthetic source comments follow this digital witness.",
+    "The actual page break falls within the second reading segment: 31a ends after and on earth, and 31b continues called the Congregation of Israel. Nine bilingual reading segments are editorially divided at complete argument steps; they are not represented as original manuscript paragraph numbers.",
+    "The selected argument ends with and all of them are one, before the separately marked gloss mapping Genesis words to sefirot and the new Let there be light exposition. The witness’s ensuing bracketed editorial directive points to an end-of-book addition for missing material; that directive is acknowledged here, without silently reconstructing an unread appendix.",
+    "A modern digital footnote citing Matok MiDevash proposes a reading at living Elohim. Its marker and footnote are excluded from the classical running body, with the exact rendered witness preserved.",
+    "In paragraph 3 the bet/second and reshit/beginning wordplay is explained in English. Et is retained in paragraph 6 as the Hebrew particle interpreted within the source, rather than translated away.",
+    "Aramaic: Hebrew Wikisource contributors, Zohar I 31a–31b; CC BY-SA 4.0. New project English translation is shared under the same attribution and share-alike terms."
+  ],
+  "limitations": [
+    "This locates the precise mystical transmission of the formula as a quoted Targum in the Zohar. It does not change the separately checked Targum of I Chronicles, whose actual wording is sustains, or establish which independent Aramaic Bible recension the Zohar had in view.",
+    "The source’s upper, Fear-of-Isaac and final Elohim are discussed as powers issuing from One and explicitly ending in oneness; they are not presented as separate gods.",
+    "The creation interpretation is the complete local argument as preserved in this witness; no critical-edition completeness or collation of every textual recension is claimed."
+  ],
+  "witnessLabel": "Read the attributed unpointed Aramaic witness",
+  "publicationAttribution": "Aramaic: Hebrew Wikisource contributors, Zohar I 31a–31b; CC BY-SA 4.0. New project English translation is shared under the same attribution and share-alike terms."
+}

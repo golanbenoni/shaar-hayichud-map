@@ -1,0 +1,28 @@
+{
+  "id": "classical-sefer-yetzirah-1-4",
+  "aliases": [
+    "ch01-reference-sefer-yetzirah"
+  ],
+  "title": "Wisdom and understanding in Sefer Yetzirah",
+  "author": "classical",
+  "authorName": "Sefer Yetzirah",
+  "workHebrew": "ספר יצירה",
+  "workEnglish": "Sefer Yetzirah",
+  "locatorHebrew": "א, ד",
+  "locatorEnglish": "1:4",
+  "url": "https://www.sefaria.org/Sefer_Yetzirah.1.4",
+  "status": "Classical primary text; later interpretations retain their own attribution.",
+  "scope": "The complete numbered teaching, retaining its ten-sefirot frame and concluding instructions.",
+  "relation": "Provides the original wording cited by the Mitteler Rebbe; its application is explained separately.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "עשר ספירות בלימה עשר ולא תשע, עשר ולא אחת עשרה, הבן בחכמה וחכם בבינה, בחון בהם וחקור מהם והעמד דבר על בוריו והשב יוצר על מכונו:",
+      "english": "Ten sefirot of belimah: ten, and not nine; ten, and not eleven. Understand through wisdom [Chochmah, חכמה], and be wise through understanding [Binah, בינה]. Examine them and investigate from them; establish the matter thoroughly, and restore the Former to His place."
+    }
+  ],
+  "editorialNotes": [
+    "Belimah, בלימה, is retained as a technical expression rather than resolved into a single interpretation. The later Chassidic account develops the reciprocal instruction in its own setting."
+  ],
+  "limitations": []
+}

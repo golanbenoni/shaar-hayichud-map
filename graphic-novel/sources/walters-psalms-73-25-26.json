@@ -1,0 +1,35 @@
+{
+  "id": "walters-psalms-73-25-26",
+  "aliases": [],
+  "title": "Psalms 73:25-26",
+  "author": "classical",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "תהילים",
+  "workEnglish": "Hebrew Bible",
+  "locatorHebrew": "Psalms 73:25-26",
+  "locatorEnglish": "Psalms 73:25-26",
+  "url": "https://www.sefaria.org/Psalms_73:25-26",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The complete cited verses Psalms 73:25-26; no surrounding commentary is represented as biblical text.",
+  "relation": "Earlier prerelease commentary context: supplies the biblical wording cited or invoked in the earlier prerelease Walters commentary.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "מִי־לִ֥י בַשָּׁמָ֑יִם וְ֝עִמְּךָ֗ לֹא־חָפַ֥צְתִּי בָאָֽרֶץ׃",
+      "english": "Whom have I in heaven? And with You I desire nothing on earth."
+    },
+    {
+      "id": "p02",
+      "hebrew": "כָּלָ֥ה שְׁאֵרִ֗י וּלְבָ֫בִ֥י צוּר־לְבָבִ֥י וְחֶלְקִ֗י אֱלֹהִ֥ים לְעוֹלָֽם׃",
+      "english": "My flesh and heart fail; God is the rock of my heart and my portion forever."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "The complete cited verse or verse pair is given. The earlier prerelease commentary’s conceptual application is an interpretation, not part of the biblical wording."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

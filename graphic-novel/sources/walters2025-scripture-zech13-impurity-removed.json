@@ -1,0 +1,58 @@
+{
+  "id": "walters2025-scripture-zech13-impurity-removed",
+  "aliases": [],
+  "title": "I shall remove the spirit of impurity from the land",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "זכריה",
+  "workEnglish": "Zechariah",
+  "locatorHebrew": "זכריה י״ג:א׳-ו׳",
+  "locatorEnglish": "Zechariah 13:1-6",
+  "url": "https://www.sefaria.org/Zechariah.13.1-6?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Zechariah 13:1–6, the complete purification-and-false-prophet oracle ending at the Hebrew paragraph break.",
+  "relation": "Manuscript paragraph 2088 invokes the removal of the spirit of impurity. The full oracle links purification with the end of idols and deceptive prophecy.",
+  "paragraphs": [
+    {
+      "id": "v01",
+      "hebrew": "בַּיּ֣וֹם הַה֗וּא יִֽהְיֶה֙ מָק֣וֹר נִפְתָּ֔ח לְבֵ֥ית דָּוִ֖יד וּלְיֹשְׁבֵ֣י יְרוּשָׁלָ֑͏ִם לְחַטַּ֖את וּלְנִדָּֽה׃",
+      "english": "On that day a fountain shall be opened for the house of David and the inhabitants of Jerusalem, for sin and impurity."
+    },
+    {
+      "id": "v02",
+      "hebrew": "וְהָיָה֩ בַיּ֨וֹם הַה֜וּא נְאֻ֣ם ׀ יְהֹוָ֣ה צְבָא֗וֹת אַכְרִ֞ית אֶת־שְׁמ֤וֹת הָעֲצַבִּים֙ מִן־הָאָ֔רֶץ וְלֹ֥א יִזָּכְר֖וּ ע֑וֹד וְגַ֧ם אֶת־הַנְּבִיאִ֛ים וְאֶת־ר֥וּחַ הַטֻּמְאָ֖ה אַעֲבִ֥יר מִן־הָאָֽרֶץ׃",
+      "english": "On that day—declares the LORD of hosts—I shall cut off the names of idols from the land, and they shall no longer be remembered; and I shall also remove the prophets and the spirit of impurity from the land."
+    },
+    {
+      "id": "v03",
+      "hebrew": "וְהָיָ֗ה כִּי־יִנָּבֵ֣א אִישׁ֮ עוֹד֒ וְאָמְר֣וּ אֵ֠לָ֠יו אָבִ֨יו וְאִמּ֤וֹ יֹֽלְדָיו֙ לֹ֣א תִֽחְיֶ֔ה כִּ֛י שֶׁ֥קֶר דִּבַּ֖רְתָּ בְּשֵׁ֣ם יְהֹוָ֑ה וּדְקָרֻ֜הוּ אָבִ֧יהוּ וְאִמּ֛וֹ יֹלְדָ֖יו בְּהִנָּֽבְאֽוֹ׃",
+      "english": "If anyone still prophesies, his father and mother who bore him shall say to him: You shall not live, for you have spoken falsely in the name of the LORD. His father and mother who bore him shall pierce him when he prophesies."
+    },
+    {
+      "id": "v04",
+      "hebrew": "וְהָיָ֣ה ׀ בַּיּ֣וֹם הַה֗וּא יֵבֹ֧שׁוּ הַנְּבִיאִ֛ים אִ֥ישׁ מֵחֶזְיֹנ֖וֹ בְּהִנָּֽבְאֹת֑וֹ וְלֹ֧א יִלְבְּשׁ֛וּ אַדֶּ֥רֶת שֵׂעָ֖ר לְמַ֥עַן כַּחֵֽשׁ׃",
+      "english": "On that day the prophets shall each be ashamed of his vision when he prophesies, and they shall not wear a hairy mantle in order to deceive."
+    },
+    {
+      "id": "v05",
+      "hebrew": "וְאָמַ֕ר לֹ֥א נָבִ֖יא אָנֹ֑כִי אִישׁ־עֹבֵ֤ד אֲדָמָה֙ אָנֹ֔כִי כִּ֥י אָדָ֖ם הִקְנַ֥נִי מִנְּעוּרָֽי׃",
+      "english": "He shall say: I am no prophet; I am a worker of the soil, for a man acquired me in my youth."
+    },
+    {
+      "id": "v06",
+      "hebrew": "וְאָמַ֣ר אֵלָ֔יו מָ֧ה הַמַּכּ֛וֹת הָאֵ֖לֶּה בֵּ֣ין יָדֶ֑יךָ וְאָמַ֕ר אֲשֶׁ֥ר הֻכֵּ֖יתִי בֵּ֥ית מְאַהֲבָֽי׃ {פ}",
+      "english": "Someone shall say to him: What are these wounds between your arms? He shall say: Those with which I was struck in the house of my lovers."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced.",
+    "Verse 5’s hiqnani has differing interpretations; acquired me renders its acquisition sense. Verse 6’s exact bodily location and the identity of the lovers are also debated; between your arms and my lovers preserve the source images."
+  ],
+  "limitations": [
+    "The passage’s violent depiction is part of its prophetic scenario. It is not a practical instruction to readers to punish people.",
+    "The precise technical correspondences between impurity, letters and sefirot belong to the manuscript’s interpretive framework."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

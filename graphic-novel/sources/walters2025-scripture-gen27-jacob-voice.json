@@ -1,0 +1,87 @@
+{
+  "id": "walters2025-scripture-gen27-jacob-voice",
+  "aliases": [],
+  "title": "The voice of Jacob and the hands of Esau",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "בראשית",
+  "workEnglish": "Genesis",
+  "locatorHebrew": "בראשית כ״ז:י״ח-כ״ט",
+  "locatorEnglish": "Genesis 27:18-29",
+  "url": "https://www.sefaria.org/Genesis.27.18-29?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Genesis 27:18–29, from Jacob entering Isaac’s presence through the full blessing. Earlier preparations and Esau’s later return are outside this bounded encounter.",
+  "relation": "Manuscript paragraphs 1565 and 1567 explain the doubled word voice, including its two spellings. This supplies the complete encounter and blessing in which the words occur.",
+  "paragraphs": [
+    {
+      "id": "v18",
+      "hebrew": "וַיָּבֹ֥א אֶל־אָבִ֖יו וַיֹּ֣אמֶר אָבִ֑י וַיֹּ֣אמֶר הִנֶּ֔נִּי מִ֥י אַתָּ֖ה בְּנִֽי׃",
+      "english": "He came to his father and said: My father. He said: Here I am; who are you, my son?"
+    },
+    {
+      "id": "v19",
+      "hebrew": "וַיֹּ֨אמֶר יַעֲקֹ֜ב אֶל־אָבִ֗יו אָנֹכִי֙ עֵשָׂ֣ו בְּכֹרֶ֔ךָ עָשִׂ֕יתִי כַּאֲשֶׁ֥ר דִּבַּ֖רְתָּ אֵלָ֑י קֽוּם־נָ֣א שְׁבָ֗ה וְאׇכְלָה֙ מִצֵּידִ֔י בַּעֲב֖וּר תְּבָרְכַ֥נִּי נַפְשֶֽׁךָ׃",
+      "english": "Jacob said to his father: I am Esau your firstborn. I have done as you told me; please rise, sit and eat from my game, so that your soul may bless me."
+    },
+    {
+      "id": "v20",
+      "hebrew": "וַיֹּ֤אמֶר יִצְחָק֙ אֶל־בְּנ֔וֹ מַה־זֶּ֛ה מִהַ֥רְתָּ לִמְצֹ֖א בְּנִ֑י וַיֹּ֕אמֶר כִּ֥י הִקְרָ֛ה יְהֹוָ֥ה אֱלֹהֶ֖יךָ לְפָנָֽי׃",
+      "english": "Isaac said to his son: How did you find it so quickly, my son? He said: Because the LORD your God arranged it before me."
+    },
+    {
+      "id": "v21",
+      "hebrew": "וַיֹּ֤אמֶר יִצְחָק֙ אֶֽל־יַעֲקֹ֔ב גְּשָׁה־נָּ֥א וַאֲמֻֽשְׁךָ֖ בְּנִ֑י הַֽאַתָּ֥ה זֶ֛ה בְּנִ֥י עֵשָׂ֖ו אִם־לֹֽא׃",
+      "english": "Isaac said to Jacob: Please come close, so that I may feel you, my son—are you really my son Esau or not?"
+    },
+    {
+      "id": "v22",
+      "hebrew": "וַיִּגַּ֧שׁ יַעֲקֹ֛ב אֶל־יִצְחָ֥ק אָבִ֖יו וַיְמֻשֵּׁ֑הוּ וַיֹּ֗אמֶר הַקֹּל֙ ק֣וֹל יַעֲקֹ֔ב וְהַיָּדַ֖יִם יְדֵ֥י עֵשָֽׂו׃",
+      "english": "Jacob came close to Isaac his father, who felt him and said: The voice is the voice of Jacob, but the hands are the hands of Esau."
+    },
+    {
+      "id": "v23",
+      "hebrew": "וְלֹ֣א הִכִּיר֔וֹ כִּֽי־הָי֣וּ יָדָ֗יו כִּידֵ֛י עֵשָׂ֥ו אָחִ֖יו שְׂעִרֹ֑ת וַֽיְבָרְכֵֽהוּ׃",
+      "english": "He did not recognize him, because his hands were hairy like the hands of his brother Esau; and he blessed him."
+    },
+    {
+      "id": "v24",
+      "hebrew": "וַיֹּ֕אמֶר אַתָּ֥ה זֶ֖ה בְּנִ֣י עֵשָׂ֑ו וַיֹּ֖אמֶר אָֽנִי׃",
+      "english": "He said: Are you really my son Esau? He said: I am."
+    },
+    {
+      "id": "v25",
+      "hebrew": "וַיֹּ֗אמֶר הַגִּ֤שָׁה לִּי֙ וְאֹֽכְלָה֙ מִצֵּ֣יד בְּנִ֔י לְמַ֥עַן תְּבָֽרֶכְךָ֖ נַפְשִׁ֑י וַיַּגֶּשׁ־לוֹ֙ וַיֹּאכַ֔ל וַיָּ֧בֵא ל֦וֹ יַ֖יִן וַיֵּֽשְׁתְּ׃",
+      "english": "He said: Bring it near to me, so that I may eat from my son’s game and my soul may bless you. He brought it to him and he ate; he brought him wine and he drank."
+    },
+    {
+      "id": "v26",
+      "hebrew": "וַיֹּ֥אמֶר אֵלָ֖יו יִצְחָ֣ק אָבִ֑יו גְּשָׁה־נָּ֥א וּשְׁקָה־לִּ֖י בְּנִֽי׃",
+      "english": "Isaac his father said to him: Please come close and kiss me, my son."
+    },
+    {
+      "id": "v27",
+      "hebrew": "וַיִּגַּשׁ֙ וַיִּשַּׁק־ל֔וֹ וַיָּ֛רַח אֶת־רֵ֥יחַ בְּגָדָ֖יו וַֽיְבָרְכֵ֑הוּ וַיֹּ֗אמֶר רְאֵה֙ רֵ֣יחַ בְּנִ֔י כְּרֵ֣יחַ שָׂדֶ֔ה אֲשֶׁ֥ר בֵּרְכ֖וֹ יְהֹוָֽה׃",
+      "english": "He came close and kissed him. He smelled the scent of his garments and blessed him, saying: See, the scent of my son is like the scent of a field that the LORD has blessed."
+    },
+    {
+      "id": "v28",
+      "hebrew": "וְיִֽתֶּן־לְךָ֙ הָאֱלֹהִ֔ים מִטַּל֙ הַשָּׁמַ֔יִם וּמִשְׁמַנֵּ֖י הָאָ֑רֶץ וְרֹ֥ב דָּגָ֖ן וְתִירֹֽשׁ׃",
+      "english": "May God give you of the dew of heaven, of the richness of the earth, and abundance of grain and new wine."
+    },
+    {
+      "id": "v29",
+      "hebrew": "יַֽעַבְד֣וּךָ עַמִּ֗ים (וישתחו) [וְיִֽשְׁתַּחֲו֤וּ] לְךָ֙ לְאֻמִּ֔ים הֱוֵ֤ה גְבִיר֙ לְאַחֶ֔יךָ וְיִשְׁתַּחֲו֥וּ לְךָ֖ בְּנֵ֣י אִמֶּ֑ךָ אֹרְרֶ֣יךָ אָר֔וּר וּֽמְבָרְכֶ֖יךָ בָּרֽוּךְ׃",
+      "english": "May peoples serve you and nations bow to you. Be master over your brothers, and may your mother’s sons bow to you. Cursed be those who curse you, and blessed be those who bless you."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced.",
+    "In verse 22 the first voice is written הקל and the second קול. Both are pronounced qol; the manuscript uses the different spellings to develop two levels of voice."
+  ],
+  "limitations": [
+    "The verse’s immediate contrast is between Jacob’s voice and Esau-like hairy hands. Its distinction between inaudible and audible inner voices is an interpretive application."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

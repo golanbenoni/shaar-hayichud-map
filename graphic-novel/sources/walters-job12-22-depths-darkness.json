@@ -1,0 +1,30 @@
+{
+  "id": "walters-job12-22-depths-darkness",
+  "aliases": [],
+  "title": "Revealing depths from darkness",
+  "author": "classical",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "מקרא",
+  "workEnglish": "Hebrew Bible",
+  "locatorHebrew": "איוב יב, כב",
+  "locatorEnglish": "Job 12:22",
+  "url": "https://www.sefaria.org/Job_12:22",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The complete cited verse, retaining both parallel clauses.",
+  "relation": "Earlier prerelease commentary context: Supplies the actual depths-from-darkness biblical quotation in the earlier prerelease commentary.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "מְגַלֶּ֣ה עֲ֭מֻקוֹת מִנִּי־חֹ֑שֶׁךְ וַיֹּצֵ֖א לָא֣וֹר צַלְמָֽוֶת׃",
+      "english": "He reveals deep things from darkness and brings the shadow of death into light."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "The earlier prerelease commentary’s explanation of tzimtzum and concealed light is its interpretation of the verse."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

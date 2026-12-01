@@ -1,0 +1,31 @@
+{
+  "id": "walters2025-onkelos-genesis2-7-speaking-spirit",
+  "aliases": [],
+  "title": "Onkelos on Genesis 2:7: a speaking spirit",
+  "author": "classical",
+  "authorName": "Targum Onkelos",
+  "workHebrew": "תרגום אונקלוס על בראשית",
+  "workEnglish": "Targum Onkelos on Genesis",
+  "locatorHebrew": "בראשית ב, ז בשלמותו",
+  "locatorEnglish": "Genesis 2:7, complete Aramaic verse",
+  "url": "https://www.sefaria.org/Onkelos_Genesis.2.7?lang=he",
+  "status": "Torat Emet digital original-language witness; no printed-edition collation claimed.",
+  "scope": "The entire Onkelos rendering of Genesis 2:7, including creation from dust, the breathed life and the speaking-spirit conclusion.",
+  "relation": "Manuscript paragraphs 1792, 2061, 2070 and 2075 invoke the Targum’s ruach memallela. Onkelos says a speaking spirit; the biblical Hebrew itself says a living being.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "וּבְרָא יְיָ אֱלֹהִים יָת אָדָם עַפְרָא מִן אַדְמְתָא וּנְפַח בְּאַפּוֹהִי נִשְׁמְתָא דְחַיֵּי וַהֲוַת בְּאָדָם לְרוּחַ מְמַלְלָא",
+      "english": "The LORD God created Adam, dust from the earth, and breathed into his nostrils the breath of life; and it became in Adam a speaking spirit."
+    }
+  ],
+  "editorialNotes": [
+    "The source language is Aramaic, reproduced in Hebrew script with vowel points from the selected version. It is not invented Hebrew for the manuscript’s English.",
+    "Aramaic: Onkelos Genesis, Torat Emet digital witness via Sefaria, identified as Public Domain in the retained metadata. English: new project translation."
+  ],
+  "limitations": [
+    "The complete verse identifies the speaking spirit within the human being. The manuscript’s detailed distinctions between speech of thought, actual speech, breath and divine creation are interpretive applications."
+  ],
+  "witnessLabel": "Read the explicitly attributed Aramaic witness",
+  "publicationAttribution": "Aramaic: Onkelos Genesis, Torat Emet digital witness via Sefaria, identified as Public Domain in the retained metadata. English: new project translation."
+}

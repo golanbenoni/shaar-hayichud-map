@@ -1,0 +1,64 @@
+{
+  "id": "walters2025-kings19-angel-assyria",
+  "aliases": [],
+  "title": "The promised protection of Jerusalem and the Assyrian defeat",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "מקרא",
+  "workEnglish": "Hebrew Bible",
+  "locatorHebrew": "מלכים ב י״ט:ל״ב-ל״ז",
+  "locatorEnglish": "II Kings 19:32-37",
+  "url": "https://www.sefaria.org.il/II_Kings.19.32-37",
+  "status": "Digital Hebrew witness identified; no printed-edition collation claimed.",
+  "scope": "The complete immediate protection prophecy and its narrative conclusion, II Kings 19:32–37, from the Assyrian king’s inability to enter through the angel, his return and his death/succession. The following chapter begins Hezekiah’s illness account.",
+  "relation": "Manuscript paragraph 926 quotes an angel of Havayah went out. This exact biblical clause occurs in this full local rescue narrative; it is not a clause of the separately selected Sanhedrin interpretation.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "לָכֵ֗ן כֹּֽה־אָמַ֤ר יְהֹוָה֙ אֶל־מֶ֣לֶךְ אַשּׁ֔וּר לֹ֤א יָבֹא֙ אֶל־הָעִ֣יר הַזֹּ֔את וְלֹא־יוֹרֶ֥ה שָׁ֖ם חֵ֑ץ וְלֹא־יְקַדְּמֶ֣נָּה מָגֵ֔ן וְלֹא־יִשְׁפֹּ֥ךְ עָלֶ֖יהָ סֹלְלָֽה׃",
+      "english": "Therefore, thus says Havayah concerning the king of Assyria: He shall not enter this city, nor shoot an arrow there, nor advance against it with a shield, nor raise a siege mound against it.",
+      "primaryLocator": "II Kings 19:32-37, selected verse 1"
+    },
+    {
+      "id": "p02",
+      "hebrew": "בַּדֶּ֥רֶךְ אֲשֶׁר־יָבֹ֖א בָּ֣הּ יָשׁ֑וּב וְאֶל־הָעִ֥יר הַזֹּ֛את לֹ֥א יָבֹ֖א נְאֻם־יְהֹוָֽה׃",
+      "english": "By the way on which he came he shall return; he shall not enter this city, declares Havayah.",
+      "primaryLocator": "II Kings 19:32-37, selected verse 2"
+    },
+    {
+      "id": "p03",
+      "hebrew": "וְגַנּוֹתִ֛י אֶל־הָעִ֥יר הַזֹּ֖את לְהוֹשִׁיעָ֑הּ לְמַֽעֲנִ֔י וּלְמַ֖עַן דָּוִ֥ד עַבְדִּֽי׃",
+      "english": "I will protect this city to save it, for My sake and for the sake of David My servant.",
+      "primaryLocator": "II Kings 19:32-37, selected verse 3"
+    },
+    {
+      "id": "p04",
+      "hebrew": "וַיְהִי֮ בַּלַּ֣יְלָה הַהוּא֒ וַיֵּצֵ֣א ׀ מַלְאַ֣ךְ יְהֹוָ֗ה וַיַּךְ֙ בְּמַחֲנֵ֣ה אַשּׁ֔וּר מֵאָ֛ה שְׁמוֹנִ֥ים וַחֲמִשָּׁ֖ה אָ֑לֶף וַיַּשְׁכִּ֣ימוּ בַבֹּ֔קֶר וְהִנֵּ֥ה כֻלָּ֖ם פְּגָרִ֥ים מֵתִֽים׃",
+      "english": "That night an angel of Havayah went out and struck one hundred and eighty-five thousand in the Assyrian camp. They rose early in the morning, and behold, they were all dead bodies.",
+      "primaryLocator": "II Kings 19:32-37, selected verse 4"
+    },
+    {
+      "id": "p05",
+      "hebrew": "וַיִּסַּ֣ע וַיֵּ֔לֶךְ וַיָּ֖שׇׁב סַנְחֵרִ֣יב מֶלֶךְ־אַשּׁ֑וּר וַיֵּ֖שֶׁב בְּנִֽינְוֵֽה׃",
+      "english": "Sennacherib king of Assyria departed, went and returned, and stayed in Nineveh.",
+      "primaryLocator": "II Kings 19:32-37, selected verse 5"
+    },
+    {
+      "id": "p06",
+      "hebrew": "וַיְהִי֩ ה֨וּא מִֽשְׁתַּחֲוֶ֜ה בֵּ֣ית ׀ נִסְרֹ֣ךְ אֱלֹהָ֗יו וְֽאַדְרַמֶּ֨לֶךְ וְשַׂרְאֶ֤צֶר [בָּנָיו֙] הִכֻּ֣הוּ בַחֶ֔רֶב וְהֵ֥מָּה נִמְלְט֖וּ אֶ֣רֶץ אֲרָרָ֑ט וַיִּמְלֹ֛ךְ אֵסַר־חַדֹּ֥ן בְּנ֖וֹ תַּחְתָּֽיו׃ {פ}",
+      "english": "As he was bowing in the house of Nisroch his god, Adrammelech and Sharezer [his sons] struck him with the sword. They escaped to the land of Ararat, and Esarhaddon his son reigned in his place.",
+      "primaryLocator": "II Kings 19:32-37, selected verse 6"
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew: Miqra according to the Masorah (MAM) contributors, via Sefaria; selected Hebrew version explicitly labelled CC-BY-SA, with no license version stated in the retained API metadata. Source: https://he.wikisource.org/wiki/משתמש:Dovi/מקרא_על_פי_המסורה . HTML markup and display spacing removed; vowels, cantillation, reading brackets and section markers retained. New English adaptation: Shaar Hayichud study project, shared under the same attribution and share-alike terms. No modern supplied English translation copied; no contributor endorsement implied.",
+    "Hebrew {פ} is a source section marker; square brackets retain the selected witness’s reading annotation. They are not invented source words."
+  ],
+  "limitations": [
+    "The Bible names an angel without naming Gabriel or specifying a physical mechanism. The separate Talmudic opinions about how the defeat occurred retain their own distinctions.",
+    "Isaiah 37:36 transmits the parallel angel clause. This single selected Kings witness does not establish which parallel the manuscript intended.",
+    "The passage is retained as the biblical narrative’s report, not an independently verified medical explanation of death or survival."
+  ],
+  "witnessLabel": "Read the actual selected Hebrew Bible witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah (MAM) contributors, via Sefaria; selected Hebrew version explicitly labelled CC-BY-SA, with no license version stated in the retained API metadata. Source: https://he.wikisource.org/wiki/משתמש:Dovi/מקרא_על_פי_המסורה . HTML markup and display spacing removed; vowels, cantillation, reading brackets and section markers retained. New English adaptation: Shaar Hayichud study project, shared under the same attribution and share-alike terms. No modern supplied English translation copied; no contributor endorsement implied."
+}

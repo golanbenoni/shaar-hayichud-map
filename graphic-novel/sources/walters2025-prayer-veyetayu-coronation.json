@@ -1,0 +1,143 @@
+{
+  "id": "walters2025-prayer-veyetayu-coronation",
+  "aliases": [],
+  "title": "Veyetayu: they shall give You a crown of kingship",
+  "author": "liturgy",
+  "authorName": "Traditional liturgical poem; no named poet asserted",
+  "workHebrew": "ויאתיו כל לעבדך",
+  "workEnglish": "Veyetayu Kol LeOvdekha",
+  "locatorHebrew": "הפיוט בשלמותו",
+  "locatorEnglish": "Complete poem, Hebrew Wikisource revision 2972803",
+  "url": "https://he.wikisource.org/wiki/ויאתיו_כל_לעבדך",
+  "status": "Contributor digital transcription; the host marks this page unchecked. No printed-edition collation claimed.",
+  "scope": "All twenty-three lines of the digital poem, including its parenthetic sacrificial line and complete final crown formula.",
+  "relation": "Manuscript paragraph 2065 invokes a crown of kingship. The identified traditional prayer says they shall give You a crown, whereas the supplied draft says we gave You the crown.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "וְיֶאֱתָיוּ כֹל לְעָבְדֶךָ",
+      "english": "All shall come to serve You,"
+    },
+    {
+      "id": "p02",
+      "hebrew": "וִיבָרְכוּ שֵׁם כְּבוֹדֶךָ",
+      "english": "And bless Your glorious name."
+    },
+    {
+      "id": "p03",
+      "hebrew": "וְיַגִּידוּ בָאִיִּים צִדְקֶךָ",
+      "english": "They shall declare Your righteousness in the islands,"
+    },
+    {
+      "id": "p04",
+      "hebrew": "וְיִדְרְשׁוּךָ עַמִּים לֹא יְדָעוּךָ",
+      "english": "And peoples who did not know You shall seek You."
+    },
+    {
+      "id": "p05",
+      "hebrew": "וִיהַלְלוּךָ כָּל אַפְסֵי אָרֶץ",
+      "english": "All the ends of the earth shall praise You,"
+    },
+    {
+      "id": "p06",
+      "hebrew": "וְיוֹמְרוּ תָמִיד יִגְדַּל יְיָ",
+      "english": "And continually say: May the LORD be magnified."
+    },
+    {
+      "id": "p07",
+      "hebrew": "(וְיִזְבְּחוּ לְךָ אֶת זִבְחֵיהֶם.)",
+      "english": "(They shall sacrifice their sacrifices to You.)"
+    },
+    {
+      "id": "p08",
+      "hebrew": "וְיִזְנְחוּ אֶת עֲצַבֵּיהֶם",
+      "english": "They shall abandon their idols,"
+    },
+    {
+      "id": "p09",
+      "hebrew": "וְיַחְפְּרוּ עִם פְּסִילֵיהֶם",
+      "english": "And be ashamed along with their graven images."
+    },
+    {
+      "id": "p10",
+      "hebrew": "וְיַטּוּ שְׁכֶם אֶחָד לְעָבְדֶךָ",
+      "english": "They shall incline one shoulder together to serve You."
+    },
+    {
+      "id": "p11",
+      "hebrew": "וְיִירָאוּךָ עִם שֶׁמֶשׁ מְבַקְשֵׁי פָנֶיךָ",
+      "english": "Those seeking Your face shall revere You with the sun,"
+    },
+    {
+      "id": "p12",
+      "hebrew": "וְיַכִּירוּ כֹּחַ מַלְכוּתֶךָ",
+      "english": "And recognize the power of Your kingship."
+    },
+    {
+      "id": "p13",
+      "hebrew": "וְיִלְמְדוּ תוֹעִים בִּינָה",
+      "english": "Those who stray shall learn understanding,"
+    },
+    {
+      "id": "p14",
+      "hebrew": "וִימַלְלוּ אֶת גְּבוּרָתֶךָ",
+      "english": "And tell of Your might."
+    },
+    {
+      "id": "p15",
+      "hebrew": "וִינַשְּׂאוּךָ מִתְנַשֵּׂא לְכֹל לְרֹאשׁ",
+      "english": "They shall exalt You, who are exalted as head above all,"
+    },
+    {
+      "id": "p16",
+      "hebrew": "וִיסַלְּדוּ בְחִילָה פָּנֶיךָ",
+      "english": "And tremble in awe before You."
+    },
+    {
+      "id": "p17",
+      "hebrew": "וִיעַטְּרוּךָ נֵזֶר תִּפְאָרָה",
+      "english": "They shall crown You with a diadem of splendor,"
+    },
+    {
+      "id": "p18",
+      "hebrew": "וְיִפְצְחוּ הָרִים רִנָּה",
+      "english": "And mountains shall burst into joyful song."
+    },
+    {
+      "id": "p19",
+      "hebrew": "וְיִצְהֲלוּ אִיִּים בְּמָלְכֶךָ",
+      "english": "Islands shall rejoice at Your reigning,"
+    },
+    {
+      "id": "p20",
+      "hebrew": "וִיקַבְּלוּ עֹל מַלְכוּתְךָ עֲלֵיהֶם",
+      "english": "And accept upon themselves the yoke of Your kingship."
+    },
+    {
+      "id": "p21",
+      "hebrew": "וִירוֹמְמוּךָ בִּקְהַל עָם",
+      "english": "They shall exalt You in the assembly of the people,"
+    },
+    {
+      "id": "p22",
+      "hebrew": "וְיִשְׁמְעוּ רְחוֹקִים וְיָבוֹאוּ",
+      "english": "And those far away shall hear and come,"
+    },
+    {
+      "id": "p23",
+      "hebrew": "וְיִתְּנוּ לְךָ כֶּתֶר מְלוּכָה.",
+      "english": "And give You a crown of kingship."
+    }
+  ],
+  "editorialNotes": [
+    "The acrostic-highlighting template and line-break display markup are removed; the Hebrew letters, vowel points, parentheses and wording are preserved. One bilingual pair corresponds to each complete poetic line.",
+    "With the sun is the literal phrase in line 11, echoing Psalm 72:5 and conventionally understood as enduring reverence while the sun lasts. The Hebrew is not silently rewritten.",
+    "The poem is attested in High Holiday worship, but this supplied digital witness does not by itself establish identity with every Nusach Ari printed edition.",
+    "Hebrew: Hebrew Wikisource contributors, Veyetayu Kol LeOvdekha, revision 2972803; CC BY-SA 4.0. New project English translation is shared under the same attribution and share-alike terms."
+  ],
+  "limitations": [
+    "The poem’s future plural they shall give differs from the manuscript’s supplied first-person past we gave. Its crown is a liturgical image; the complete sefirotic construction and renewal mechanism are the manuscript’s mystical interpretation."
+  ],
+  "witnessLabel": "Read the attributed digital poem witness",
+  "publicationAttribution": "Hebrew: Hebrew Wikisource contributors, Veyetayu Kol LeOvdekha, revision 2972803; CC BY-SA 4.0. New project English translation is shared under the same attribution and share-alike terms."
+}

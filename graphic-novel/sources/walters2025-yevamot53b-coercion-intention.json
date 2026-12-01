@@ -1,0 +1,119 @@
+{
+  "id": "walters2025-yevamot53b-coercion-intention",
+  "aliases": [],
+  "title": "Coercion and intention in the levirate-union discussion",
+  "author": "classical",
+  "authorName": "Sages of the Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, יבמות",
+  "workEnglish": "Babylonian Talmud, Yevamot",
+  "locatorHebrew": "53b:8–54a:10, entire opening Mishnah and intention/coercion discussion",
+  "locatorEnglish": "53b:8–54a:10, entire opening Mishnah and intention/coercion discussion",
+  "url": "https://www.sefaria.org.il/Yevamot.53b",
+  "status": "Digital primary text; printed scan not collated.",
+  "scope": "The entire new Mishnah and its Gemara through the definition of requisite sexual-act intention: unwitting/intended/coerced acts, Rava’s challenged example, sleeping and accidental penetration, actual cases of a coerced man and of both parties coerced, scriptural derivations, drowsiness, damages and the final distinction. It ends before the next lemma on initial penetration at 54a:11.",
+  "relation": "Supplies the actual case-specific discussion behind the erection/daat maxim in Walters 2025 P1456 and the much broader unfinished legal claim in P1458.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "מתני׳ הבא על יבמתו בין בשוגג בין במזיד בין באונס בין ברצון אפי' הוא שוגג והיא מזידה הוא מזיד והיא שוגגת הוא אנוס והיא לא אנוסה היא אנוסה והוא לא אנוס אחד המערה ואחד הגומר קנה ולא חילק בין ביאה לביאה",
+      "english": "Mishnah: One who has intercourse with his brother’s widow, whether unwittingly or intentionally, under coercion or willingly—even if he acts unwittingly and she intentionally, he intentionally and she unwittingly, he is coerced and she is not coerced, or she is coerced and he is not coerced—whether he begins penetration or completes intercourse, acquires her in levirate marriage. No distinction was made between one form of intercourse and another.",
+      "primaryLocator": "Yevamot.53b:8"
+    },
+    {
+      "id": "p02",
+      "hebrew": "וכן הבא על אחת מכל העריות שבתורה או פסולות כגון אלמנה לכ\"ג גרושה וחלוצה לכהן הדיוט ממזרת ונתינה לישראל בת ישראל לממזר ולנתין פסלה ולא חילק בין ביאה לביאה:",
+      "english": "Likewise, one who has intercourse with any of the forbidden sexual relations in the Torah, or with a woman forbidden to him—for example, a widow with a High Priest, a divorced woman or a woman released by chalitzah with an ordinary priest, a mamzeret or a netinah with an Israelite, or an Israelite woman with a mamzer or a natin—renders her disqualified. No distinction was made between one form of intercourse and another.",
+      "primaryLocator": "Yevamot.53b:9"
+    },
+    {
+      "id": "p03",
+      "hebrew": "גמ׳ מאי אפי'",
+      "english": "Gemara: What does “even” add?",
+      "primaryLocator": "Yevamot.53b:10"
+    },
+    {
+      "id": "p04",
+      "hebrew": "לא מיבעיא קאמר לא מיבעיא הוא שוגג והיא קמכוונה למצוה אי נמי הוא מזיד והיא קמכוונה למצוה אלא אפי' הוא שוגג והיא מזידה דתרוייהו לא קמכווני לשם מצוה אפילו הכי קנה תני ר' חייא אפי' שניהם שוגגים שניהם מזידים שניהם אנוסים",
+      "english": "It states a case that is less obvious: Not only when he acts unwittingly and she intends the commandment, or he acts intentionally and she intends the commandment; rather, even when he acts unwittingly and she intentionally, so that neither intends the commandment, he nevertheless acquires her. Rabbi Chiyya taught: Even when both act unwittingly, both intentionally, or both under coercion.",
+      "primaryLocator": "Yevamot.53b:11"
+    },
+    {
+      "id": "p05",
+      "hebrew": "אנוס דמתניתין היכי דמי אילימא כשאנסוהו עובדי כוכבים ובא עליה והאמר רבא אין אונס לערוה לפי שאין קישוי אלא לדעת",
+      "english": "What is the case of the coerced man in our Mishnah? If you say that gentiles coerced him and he had intercourse with her, did not Rava say: “There is no coercion concerning a forbidden sexual union, because an erection occurs only with intention”?",
+      "primaryLocator": "Yevamot.53b:12"
+    },
+    {
+      "id": "p06",
+      "hebrew": "אלא בישן והאמר רב יהודה ישן לא קנה ביבמתו אלא בנתקע והא אמר רבה נפל מן הגג ונתקע חייב בארבעה דברים וביבמתו לא קנה",
+      "english": "Rather, is the case that he was asleep? But Rav Yehudah said: A sleeping man does not acquire his brother’s widow! Rather, is the case that penetration happened accidentally? But Rabbah said: If a man falls from a roof and accidentally penetrates, he is liable for four kinds of damages, but does not acquire his brother’s widow!",
+      "primaryLocator": "Yevamot.53b:13; Yevamot.54a:1"
+    },
+    {
+      "id": "p07",
+      "hebrew": "אלא כגון שנתכוון לאשתו ותקפתו יבמתו ובא עליה שניהם אנוסים דבי רבי חייא היכי דמי כגון שנתכוון לאשתו ותקפוהו עובדי כוכבים ודבקום זה בזה ובא עליה",
+      "english": "Rather, it is a case in which he intended intercourse with his wife, but his brother’s widow overpowered him, and he had intercourse with her. What is Rabbi Chiyya’s case in which both were coerced? He intended intercourse with his wife, but gentiles overpowered them, brought their bodies together, and he had intercourse with her.",
+      "primaryLocator": "Yevamot.54a:2"
+    },
+    {
+      "id": "p08",
+      "hebrew": "מנא הני מילי דתנו רבנן (דברים כה, ה) יבמה יבא עליה מצוה דבר אחר יבמה יבא עליה בין בשוגג בין במזיד בין באונס בין ברצון",
+      "english": "From where are these matters derived? The Rabbis taught: “Her brother-in-law shall have intercourse with her”—it is a commandment. Another explanation: “Her brother-in-law shall have intercourse with her”—whether unwittingly or intentionally, under coercion or willingly.",
+      "primaryLocator": "Yevamot.54a:3"
+    },
+    {
+      "id": "p09",
+      "hebrew": "והא אפיקתיה למצוה למצוה (דברים כה, ז) מואם לא יחפוץ האיש נפקא הא חפץ יבם וכי אתא קרא בין בשוגג בין במזיד בין באונס בין ברצון",
+      "english": "But you have already used that phrase to teach that it is a commandment! The commandment is derived from “If the man does not wish”: if he does wish, he should perform levirate marriage. The other verse thus comes to include acting unwittingly or intentionally, under coercion or willingly.",
+      "primaryLocator": "Yevamot.54a:4"
+    },
+    {
+      "id": "p10",
+      "hebrew": "תניא אידך יבמה יבא עליה כדרכה ולקחה שלא כדרכה ויבם ביאה גומרת בה ואין כסף ושטר גומרין בה ויבמה בעל כרחה ד\"א יבמה יבא עליה בין בשוגג כו'",
+      "english": "Another baraita teaches: “Her brother-in-law shall have intercourse with her”—in the ordinary manner; “and take her”—in an alternative manner. “And perform levirate marriage with her”—intercourse completes the acquisition, while money and a document do not complete it. “Her brother-in-law”—even against her will. Another explanation: “Her brother-in-law shall have intercourse with her”—whether unwittingly, and so forth.",
+      "primaryLocator": "Yevamot.54a:5"
+    },
+    {
+      "id": "p11",
+      "hebrew": "והא אפיקתי' לכדרכה ההוא (דברים כה, ז) מלהקים לאחיו שם נפקא במקום שמקים שם וכי אתא קרא בין בשוגג בין במזיד בין באונס בין ברצון",
+      "english": "But you have already used the phrase to teach the ordinary manner! That is derived from “to establish a name for his brother”: in the place through which a name is established. The other verse thus comes to include acting unwittingly or intentionally, under coercion or willingly.",
+      "primaryLocator": "Yevamot.54a:6"
+    },
+    {
+      "id": "p12",
+      "hebrew": "גופא אמר רב יהודה ישן לא קנה ביבמתו דאמר קרא יבמה יבא עליה עד דמכוין לה לשם ביאה והתניא בין ער [בין ישן אימא בין ערה בין ישנה",
+      "english": "Turning to the statement itself: Rav Yehudah said that a sleeping man does not acquire his brother’s widow, for Scripture says, “Her brother-in-law shall have intercourse with her”—he must intend an act of intercourse. But was it not taught, “whether awake or asleep”? Read it as referring to her: whether she is awake or asleep.",
+      "primaryLocator": "Yevamot.54a:7"
+    },
+    {
+      "id": "p13",
+      "hebrew": "והתניא  בין ער] הוא בין ישן הוא בין ערה היא בין ישנה היא הכא במאי עסקינן במתנמנם ה\"ד מתנמנם אמר רב אשי נים ולא נים תיר ולא תיר כגון דקרו ליה ועני ולא ידע לאהדורי סברא וכי מדכרו ליה מדכר",
+      "english": "But was it not taught: Whether he is awake or asleep, whether she is awake or asleep? Here we are dealing with a man who is drowsy. What counts as drowsy? Rav Ashi said: Asleep but not asleep, awake but not awake—for example, they call him and he answers; he cannot give a reasoned response, but when reminded, he remembers.",
+      "primaryLocator": "Yevamot.54a:8"
+    },
+    {
+      "id": "p14",
+      "hebrew": "גופא אמר רבה נפל מן הגג ונתקע חייב בארבעה דברים וביבמתו לא קנה בנזק בצער בשבת ברפוי אבל בושת לא מיחייב דאמר מר אין חייב על הבושת עד שיתכוון",
+      "english": "Turning to the statement itself: Rabbah said that if a man falls from a roof and accidentally penetrates, he is liable for four kinds of damages, but does not acquire his brother’s widow. He is liable for injury, pain, lost work and medical treatment, but is not liable for humiliation, for the Master said: Liability for humiliation requires intention.",
+      "primaryLocator": "Yevamot.54a:9"
+    },
+    {
+      "id": "p15",
+      "hebrew": "אמר רבא נתכוון להטיח בכותל והטיח ביבמתו לא קנה להטיח בבהמה והטיח ביבמה קנה דהא קמכוין לשם ביאה בעולם:",
+      "english": "Rava said: If he intended to thrust against a wall but penetrated his brother’s widow, he does not acquire her. If he intended intercourse with an animal but had intercourse with his brother’s widow, he acquires her, since he at least intended an act of intercourse.",
+      "primaryLocator": "Yevamot.54a:10"
+    }
+  ],
+  "editorialNotes": [
+    "The English is newly translated for this project from the preserved primary Hebrew/Aramaic. No modern English translation was copied.",
+    "The supplied manuscript remains unchanged; this separately attributed discussion preserves its own source boundaries.",
+    "Hebrew/Aramaic: Wikisource Talmud Bavli contributors, via Sefaria, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. New English adaptation: Shaar Hayichud study project, also CC BY-SA 4.0. Changes: source passages selected and segmented; markup removed; new English translation and separately labelled editorial explanations added. No endorsement by Wikisource, Sefaria or their contributors is implied."
+  ],
+  "limitations": [
+    "The Mishnah expressly includes a coerced man, and the Gemara supplies concrete cases. This passage therefore cannot be reduced to a universal claim that a man cannot be sexually assaulted.",
+    "The argument concerns whether intercourse effects acquisition in the specific institution of yibbum, and what intention is sufficient for that result. Intention to perform an act of intercourse, intention to fulfill a commandment, willingness toward this partner and legal acquisition are distinct considerations in the argument; they are not a single universal definition of consent.",
+    "Rava’s statement is translated as this source presents it. It is not offered as a modern physiological test, a general ruling about survivors, or proof that a bodily response establishes consent. The manuscript’s extrapolation remains separately attributed and unendorsed.",
+    "The source’s rules concerning acquisition despite coercion, forbidden unions, and disqualification are retained in full rather than softened or converted into permission for coercion. These historical legal formulations are not practical advice."
+  ],
+  "witnessLabel": "Read the preserved primary Hebrew/Aramaic digital witness"
+}

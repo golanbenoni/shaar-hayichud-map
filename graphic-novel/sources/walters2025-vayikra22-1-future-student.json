@@ -1,0 +1,34 @@
+{
+  "id": "walters2025-vayikra22-1-future-student",
+  "aliases": [],
+  "title": "The future student and what was said at Sinai",
+  "author": "classical",
+  "authorName": "Rabbi Nechemyah and Rabbi Yehoshua ben Levi in Vayikra Rabbah",
+  "workHebrew": "ויקרא רבה",
+  "workEnglish": "Vayikra Rabbah",
+  "locatorHebrew": "22:1, complete Rabbi Nechemyah/Rabbi Yehoshua ben Levi argument",
+  "locatorEnglish": "22:1, complete Rabbi Nechemyah/Rabbi Yehoshua ben Levi argument",
+  "url": "https://he.wikisource.org/w/index.php?title=%D7%95%D7%99%D7%A7%D7%A8%D7%90%20%D7%A8%D7%91%D7%94%20%D7%9B%D7%91%20%D7%90",
+  "status": "Digital primary text; printed scan not collated.",
+  "scope": "The complete branch beginning with Rabbi Nechemyah’s Torah reading of Ecclesiastes, including his law examples, the two scriptural quotations, all verbal expansions, the full future-student statement and its new/previously-existing conclusion. The preceding agricultural reading and the following new king/field interpretations are separate arguments in the larger numbered section and are not claimed as reproduced here.",
+  "relation": "Gives the actual future-student/Sinai teaching quoted in Walters 2025 P746 and invoked broadly in P506.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "רבי נחמיה אמר ויתרון ארץ בכל היא אפי' דברים שאתה רואה אותן יתרון למתן תורה כגון הלכות ציצית תפילין ומזוזה אף הן בכלל מתן תורה שנאמר ויתן ה' אלי את שני לוחות האבנים כתובים באצבע אלהים ועליהם ככל הדברים ריב\"ל אמר ועליהם ככל הדברים וכתיב כל המצוה אשר אנכי וגו' כל - ככל, דברים - הדברים, מצוה - המצוה מקרא משנה הלכות תלמוד תוספתות אגדות ואפי' מה שתלמיד ותיק עתיד לומר לפני רבו כלן נאמרו למשה בסיני שנאמר יש דבר שיאמר ראה זה חדש הוא חבירו משיב עליו כבר היה לעולמים.",
+      "english": "Rabbi Nechemyah said: “The advantage of the earth is in everything.” Even things you regard as additional to the giving of the Torah—for example, the laws of tzitzit, tefillin and mezuzah—are included in the giving of the Torah, as it is said, “Havayah gave me the two stone tablets, written by the finger of God, and upon them were according to all the words.” Rabbi Yehoshua ben Levi said: “And upon them were according to all the words”; and it is written, “The whole commandment that I,” and so forth. “All”—“according to all”; “words”—“the words”; “commandment”—“the commandment”: Scripture, Mishnah, laws, Talmud, supplementary teachings, aggadot, and even what an accomplished student will one day say before his teacher—all were said to Moses at Sinai. As it is said, “There is something of which one says: See, this is new!” His fellow answers him: “It already existed in earlier ages.”",
+      "primaryLocator": "22:1, complete Rabbi Nechemyah/Rabbi Yehoshua ben Levi argument, project segment1"
+    }
+  ],
+  "editorialNotes": [
+    "New English translated for this project from the actual preserved Hebrew Wikisource witness, not a modern English translation.",
+    "Hebrew: Hebrew Wikisource contributors, https://he.wikisource.org/w/index.php?title=%D7%95%D7%99%D7%A7%D7%A8%D7%90%20%D7%A8%D7%91%D7%94%20%D7%9B%D7%91%20%D7%90, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. New English adaptation: Shaar Hayichud study project, CC BY-SA 4.0. Changes: displayed primary wording extracted from markup, source paragraphs segmented, a new English translation and separately attributed explanations added. No endorsement by Wikisource or its contributors is implied.",
+    "Wikisource is the identified digital witness; it is not being described as a collated printed edition. Its navigation, category and reference-list wrappers are excluded from the primary body; the full original bytes remain in the evidence."
+  ],
+  "limitations": [
+    "The homily says that even a future accomplished student’s teaching was said to Moses. It does not itself explain the manuscript’s map, different starting points, majority spiritual route or every later editorial step in composing the Gemara.",
+    "The manuscript’s term “novel insight” interprets the source’s “what a student will one day say.” The concluding new/old exchange is retained so the text’s own presentation of that relationship is visible.",
+    "This Midrashic formulation and Maimonides’ distinction between transmitted and newly derived rulings are separately attributed; supplying both does not silently erase their different modes of explanation."
+  ],
+  "witnessLabel": "Read the Hebrew Wikisource witness"
+}

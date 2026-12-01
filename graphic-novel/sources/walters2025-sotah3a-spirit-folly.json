@@ -1,0 +1,35 @@
+{
+  "id": "walters2025-sotah3a-spirit-folly",
+  "aliases": [],
+  "title": "Resh Lakish on transgression and a spirit of folly",
+  "author": "classical",
+  "authorName": "Resh Lakish in the Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, סוטה",
+  "workEnglish": "Babylonian Talmud, Sotah",
+  "locatorHebrew": "3a:4, complete saying and scriptural derivation",
+  "locatorEnglish": "3a:4, complete saying and scriptural derivation",
+  "url": "https://www.sefaria.org.il/Sotah.3a?lang=he&vhe=Wikisource_Talmud_Bavli",
+  "status": "Digital primary text; printed scan not collated.",
+  "scope": "The complete saying of Resh Lakish, including the verse and attention to its spelling. The preceding unit is Rabbi Meir’s different exposition; the following unit begins the one-witness argument.",
+  "relation": "Supplies the full maxim quoted in Walters 2025 P1448–P1449.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "ריש לקיש אמר אין אדם עובר עבירה אא\"כ נכנס בו רוח שטות שנא' (במדבר ה, יב) איש איש כי תשטה אשתו תשטה כתיב",
+      "english": "Resh Lakish said: A person does not commit a transgression unless a spirit of folly enters him, as it is said, “Any man whose wife goes astray.” It is written tisteh, “goes astray.”",
+      "primaryLocator": "Sotah.3a:4"
+    }
+  ],
+  "editorialNotes": [
+    "The English is newly translated for this project from the preserved primary Hebrew/Aramaic. No modern English translation was copied.",
+    "The supplied manuscript remains unchanged; this separately attributed discussion preserves its own source boundaries.",
+    "Hebrew/Aramaic: Wikisource Talmud Bavli contributors, via Sefaria (selected Wikisource Hebrew version), CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. New English adaptation: Shaar Hayichud study project, also CC BY-SA 4.0. Changes: source passages selected and segmented; markup removed; a new English translation and separately labelled editorial explanations added. No endorsement by Wikisource, Sefaria or their contributors is implied."
+  ],
+  "limitations": [
+    "The spelling tisteh is connected homiletically with shetut, folly; the English preserves the verse rather than replacing its literal meaning with the homily.",
+    "This saying generalizes from the sotah verse to a person committing a transgression. The manuscript’s account of emotion overruling intellect is its explanation of that generalization.",
+    "Sotah is a legal status involving suspicion and prescribed procedures; quoting the verse does not establish the guilt of every suspected woman.",
+    "The manuscript’s unfinished brace about the difference between men and women remains a separate draft annotation; this saying does not state it."
+  ],
+  "witnessLabel": "Read Wikisource Talmud Bavli through the Sefaria Hebrew reader"
+}

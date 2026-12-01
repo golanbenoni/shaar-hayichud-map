@@ -1,0 +1,32 @@
+{
+  "id": "walters-genesis1-31-very-good",
+  "aliases": [],
+  "title": "Creation’s very-good verdict",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "בראשית",
+  "workEnglish": "Genesis",
+  "locatorHebrew": "בראשית א, לא",
+  "locatorEnglish": "Genesis 1:31",
+  "url": "https://www.sefaria.org/Genesis_1:31",
+  "status": "Actual preserved digital Hebrew/Aramaic witness; printed-page collation not claimed",
+  "scope": "The complete sixth-day concluding verdict, including all-that-He-had-made, very good, and the closing day formula.",
+  "relation": "Earlier prerelease commentary context: Supplies the actual very-good biblical wording in the earlier prerelease commentary.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "וירא אלהים את־כל־אשר עשה והנה־טוב מאד ויהי־ערב ויהי־בקר יום הששי׃",
+      "english": "God saw all that He had made, and behold, it was very good. There was evening and there was morning: the sixth day."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the saved Hebrew primary witness, not the manuscript’s English or a modern published English translation.",
+    "Modern vocalization is omitted; source punctuation and explicit reading/writing variants are retained. The complete raw response remains preserved for comparison."
+  ],
+  "limitations": [
+    "The verse does not itself identify very good with the transformation of the evil inclination or transpose the letters of meod and Adam. Those interpretations require their own attributed witnesses.",
+    "The unpointed Hebrew preserves the primary spelling; no Hebrew text is reconstructed from the earlier prerelease commentary’s visually reversed Hebrew rendering."
+  ],
+  "witnessLabel": "Inspect the identified primary witness",
+  "publicationAttribution": "Hebrew/Aramaic: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

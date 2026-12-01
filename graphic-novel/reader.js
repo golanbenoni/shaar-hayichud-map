@@ -311,6 +311,19 @@
     const contents = el('section', 'volume-contents');
     contents.append(el('h2', '', 'In this volume'), chapterList(volume));
     section.append(contents);
+    if (volume.commentary?.units?.length) {
+      const commentary = el('section', 'volume-commentary');
+      commentary.append(el('h2', '', 'Read with Walters’s commentary'), el('p', '', 'The complete chapter presentations, their notes, and the original Hebrew sources are available beside the story.'));
+      const list = el('ul', 'commentary-contents');
+      for (const unit of volume.commentary.units) {
+        const panel = pagesOf(volume).flatMap(panelsOf).find(item => (item.commentaryBindings || []).some(binding => binding.unitId === unit.id));
+        if (!panel) continue;
+        const item = el('li');
+        item.append(link(unit.chapterNumber === 0 ? 'Introduction and prelude' : `Chapter ${unit.chapterNumber}`, `${readHref(volume, panel.id)}?source=${encodeURIComponent('commentary-' + unit.id)}&from=${encodeURIComponent(panel.id)}`));
+        list.append(item);
+      }
+      commentary.append(list); section.append(commentary);
+    }
     main.append(section);
   }
 
@@ -478,6 +491,21 @@
     text.append(transcriptContent);
     text.addEventListener('toggle', () => { state.transcriptOpen = text.open; });
     companion.append(text);
+    const commentaryBindings = (panel ? group : panelsOf(page)).flatMap(item => item.commentaryBindings || []);
+    const commentaryUnits = [...new Set(commentaryBindings.map(binding => binding.unitId))];
+    if (commentaryUnits.length) {
+      const commentary = el('section', 'page-commentary');
+      commentary.append(el('h2', '', 'Walters’s commentary'), el('p', '', 'Read the passages beside this scene, or continue through the complete chapter. Hebrew sources stay within reach.'));
+      for (const unitId of commentaryUnits) {
+        const unit = volume.commentary?.units?.find(item => item.id === unitId);
+        const origin = commentaryBindings.find(binding => binding.unitId === unitId)?.panelId;
+        const action = button(unit?.chapterNumber === 0 ? 'Introduction and prelude' : `Commentary on Chapter ${unit?.chapterNumber || ''}`, 'source-button commentary-button', () => openSource('commentary-' + unitId, ['commentary-' + unitId], origin));
+        action.dataset.commentaryUnitId = unitId;
+        action.append(el('span', 'source-choice-attribution', volume.commentary?.authorName || 'Benyomin Walters · English rendering and explanation'));
+        commentary.append(action);
+      }
+      companion.append(commentary);
+    }
     const sourceIds = [...new Set((panel ? group : panelsOf(page)).flatMap(item => item.discussionIds || []))];
     const sources = el('section', 'page-sources');
     sources.append(el('h2', '', 'Alongside the story'));
@@ -757,7 +785,8 @@
   async function loadSource(id) {
     if (typeof id !== 'string' || !id || id.includes('/') || id.includes('\\')) throw new Error('This source address is unavailable.');
     if (!state.sourceCache.has(id)) {
-      const promise = fetch(editionUrl(`./sources/${encodeURIComponent(id)}.json`)).then(response => {
+      const path = id.startsWith('commentary-') ? `./commentary/${encodeURIComponent(id.slice('commentary-'.length))}.json` : `./sources/${encodeURIComponent(id)}.json`;
+      const promise = fetch(editionUrl(path)).then(response => {
         if (!response.ok) throw new Error('This discussion could not be opened.');
         return response.json();
       });
@@ -829,6 +858,306 @@
     return section;
   }
 
+  function manuscriptText(value) {
+    return Array.from(String(value ?? '')).map(char => {
+      const code = char.codePointAt(0);
+      return (code >= 0xE000 && code <= 0xF8FF) || (code >= 0xF0000 && code <= 0xFFFFD) || (code >= 0x100000 && code <= 0x10FFFD)
+        ? `[unresolved manuscript glyph U+${code.toString(16).toUpperCase().padStart(4, '0')}]` : char;
+    }).join('');
+  }
+
+  function manuscriptRole(paragraph, source) {
+    return ({ rendering: source.attribution?.renderingLabel || 'Walters’s rendering of the Mitteler Rebbe',
+      translation: source.attribution?.renderingLabel || 'Walters’s rendering of the Mitteler Rebbe',
+      commentary: 'Supplied commentary', quotation: 'Quotation in the supplied manuscript',
+      mixed: 'Manuscript text · rendering and explanation', heading: 'Supplied heading',
+      uncertain: 'Manuscript text · role not separately established' })[paragraph.contentRole] || 'Supplied manuscript text';
+  }
+
+  function appendManuscriptRuns(target, paragraph, noteMap, openNote, focusSpans = []) {
+    const raw = String(paragraph.text || ''), chars = Array.from(raw);
+    const supplied = Array.isArray(paragraph.runs) ? paragraph.runs : [];
+    const runs = supplied.map(run => String(run.text || '')).join('') === raw ? supplied : [{ text: raw }];
+    let cursor = 0;
+    const ranges = runs.map(run => { const start = cursor; cursor += Array.from(String(run.text || '')).length; return { ...run, start, end: cursor }; });
+    const references = (paragraph.noteRefs || []).filter(ref => typeof ref === 'object' && Number.isInteger(ref.charOffset) && ref.charOffset >= 0 && ref.charOffset <= chars.length);
+    const fields = (paragraph.inlineItems || []).filter(item => item.kind === 'source-field-hyperlink' && safeUrl(item.href)).map(item => ({ ...item, start: item.beginChar ?? item.charOffset, end: item.endChar }));
+    const marks = references.filter(ref => ref.customMarkFollows).map(ref => {
+      const mark = ref.displayMark || noteMap.get(ref.id)?.displayMark || String(ref.displayNumber || '');
+      return chars.slice(ref.charOffset, ref.charOffset + Array.from(mark).length).join('') === mark ? { start: ref.charOffset, end: ref.charOffset + Array.from(mark).length } : null;
+    }).filter(Boolean);
+    const breaks = [...new Set([0, chars.length, ...ranges.flatMap(run => [run.start, run.end]), ...references.map(ref => ref.charOffset), ...marks.map(mark => mark.end), ...fields.flatMap(field => [field.start, field.end]), ...focusSpans.flatMap(span => [span.startChar, span.endChar])].filter(value => Number.isInteger(value) && value >= 0 && value <= chars.length))].sort((a, b) => a - b);
+    for (let index = 0; index < breaks.length; index++) {
+      const start = breaks[index], end = breaks[index + 1];
+      for (const ref of references.filter(ref => ref.charOffset === start)) {
+        const note = noteMap.get(ref.id), mark = ref.displayMark || note?.displayMark || String(ref.displayNumber ?? note?.displayNumber ?? note?.sourceId ?? '†');
+        const marker = button('', 'manuscript-note-marker', () => openNote(ref.id, marker));
+        marker.setAttribute('aria-label', `Read supplied ${ref.kind === 'endnote' ? 'endnote' : 'footnote'} ${mark}`);
+        marker.append(el('sup', '', mark)); marker.dataset.manuscriptNoteRef = ref.id; target.append(marker);
+      }
+      if (end === undefined || marks.some(mark => mark.start <= start && mark.end >= end)) continue;
+      const run = ranges.find(item => item.start <= start && item.end >= end) || {};
+      let part = document.createTextNode(manuscriptText(chars.slice(start, end).join('')));
+      if (run.effectiveItalic ?? run.italic) { const wrapper = el('em'); wrapper.append(part); part = wrapper; }
+      if (run.effectiveBold ?? run.bold) { const wrapper = el('strong'); wrapper.append(part); part = wrapper; }
+      const field = fields.find(item => item.start <= start && item.end >= end);
+      if (field) { const wrapper = link('', safeUrl(field.href)); wrapper.target = '_blank'; wrapper.rel = 'noopener noreferrer'; wrapper.append(part); part = wrapper; }
+      if (focusSpans.some(span => span.startChar <= start && span.endChar >= end)) { const wrapper = el('mark', 'manuscript-focus'); wrapper.append(part); part = wrapper; }
+      target.append(part);
+    }
+  }
+
+  function appendCurrentSourceStatus(target, source) {
+    const note = window.GNSourcePresentation.sourceStatusNote(source);
+    if (!note) return null;
+    const section = textSection(note.title, note.text);
+    section.dataset.currentSourceStatus = note.id;
+    for (const item of note.links || []) section.append(button(item.label, 'inline-button', () => navigate(sourceHref(item.id), { replace: true })));
+    target.append(section);
+    return note;
+  }
+
+  function historicalSourceValue(note, field, value) {
+    const claims = (note?.historicalClaims || []).filter(item => item.field === field);
+    if (!claims.length) return value;
+    if (Array.isArray(value)) return value.map((item, index) => claims.some(claim => claim.index === index)
+      ? `Historical research note (source availability updated above): ${item}` : item);
+    return value;
+  }
+
+  function inlineSourceBody(source, id, returnToPassage) {
+    const body = el('div', 'commentary-source-body');
+    body.append(el('p', 'source-attribution', source.authorName || ''), el('p', 'source-works', source.workEnglish || source.title || ''));
+    if (source.workHebrew) { const work = el('p', 'source-work-he', source.workHebrew); work.lang = 'he'; work.dir = 'rtl'; body.append(work); }
+    if (source.locatorHebrew) { const hebrewLocator = el('p', 'source-locators', source.locatorHebrew); hebrewLocator.lang = 'he'; hebrewLocator.dir = 'rtl'; body.append(hebrewLocator); }
+    const locator = window.GNSourcePresentation.locator(source); body.append(el('p', 'source-locators', locator.text));
+    if (locator.note) body.append(el('p', 'bibliographic-correction', locator.note));
+    const statusNote = appendCurrentSourceStatus(body, source);
+    for (const [label, value] of [['Source status', source.status], ['Scope', source.scope], ['Witness', source.witnessLabel], ['Source attribution', source.publicationAttribution]]) { const section = textSection(label, value); if (section) body.append(section); }
+    const passage = el('section', 'bilingual-passage'); passage.dataset.language = 'both';
+    const nav = el('nav', 'source-passage-navigation source-language-navigation'); nav.setAttribute('aria-label', 'Read this supporting discussion');
+    const controls = [];
+    for (const [language, label] of [['english', 'English'], ['hebrew', 'Hebrew'], ['both', 'Both languages']]) {
+      const action = button(label, 'inline-button', () => { passage.dataset.language = language; controls.forEach(([value, control]) => control.setAttribute('aria-pressed', String(value === language))); });
+      action.setAttribute('aria-pressed', String(language === 'both')); controls.push([language, action]); nav.append(action);
+    }
+    body.append(nav);
+    const labels = el('div', 'language-labels'); labels.append(el('span', '', 'HEBREW'), el('span', '', 'ENGLISH')); passage.append(labels);
+    for (const paragraph of source.paragraphs || []) {
+      const row = el('div', 'bilingual-row'); row.dataset.sourceParagraphId = paragraph.id || '';
+      const hebrew = el('p', 'hebrew', paragraph.hebrew || ''); hebrew.lang = 'he'; hebrew.dir = 'rtl';
+      const english = el('p', 'english', window.GNSourcePresentation.english(paragraph.english || '')); english.lang = 'en';
+      row.append(hebrew, english); passage.append(row);
+    }
+    body.append(passage);
+    for (const [label, value] of [['Editorial notes', historicalSourceValue(statusNote, 'editorialNotes', source.editorialNotes)], ['Limits and unresolved questions', source.limitations]]) { const section = textSection(label, value); if (section) body.append(section); }
+    const footer = el('div', 'source-footer');
+    if (safeUrl(source.url)) { const original = link('Open the cited edition ↗', safeUrl(source.url), 'text-link'); original.target = '_blank'; original.rel = 'noopener noreferrer'; footer.append(original); }
+    footer.append(button('Back to the commentary passage', 'button secondary', returnToPassage)); body.append(footer);
+    body.dataset.completeSupportingSource = id;
+    return body;
+  }
+
+  async function showNativeCommentary(source, content, request) {
+    // A reviewed bibliographic correction is bound to the complete source
+    // record. Compact metadata must not bypass that check or display its old
+    // locator; resolve only those guarded records before constructing labels.
+    const sourceLocators = new Map(await Promise.all((source.sourceMetadata || []).map(async metadata => {
+      let locator;
+      try { locator = window.GNSourcePresentation.locator(metadata); }
+      catch (_) { locator = window.GNSourcePresentation.locator(await loadSource(metadata.id)); }
+      return [metadata.id, locator];
+    })));
+    if (request !== state.sourceRequest || !sourceDialog.open) return;
+    $('.dialog-bar > .eyebrow', sourceDialog).textContent = 'COMMENTARY & SOURCES';
+    const title = el('h2', '', source.title || 'Walters’s commentary'); title.id = 'source-title';
+    const credit = el('p', 'source-attribution', `${source.authorName || 'Benyomin Walters'} · Author-supplied 2025 revision`);
+    content.replaceChildren(title, credit, el('p', 'commentary-introduction', 'English as supplied, with its original Hebrew quotations, notes and draft wording. The verified Hebrew text and its English translation are identified separately below.'));
+    if (source.locatorEnglish) content.append(el('p', 'source-locators', source.locatorEnglish));
+    const relevant = (source.bindings || []).filter(binding => sourceContextPanels().some(panel => panel.id === binding.panelId));
+    const selected = new Set(relevant.flatMap(binding => binding.manuscriptParagraphIds || []));
+    const selectedComparisons = new Set(relevant.flatMap(binding => binding.comparisonIds || []));
+    const selectedCitations = new Set(relevant.flatMap(binding => binding.citationIds || []));
+    const selectedPrimary = new Set(relevant.flatMap(binding => binding.baseParagraphIds || []));
+    const selectedNotes = new Set(relevant.flatMap(binding => binding.noteIds || []));
+    const selectedSources = new Set(relevant.flatMap(binding => binding.sourceDiscussionIds || []));
+    const paragraphs = [...(source.paragraphs || []), ...(source.contextParagraphs || [])];
+    const paragraphMap = new Map(paragraphs.map(paragraph => [paragraph.id, paragraph]));
+    for (const paragraph of paragraphs) if (selected.has(paragraph.id)) for (const ref of paragraph.noteRefs || []) selectedNotes.add(typeof ref === 'string' ? ref : ref.id);
+    for (const citation of source.citations || []) if (selectedCitations.has(citation.id) || (citation.manuscriptParagraphIds || []).some(id => selected.has(id)) || (citation.noteIds || []).some(id => selectedNotes.has(id))) {
+      selectedCitations.add(citation.id);
+      for (const id of citation.noteIds || []) selectedNotes.add(id);
+      for (const id of citation.sourceDiscussionIds || []) selectedSources.add(id);
+    }
+    for (const comparison of source.comparisons || []) if (selectedComparisons.has(comparison.id)) for (const id of comparison.sourceDiscussionIds || []) selectedSources.add(id);
+    for (const anchor of source.primaryHebrewAnchors || []) if (selectedPrimary.has(anchor.id)) selectedSources.add(anchor.discussionId);
+    for (const addendum of source.sourceStatusAddenda || []) if ((addendum.targetComparisonIds || []).some(id => selectedComparisons.has(id))) for (const id of addendum.sourceDiscussionIds || []) selectedSources.add(id);
+    const noteMap = new Map((source.notes || []).map(note => [note.id, note]));
+    const annotationMap = new Map(), noteViews = new Map(), citationViews = new Map(), comparisonViews = new Map(), sourceViews = new Map();
+    const start = target => { target.tabIndex = -1; target.scrollIntoView({ block: 'start', behavior: 'instant' }); target.focus({ preventScroll: true }); };
+    const jump = (details, origin) => { if (!details) return; details._return = { origin, top: sourceDialog.scrollTop }; if (details.tagName === 'DETAILS') details.open = true; start(details); };
+    const returnFrom = details => {
+      const saved = details._return; if (details.tagName === 'DETAILS') details.open = false;
+      if (saved) { sourceDialog.scrollTo({ top: saved.top, behavior: 'instant' }); saved.origin?.focus({ preventScroll: true }); }
+      else start(details.dataset.manuscriptNoteId ? content.querySelector(`[data-manuscript-note-ref="${CSS.escape(details.dataset.manuscriptNoteId)}"]`) || manuscriptHeading : manuscriptHeading);
+    };
+    const sourceButtons = (ids, originLabel = 'Read the complete source') => {
+      const holder = el('div', 'commentary-source-links');
+      for (const id of [...new Set(ids || [])]) {
+        const metadata = (source.sourceMetadata || []).find(item => item.id === id);
+        const action = button(`${metadata?.workEnglish || metadata?.title || originLabel}${sourceLocators.get(id)?.text ? ' · ' + sourceLocators.get(id).text : ''}`, 'inline-button', () => jump(sourceViews.get(id), action));
+        action.dataset.commentarySupportingSource = id; holder.append(action);
+      }
+      return holder;
+    };
+    const navigation = el('nav', 'source-passage-navigation commentary-reading-navigation'); navigation.setAttribute('aria-label', 'Within this commentary');
+    const manuscript = el('section', 'native-manuscript'); manuscript.dataset.readingMode = selected.size ? 'passages' : 'chapter';
+    content.dataset.commentaryReadingMode = manuscript.dataset.readingMode;
+    const manuscriptHeading = el('h3', 'passage-title', selected.size ? 'Alongside this scene' : 'The complete chapter'); manuscript.append(manuscriptHeading);
+    const modeButtons = [];
+    const setMode = mode => { manuscript.dataset.readingMode = mode; content.dataset.commentaryReadingMode = mode; manuscriptHeading.textContent = mode === 'passages' ? 'Alongside this scene' : 'The complete chapter'; modeButtons.forEach(([value, control]) => control.setAttribute('aria-pressed', String(value === mode))); start(manuscriptHeading); };
+    if (selected.size) { const action = button('Passages for this scene', 'inline-button', () => setMode('passages')); modeButtons.push(['passages', action]); navigation.append(action); }
+    const complete = button('Read the complete chapter', 'inline-button', () => setMode('chapter')); modeButtons.push(['chapter', complete]); navigation.append(complete);
+    modeButtons.forEach(([value, control]) => control.setAttribute('aria-pressed', String(value === manuscript.dataset.readingMode)));
+    content.append(navigation);
+    if (relevant.length) {
+      const context = el('div', 'source-context commentary-scene-note');
+      context.append(el('p', 'eyebrow', 'BESIDE THIS PASSAGE'));
+      const relation = el('details', 'commentary-binding-notes'); relation.append(el('summary', '', 'How these passages relate'));
+      for (const text of [...new Set(relevant.map(binding => binding.rationale).filter(Boolean))]) relation.append(el('p', '', text));
+      context.append(relation);
+      content.append(context);
+    }
+    const noteSection = el('section', 'commentary-apparatus'); noteSection.append(el('h3', 'passage-title', 'Notes in the supplied manuscript'));
+    for (const note of source.notes || []) {
+      const details = el('details', 'commentary-note'); details.dataset.manuscriptNoteId = note.id; details.classList.toggle('is-relevant', selectedNotes.has(note.id));
+      details.append(el('summary', '', `${note.container === 'endnote' ? 'Endnote' : 'Footnote'} ${note.displayMark || note.displayNumber || note.sourceId || ''} · supplied manuscript`));
+      const body = el('div', 'manuscript-note-text');
+      const noteParagraphs = note.paragraphs?.length && note.paragraphs.map(paragraph => paragraph.text || '').join('\n') === note.text ? note.paragraphs : [{ text: note.text || '' }];
+      for (const paragraph of noteParagraphs) { const text = el('p', 'manuscript-original'); text.dir = 'auto'; appendManuscriptRuns(text, paragraph, noteMap, (id, origin) => jump(noteViews.get(id), origin)); body.append(text); }
+      body.append(button('Back to the note marker', 'inline-button', () => returnFrom(details))); details.append(body); noteViews.set(note.id, details); noteSection.append(details);
+    }
+    const appendParagraph = (paragraph, parent) => {
+      const article = el('article', 'manuscript-paragraph'); article.dataset.manuscriptParagraphId = paragraph.id; article.dataset.contentRole = paragraph.contentRole || 'uncertain';
+      if (!String(paragraph.text || '').trim() && !(paragraph.noteRefs || []).length && !(source.annotations || []).some(annotation => annotation.containerId === paragraph.id || (annotation.anchorParagraphIds || []).includes(paragraph.id))) { article.classList.add('manuscript-blank'); parent.append(article); return; }
+      if (selected.has(paragraph.id)) article.classList.add('is-cited');
+      const references = (paragraph.noteRefs || []).map(ref => typeof ref === 'string' ? ref : ref.id);
+      const meta = el('p', 'manuscript-paragraph-locator', `¶ ${paragraph.sourceParagraph || ''}`); meta.title = manuscriptRole(paragraph, source); article.append(meta);
+      const role = el('span', paragraph.contentRole === 'uncertain' ? 'sr-only' : 'manuscript-role', manuscriptRole(paragraph, source)); article.append(role);
+      const text = el(paragraph.contentRole === 'heading' ? 'h4' : 'p', 'manuscript-original'); text.dir = 'auto'; text.lang = paragraph.language === 'Hebrew' ? 'he' : 'en';
+      const focusSpans = relevant.flatMap(binding => binding.manuscriptSpans || []).filter(span => span.paragraphId === paragraph.id);
+      appendManuscriptRuns(text, paragraph, noteMap, (id, origin) => jump(noteViews.get(id), origin), focusSpans); article.append(text);
+      const tools = el('div', 'manuscript-passage-tools');
+      for (const id of references) { const note = noteMap.get(id); const action = button(`Footnote ${note?.displayMark || note?.displayNumber || ''}`, 'inline-button', () => jump(noteViews.get(id), action)); tools.append(action); }
+      const relatedCitations = (source.citations || []).filter(citation => (citation.manuscriptParagraphIds || []).includes(paragraph.id) || (citation.noteIds || []).some(id => references.includes(id)));
+      for (const citation of relatedCitations) { const action = button('Source note', 'inline-button', () => jump(citationViews.get(citation.id), action)); action.dataset.manuscriptCitationRef = citation.id; tools.append(action); }
+      const relatedAnnotations = (source.annotations || []).filter(annotation => annotation.containerId === paragraph.id || annotation.paragraphId === paragraph.id || (annotation.anchorParagraphIds || []).includes(paragraph.id));
+      for (const annotation of relatedAnnotations) { const action = button('Manuscript annotation', 'inline-button', () => jump(annotationMap.get(annotation.id), action)); tools.append(action); }
+      if (tools.childNodes.length) article.append(tools);
+      parent.append(article);
+    };
+    for (const paragraph of source.paragraphs || []) appendParagraph(paragraph, manuscript);
+    const firstMark = manuscript.querySelector('mark.manuscript-focus');
+    if (firstMark) {
+      const destination = el('span', 'manuscript-focus-destination');
+      destination.setAttribute('role', 'group'); destination.setAttribute('aria-label', 'Marked commentary passage');
+      firstMark.before(destination);
+      destination.append(button('Back to commentary navigation', 'inline-button manuscript-focus-return', () => returnFrom(destination)), firstMark);
+      const markedPassage = button('Marked passage', 'inline-button', () => jump(destination, markedPassage));
+      markedPassage.dataset.commentaryMarkedPassage = 'true'; navigation.append(markedPassage);
+    }
+    content.append(manuscript);
+    if (source.contextParagraphs?.length) {
+      const related = el('details', 'commentary-related-context'); related.classList.toggle('is-relevant', source.contextParagraphs.some(paragraph => selected.has(paragraph.id))); related.append(el('summary', '', 'Related passages from other chapters'));
+      related.append(el('p', '', 'These retain their original chapter and paragraph identities; they are context for the comparisons, not additional paragraphs of this chapter.'));
+      for (const paragraph of source.contextParagraphs) { const unit = source.contextUnits?.find(item => item.id === paragraph.unitId); const holder = el('div', 'related-manuscript-passage'); holder.classList.toggle('is-relevant', selected.has(paragraph.id)); holder.append(el('p', 'manuscript-role', unit?.chapterNumber === 0 ? 'Introduction and prelude' : `Chapter ${unit?.chapterNumber || paragraph.chapterNumber}`)); appendParagraph(paragraph, holder); related.append(holder); }
+      content.append(related);
+    }
+    if (noteViews.size) { noteSection.classList.toggle('has-scene-content', [...noteViews.values()].some(node => node.classList.contains('is-relevant'))); content.append(noteSection); }
+    const comparisons = el('section', 'commentary-comparisons'); comparisons.append(el('h3', 'passage-title', 'Reading the explanations together'));
+    for (const comparison of source.comparisons || []) {
+      const details = el('details', 'commentary-comparison'); details.dataset.commentaryComparison = comparison.id; details.classList.toggle('is-relevant', selectedComparisons.has(comparison.id));
+      details.append(el('summary', '', comparison.title || 'Compare the explanations'), el('p', 'manuscript-role', 'Project editorial comparison · separately attributed'));
+      for (const addendum of source.sourceStatusAddenda || []) if ((addendum.targetComparisonIds || []).includes(comparison.id)) {
+        const note = el('aside', 'commentary-source-status'); note.dataset.sourceStatusAddendum = addendum.id; note.append(el('h4', '', addendum.title || 'Current source status'), el('p', '', manuscriptText(addendum.text || ''))); if (addendum.attribution) note.append(el('p', 'manuscript-role', addendum.attribution)); note.append(sourceButtons(addendum.sourceDiscussionIds)); details.append(note);
+      }
+      const body = comparison.text || comparison.explanation || comparison.paragraphs || '';
+      details.append(el('p', 'commentary-editorial-text', manuscriptText(Array.isArray(body) ? body.map(item => typeof item === 'string' ? item : item.text || item.english || '').join('\n\n') : body)), sourceButtons(comparison.sourceDiscussionIds));
+      for (const external of comparison.externalSources || []) { const item = el('div', 'commentary-external-source'); item.append(el('p', 'manuscript-role', [external.author, external.title].filter(Boolean).join(' · '))); if (external.explanation) item.append(el('p', '', manuscriptText(external.explanation))); if (safeUrl(external.url)) { const action = link('Read the supporting witness ↗', safeUrl(external.url), 'text-link'); action.target = '_blank'; action.rel = 'noopener noreferrer'; item.append(action); } details.append(item); }
+      details.append(button('Back to the commentary passage', 'inline-button', () => returnFrom(details))); comparisonViews.set(comparison.id, details); comparisons.append(details);
+    }
+    if (comparisonViews.size) { const action = button('Compare the explanations', 'inline-button', () => start(comparisons)); action.classList.toggle('has-scene-content', selectedComparisons.size > 0); action.classList.add('commentary-scoped-navigation'); comparisons.classList.toggle('has-scene-content', selectedComparisons.size > 0); navigation.append(action); content.append(comparisons); }
+    const citations = el('section', 'commentary-citations'); citations.append(el('h3', 'passage-title', 'Citations and their scope'));
+    for (const citation of source.citations || []) {
+      const details = el('details', 'commentary-citation'); details.dataset.manuscriptCitationId = citation.id; details.classList.toggle('is-relevant', selectedCitations.has(citation.id));
+      const status = ({ located: 'Source located', 'located-parallel': 'Related source · exact citation not established', 'partially-located': 'Partly located · remaining scope qualified', 'intended-source-unidentified': 'Intended source not identified', 'identified-incomplete': 'Witness incomplete', uncertain: 'Intended citation uncertain', 'internal-reference': 'Internal manuscript reference' })[citation.status] || String(citation.status || '').replaceAll('-', ' ');
+      const firstSourceId = (citation.sourceDiscussionIds || [])[0];
+      const metadata = (source.sourceMetadata || []).find(item => item.id === firstSourceId);
+      const component = (citation.sourceComponents || []).find(item => item.id === firstSourceId);
+      const locus = component?.locator || sourceLocators.get(firstSourceId)?.text;
+      const topic = metadata ? [metadata.workEnglish || metadata.title, locus].filter(Boolean).join(' · ')
+        : String(citation.explanation || 'Reference in the supplied manuscript').split(/(?<=[.!?])\s/u)[0];
+      const summary = el('summary'); summary.append(el('span', 'commentary-citation-title', manuscriptText(topic)), el('span', 'commentary-citation-status', status)); details.append(summary);
+      const original = String(citation.originalCitation || '');
+      const containers = [...(citation.manuscriptParagraphIds || []).map(id => paragraphMap.get(id)?.text || ''), ...(citation.noteIds || []).map(id => noteMap.get(id)?.text || '')];
+      const normalized = value => value.replace(/\s+/gu, ' ').trim();
+      if (original && !containers.some(text => normalized(text).includes(normalized(original)))) details.append(el('blockquote', 'manuscript-original-citation', manuscriptText(original)));
+      else details.append(el('p', 'manuscript-role', 'The supplied citation wording is retained in the manuscript passage or note above.'));
+      details.append(el('p', 'commentary-editorial-text', manuscriptText(citation.explanation || '')), sourceButtons(citation.sourceDiscussionIds));
+      details.append(button('Back to the commentary passage', 'inline-button', () => returnFrom(details))); citationViews.set(citation.id, details); citations.append(details);
+    }
+    if (citationViews.size) { citations.classList.toggle('has-scene-content', [...citationViews.values()].some(node => node.classList.contains('is-relevant'))); content.append(citations); }
+    const primary = el('details', 'commentary-primary-anchors'); primary.classList.toggle('has-scene-content', selectedPrimary.size > 0); primary.append(el('summary', '', 'The primary Hebrew and its English translation'));
+    primary.append(el('p', '', 'These are exact passages of the Mitteler Rebbe’s text, with the accepted English translation. They are separate from Walters’s English rendering and explanations.'));
+    for (const anchor of source.primaryHebrewAnchors || []) {
+      const row = el('div', 'bilingual-row'); row.dataset.commentaryPrimaryId = anchor.id; if (selectedPrimary.has(anchor.id)) row.classList.add('is-cited');
+      row.append(el('p', 'primary-anchor-locator', `${anchor.authorName} · ${anchor.workEnglish} · ${anchor.locatorEnglish}`));
+      const hebrew = el('p', 'hebrew', anchor.hebrew || ''); hebrew.lang = 'he'; hebrew.dir = 'rtl';
+      const english = el('p', 'english', anchor.english || ''); english.lang = 'en';
+      row.append(hebrew, english, sourceButtons([anchor.discussionId], 'Read the complete primary discussion')); primary.append(row);
+    }
+    const primaryAction = button('Primary Hebrew', 'inline-button commentary-scoped-navigation', () => { primary.open = true; start(primary.querySelector('.is-cited') || primary); }); primaryAction.classList.toggle('has-scene-content', selectedPrimary.size > 0); navigation.append(primaryAction); content.append(primary);
+    const annotations = el('section', 'commentary-annotations'); annotations.append(el('h3', 'passage-title', 'Annotations retained from the manuscript'));
+    for (const annotation of source.annotations || []) {
+      const details = el('details', 'commentary-annotation'); details.dataset.manuscriptAnnotationId = annotation.id; details.classList.toggle('is-relevant', selected.has(annotation.containerId) || selected.has(annotation.paragraphId) || selectedNotes.has(annotation.containerId) || (annotation.anchorParagraphIds || []).some(id => selected.has(id)));
+      const label = ({ 'word-comment': 'Word comment', 'source-field-hyperlink': 'Source hyperlink in the supplied file', 'unresolved-private-use-glyph': 'Unresolved manuscript glyph', 'draft-braces': 'Draft wording', 'unresolved-question-mark-run': 'Unresolved manuscript wording' })[annotation.kind] || 'Manuscript annotation';
+      details.append(el('summary', '', label));
+      for (const [label, text] of [['Preceding words', annotation.contextBefore], ['Annotation', annotation.text || annotation.comment || annotation.body], ['Following words', annotation.contextAfter], ['Attribution', annotation.attribution]]) if (text) { details.append(el('p', 'manuscript-role', label), el('p', 'commentary-editorial-text', manuscriptText(text))); }
+      if (annotation.font || annotation.code) details.append(el('p', 'manuscript-role', [annotation.font, annotation.code ? 'Character code ' + annotation.code : ''].filter(Boolean).join(' · ')));
+      if (safeUrl(annotation.href)) { const action = link('Inspect the manuscript’s source hyperlink ↗', safeUrl(annotation.href), 'text-link'); action.target = '_blank'; action.rel = 'noopener noreferrer'; details.append(action, el('p', 'manuscript-role', 'The destination is not part of the supplied manuscript body.')); }
+      if (annotation.metadataAuthor || annotation.author) details.append(el('p', 'manuscript-role', `File metadata credit: ${annotation.metadataAuthor || annotation.author}. Metadata does not establish authorship of every explanation.`));
+      details.append(button('Back to the commentary passage', 'inline-button', () => returnFrom(details))); annotationMap.set(annotation.id, details); annotations.append(details);
+    }
+    if (annotationMap.size) { annotations.classList.toggle('has-scene-content', [...annotationMap.values()].some(node => node.classList.contains('is-relevant'))); content.append(annotations); }
+    const sources = el('section', 'commentary-supporting-sources'); sources.append(el('h3', 'passage-title', 'Complete supporting discussions'));
+    for (const metadata of source.sourceMetadata || []) {
+      const details = el('details', 'commentary-supporting-source'); details.dataset.supportingSourceId = metadata.id; details.classList.toggle('is-relevant', selectedSources.has(metadata.id));
+      details.append(el('summary', '', [metadata.authorName, metadata.workEnglish || metadata.title, sourceLocators.get(metadata.id)?.text].filter(Boolean).join(' · ')));
+      let loading = false, loaded = false;
+      details.addEventListener('toggle', async () => {
+        if (!details.open || loading || loaded) return;
+        loading = true; const pending = el('p', 'source-loading', 'Opening the complete discussion…'); details.append(pending);
+        try {
+          const full = await loadSource(metadata.id);
+          if (request !== state.sourceRequest || !sourceDialog.open) return;
+          pending.remove(); details.append(inlineSourceBody(full, metadata.id, () => returnFrom(details))); loaded = true;
+        } catch (_) { pending.replaceChildren(document.createTextNode('This source could not be opened. '), button('Try again', 'inline-button', () => { pending.remove(); details.open = false; requestAnimationFrame(() => { details.open = true; }); })); }
+        finally { loading = false; }
+      });
+      sourceViews.set(metadata.id, details); sources.append(details);
+    }
+    const supportingAction = button('Supporting discussions', 'inline-button commentary-scoped-navigation', () => start(sources)); supportingAction.classList.toggle('has-scene-content', selectedSources.size > 0); sources.classList.toggle('has-scene-content', selectedSources.size > 0); navigation.append(supportingAction); content.append(sources);
+    const guidance = textSection('Reading notes', source.editorialNotes); if (guidance) content.append(guidance);
+    const witness = el('details', 'commentary-manuscript-context'); witness.append(el('summary', '', 'About this manuscript'));
+    for (const [label, value] of [['Source', source.source?.originalFilename], ['Revision provenance', source.attribution?.revisionProvenance], ['Attribution limits', source.attribution?.limits], ['Publication basis', source.publication?.basis]]) { const section = textSection(label, value); if (section) witness.append(section); }
+    content.append(witness, button('Return to the story', 'button primary', closeSource));
+    for (const id of selectedComparisons) {
+      const details = comparisonViews.get(id); if (!details) continue;
+      const action = button(details.querySelector('summary').textContent, 'inline-button', () => jump(details, action));
+      const context = content.querySelector('.commentary-scene-note'); if (context) context.append(action);
+    }
+  }
+
   async function showSource(id, originPanelId = null) {
     const validOrigin = panelsOf(state.current?.page || {}).some(panel => panel.id === originPanelId) ? originPanelId : null;
     if (state.sourceId === id && state.sourceOriginPanelId === validOrigin && sourceDialog.open) return;
@@ -836,6 +1165,7 @@
     state.sourceId = id;
     state.sourceOriginPanelId = validOrigin;
     const content = $('#source-content');
+    $('.dialog-bar > .eyebrow', sourceDialog).textContent = id.startsWith('commentary-') ? 'COMMENTARY & SOURCES' : 'SOURCES & DISCUSSION';
     const heading = el('h2', '', 'Opening the discussion…'); heading.id = 'source-title';
     content.replaceChildren(heading);
     if (!sourceDialog.open) {
@@ -847,6 +1177,7 @@
     try {
       const source = await loadSource(id);
       if (request !== state.sourceRequest || !sourceDialog.open) return;
+      if (source.type === 'native-commentary') { await showNativeCommentary(source, content, request); return; }
       const citedIds = new Set(sourceContextPanels().flatMap(panel => panel.sourceParagraphIds || []));
       const citedParagraphs = id.startsWith('primary-sy-') ? (source.paragraphs || []).filter(paragraph => citedIds.has(paragraph.id)) : [];
       const title = el('h2', '', window.GNSourcePresentation.english(source.title || 'Source discussion')); title.id = 'source-title';
@@ -915,7 +1246,9 @@
         sourceNav.append(list); content.append(sourceNav);
       }
       const context = el('div', 'source-context');
-      for (const [label, value] of [['Source status', source.status], ['Scope of this discussion', source.scope], ['How it relates to the story’s study', source.relation]]) {
+      const statusNote = appendCurrentSourceStatus(context, source);
+      const relationLabel = statusNote?.historicalClaims?.some(item => item.field === 'relation') ? 'Historical source-context note (source availability updated above)' : 'How it relates to the story’s study';
+      for (const [label, value] of [['Source status', source.status], ['Scope of this discussion', source.scope], [relationLabel, source.relation], ['Witness', source.witnessLabel], ['Source attribution', source.publicationAttribution]]) {
         const block = textSection(label, value);
         if (block) context.append(block);
       }
@@ -941,7 +1274,7 @@
         row.append(hebrew, english); passage.append(row);
       }
       content.append(passage);
-      for (const [label, value] of [['Editorial notes', source.editorialNotes], ['Limits and unresolved questions', source.limitations]]) {
+      for (const [label, value] of [['Editorial notes', historicalSourceValue(statusNote, 'editorialNotes', source.editorialNotes)], ['Limits and unresolved questions', source.limitations]]) {
         const block = textSection(label, value); if (block) content.append(block);
       }
       const footer = el('div', 'source-footer');

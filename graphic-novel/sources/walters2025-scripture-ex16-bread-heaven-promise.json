@@ -1,0 +1,51 @@
+{
+  "id": "walters2025-scripture-ex16-bread-heaven-promise",
+  "aliases": [],
+  "title": "Complaint in the wilderness and the promise of bread from heaven",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "שמות",
+  "workEnglish": "Exodus",
+  "locatorHebrew": "שמות ט״ז:א׳-ה׳",
+  "locatorEnglish": "Exodus 16:1-5",
+  "url": "https://www.sefaria.org/Exodus.16.1-5?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Exodus 16:1–5, the arrival, complaint and complete first divine response promising daily bread and the double sixth-day portion. The instructions and fulfillment later in the chapter are distinct subsequent scenes.",
+  "relation": "Manuscript paragraph 1480 calls Chassidic and Kabbalistic teachings bread from heaven. Verse 4 is the actual promise of bread from heaven, given as the answer to the people’s wilderness hunger.",
+  "paragraphs": [
+    {
+      "id": "v01",
+      "hebrew": "וַיִּסְעוּ֙ מֵֽאֵילִ֔ם וַיָּבֹ֜אוּ כׇּל־עֲדַ֤ת בְּנֵֽי־יִשְׂרָאֵל֙ אֶל־מִדְבַּר־סִ֔ין אֲשֶׁ֥ר בֵּין־אֵילִ֖ם וּבֵ֣ין סִינָ֑י בַּחֲמִשָּׁ֨ה עָשָׂ֥ר יוֹם֙ לַחֹ֣דֶשׁ הַשֵּׁנִ֔י לְצֵאתָ֖ם מֵאֶ֥רֶץ מִצְרָֽיִם׃",
+      "english": "They journeyed from Elim, and the entire Israelite congregation came to the wilderness of Sin, between Elim and Sinai, on the fifteenth day of the second month after their departure from the land of Egypt."
+    },
+    {
+      "id": "v02",
+      "hebrew": "(וילינו) [וַיִּלּ֜וֹנוּ] כׇּל־עֲדַ֧ת בְּנֵי־יִשְׂרָאֵ֛ל עַל־מֹשֶׁ֥ה וְעַֽל־אַהֲרֹ֖ן בַּמִּדְבָּֽר׃",
+      "english": "The entire Israelite congregation complained against Moses and Aaron in the wilderness."
+    },
+    {
+      "id": "v03",
+      "hebrew": "וַיֹּאמְר֨וּ אֲלֵהֶ֜ם בְּנֵ֣י יִשְׂרָאֵ֗ל מִֽי־יִתֵּ֨ן מוּתֵ֤נוּ בְיַד־יְהֹוָה֙ בְּאֶ֣רֶץ מִצְרַ֔יִם בְּשִׁבְתֵּ֙נוּ֙ עַל־סִ֣יר הַבָּשָׂ֔ר בְּאׇכְלֵ֥נוּ לֶ֖חֶם לָשֹׂ֑בַע כִּֽי־הוֹצֵאתֶ֤ם אֹתָ֙נוּ֙ אֶל־הַמִּדְבָּ֣ר הַזֶּ֔ה לְהָמִ֛ית אֶת־כׇּל־הַקָּהָ֥ל הַזֶּ֖ה בָּרָעָֽב׃ {ס}",
+      "english": "The Israelites said to them, “If only we had died by the LORD’s hand in the land of Egypt, when we sat by the meat pots and ate bread to fullness! For you have brought us into this wilderness to kill this whole assembly with hunger.”"
+    },
+    {
+      "id": "v04",
+      "hebrew": "וַיֹּ֤אמֶר יְהֹוָה֙ אֶל־מֹשֶׁ֔ה הִנְנִ֨י מַמְטִ֥יר לָכֶ֛ם לֶ֖חֶם מִן־הַשָּׁמָ֑יִם וְיָצָ֨א הָעָ֤ם וְלָֽקְטוּ֙ דְּבַר־י֣וֹם בְּיוֹמ֔וֹ לְמַ֧עַן אֲנַסֶּ֛נּוּ הֲיֵלֵ֥ךְ בְּתוֹרָתִ֖י אִם־לֹֽא׃",
+      "english": "The LORD said to Moses, “I am going to rain bread from heaven for you. The people shall go out and gather each day’s portion on its day, so that I may test whether they will walk in My teaching or not."
+    },
+    {
+      "id": "v05",
+      "hebrew": "וְהָיָה֙ בַּיּ֣וֹם הַשִּׁשִּׁ֔י וְהֵכִ֖ינוּ אֵ֣ת אֲשֶׁר־יָבִ֑יאוּ וְהָיָ֣ה מִשְׁנֶ֔ה עַ֥ל אֲשֶֽׁר־יִלְקְט֖וּ י֥וֹם ׀ יֽוֹם׃",
+      "english": "On the sixth day they shall prepare what they bring, and it will be twice what they gather day by day.”"
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced."
+  ],
+  "limitations": [
+    "The promise literally concerns food gathered in the wilderness. Its identification with inner Torah teachings is a later interpretation, not a replacement for the narrative’s food or the command to gather it."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

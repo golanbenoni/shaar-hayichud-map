@@ -1,0 +1,56 @@
+{
+  "id": "resolution-zohar-hidden-thought-voice-speech",
+  "aliases": [],
+  "title": "Hidden thought extends into voice and speech",
+  "author": "classical",
+  "authorName": "Zohar; traditionally attributed to Rabbi Shimon bar Yochai",
+  "workHebrew": "ספר הזהר",
+  "workEnglish": "Zohar",
+  "locatorHebrew": "חלק א, נח; והבית בהבנותו; פרק מא בפיסוק הדיגיטלי",
+  "locatorEnglish": "I, Noach, digital chapter 41:6–12, the house being built and the unfolding of thought",
+  "url": "https://www.sefaria.org/Zohar,_Noach.41",
+  "status": "primary text; digital witness, not a critical edition",
+  "scope": "The complete second exposition of the Temple-building verse, from concealed thought through throat, voice and speech to ascent, shared nourishment and the return of differentiated functions. The preceding five paragraphs give the first, miracle-based explanation; this unit ends the second argument.",
+  "relation": "Provides a substantive original context for section 40’s distinction of concealed thought and revealed thought. It explicitly links thought with will and traces its differentiated revelation. It does not state the exact general formula “there is thought and there is thought,” nor the base book’s specific Adam Kadmon/Arich assignments.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "אָמַר רַבִּי שִׁמְעוֹן כַּמָּה חֲבִיבִין אִנוּן מִלֵּי דְאוֹרַיְיתָא. זַכָּאָה חוּלָקֵיהּ מַאן דְּאִתְעַסַּק בְּהוּ וְיָדַע לְמֵיהַךְ (ביה) בְּאֹרַח קְשׁוֹט. וְהַבַּיִת בְּהִבָּנוֹתוֹ. כַּד סָלְקָא בִּרְעוּתָא דְּקוּדְשָׁא בְּרִיךְ הוּא לְמֶעְבַּד יְקָרָא לִיקָרֵיהּ, סָלְקָא מִגּוֹ מַחֲשָׁבָה רְעוּתָא לְאִתְפַּשְׁטָא, וְאִתְפַּשְׁטַת מֵאֲתַר דְּאִיהִי מַחֲשָׁבָה סְתִימָא דְּלָא אִתְיְידַע.",
+      "english": "Rabbi Shimon said: How beloved are the words of Torah! Happy is the portion of one who engages in them and knows how to walk in the way of truth. “The house, in its being built”: when it arose in the will of the Holy One, blessed be He, to make glory for His glory, a will to extend arose from thought. It extended from a place that is concealed thought, not known."
+    },
+    {
+      "id": "p02",
+      "hebrew": "עַד דְּאִתְפַּשְׁטַת וְשַׁרְיָיא לְבֵי גָרוֹן אֲתַר דְּאִיהוּ נְבִיעַ תָּדִיר בְּרָזָא דְּאִיהוּ רוּחַ חַיִּים. וּכְדֵין כַּד אִתְפַּשְׁטַת הַהִיא מַחֲשָׁבָה וְשָׁרְיָא בְּאֲתַר דָּא, אִקְרֵי הַהִיא מַחֲשָׁבָה אֱלֹהִים חַיִּים. דִּכְתִיב, (ירמיהו י׳:י׳) הוּא אֱלהִים חַיִּים.",
+      "english": "It extended until it rested at the throat, the place that continually wells forth in the mystery of the breath of life. When that thought extended and rested in this place, that thought was called “the living God,” as it is written, “He is the living God.”"
+    },
+    {
+      "id": "p03",
+      "hebrew": "עוֹד בָּעָא לְאִתְפַּשְׁטָא וּלְאִתְגַּלְּיָא מִתַּמָּן נָפְקוּ אֶשָׁ\"א וְרוּחָ\"א וּמַיָ\"א כְּלִילָן כְּחֲדָא, וְנָפַק יַעֲקֹב גְּבַר שְׁלִים וְאִיהוּ קוֹל חַד דְּנָפִיק וְאִשְׁתְּמַע. מֵהָכָא מַחֲשָׁבָה דְּהֲוָה סְתִימָא בַּחֲשַׁאי אִשְׁתְּמַע לְאִתְגַּלְיָא.",
+      "english": "It wished further to extend and be revealed. From there emerged fire, air and water, included together, and Jacob emerged, a complete man: a single voice that issues and is heard. From here, thought that had been concealed in silence became heard and revealed."
+    },
+    {
+      "id": "p04",
+      "hebrew": "עוֹד אִתְפַּשְׁטַת הַאי מַחֲשָׁבָה לְאִתְגַּלְיָא. וּבָטַשׁ הַאי קוֹל וְאַקִּישׁ בְּשִׂפְוָון, וּכְדֵין נַפְקָא דִּבּוּר, דְּאַשְׁלִים כֹּלָּא, וְגָלֵי כֹּלָּא. אִשְׁתְּמַע דְּכֹלָּא אִיהוּ הַהִיא מַחֲשָׁבָה סְתִימָא דְּהֲוַת לְגוֹ וְכֹלָּא חַד.",
+      "english": "This thought extended further to be revealed. That voice struck and knocked at the lips, and speech emerged, completing and revealing everything. It follows that everything is that concealed thought which had been within, and all is one."
+    },
+    {
+      "id": "p05",
+      "hebrew": "כֵּיוָן דְּמָטָא אִתְפַּשְׁטוּתָא דָא וְאִתְעֲבִיד דִּבּוּר בִּתְקִיפָא דְּהַהוּא קָלָא, כְּדֵין וְהַבַּיִת בְּהִבָּנוֹתוֹ. כַּאֲשֶׁר נִבְנָה לא כְּתִיב אֶלָּא בְּהִבָּנוֹתוֹ בְּכָל זִמְנָא וְזִמְנָא. אֶבֶן שְׁלֵמָה כְּמָה דְּאִתְּמָר. וּכְתִיב, (שיר השירים ג׳:י״א) בָּעֲטָרָה שֶׁעִטְרָה לוֹ אִמּוֹ.",
+      "english": "When this extension arrived and became speech through the force of that voice, then “the house, in its being built.” It does not say “when it was built,” but “in its being built,” at every time. “A whole stone,” as explained; and it is written, “With the crown with which his mother crowned him.”"
+    },
+    {
+      "id": "p06",
+      "hebrew": "מַסַּע דְּנַפְקָא מִלְּגוֹ וְשַׁרְיָא וְנָטִיל לְבַר, נַפְקָא מִלְּעֵילָא וְשַׁרְיָא וְנָטִיל לְתַתָּא. וּמַקָּבוֹת וְהַגַּרְזֶן כָּל כְּלֵי בַּרְזֶל. אִלֵּין שְׁאָר דַּרְגִּין תַּתָּאִין דְּכֻלְהוּ תַּלְיָין בֵּיהּ וְלָא אִשְׁתְּמָעוּ וְלָא אִתְקַבְּלָן לְגוֹ כַּד אִיהִי סַלְקָא לְאִתְאַחֲדָא לְעֵילָא וּלְיָנְקָא מִתַּמָּן. וְדָא הוּא בְּהִבָּנוֹתוֹ.",
+      "english": "“A stone carried”: it emerges from within, rests, and travels outward; it emerges from above, rests, and travels below. “Hammers, the axe, and every iron implement”: these are the other lower levels, all dependent upon it. They are neither heard nor received within when she ascends to unite above and draw nourishment from there. This is “in its being built.”"
+    },
+    {
+      "id": "p07",
+      "hebrew": "וּכְדֵין כַּד אִיהִי יָנְקָא, כֻּלְהוּ קָיְימֵי בְּחֶדְוָותָא וְיָנְקִין וְאִתְמַלְיָין בִּרְכָאן. וּכְדֵין קָיְימִין עָלְמִין כֻּלְהוּ בְּרָזָא חָדָא בְּיִחוּדָא חַד, וְלָא הֲוֵי בְּהוּ בְּכֻלְהוּ עָלְמִין פִּירוּדָא. לְבָתַר דְּנָטְלֵי חוּלַקְהוֹן כָּל חַד וְחַד כֻּלְהוּ מִתְפַּשְׁטָן וּמִתְפָּרְשָׁן לְסִטְרַיְיהוּ לְמָה דְאִתְמַנָּן.",
+      "english": "When she draws nourishment, all stand in joy, draw nourishment and are filled with blessings. Then all worlds stand in one mystery and one unity, without separation in any of them. After each receives its portion, all extend and separate to their respective sides, for the functions to which they are appointed."
+    }
+  ],
+  "editorialNotes": [],
+  "limitations": [
+    "This is a verified conceptual context, not proof of a uniquely intended retrospective citation or an exact occurrence of אית מחשבה ואית מחשבה. The base author says the distinction appears in several places; the selected argument must not be presented as its sole possible source."
+  ]
+}

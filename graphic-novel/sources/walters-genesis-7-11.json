@@ -1,0 +1,30 @@
+{
+  "id": "walters-genesis-7-11",
+  "aliases": [],
+  "title": "Genesis 7:11",
+  "author": "classical",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "בראשית",
+  "workEnglish": "Hebrew Bible",
+  "locatorHebrew": "Genesis 7:11",
+  "locatorEnglish": "Genesis 7:11",
+  "url": "https://www.sefaria.org/Genesis_7:11",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The complete cited verse Genesis 7:11.",
+  "relation": "Earlier prerelease commentary context: supplies the actual biblical wording invoked by the earlier prerelease commentary.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "בִּשְׁנַ֨ת שֵׁשׁ־מֵא֤וֹת שָׁנָה֙ לְחַיֵּי־נֹ֔חַ בַּחֹ֙דֶשׁ֙ הַשֵּׁנִ֔י בְּשִׁבְעָֽה־עָשָׂ֥ר י֖וֹם לַחֹ֑דֶשׁ בַּיּ֣וֹם הַזֶּ֗ה נִבְקְעוּ֙ כׇּֽל־מַעְיְנֹת֙ תְּה֣וֹם רַבָּ֔ה וַאֲרֻבֹּ֥ת הַשָּׁמַ֖יִם נִפְתָּֽחוּ׃",
+      "english": "In the six-hundredth year of Noah’s life, in the second month, on the seventeenth day of the month, on that day all the fountains of the great deep split open and the windows of heaven were opened."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "The complete cited verse is supplied. The earlier prerelease commentary’s Chassidic application remains distinguished from the biblical wording."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

@@ -1,0 +1,186 @@
+{
+  "id": "walters2025-scripture-gen1-six-days",
+  "aliases": [],
+  "title": "The six-day creation account and its divine-name wording",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "בראשית",
+  "workEnglish": "Genesis",
+  "locatorHebrew": "בראשית א׳",
+  "locatorEnglish": "Genesis 1",
+  "url": "https://www.sefaria.org/Genesis.1?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Genesis 1 in full: the complete six-day narrative through the final very-good assessment. The seventh-day completion and cessation follow in Genesis 2:1–3 and remain a separate coherent unit.",
+  "relation": "The manuscript repeatedly invokes the creative utterances, light and firmament, gathering to one place, sprouting vegetation and image/likeness. This complete chapter supplies their narrative setting. Paragraphs 1309 and 1883 also use thirty-two and Elokim said; the literal wording counts are distinguished below.",
+  "paragraphs": [
+    {
+      "id": "v01",
+      "hebrew": "בְּרֵאשִׁ֖ית בָּרָ֣א אֱלֹהִ֑ים אֵ֥ת הַשָּׁמַ֖יִם וְאֵ֥ת הָאָֽרֶץ׃",
+      "english": "In the beginning God created the heavens and the earth."
+    },
+    {
+      "id": "v02",
+      "hebrew": "וְהָאָ֗רֶץ הָיְתָ֥ה תֹ֙הוּ֙ וָבֹ֔הוּ וְחֹ֖שֶׁךְ עַל־פְּנֵ֣י תְה֑וֹם וְר֣וּחַ אֱלֹהִ֔ים מְרַחֶ֖פֶת עַל־פְּנֵ֥י הַמָּֽיִם׃",
+      "english": "The earth was formless and empty, with darkness over the face of the deep; a wind of God hovered over the face of the waters."
+    },
+    {
+      "id": "v03",
+      "hebrew": "וַיֹּ֥אמֶר אֱלֹהִ֖ים יְהִ֣י א֑וֹר וַֽיְהִי־אֽוֹר׃",
+      "english": "God said, “Let there be light,” and there was light."
+    },
+    {
+      "id": "v04",
+      "hebrew": "וַיַּ֧רְא אֱלֹהִ֛ים אֶת־הָא֖וֹר כִּי־ט֑וֹב וַיַּבְדֵּ֣ל אֱלֹהִ֔ים בֵּ֥ין הָא֖וֹר וּבֵ֥ין הַחֹֽשֶׁךְ׃",
+      "english": "God saw that the light was good, and God separated the light from the darkness."
+    },
+    {
+      "id": "v05",
+      "hebrew": "וַיִּקְרָ֨א אֱלֹהִ֤ים ׀ לָאוֹר֙ י֔וֹם וְלַחֹ֖שֶׁךְ קָ֣רָא לָ֑יְלָה וַֽיְהִי־עֶ֥רֶב וַֽיְהִי־בֹ֖קֶר י֥וֹם אֶחָֽד׃ {פ}",
+      "english": "God called the light Day, and the darkness He called Night. There was evening and there was morning: one day."
+    },
+    {
+      "id": "v06",
+      "hebrew": "וַיֹּ֣אמֶר אֱלֹהִ֔ים יְהִ֥י רָקִ֖יעַ בְּת֣וֹךְ הַמָּ֑יִם וִיהִ֣י מַבְדִּ֔יל בֵּ֥ין מַ֖יִם לָמָֽיִם׃",
+      "english": "God said, “Let there be an expanse amid the waters, separating water from water.”"
+    },
+    {
+      "id": "v07",
+      "hebrew": "וַיַּ֣עַשׂ אֱלֹהִים֮ אֶת־הָרָקִ֒יעַ֒ וַיַּבְדֵּ֗ל בֵּ֤ין הַמַּ֙יִם֙ אֲשֶׁר֙ מִתַּ֣חַת לָרָקִ֔יעַ וּבֵ֣ין הַמַּ֔יִם אֲשֶׁ֖ר מֵעַ֣ל לָרָקִ֑יעַ וַֽיְהִי־כֵֽן׃",
+      "english": "God made the expanse and separated the waters below the expanse from the waters above the expanse; and it was so."
+    },
+    {
+      "id": "v08",
+      "hebrew": "וַיִּקְרָ֧א אֱלֹהִ֛ים לָֽרָקִ֖יעַ שָׁמָ֑יִם וַֽיְהִי־עֶ֥רֶב וַֽיְהִי־בֹ֖קֶר י֥וֹם שֵׁנִֽי׃ {פ}",
+      "english": "God called the expanse Heaven. There was evening and there was morning: a second day."
+    },
+    {
+      "id": "v09",
+      "hebrew": "וַיֹּ֣אמֶר אֱלֹהִ֗ים יִקָּו֨וּ הַמַּ֜יִם מִתַּ֤חַת הַשָּׁמַ֙יִם֙ אֶל־מָק֣וֹם אֶחָ֔ד וְתֵרָאֶ֖ה הַיַּבָּשָׁ֑ה וַֽיְהִי־כֵֽן׃",
+      "english": "God said, “Let the waters below heaven gather into one place, and let the dry land appear”; and it was so."
+    },
+    {
+      "id": "v10",
+      "hebrew": "וַיִּקְרָ֨א אֱלֹהִ֤ים ׀ לַיַּבָּשָׁה֙ אֶ֔רֶץ וּלְמִקְוֵ֥ה הַמַּ֖יִם קָרָ֣א יַמִּ֑ים וַיַּ֥רְא אֱלֹהִ֖ים כִּי־טֽוֹב׃",
+      "english": "God called the dry land Earth, and the gathered waters He called Seas. God saw that it was good."
+    },
+    {
+      "id": "v11",
+      "hebrew": "וַיֹּ֣אמֶר אֱלֹהִ֗ים תַּֽדְשֵׁ֤א הָאָ֙רֶץ֙ דֶּ֗שֶׁא עֵ֚שֶׂב מַזְרִ֣יעַ זֶ֔רַע עֵ֣ץ פְּרִ֞י עֹ֤שֶׂה פְּרִי֙ לְמִינ֔וֹ אֲשֶׁ֥ר זַרְעוֹ־ב֖וֹ עַל־הָאָ֑רֶץ וַֽיְהִי־כֵֽן׃",
+      "english": "God said, “Let the earth sprout vegetation: seed-bearing plants and fruit trees bearing fruit according to their kinds, with their seed in them, upon the earth”; and it was so."
+    },
+    {
+      "id": "v12",
+      "hebrew": "וַתּוֹצֵ֨א הָאָ֜רֶץ דֶּ֠שֶׁא עֵ֣שֶׂב מַזְרִ֤יעַ זֶ֙רַע֙ לְמִינֵ֔הוּ וְעֵ֧ץ עֹֽשֶׂה־פְּרִ֛י אֲשֶׁ֥ר זַרְעוֹ־ב֖וֹ לְמִינֵ֑הוּ וַיַּ֥רְא אֱלֹהִ֖ים כִּי־טֽוֹב׃",
+      "english": "The earth brought forth vegetation: plants bearing seed according to their kinds and trees bearing fruit with their seed in it according to their kinds. God saw that it was good."
+    },
+    {
+      "id": "v13",
+      "hebrew": "וַֽיְהִי־עֶ֥רֶב וַֽיְהִי־בֹ֖קֶר י֥וֹם שְׁלִישִֽׁי׃ {פ}",
+      "english": "There was evening and there was morning: a third day."
+    },
+    {
+      "id": "v14",
+      "hebrew": "וַיֹּ֣אמֶר אֱלֹהִ֗ים יְהִ֤י מְאֹרֹת֙ בִּרְקִ֣יעַ הַשָּׁמַ֔יִם לְהַבְדִּ֕יל בֵּ֥ין הַיּ֖וֹם וּבֵ֣ין הַלָּ֑יְלָה וְהָי֤וּ לְאֹתֹת֙ וּלְמ֣וֹעֲדִ֔ים וּלְיָמִ֖ים וְשָׁנִֽים׃",
+      "english": "God said, “Let there be lights in the expanse of heaven to separate day from night. They shall serve as signs, for appointed times, for days and years."
+    },
+    {
+      "id": "v15",
+      "hebrew": "וְהָי֤וּ לִמְאוֹרֹת֙ בִּרְקִ֣יעַ הַשָּׁמַ֔יִם לְהָאִ֖יר עַל־הָאָ֑רֶץ וַֽיְהִי־כֵֽן׃",
+      "english": "They shall be lights in the expanse of heaven to shine upon the earth”; and it was so."
+    },
+    {
+      "id": "v16",
+      "hebrew": "וַיַּ֣עַשׂ אֱלֹהִ֔ים אֶת־שְׁנֵ֥י הַמְּאֹרֹ֖ת הַגְּדֹלִ֑ים אֶת־הַמָּא֤וֹר הַגָּדֹל֙ לְמֶמְשֶׁ֣לֶת הַיּ֔וֹם וְאֶת־הַמָּא֤וֹר הַקָּטֹן֙ לְמֶמְשֶׁ֣לֶת הַלַּ֔יְלָה וְאֵ֖ת הַכּוֹכָבִֽים׃",
+      "english": "God made the two great lights: the greater light to govern the day and the lesser light to govern the night, and the stars."
+    },
+    {
+      "id": "v17",
+      "hebrew": "וַיִּתֵּ֥ן אֹתָ֛ם אֱלֹהִ֖ים בִּרְקִ֣יעַ הַשָּׁמָ֑יִם לְהָאִ֖יר עַל־הָאָֽרֶץ׃",
+      "english": "God placed them in the expanse of heaven to shine upon the earth,"
+    },
+    {
+      "id": "v18",
+      "hebrew": "וְלִמְשֹׁל֙ בַּיּ֣וֹם וּבַלַּ֔יְלָה וּֽלְהַבְדִּ֔יל בֵּ֥ין הָא֖וֹר וּבֵ֣ין הַחֹ֑שֶׁךְ וַיַּ֥רְא אֱלֹהִ֖ים כִּי־טֽוֹב׃",
+      "english": "to govern day and night and separate light from darkness. God saw that it was good."
+    },
+    {
+      "id": "v19",
+      "hebrew": "וַֽיְהִי־עֶ֥רֶב וַֽיְהִי־בֹ֖קֶר י֥וֹם רְבִיעִֽי׃ {פ}",
+      "english": "There was evening and there was morning: a fourth day."
+    },
+    {
+      "id": "v20",
+      "hebrew": "וַיֹּ֣אמֶר אֱלֹהִ֔ים יִשְׁרְצ֣וּ הַמַּ֔יִם שֶׁ֖רֶץ נֶ֣פֶשׁ חַיָּ֑ה וְעוֹף֙ יְעוֹפֵ֣ף עַל־הָאָ֔רֶץ עַל־פְּנֵ֖י רְקִ֥יעַ הַשָּׁמָֽיִם׃",
+      "english": "God said, “Let the waters teem with swarms of living beings, and let birds fly above the earth across the face of the expanse of heaven.”"
+    },
+    {
+      "id": "v21",
+      "hebrew": "וַיִּבְרָ֣א אֱלֹהִ֔ים אֶת־הַתַּנִּינִ֖ם הַגְּדֹלִ֑ים וְאֵ֣ת כׇּל־נֶ֣פֶשׁ הַֽחַיָּ֣ה ׀ הָֽרֹמֶ֡שֶׂת אֲשֶׁר֩ שָׁרְצ֨וּ הַמַּ֜יִם לְמִֽינֵהֶ֗ם וְאֵ֨ת כׇּל־ע֤וֹף כָּנָף֙ לְמִינֵ֔הוּ וַיַּ֥רְא אֱלֹהִ֖ים כִּי־טֽוֹב׃",
+      "english": "God created the great sea creatures and every living creature that moves, with which the waters teemed according to their kinds, and every winged bird according to its kind. God saw that it was good."
+    },
+    {
+      "id": "v22",
+      "hebrew": "וַיְבָ֧רֶךְ אֹתָ֛ם אֱלֹהִ֖ים לֵאמֹ֑ר פְּר֣וּ וּרְב֗וּ וּמִלְא֤וּ אֶת־הַמַּ֙יִם֙ בַּיַּמִּ֔ים וְהָע֖וֹף יִ֥רֶב בָּאָֽרֶץ׃",
+      "english": "God blessed them, saying, “Be fruitful and multiply, and fill the waters in the seas; let the birds multiply upon the earth.”"
+    },
+    {
+      "id": "v23",
+      "hebrew": "וַֽיְהִי־עֶ֥רֶב וַֽיְהִי־בֹ֖קֶר י֥וֹם חֲמִישִֽׁי׃ {פ}",
+      "english": "There was evening and there was morning: a fifth day."
+    },
+    {
+      "id": "v24",
+      "hebrew": "וַיֹּ֣אמֶר אֱלֹהִ֗ים תּוֹצֵ֨א הָאָ֜רֶץ נֶ֤פֶשׁ חַיָּה֙ לְמִינָ֔הּ בְּהֵמָ֥ה וָרֶ֛מֶשׂ וְחַֽיְתוֹ־אֶ֖רֶץ לְמִינָ֑הּ וַֽיְהִי־כֵֽן׃",
+      "english": "God said, “Let the earth bring forth living beings according to their kinds: livestock, creeping things and wild animals according to their kinds”; and it was so."
+    },
+    {
+      "id": "v25",
+      "hebrew": "וַיַּ֣עַשׂ אֱלֹהִים֩ אֶת־חַיַּ֨ת הָאָ֜רֶץ לְמִינָ֗הּ וְאֶת־הַבְּהֵמָה֙ לְמִינָ֔הּ וְאֵ֛ת כׇּל־רֶ֥מֶשׂ הָֽאֲדָמָ֖ה לְמִינֵ֑הוּ וַיַּ֥רְא אֱלֹהִ֖ים כִּי־טֽוֹב׃",
+      "english": "God made the wild animals according to their kinds, the livestock according to their kinds, and every creeping thing of the ground according to its kind. God saw that it was good."
+    },
+    {
+      "id": "v26",
+      "hebrew": "וַיֹּ֣אמֶר אֱלֹהִ֔ים נַֽעֲשֶׂ֥ה אָדָ֛ם בְּצַלְמֵ֖נוּ כִּדְמוּתֵ֑נוּ וְיִרְדּוּ֩ בִדְגַ֨ת הַיָּ֜ם וּבְע֣וֹף הַשָּׁמַ֗יִם וּבַבְּהֵמָה֙ וּבְכׇל־הָאָ֔רֶץ וּבְכׇל־הָרֶ֖מֶשׂ הָֽרֹמֵ֥שׂ עַל־הָאָֽרֶץ׃",
+      "english": "God said, “Let Us make humankind in Our image, according to Our likeness. They shall rule over the fish of the sea, the birds of heaven, the livestock, the entire earth and every creeping thing that moves upon the earth.”"
+    },
+    {
+      "id": "v27",
+      "hebrew": "וַיִּבְרָ֨א אֱלֹהִ֤ים ׀ אֶת־הָֽאָדָם֙ בְּצַלְמ֔וֹ בְּצֶ֥לֶם אֱלֹהִ֖ים בָּרָ֣א אֹת֑וֹ זָכָ֥ר וּנְקֵבָ֖ה בָּרָ֥א אֹתָֽם׃",
+      "english": "God created the human in His image; in the image of God He created him; male and female He created them."
+    },
+    {
+      "id": "v28",
+      "hebrew": "וַיְבָ֣רֶךְ אֹתָם֮ אֱלֹהִים֒ וַיֹּ֨אמֶר לָהֶ֜ם אֱלֹהִ֗ים פְּר֥וּ וּרְב֛וּ וּמִלְא֥וּ אֶת־הָאָ֖רֶץ וְכִבְשֻׁ֑הָ וּרְד֞וּ בִּדְגַ֤ת הַיָּם֙ וּבְע֣וֹף הַשָּׁמַ֔יִם וּבְכׇל־חַיָּ֖ה הָֽרֹמֶ֥שֶׂת עַל־הָאָֽרֶץ׃",
+      "english": "God blessed them, and God said to them, “Be fruitful and multiply, fill the earth and subdue it, and rule over the fish of the sea, the birds of heaven and every living creature that moves upon the earth.”"
+    },
+    {
+      "id": "v29",
+      "hebrew": "וַיֹּ֣אמֶר אֱלֹהִ֗ים הִנֵּה֩ נָתַ֨תִּי לָכֶ֜ם אֶת־כׇּל־עֵ֣שֶׂב ׀ זֹרֵ֣עַ זֶ֗רַע אֲשֶׁר֙ עַל־פְּנֵ֣י כׇל־הָאָ֔רֶץ וְאֶת־כׇּל־הָעֵ֛ץ אֲשֶׁר־בּ֥וֹ פְרִי־עֵ֖ץ זֹרֵ֣עַ זָ֑רַע לָכֶ֥ם יִֽהְיֶ֖ה לְאׇכְלָֽה׃",
+      "english": "God said, “I have given you every seed-bearing plant upon the face of the whole earth and every tree whose fruit bears seed. They shall be yours for food."
+    },
+    {
+      "id": "v30",
+      "hebrew": "וּֽלְכׇל־חַיַּ֣ת הָ֠אָ֠רֶץ וּלְכׇל־ע֨וֹף הַשָּׁמַ֜יִם וּלְכֹ֣ל ׀ רוֹמֵ֣שׂ עַל־הָאָ֗רֶץ אֲשֶׁר־בּוֹ֙ נֶ֣פֶשׁ חַיָּ֔ה אֶת־כׇּל־יֶ֥רֶק עֵ֖שֶׂב לְאׇכְלָ֑ה וַֽיְהִי־כֵֽן׃",
+      "english": "To every wild animal, every bird of heaven and everything moving upon the earth that has living life within it, I have given all green vegetation for food”; and it was so."
+    },
+    {
+      "id": "v31",
+      "hebrew": "וַיַּ֤רְא אֱלֹהִים֙ אֶת־כׇּל־אֲשֶׁ֣ר עָשָׂ֔ה וְהִנֵּה־ט֖וֹב מְאֹ֑ד וַֽיְהִי־עֶ֥רֶב וַֽיְהִי־בֹ֖קֶר י֥וֹם הַשִּׁשִּֽׁי׃ {פ}",
+      "english": "God saw everything He had made, and it was very good. There was evening and there was morning: the sixth day."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced.",
+    "Ruach Elohim in verse 2 is rendered a wind of God; the Hebrew can also be read spirit of God. That lexical choice does not decide the later mystical interpretation.",
+    "An exact token concordance of this retained Hebrew chapter gives 32 occurrences of אלהים, 10 occurrences of ויאמר, and 9 instances of the adjacent formula ויאמר אלהים. Verse 28 instead has ויאמר להם אלהים, God said to them. Thus the literal count of the divine name is not a count of 32 said-formulas.",
+    "Both the supplied commentary and the accepted primary discourse use the thirty-two and-Elokim-said wording. This biblical count identifies the literal wording; it does not silently emend either witness or by itself determine every traditional explanation of the thirty-two paths.",
+    "Several existing source units select individual verses from this chapter. This whole narrative has distinct boundaries and is not presented as an interchangeable alias for those selections."
+  ],
+  "limitations": [
+    "The assignments of individual utterances to particular sefirot, millennia, worlds or faculties are later interpretations rather than the literal narrative.",
+    "The chapter itself does not explain the mathematical construction of the traditional ten utterances or thirty-two paths; their identified classical discussions remain separate."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

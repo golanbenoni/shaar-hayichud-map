@@ -1,0 +1,56 @@
+{
+  "id": "walters2025-scripture-gen39-joseph-beauty",
+  "aliases": [],
+  "title": "Joseph in Egypt: trust, blessing and physical beauty",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "בראשית",
+  "workEnglish": "Genesis",
+  "locatorHebrew": "בראשית ל״ט:א׳-ו׳",
+  "locatorEnglish": "Genesis 39:1-6",
+  "url": "https://www.sefaria.org/Genesis.39.1-6?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Genesis 39:1–6, the complete opening account of Joseph’s rise in Potiphar’s house, ending at the beauty description before the next episode begins.",
+  "relation": "Manuscript paragraph 1521 invokes Joseph’s beauty. This is the biblical description in its household setting; the comparison with Jacob and Adam belongs to later interpretation.",
+  "paragraphs": [
+    {
+      "id": "v01",
+      "hebrew": "וְיוֹסֵ֖ף הוּרַ֣ד מִצְרָ֑יְמָה וַיִּקְנֵ֡הוּ פּוֹטִיפַר֩ סְרִ֨יס פַּרְעֹ֜ה שַׂ֤ר הַטַּבָּחִים֙ אִ֣ישׁ מִצְרִ֔י מִיַּד֙ הַיִּשְׁמְעֵאלִ֔ים אֲשֶׁ֥ר הוֹרִדֻ֖הוּ שָֽׁמָּה׃",
+      "english": "Joseph was brought down to Egypt. Potiphar, an Egyptian officer of Pharaoh and chief of the guards, bought him from the Ishmaelites who had brought him there."
+    },
+    {
+      "id": "v02",
+      "hebrew": "וַיְהִ֤י יְהֹוָה֙ אֶת־יוֹסֵ֔ף וַיְהִ֖י אִ֣ישׁ מַצְלִ֑יחַ וַיְהִ֕י בְּבֵ֖ית אֲדֹנָ֥יו הַמִּצְרִֽי׃",
+      "english": "The LORD was with Joseph and he became a successful man; he was in the house of his Egyptian master."
+    },
+    {
+      "id": "v03",
+      "hebrew": "וַיַּ֣רְא אֲדֹנָ֔יו כִּ֥י יְהֹוָ֖ה אִתּ֑וֹ וְכֹל֙ אֲשֶׁר־ה֣וּא עֹשֶׂ֔ה יְהֹוָ֖ה מַצְלִ֥יחַ בְּיָדֽוֹ׃",
+      "english": "His master saw that the LORD was with him and that the LORD made everything he did succeed in his hand."
+    },
+    {
+      "id": "v04",
+      "hebrew": "וַיִּמְצָ֨א יוֹסֵ֥ף חֵ֛ן בְּעֵינָ֖יו וַיְשָׁ֣רֶת אֹת֑וֹ וַיַּפְקִדֵ֙הוּ֙ עַל־בֵּית֔וֹ וְכׇל־יֶשׁ־ל֖וֹ נָתַ֥ן בְּיָדֽוֹ׃",
+      "english": "Joseph found favor in his eyes and served him. He appointed him over his household and placed everything he had in his hand."
+    },
+    {
+      "id": "v05",
+      "hebrew": "וַיְהִ֡י מֵאָז֩ הִפְקִ֨יד אֹת֜וֹ בְּבֵית֗וֹ וְעַל֙ כׇּל־אֲשֶׁ֣ר יֶשׁ־ל֔וֹ וַיְבָ֧רֶךְ יְהֹוָ֛ה אֶת־בֵּ֥ית הַמִּצְרִ֖י בִּגְלַ֣ל יוֹסֵ֑ף וַיְהִ֞י בִּרְכַּ֤ת יְהֹוָה֙ בְּכׇל־אֲשֶׁ֣ר יֶשׁ־ל֔וֹ בַּבַּ֖יִת וּבַשָּׂדֶֽה׃",
+      "english": "From the time he appointed him over his household and everything he had, the LORD blessed the Egyptian’s house on Joseph’s account. The LORD’s blessing was upon everything he had, in the house and in the field."
+    },
+    {
+      "id": "v06",
+      "hebrew": "וַיַּעֲזֹ֣ב כׇּל־אֲשֶׁר־לוֹ֮ בְּיַד־יוֹסֵף֒ וְלֹא־יָדַ֤ע אִתּוֹ֙ מְא֔וּמָה כִּ֥י אִם־הַלֶּ֖חֶם אֲשֶׁר־ה֣וּא אוֹכֵ֑ל וַיְהִ֣י יוֹסֵ֔ף יְפֵה־תֹ֖אַר וִיפֵ֥ה מַרְאֶֽה׃",
+      "english": "He left everything he had in Joseph’s hand, and with him in charge he concerned himself with nothing except the food he ate. Joseph was handsome in form and handsome in appearance."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced."
+  ],
+  "limitations": [
+    "The verses do not state that Joseph’s beauty is a shadow of Jacob’s or identify these figures with partzufim."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

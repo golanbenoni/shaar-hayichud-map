@@ -1,0 +1,170 @@
+{
+  "id": "walters2025-scripture-job28-entire-wisdom",
+  "aliases": [],
+  "title": "Job 28: where wisdom is found",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "איוב",
+  "workEnglish": "Job",
+  "locatorHebrew": "איוב כ״ח",
+  "locatorEnglish": "Job 28",
+  "url": "https://www.sefaria.org/Job.28?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "All twenty-eight verses of Job 28, preserving the full mining-and-treasure comparison, the repeated question, God’s relation to wisdom, and the final ethical answer.",
+  "relation": "Manuscript paragraphs 1873–1874 explicitly direct the reader to the entire chapter, interpreting God understands its way through the hidden source of Chochmah and Binah and creation’s determinate forms.",
+  "paragraphs": [
+    {
+      "id": "v01",
+      "hebrew": "כִּ֤י יֵ֣שׁ לַכֶּ֣סֶף מוֹצָ֑א וּ֝מָק֗וֹם לַזָּהָ֥ב יָזֹֽקּוּ׃",
+      "english": "Surely silver has a source, and gold a place where it is refined."
+    },
+    {
+      "id": "v02",
+      "hebrew": "בַּ֭רְזֶל מֵעָפָ֣ר יֻקָּ֑ח וְ֝אֶ֗בֶן יָצ֥וּק נְחוּשָֽׁה׃",
+      "english": "Iron is taken from the earth, and copper is smelted from stone."
+    },
+    {
+      "id": "v03",
+      "hebrew": "קֵ֤ץ ׀ שָׂ֤ם לַחֹ֗שֶׁךְ וּֽלְכׇל־תַּ֭כְלִית ה֣וּא חוֹקֵ֑ר אֶ֖בֶן אֹ֣פֶל וְצַלְמָֽוֶת׃",
+      "english": "A person sets an end to darkness, searching to the furthest limit the stone of gloom and deep darkness."
+    },
+    {
+      "id": "v04",
+      "hebrew": "פָּ֤רַץ נַ֨חַל ׀ מֵֽעִם־גָּ֗ר הַֽנִּשְׁכָּחִ֥ים מִנִּי־רָ֑גֶל דַּ֖לּוּ מֵאֱנ֣וֹשׁ נָֽעוּ׃",
+      "english": "He breaks open a shaft far from inhabited places; forgotten by the foot, they hang far from people and sway."
+    },
+    {
+      "id": "v05",
+      "hebrew": "אֶ֗רֶץ מִמֶּ֥נָּה יֵֽצֵא־לָ֑חֶם וְ֝תַחְתֶּ֗יהָ נֶהְפַּ֥ךְ כְּמוֹ־אֵֽשׁ׃",
+      "english": "The earth—from it bread comes forth, while beneath it is overturned as by fire."
+    },
+    {
+      "id": "v06",
+      "hebrew": "מְקוֹם־סַפִּ֥יר אֲבָנֶ֑יהָ וְעַפְרֹ֖ת זָהָ֣ב לֽוֹ׃",
+      "english": "Its stones are the place of sapphire, and it has dust of gold."
+    },
+    {
+      "id": "v07",
+      "hebrew": "נָ֭תִיב לֹא־יְדָ֣עוֹ עָ֑יִט וְלֹ֥א שְׁ֝זָפַ֗תּוּ עֵ֣ין אַיָּֽה׃",
+      "english": "A path no bird of prey knows, and the falcon’s eye has not seen;"
+    },
+    {
+      "id": "v08",
+      "hebrew": "לֹֽא־הִדְרִיכ֥וּהוּ בְנֵי־שָׁ֑חַץ לֹֽא־עָדָ֖ה עָלָ֣יו שָֽׁחַל׃",
+      "english": "Proud beasts have not trodden it, nor has the lion passed over it."
+    },
+    {
+      "id": "v09",
+      "hebrew": "בַּ֭חַלָּמִישׁ שָׁלַ֣ח יָד֑וֹ הָפַ֖ךְ מִשֹּׁ֣רֶשׁ הָרִֽים׃",
+      "english": "He stretches his hand against flint and overturns mountains from their roots."
+    },
+    {
+      "id": "v10",
+      "hebrew": "בַּ֭צּוּרוֹת יְאֹרִ֣ים בִּקֵּ֑עַ וְכׇל־יְ֝קָ֗ר רָאֲתָ֥ה עֵינֽוֹ׃",
+      "english": "He cuts channels through rocks, and his eye sees every precious thing."
+    },
+    {
+      "id": "v11",
+      "hebrew": "מִ֭בְּכִי נְהָר֣וֹת חִבֵּ֑שׁ וְ֝תַעֲלֻמָ֗הּ יֹ֣צִא אֽוֹר׃ {פ}",
+      "english": "He binds the streams against dripping and brings hidden things out to light."
+    },
+    {
+      "id": "v12",
+      "hebrew": "וְֽ֭הַחׇכְמָה מֵאַ֣יִן תִּמָּצֵ֑א וְאֵ֥י זֶ֝֗ה מְק֣וֹם בִּינָֽה׃",
+      "english": "But wisdom—where can it be found? Where is the place of understanding?"
+    },
+    {
+      "id": "v13",
+      "hebrew": "לֹא־יָדַ֣ע אֱנ֣וֹשׁ עֶרְכָּ֑הּ וְלֹ֥א תִ֝מָּצֵ֗א בְּאֶ֣רֶץ הַחַיִּֽים׃",
+      "english": "A human does not know its worth, and it is not found in the land of the living."
+    },
+    {
+      "id": "v14",
+      "hebrew": "תְּה֣וֹם אָ֭מַר לֹ֣א בִי־הִ֑יא וְיָ֥ם אָ֝מַ֗ר אֵ֣ין עִמָּדִֽי׃",
+      "english": "The deep says: It is not in me; the sea says: It is not with me."
+    },
+    {
+      "id": "v15",
+      "hebrew": "לֹא־יֻתַּ֣ן סְג֣וֹר תַּחְתֶּ֑יהָ וְלֹ֥א יִ֝שָּׁקֵ֗ל כֶּ֣סֶף מְחִירָֽהּ׃",
+      "english": "Pure gold cannot be given for it, nor can silver be weighed as its price."
+    },
+    {
+      "id": "v16",
+      "hebrew": "לֹא־תְ֭סֻלֶּה בְּכֶ֣תֶם אוֹפִ֑יר בְּשֹׁ֖הַם יָקָ֣ר וְסַפִּֽיר׃",
+      "english": "It cannot be valued in gold of Ophir, in precious onyx or sapphire."
+    },
+    {
+      "id": "v17",
+      "hebrew": "לֹא־יַעַרְכֶ֣נָּה זָ֭הָב וּזְכוֹכִ֑ית וּתְמ֖וּרָתָ֣הּ כְּלִי־פָֽז׃",
+      "english": "Gold and glass cannot equal it, nor can vessels of fine gold be exchanged for it."
+    },
+    {
+      "id": "v18",
+      "hebrew": "רָאמ֣וֹת וְ֭גָבִישׁ לֹ֣א יִזָּכֵ֑ר וּמֶ֥שֶׁךְ חׇ֝כְמָ֗ה מִפְּנִינִֽים׃",
+      "english": "Coral and crystal are not worth mentioning; the acquisition of wisdom is beyond pearls."
+    },
+    {
+      "id": "v19",
+      "hebrew": "לֹֽא־יַ֭עַרְכֶנָּה פִּטְדַת־כּ֑וּשׁ בְּכֶ֥תֶם טָ֝ה֗וֹר לֹ֣א תְסֻלֶּֽה׃",
+      "english": "The topaz of Cush cannot equal it; it cannot be valued in pure gold."
+    },
+    {
+      "id": "v20",
+      "hebrew": "וְֽ֭הַחׇכְמָה מֵאַ֣יִן תָּב֑וֹא וְאֵ֥י זֶ֝֗ה מְק֣וֹם בִּינָֽה׃",
+      "english": "Wisdom—from where does it come? Where is the place of understanding?"
+    },
+    {
+      "id": "v21",
+      "hebrew": "וְֽ֭נֶעֶלְמָה מֵעֵינֵ֣י כׇל־חָ֑י וּמֵע֖וֹף הַשָּׁמַ֣יִם נִסְתָּֽרָה׃",
+      "english": "It is hidden from the eyes of every living being and concealed from the birds of the sky."
+    },
+    {
+      "id": "v22",
+      "hebrew": "אֲבַדּ֣וֹן וָ֭מָוֶת אָ֣מְר֑וּ בְּ֝אׇזְנֵ֗ינוּ שָׁמַ֥עְנוּ שִׁמְעָֽהּ׃",
+      "english": "Destruction and Death say: With our ears we have heard a report of it."
+    },
+    {
+      "id": "v23",
+      "hebrew": "אֱ֭לֹהִים הֵבִ֣ין דַּרְכָּ֑הּ וְ֝ה֗וּא יָדַ֥ע אֶת־מְקוֹמָֽהּ׃",
+      "english": "God understands its way, and He knows its place."
+    },
+    {
+      "id": "v24",
+      "hebrew": "כִּי־ה֭וּא לִקְצוֹת־הָאָ֣רֶץ יַבִּ֑יט תַּ֖חַת כׇּל־הַשָּׁמַ֣יִם יִרְאֶֽה׃",
+      "english": "For He looks to the ends of the earth and sees beneath the entire heavens,"
+    },
+    {
+      "id": "v25",
+      "hebrew": "לַעֲשׂ֣וֹת לָר֣וּחַ מִשְׁקָ֑ל וּ֝מַ֗יִם תִּכֵּ֥ן בְּמִדָּֽה׃",
+      "english": "To assign weight to the wind and apportion the waters by measure."
+    },
+    {
+      "id": "v26",
+      "hebrew": "בַּעֲשֹׂת֣וֹ לַמָּטָ֣ר חֹ֑ק וְ֝דֶ֗רֶךְ לַחֲזִ֥יז קֹלֽוֹת׃",
+      "english": "When He made a statute for the rain and a path for the thunderbolt,"
+    },
+    {
+      "id": "v27",
+      "hebrew": "אָ֣ז רָ֭אָהּ וַֽיְסַפְּרָ֑הּ הֱ֝כִינָ֗הּ וְגַם־חֲקָרָֽהּ׃",
+      "english": "Then He saw it and declared it; He established it and also searched it out."
+    },
+    {
+      "id": "v28",
+      "hebrew": "וַיֹּ֤אמֶר ׀ לָאָדָ֗ם הֵ֤ן יִרְאַ֣ת אֲ֭דֹנָי הִ֣יא חׇכְמָ֑ה וְס֖וּר מֵרָ֣ע בִּינָֽה׃ {פ}",
+      "english": "He said to humanity: Behold, fear of the Lord—that is wisdom; departing from evil is understanding."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced.",
+    "The mining language in verses 3–11 and some ancient mineral names admit differing lexical interpretations. The translation follows the coherent mining contrast without claiming archaeological identifications.",
+    "The manuscript’s verses 34 through 26 is a supplied numbering error: the cited lines are Job 28:24–26. This complete chapter has twenty-eight verses.",
+    "Verse 27 has God as the subject of He saw it and declared it; this is not a statement that wisdom itself tells a story."
+  ],
+  "limitations": [
+    "The chapter does not itself calculate the gematria of Elokim and haTeva or enumerate partzufim. Those are the manuscript’s mystical applications.",
+    "The concluding definition of wisdom as fear of the Lord and understanding as departing from evil is retained; the chapter is not reduced to a description of physical science."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

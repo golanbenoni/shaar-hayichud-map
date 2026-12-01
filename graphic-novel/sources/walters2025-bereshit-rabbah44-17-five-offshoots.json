@@ -1,0 +1,33 @@
+{
+  "id": "walters2025-bereshit-rabbah44-17-five-offshoots",
+  "aliases": [],
+  "title": "Five lower counterparts, including Torah and higher wisdom",
+  "author": "classical",
+  "authorName": "Sages of the Midrash",
+  "workHebrew": "בראשית רבה",
+  "workEnglish": "Bereshit Rabbah",
+  "locatorHebrew": "44:17, complete Rabbi Chanina saying and Rabbi Avin’s two additions",
+  "locatorEnglish": "44:17, complete Rabbi Chanina saying and Rabbi Avin’s two additions",
+  "url": "https://www.sefaria.org.il/Bereshit_Rabbah.44.17",
+  "status": "Identified digital original-language witness; no printed-edition or manuscript collation claimed.",
+  "scope": "The whole locally attributed three-item statement and both additions, all five comparisons retained. The preceding sleep classifications and following interpretation of Abraham’s dread and the empires are different local teachings within the larger section and are retained in the witness but not included in this unit.",
+  "relation": "Walters 2025 P1025 quotes Torah as a novelet of higher wisdom. This complete five-comparison teaching gives the actual saying without substituting its broader mystical applications.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "רַבִּי חֲנִינָה בַּר יִצְחָק אָמַר שָׁלשׁ נוֹבְלוֹת הֵן, נוֹבְלוֹת מִיתָה, שֵׁנָה. נוֹבְלוֹת נְבוּאָה, חֲלוֹם. נוֹבְלוֹת הָעוֹלָם הַבָּא, שַׁבָּת. רַבִּי אָבִין מוֹסִיף תַּרְתֵּין, נוֹבְלוֹת אוֹרָה שֶׁל מַעְלָה, גַּלְגַּל חַמָּה. נוֹבְלוֹת חָכְמָה שֶׁל מַעְלָה, תּוֹרָה.",
+      "english": "Rabbi Chanina bar Yitzchak said: There are three offshoots: the offshoot of death is sleep; the offshoot of prophecy is a dream; the offshoot of the world to come is Shabbat. Rabbi Avin adds two: the offshoot of the light above is the orb of the sun; the offshoot of the wisdom above is Torah."
+    }
+  ],
+  "editorialNotes": [
+    "New English translation by the Shaar Hayichud study project, made directly from the retained original Hebrew/Aramaic/Yiddish; no supplied modern English translation reused.",
+    "Paragraph alignment is editorial. Display markup and source-reference callouts are removed, with exact raw witnesses retained.",
+    "Original Hebrew: Midrash Rabbah -- TE, via Sefaria (https://www.sefaria.org.il/Bereshit_Rabbah.44.17); actual selected Hebrew metadata labels it CC-BY-NC, without specifying a license version. New English adaptation by the Shaar Hayichud study project, shared under the same attribution and noncommercial terms. Changes: complete locally attributed teaching selected, display markup removed, new English translation and separately labelled notes added. The supplied API modern English is not reused."
+  ],
+  "limitations": [
+    "Novelet is rendered offshoot, preserving its sense of a derivative or fallen counterpart; the source does not itself analyze a particular sefirah, thirteen beard attributes or the entire relation of Torah and Divine wisdom.",
+    "The larger numbered section contains other teachings. This unit is the complete locally attributed saying and additions, not a claim to reproduce every teaching in section 44:17."
+  ],
+  "witnessLabel": "Read the identified primary witness",
+  "publicationAttribution": "Original Hebrew: Midrash Rabbah -- TE, via Sefaria (https://www.sefaria.org.il/Bereshit_Rabbah.44.17); actual selected Hebrew metadata labels it CC-BY-NC, without specifying a license version. New English adaptation by the Shaar Hayichud study project, shared under the same attribution and noncommercial terms. Changes: complete locally attributed teaching selected, display markup removed, new English translation and separately labelled notes added. The supplied API modern English is not reused."
+}

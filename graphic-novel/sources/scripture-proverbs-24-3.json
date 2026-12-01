@@ -1,0 +1,29 @@
+{
+  "id": "scripture-proverbs-24-3",
+  "aliases": [
+    "proverbs24-3-tevunah"
+  ],
+  "title": "Proverbs 24:3",
+  "author": "scripture",
+  "authorName": "Tanakh · Hebrew Bible",
+  "workHebrew": "משלי",
+  "workEnglish": "Proverbs",
+  "locatorHebrew": "משלי כ״ד:ג׳",
+  "locatorEnglish": "Proverbs 24:3",
+  "url": "https://www.sefaria.org/Proverbs.24.3?lang=he",
+  "status": "Biblical source; the later Chassidic interpretation retains its separate authorship.",
+  "scope": "Complete cited verse, with its clauses preserved. The verse is the source of the cited expression; the accompanying lesson explains the specific later use.",
+  "relation": "Provides the biblical wording cited in the explanatory edition. The application belongs to the Chassidic author.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "בְּ֭חׇכְמָה יִבָּ֣נֶה בָּ֑יִת וּ֝בִתְבוּנָ֗ה יִתְכּוֹנָֽן׃",
+      "english": "A house is built through wisdom, and is established through understanding [Tevunah, תבונה]."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew witness: Miqra according to the Masorah (MAM), accessed through Sefaria. The digital Hebrew edition is identified by Sefaria as CC BY-SA. The English here is newly translated for this study."
+  ],
+  "limitations": [],
+  "publicationAttribution": "Hebrew/Aramaic: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

@@ -1,0 +1,31 @@
+{
+  "id": "walters-jeremiah-31-9",
+  "aliases": [],
+  "title": "Jeremiah 31:9",
+  "author": "classical",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "ירמיהו",
+  "workEnglish": "Hebrew Bible",
+  "locatorHebrew": "Jeremiah 31:9",
+  "locatorEnglish": "Jeremiah 31:9",
+  "url": "https://www.sefaria.org/Jeremiah_31:9",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The complete cited verse Jeremiah 31:9.",
+  "relation": "Earlier prerelease commentary context: supplies the actual biblical wording invoked by the earlier prerelease commentary.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "בִּבְכִ֣י יָבֹ֗אוּ וּֽבְתַחֲנוּנִים֮ אֽוֹבִילֵם֒ אֽוֹלִיכֵם֙ אֶל־נַ֣חֲלֵי מַ֔יִם בְּדֶ֣רֶךְ יָשָׁ֔ר לֹ֥א יִכָּשְׁל֖וּ בָּ֑הּ כִּֽי־הָיִ֤יתִי לְיִשְׂרָאֵל֙ לְאָ֔ב וְאֶפְרַ֖יִם בְּכֹ֥רִי הֽוּא׃ {פ}",
+      "english": "They will come with weeping, and with supplications I shall lead them. I shall conduct them beside streams of water on an upright path where they will not stumble, for I have become a father to Israel, and Ephraim is My firstborn."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "The complete cited verse is supplied. The earlier prerelease commentary’s Chassidic application remains distinguished from the biblical wording.",
+    "The earlier prerelease commentary gives Jeremiah 31:8. Its weeping wording is here in verse 9 of the preserved Hebrew witness. “Supplications” translates tachanunim; the earlier prerelease commentary’s consolation wording is retained in the earlier prerelease commentary rather than inserted into this verse."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

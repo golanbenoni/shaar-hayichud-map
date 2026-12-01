@@ -1,0 +1,61 @@
+{
+  "id": "walters2025-scripture-num23-second-oracle",
+  "aliases": [],
+  "title": "God’s word and blessing in Balaam’s second oracle",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "במדבר",
+  "workEnglish": "Numbers",
+  "locatorHebrew": "במדבר כ״ג:י״ח-כ״ד",
+  "locatorEnglish": "Numbers 23:18-24",
+  "url": "https://www.sefaria.org/Numbers.23.18-24?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Numbers 23:18–24, the complete second oracle, from the call to Balak to listen through the final lion image.",
+  "relation": "Manuscript paragraph 1818 quotes Would He say and not do and interprets saying as speech within intrinsic thought. Verse 19 supplies the exact saying/doing and speaking/fulfilling parallel in Balaam’s oracle.",
+  "paragraphs": [
+    {
+      "id": "v18",
+      "hebrew": "וַיִּשָּׂ֥א מְשָׁל֖וֹ וַיֹּאמַ֑ר ק֤וּם בָּלָק֙ וּֽשְׁמָ֔ע הַאֲזִ֥ינָה עָדַ֖י בְּנ֥וֹ צִפֹּֽר׃",
+      "english": "He took up his oracle and said: “Rise, Balak, and listen; give ear to me, son of Zippor."
+    },
+    {
+      "id": "v19",
+      "hebrew": "לֹ֣א אִ֥ישׁ אֵל֙ וִֽיכַזֵּ֔ב וּבֶן־אָדָ֖ם וְיִתְנֶחָ֑ם הַה֤וּא אָמַר֙ וְלֹ֣א יַעֲשֶׂ֔ה וְדִבֶּ֖ר וְלֹ֥א יְקִימֶֽנָּה׃",
+      "english": "God is not a man who lies, nor a human being who changes his mind. Would He say and not do, or speak and not fulfill it?"
+    },
+    {
+      "id": "v20",
+      "hebrew": "הִנֵּ֥ה בָרֵ֖ךְ לָקָ֑חְתִּי וּבֵרֵ֖ךְ וְלֹ֥א אֲשִׁיבֶֽנָּה׃",
+      "english": "I have received a command to bless: He has blessed, and I cannot reverse it."
+    },
+    {
+      "id": "v21",
+      "hebrew": "לֹֽא־הִבִּ֥יט אָ֙וֶן֙ בְּיַעֲקֹ֔ב וְלֹא־רָאָ֥ה עָמָ֖ל בְּיִשְׂרָאֵ֑ל יְהֹוָ֤ה אֱלֹהָיו֙ עִמּ֔וֹ וּתְרוּעַ֥ת מֶ֖לֶךְ בּֽוֹ׃",
+      "english": "He has not looked upon wrong in Jacob or seen trouble in Israel. The LORD his God is with him, and a king’s acclaim is among him."
+    },
+    {
+      "id": "v22",
+      "hebrew": "אֵ֖ל מוֹצִיאָ֣ם מִמִּצְרָ֑יִם כְּתוֹעֲפֹ֥ת רְאֵ֖ם לֽוֹ׃",
+      "english": "God brings them out of Egypt; he has the strength of a wild ox."
+    },
+    {
+      "id": "v23",
+      "hebrew": "כִּ֤י לֹא־נַ֙חַשׁ֙ בְּיַעֲקֹ֔ב וְלֹא־קֶ֖סֶם בְּיִשְׂרָאֵ֑ל כָּעֵ֗ת יֵאָמֵ֤ר לְיַעֲקֹב֙ וּלְיִשְׂרָאֵ֔ל מַה־פָּ֖עַל אֵֽל׃",
+      "english": "For there is no divination in Jacob, nor sorcery in Israel. In its time it will be said of Jacob and Israel: ‘What God has done!’"
+    },
+    {
+      "id": "v24",
+      "hebrew": "הֶן־עָם֙ כְּלָבִ֣יא יָק֔וּם וְכַאֲרִ֖י יִתְנַשָּׂ֑א לֹ֤א יִשְׁכַּב֙ עַד־יֹ֣אכַל טֶ֔רֶף וְדַם־חֲלָלִ֖ים יִשְׁתֶּֽה׃",
+      "english": "It is a people that rises like a lioness and lifts itself like a lion; it will not lie down until it eats prey and drinks the blood of the slain.”"
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced."
+  ],
+  "limitations": [
+    "The verse uses both amar and dibber in a parallel affirmation of fulfillment. It does not itself define amar as exclusively inward thought or dibber as exclusively audible proclamation; those distinctions are the manuscript’s interpretive explanation."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

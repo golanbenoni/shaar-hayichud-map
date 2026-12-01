@@ -1,0 +1,40 @@
+{
+  "id": "walters-hosea6-1-3",
+  "aliases": [],
+  "title": "Hosea 6:1–3",
+  "author": "classical",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "מקרא",
+  "workEnglish": "Hebrew Bible",
+  "locatorHebrew": "הושע ו, א–ג",
+  "locatorEnglish": "Hosea 6:1–3",
+  "url": "https://www.sefaria.org/Hosea_6:1-3",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The complete three-verse call to return, healing and renewed knowledge, before the speaker turns to a rebuke in verse 4. The earlier prerelease commentary’s medical analogies and stronger-than-before inference are its application, not statements in this prophetic unit.",
+  "relation": "Earlier prerelease commentary context: supplies the actual biblical wording quoted in the earlier prerelease Walters commentary, with the stated immediate context.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "לְכוּ֙ וְנָשׁ֣וּבָה אֶל־יְהֹוָ֔ה כִּ֛י ה֥וּא טָרָ֖ף וְיִרְפָּאֵ֑נוּ יַ֖ךְ וְיַחְבְּשֵֽׁנוּ׃",
+      "english": "Come, let us return to Havayah, for He has torn and He will heal us; He has struck and He will bind us up."
+    },
+    {
+      "id": "p02",
+      "hebrew": "יְחַיֵּ֖נוּ מִיֹּמָ֑יִם בַּיּוֹם֙ הַשְּׁלִישִׁ֔י יְקִמֵ֖נוּ וְנִחְיֶ֥ה לְפָנָֽיו׃",
+      "english": "He will revive us after two days; on the third day He will raise us up, and we shall live before Him."
+    },
+    {
+      "id": "p03",
+      "hebrew": "וְנֵדְעָ֣ה נִרְדְּפָ֗ה לָדַ֙עַת֙ אֶת־יְהֹוָ֔ה כְּשַׁ֖חַר נָכ֣וֹן מֹצָא֑וֹ וְיָב֤וֹא כַגֶּ֙שֶׁם֙ לָ֔נוּ כְּמַלְק֖וֹשׁ י֥וֹרֶה אָֽרֶץ׃",
+      "english": "Let us know; let us pursue knowledge of Havayah. His coming forth is established like the dawn, and He will come to us like rain, like the late rain that waters the earth."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "No further mystical, historical or medical assertion in the earlier prerelease commentary is treated as part of the quoted biblical wording."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

@@ -1,0 +1,131 @@
+{
+  "id": "walters2025-scripture-ps145-universal-goodness",
+  "aliases": [],
+  "title": "Psalm 145: goodness, kingship and care for all",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "תהילים",
+  "workEnglish": "Psalms",
+  "locatorHebrew": "תהילים קמ״ה",
+  "locatorEnglish": "Psalms 145",
+  "url": "https://www.sefaria.org/Psalms.145?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "All of Psalm 145, including its universal goodness and its moral qualification concerning the wicked.",
+  "relation": "Manuscript paragraph 1510 reads good to all through kol and Yesod. The psalm supplies the exact wording and its larger praise of universal care.",
+  "paragraphs": [
+    {
+      "id": "v01",
+      "hebrew": "תְּהִלָּ֗ה לְדָ֫וִ֥ד אֲרוֹמִמְךָ֣ אֱלוֹהַ֣י הַמֶּ֑לֶךְ וַאֲבָרְכָ֥ה שִׁ֝מְךָ֗ לְעוֹלָ֥ם וָעֶֽד׃",
+      "english": "A praise of David. I shall exalt You, my God, the King, and bless Your name forever."
+    },
+    {
+      "id": "v02",
+      "hebrew": "בְּכׇל־י֥וֹם אֲבָרְכֶ֑ךָּ וַאֲהַלְלָ֥ה שִׁ֝מְךָ֗ לְעוֹלָ֥ם וָעֶֽד׃",
+      "english": "Every day I shall bless You and praise Your name forever."
+    },
+    {
+      "id": "v03",
+      "hebrew": "גָּ֘ד֤וֹל יְהֹוָ֣ה וּמְהֻלָּ֣ל מְאֹ֑ד וְ֝לִגְדֻלָּת֗וֹ אֵ֣ין חֵֽקֶר׃",
+      "english": "Great is the LORD and greatly praised; His greatness cannot be searched out."
+    },
+    {
+      "id": "v04",
+      "hebrew": "דּ֣וֹר לְ֭דוֹר יְשַׁבַּ֣ח מַעֲשֶׂ֑יךָ וּגְב֖וּרֹתֶ֣יךָ יַגִּֽידוּ׃",
+      "english": "One generation shall commend Your deeds to another and tell of Your mighty acts."
+    },
+    {
+      "id": "v05",
+      "hebrew": "הֲ֭דַר כְּב֣וֹד הוֹדֶ֑ךָ וְדִבְרֵ֖י נִפְלְאֹתֶ֣יךָ אָשִֽׂיחָה׃",
+      "english": "Of the glorious splendor of Your majesty and Your wondrous deeds I shall speak."
+    },
+    {
+      "id": "v06",
+      "hebrew": "וֶעֱז֣וּז נֽוֹרְאֹתֶ֣יךָ יֹאמֵ֑רוּ (וגדלותיך) [וּגְדֻלָּתְךָ֥] אֲסַפְּרֶֽנָּה׃",
+      "english": "They shall speak of the power of Your awesome deeds, and I shall recount Your greatness."
+    },
+    {
+      "id": "v07",
+      "hebrew": "זֵ֣כֶר רַב־טוּבְךָ֣ יַבִּ֑יעוּ וְצִדְקָתְךָ֥ יְרַנֵּֽנוּ׃",
+      "english": "They shall pour forth the remembrance of Your abundant goodness and sing of Your righteousness."
+    },
+    {
+      "id": "v08",
+      "hebrew": "חַנּ֣וּן וְרַח֣וּם יְהֹוָ֑ה אֶ֥רֶךְ אַ֝פַּ֗יִם וּגְדׇל־חָֽסֶד׃",
+      "english": "Gracious and compassionate is the LORD, slow to anger and great in kindness."
+    },
+    {
+      "id": "v09",
+      "hebrew": "טוֹב־יְהֹוָ֥ה לַכֹּ֑ל וְ֝רַחֲמָ֗יו עַל־כׇּל־מַעֲשָֽׂיו׃",
+      "english": "The LORD is good to all, and His compassion is over all His works."
+    },
+    {
+      "id": "v10",
+      "hebrew": "יוֹד֣וּךָ יְ֭הֹוָה כׇּל־מַעֲשֶׂ֑יךָ וַ֝חֲסִידֶ֗יךָ יְבָרְכֽוּכָה׃",
+      "english": "All Your works shall thank You, LORD, and Your faithful ones bless You."
+    },
+    {
+      "id": "v11",
+      "hebrew": "כְּב֣וֹד מַלְכוּתְךָ֣ יֹאמֵ֑רוּ וּגְבוּרָתְךָ֥ יְדַבֵּֽרוּ׃",
+      "english": "They shall speak of the glory of Your kingship and tell of Your might,"
+    },
+    {
+      "id": "v12",
+      "hebrew": "לְהוֹדִ֤יעַ ׀ לִבְנֵ֣י הָ֭אָדָם גְּבוּרֹתָ֑יו וּ֝כְב֗וֹד הֲדַ֣ר מַלְכוּתֽוֹ׃",
+      "english": "To make His mighty acts known to humanity, and the glorious splendor of His kingship."
+    },
+    {
+      "id": "v13",
+      "hebrew": "מַֽלְכוּתְךָ֗ מַלְכ֥וּת כׇּל־עֹלָמִ֑ים וּ֝מֶֽמְשַׁלְתְּךָ֗ בְּכׇל־דּ֥וֹר וָדֹֽר׃",
+      "english": "Your kingship is a kingship of all ages, and Your dominion in every generation."
+    },
+    {
+      "id": "v14",
+      "hebrew": "סוֹמֵ֣ךְ יְ֭הֹוָה לְכׇל־הַנֹּפְלִ֑ים וְ֝זוֹקֵ֗ף לְכׇל־הַכְּפוּפִֽים׃",
+      "english": "The LORD supports all who fall and straightens all who are bent."
+    },
+    {
+      "id": "v15",
+      "hebrew": "עֵֽינֵי־כֹ֭ל אֵלֶ֣יךָ יְשַׂבֵּ֑רוּ וְאַתָּ֤ה נֽוֹתֵן־לָהֶ֖ם אֶת־אׇכְלָ֣ם בְּעִתּֽוֹ׃",
+      "english": "The eyes of all look expectantly to You, and You give them their food in its time."
+    },
+    {
+      "id": "v16",
+      "hebrew": "פּוֹתֵ֥חַ אֶת־יָדֶ֑ךָ וּמַשְׂבִּ֖יעַ לְכׇל־חַ֣י רָצֽוֹן׃",
+      "english": "You open Your hand and satisfy the desire of every living being."
+    },
+    {
+      "id": "v17",
+      "hebrew": "צַדִּ֣יק יְ֭הֹוָה בְּכׇל־דְּרָכָ֑יו וְ֝חָסִ֗יד בְּכׇל־מַעֲשָֽׂיו׃",
+      "english": "The LORD is righteous in all His ways and faithful in all His deeds."
+    },
+    {
+      "id": "v18",
+      "hebrew": "קָר֣וֹב יְ֭הֹוָה לְכׇל־קֹרְאָ֑יו לְכֹ֤ל אֲשֶׁ֖ר יִקְרָאֻ֣הוּ בֶאֱמֶֽת׃",
+      "english": "The LORD is near to all who call Him, to all who call Him in truth."
+    },
+    {
+      "id": "v19",
+      "hebrew": "רְצוֹן־יְרֵאָ֥יו יַעֲשֶׂ֑ה וְֽאֶת־שַׁוְעָתָ֥ם יִ֝שְׁמַ֗ע וְיוֹשִׁיעֵֽם׃",
+      "english": "He fulfills the desire of those who fear Him; He hears their cry and saves them."
+    },
+    {
+      "id": "v20",
+      "hebrew": "שׁוֹמֵ֣ר יְ֭הֹוָה אֶת־כׇּל־אֹהֲבָ֑יו וְאֵ֖ת כׇּל־הָרְשָׁעִ֣ים יַשְׁמִֽיד׃",
+      "english": "The LORD guards all who love Him, but all the wicked He will destroy."
+    },
+    {
+      "id": "v21",
+      "hebrew": "תְּהִלַּ֥ת יְהֹוָ֗ה יְֽדַבֶּ֫ר־פִּ֥י וִיבָרֵ֣ךְ כׇּל־בָּ֭שָׂר שֵׁ֥ם קׇדְשׁ֗וֹ לְעוֹלָ֥ם וָעֶֽד׃ {פ}",
+      "english": "My mouth shall speak the praise of the LORD, and all flesh shall bless His holy name forever."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced."
+  ],
+  "limitations": [
+    "Kol in verse 9 means all in the verse’s direct sense. Identification of kol with Yesod is the manuscript’s mystical interpretation, not an explicit sefirah name in the psalm."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

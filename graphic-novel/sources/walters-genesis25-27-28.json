@@ -1,0 +1,35 @@
+{
+  "id": "walters-genesis25-27-28",
+  "aliases": [],
+  "title": "Genesis 25:27–28",
+  "author": "classical",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "מקרא",
+  "workEnglish": "Hebrew Bible",
+  "locatorHebrew": "בראשית כה, כז–כח",
+  "locatorEnglish": "Genesis 25:27–28",
+  "url": "https://www.sefaria.org/Genesis_25:27-28",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The complete immediate characterization and parental-affection contrast. The added allegations about Esau and the identification with Tohu/Tikkun require their own interpretive sources; they are not imported into this biblical wording.",
+  "relation": "Earlier prerelease commentary context: supplies the actual biblical wording quoted in the earlier prerelease Walters commentary, with the stated immediate context.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "וַֽיִּגְדְּלוּ֙ הַנְּעָרִ֔ים וַיְהִ֣י עֵשָׂ֗ו אִ֛ישׁ יֹדֵ֥עַ צַ֖יִד אִ֣ישׁ שָׂדֶ֑ה וְיַעֲקֹב֙ אִ֣ישׁ תָּ֔ם יֹשֵׁ֖ב אֹהָלִֽים׃",
+      "english": "The boys grew up. Esau became a man skilled in hunting, a man of the field; Jacob was a whole-hearted man, dwelling in tents."
+    },
+    {
+      "id": "p02",
+      "hebrew": "וַיֶּאֱהַ֥ב יִצְחָ֛ק אֶת־עֵשָׂ֖ו כִּי־צַ֣יִד בְּפִ֑יו וְרִבְקָ֖ה אֹהֶ֥בֶת אֶֽת־יַעֲקֹֽב׃",
+      "english": "Isaac loved Esau, for game was in his mouth; Rebecca loved Jacob."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "No further mystical, historical or medical assertion in the earlier prerelease commentary is treated as part of the quoted biblical wording."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

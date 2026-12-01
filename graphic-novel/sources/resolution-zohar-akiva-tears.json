@@ -1,0 +1,41 @@
+{
+  "id": "resolution-zohar-akiva-tears",
+  "aliases": [],
+  "title": "Rabbi Akiva weeps while receiving hidden Torah",
+  "author": "classical",
+  "authorName": "Zohar; traditionally attributed to Rabbi Shimon bar Yochai",
+  "workHebrew": "ספר הזהר",
+  "workEnglish": "Zohar",
+  "locatorHebrew": "חלק א, וירא, מדרש הנעלם, צח ע״ב; פסקאות לד–לז",
+  "locatorEnglish": "I, Vayera, Midrash HaNe’elam, 98b; digital paragraphs 34–37",
+  "url": "https://www.sefaria.org/Zohar,_Vayera.3.34-37",
+  "status": "primary text; digital witness, not a critical edition",
+  "scope": "Begins with the sages’ visit and Rabbi Akiva’s arrival; includes his request, the teaching, unbearable response and departure. The preceding paragraph concerns Rabbi Eliezer’s son and the following narrative returns to the other sages.",
+  "relation": "Identifies the narrative behind section 6’s tears: Rabbi Akiva cannot bear a revelation of the Song of Songs and the Shekhinah. The base book supplies the further explanation in terms of a mental vessel unable to contain profound apprehension.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "עַד דְּהֲווּ יָתְבֵי, עָאלוּ חַכִּימֵי דָרָא לְמִבְקַּר לֵיהּ, אוֹלִיט לְהוּ עַל דְּלָא אָתוּ לְשַׁמָּשָׁא לֵיהּ דְּתָנִינָן גְּדוֹלָה שִׁמּוּשָׁהּ יוֹתֵר מִלִּמּוּדָהּ. עַד דְּאָתָא רַבִּי עֲקִיבָא, אָמַר לֵיהּ עֲקִיבָא עֲקִיבָא לָמָה לָא אָתֵית לְשַׁמָּשָׁא לִי (דהא אתא עתא לאצרפא). אָמַר לֵיהּ רַבִּי לָא הֲוָה לִי פְּנַאי. אַרְתַּח אָמַר אֶתְמְהָה עֲלָךְ אִי תָּמוּת מִיתַת עַצְּמְךָ. לַטְיֵיה דִּיהֵא קָשֶׁה מִכֻּלְהוֹן מִיתָתֵיהּ.",
+      "english": "While they were sitting, the sages of the generation came in to visit him [Rabbi Eliezer]. He cursed them for not having come to attend upon him, for we learned that attending upon a teacher is greater than studying. When Rabbi Akiva arrived, he said to him: “Akiva, Akiva, why did you not come to attend upon me?” (For the time of testing had arrived.) He answered: “My master, I had no opportunity.” He became angry and said: “I should be surprised if you die your own death [a natural death].” He pronounced that his death would be harsher than that of them all."
+    },
+    {
+      "id": "p02",
+      "hebrew": "בָּכֵי רַבִּי עֲקִיבָא וְאָמַר לֵיהּ רַבִּי אוֹלִיף לִי אוֹרַיְיתָא. אַפְתַּח פּוּמֵיהּ רַבִּי אֱלִיעֶזֶר בְּמַעֲשֵׂה מֶרְכָּבָה. אֲתָא אֶשָׁא ואַסְחַר לְתַרְוִויהוֹן. אָמְרוּ חַכִּימַיָא שְׁמַע מִינָהּ דְּלֵית אֲנַן חַזְיָין וּכְדָאִין לְכָךְ, נָפְקוּ לְפִתְחָא דְבָרָא וְיָתִיבוּ תַּמָּן, הֲוָה מַה דְּהֲוָה וְאֲזַל אֶשָׁא.",
+      "english": "Rabbi Akiva wept and said to him: “My master, teach me Torah.” Rabbi Eliezer opened his mouth concerning the Work of the Chariot [maaseh merkavah]. Fire came and surrounded both of them. The sages said: “We learn from this that we are not fit or worthy for this.” They went out to the outer doorway and sat there. What occurred, occurred, and the fire departed."
+    },
+    {
+      "id": "p03",
+      "hebrew": "וְאוֹלִיף בְּבַהֶרֶת עַזָּה תְּלַת מְאָה הֲלָכוֹת פְּסוּקוֹת, וְאוֹלִיף לֵיהּ רי\"ו טְעָמִים דִּפְסוּקֵי דְּשִׁיר הַשִּׁירִים. והֲווּ עֵינוֹי דְּרַבִּי עֲקִיבָא נַחֲתִין מַיָא. וְאִתְחַזַּר אֶשָׁא כְּקַדְמִיתָא. כַּד מָטָא לְהַאי פְּסוּקָא (שיר השירים ב׳:ה׳) סַמְכוּנִי בָּאֲשִׁישׁוֹת רַפְּדוּנִי בַּתַּפּוּחִים כִּי חוֹלַת אַהֲבָה אָנִי, לָא יָכִיל לְמִסְבַּל רַבִּי עֲקִיבָא וְאָרִים קָלֵיהּ בִּבְכִיָּיתָא וְגָעֵי וְלָא הֲוָה מְמַלֵּל מִדְחִילוּ דִּשְׁכִינְתָּא דְּהֲוַת תַּמָּן.",
+      "english": "He taught three hundred established laws concerning an intensely bright skin lesion, and taught him 216 explanations of verses in the Song of Songs. Water flowed from Rabbi Akiva’s eyes, and the fire returned as before. When he reached the verse, “Sustain me with flagons; spread apples about me, for I am lovesick,” Rabbi Akiva could not bear it. He raised his voice in weeping and cried out, and could not speak from awe of the Shekhinah that was there."
+    },
+    {
+      "id": "p04",
+      "hebrew": "אוֹרֵי לֵיהּ כָּל עָמִיקְתָּא וְרָזִין עִלָּאִין דְּהֲוָה בֵּיהּ בְּשִׁיר הַשִּׁירִים. וְאוֹמֵי לֵיהּ אוֹמָאָה דְּלָא לִישְׁתַּמֵּשׁ בְּשׁוּם חַד פָּסוּק מִנֵּיהּ כִּי הֵיכִי דְּלָא לִיחָרֵיב עָלְמָא, קוּדְשָׁא בְּרִיךְ הוּא בְּגִינֵיהּ. ולָא בָּעֵי קַמֵּיהּ דְּיִשְׁתַּמְּשׁוּן בֵּיהּ בְּרִיָיתֵי מִסְגִיאוּת קְדוּשָׁתָא דְּאִית בֵּיהּ. לְבָתַר נָפִיק רַבִּי עֲקִיבָא וְגָעֵי וְנָבְעִין עֵינוֹי מַיָא, וְהֲוָה אָמַר, וַוי רַבִּי, וַוי רַבִּי, דְּאִשְׁתָּאַר עָלְמָא יָתוֹם מִנָּךְ. עָאלוּ כָּל שְׁאָר חַכִּימַיָא גַּבֵּיהּ וְשָׁאֲלוּ לֵיהּ וְאָתִיב לְהוֹן.",
+      "english": "He taught him all the depths and supernal secrets contained in the Song of Songs. He bound him by an oath not to employ any verse of it, lest the Holy One, blessed be He, destroy the world on his account [בגיניה; the pronoun may refer to him or to its use]. He does not desire that creatures employ it, because of its abundant holiness. Afterward Rabbi Akiva went out, crying, while water welled from his eyes. He said: “Alas, my master! Alas, my master! The world is left an orphan without you.” All the other sages went in to him, questioned him, and he answered them."
+    }
+  ],
+  "editorialNotes": [],
+  "limitations": [
+    "The original wording is “water flowed from his eyes,” not the book’s shortened Hebrew formulation. The Zohar names several different moments of weeping; they should not all be reduced to one psychological cause."
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "walters2025-scripture-gen29-leah-rachel",
+  "aliases": [],
+  "title": "Leah and Rachel: the older and younger daughters",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "בראשית",
+  "workEnglish": "Genesis",
+  "locatorHebrew": "בראשית כ״ט:ט״ו-כ׳",
+  "locatorEnglish": "Genesis 29:15-20",
+  "url": "https://www.sefaria.org/Genesis.29.15-20?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Genesis 29:15–20, Laban and Jacob’s first wage agreement, the description of the two sisters, and completion of the first seven years.",
+  "relation": "Manuscript paragraph 1563 cites the older Leah and younger Rachel. This passage supplies their names and narrative setting before the manuscript’s thought-and-speech interpretation.",
+  "paragraphs": [
+    {
+      "id": "v15",
+      "hebrew": "וַיֹּ֤אמֶר לָבָן֙ לְיַעֲקֹ֔ב הֲכִי־אָחִ֣י אַ֔תָּה וַעֲבַדְתַּ֖נִי חִנָּ֑ם הַגִּ֥ידָה לִּ֖י מַה־מַּשְׂכֻּרְתֶּֽךָ׃",
+      "english": "Laban said to Jacob: Because you are my relative, should you serve me for nothing? Tell me what your wages should be."
+    },
+    {
+      "id": "v16",
+      "hebrew": "וּלְלָבָ֖ן שְׁתֵּ֣י בָנ֑וֹת שֵׁ֤ם הַגְּדֹלָה֙ לֵאָ֔ה וְשֵׁ֥ם הַקְּטַנָּ֖ה רָחֵֽל׃",
+      "english": "Laban had two daughters; the name of the older was Leah and the name of the younger was Rachel."
+    },
+    {
+      "id": "v17",
+      "hebrew": "וְעֵינֵ֥י לֵאָ֖ה רַכּ֑וֹת וְרָחֵל֙ הָֽיְתָ֔ה יְפַת־תֹּ֖אַר וִיפַ֥ת מַרְאֶֽה׃",
+      "english": "Leah’s eyes were tender, while Rachel was beautiful in form and beautiful in appearance."
+    },
+    {
+      "id": "v18",
+      "hebrew": "וַיֶּאֱהַ֥ב יַעֲקֹ֖ב אֶת־רָחֵ֑ל וַיֹּ֗אמֶר אֶֽעֱבׇדְךָ֙ שֶׁ֣בַע שָׁנִ֔ים בְּרָחֵ֥ל בִּתְּךָ֖ הַקְּטַנָּֽה׃",
+      "english": "Jacob loved Rachel and said: I shall serve you seven years for Rachel your younger daughter."
+    },
+    {
+      "id": "v19",
+      "hebrew": "וַיֹּ֣אמֶר לָבָ֗ן ט֚וֹב תִּתִּ֣י אֹתָ֣הּ לָ֔ךְ מִתִּתִּ֥י אֹתָ֖הּ לְאִ֣ישׁ אַחֵ֑ר שְׁבָ֖ה עִמָּדִֽי׃",
+      "english": "Laban said: Better that I give her to you than give her to another man. Stay with me."
+    },
+    {
+      "id": "v20",
+      "hebrew": "וַיַּעֲבֹ֧ד יַעֲקֹ֛ב בְּרָחֵ֖ל שֶׁ֣בַע שָׁנִ֑ים וַיִּהְי֤וּ בְעֵינָיו֙ כְּיָמִ֣ים אֲחָדִ֔ים בְּאַהֲבָת֖וֹ אֹתָֽהּ׃",
+      "english": "Jacob served seven years for Rachel, and they seemed to him like a few days because of his love for her."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced."
+  ],
+  "limitations": [
+    "The verses do not identify Leah with thought, Rachel with speech, or either name with a letter of the divine name."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

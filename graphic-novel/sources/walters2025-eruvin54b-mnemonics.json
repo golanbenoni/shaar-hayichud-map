@@ -1,0 +1,65 @@
+{
+  "id": "walters2025-eruvin54b-mnemonics",
+  "aliases": [],
+  "title": "Making signs and fixed occasions for Torah",
+  "author": "classical",
+  "authorName": "Sages of the Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, עירובין",
+  "workEnglish": "Babylonian Talmud, Eruvin",
+  "locatorHebrew": "54b:23–55a:3",
+  "locatorEnglish": "54b:23–55a:3",
+  "url": "https://www.sefaria.org.il/Eruvin.54b?lang=he&vhe=Wikisource_Talmud_Bavli",
+  "status": "Digital primary text; printed scan not collated.",
+  "scope": "The complete mnemonic-sign discussion and its connected conclusion on commitment to Torah study: all mnemonic derivations, Rava’s appointed occasions, and the three readings of “not in heaven / beyond the sea.” It ends before the new baraita about city boundaries at 55a:4.",
+  "relation": "Supplies the traditional mnemonic advice invoked in Walters 2025 P521.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "אמר רב חסדא אין תורה נקנית אלא בסימנין שנאמר שימה בפיהם אל תקרי שימה אלא סימנה",
+      "english": "Rav Chisda said: Torah is acquired only through mnemonic signs, as it is said, “Put it in their mouths.” Do not read simah, “put it,” but saymenah, “mark it with a sign.”",
+      "primaryLocator": "Eruvin.54b:23"
+    },
+    {
+      "id": "p02",
+      "hebrew": "שמעה רב תחליפא ממערבא אזל אמרה קמיה דר' אבהו אמר אתון מהתם מתניתו לה אנן מהכא מתנינן לה (ירמיהו לא, כא) הציבי לך ציונים שימי לך וגו' עשו ציונים לתורה ומאי משמע דהאי ציון לישנא דסימנא הוא דכתיב (יחזקאל לט, טו) וראה עצם אדם ובנה אצלו ציון",
+      "english": "Rav Tachlifa from the West heard this and went and said it before Rabbi Abbahu. He said: You teach it from there; we teach it from here: “Set up signposts for yourself; place for yourself…”—make signposts for Torah. How do we know that tziyyun means a sign? For it is written, “He sees a human bone and builds a marker beside it.”",
+      "primaryLocator": "Eruvin.54b:24"
+    },
+    {
+      "id": "p03",
+      "hebrew": "ר' אליעזר אמר מהכא (משלי ז, ד) אמור לחכמה אחותי את ומודע לבינה תקרא עשה מודעים לתורה רבא אמר עשה מועדים לתורה",
+      "english": "Rabbi Eliezer said: From here: “Say to wisdom, ‘You are my sister,’ and call understanding your acquaintance”—make familiar signs for Torah. Rava said: Make appointed occasions for Torah.",
+      "primaryLocator": "Eruvin.54b:25"
+    },
+    {
+      "id": "p04",
+      "hebrew": "והיינו דאמר אבדימי בר חמא בר דוסא מאי דכתיב (דברים ל, יב) לא בשמים היא ולא מעבר לים היא לא בשמים היא שאם בשמים היא אתה צריך לעלות אחריה ואם מעבר לים היא אתה צריך לעבור אחריה",
+      "english": "This is also what Avdimi bar Chama bar Dosa said: What is meant by “It is not in heaven, nor is it beyond the sea”? “It is not in heaven”—if it were in heaven, you would have to ascend after it; if it were beyond the sea, you would have to cross after it.",
+      "primaryLocator": "Eruvin.55a:1"
+    },
+    {
+      "id": "p05",
+      "hebrew": "רבא אמר לא בשמים היא לא תמצא במי שמגביה דעתו עליה כשמים ולא תמצא במי שמרחיב דעתו עליה כים",
+      "english": "Rava said: “It is not in heaven”—it will not be found in someone who raises his own mind over it like the heavens; nor will it be found in someone who spreads his own mind over it like the sea.",
+      "primaryLocator": "Eruvin.55a:2"
+    },
+    {
+      "id": "p06",
+      "hebrew": "רבי יוחנן אמר לא בשמים היא לא תמצא בגסי רוח ולא מעבר לים היא לא תמצא לא בסחרנים ולא בתגרים:",
+      "english": "Rabbi Yochanan said: “It is not in heaven”—it will not be found among the arrogant. “Nor is it beyond the sea”—it will not be found among traveling merchants or traders.",
+      "primaryLocator": "Eruvin.55a:3"
+    }
+  ],
+  "editorialNotes": [
+    "The English is newly translated for this project from the preserved primary Hebrew/Aramaic. No modern English translation was copied.",
+    "The supplied manuscript remains unchanged; this separately attributed discussion preserves its own source boundaries.",
+    "Hebrew/Aramaic: Wikisource Talmud Bavli contributors, via Sefaria (selected Wikisource Hebrew version), CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. New English adaptation: Shaar Hayichud study project, also CC BY-SA 4.0. Changes: source passages selected and segmented; markup removed; a new English translation and separately labelled editorial explanations added. No endorsement by Wikisource, Sefaria or their contributors is implied."
+  ],
+  "limitations": [
+    "The Talmud recommends signs for retaining Torah; the reshimu analogy and claim about a sign’s lack of essential resemblance to its subject belong to the manuscript’s explanation.",
+    "The rainbow acronym and string-around-a-finger examples do not occur in this unit.",
+    "The final Rava reading concerns appointed occasions; it is retained rather than silently assimilated to mnemonic signs.",
+    "The connected conclusion stresses the demands of learning and rejects arrogance; its remarks about merchants are retained as the source’s study exhortation, not expanded into a general prohibition on earning a living."
+  ],
+  "witnessLabel": "Read Wikisource Talmud Bavli through the Sefaria Hebrew reader"
+}

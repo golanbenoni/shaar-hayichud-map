@@ -1,0 +1,112 @@
+{
+  "id": "walters2025-scripture-ex14-sea-dry-land",
+  "aliases": [],
+  "title": "The sea crossing: command, deliverance and response",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "שמות",
+  "workEnglish": "Exodus",
+  "locatorHebrew": "שמות י״ד:ט״ו-ל״א",
+  "locatorEnglish": "Exodus 14:15-31",
+  "url": "https://www.sefaria.org/Exodus.14.15-31?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Exodus 14:15–31, the complete move-forward and sea-splitting command, its performance, the pursuing army’s fate and Israel’s concluding response. The song in chapter 15 is a distinct response unit.",
+  "relation": "Manuscript paragraph 1300 invokes the sea becoming dry land as an example of an actual miracle and the inclusion of opposites. This narrative supplies the actual command, crossing and deliverance; the metaphysical account of vessels is the subsequent interpretation.",
+  "paragraphs": [
+    {
+      "id": "v15",
+      "hebrew": "וַיֹּ֤אמֶר יְהֹוָה֙ אֶל־מֹשֶׁ֔ה מַה־תִּצְעַ֖ק אֵלָ֑י דַּבֵּ֥ר אֶל־בְּנֵי־יִשְׂרָאֵ֖ל וְיִסָּֽעוּ׃",
+      "english": "The LORD said to Moses, “Why do you cry out to Me? Tell the Israelites to move forward."
+    },
+    {
+      "id": "v16",
+      "hebrew": "וְאַתָּ֞ה הָרֵ֣ם אֶֽת־מַטְּךָ֗ וּנְטֵ֧ה אֶת־יָדְךָ֛ עַל־הַיָּ֖ם וּבְקָעֵ֑הוּ וְיָבֹ֧אוּ בְנֵֽי־יִשְׂרָאֵ֛ל בְּת֥וֹךְ הַיָּ֖ם בַּיַּבָּשָֽׁה׃",
+      "english": "As for you, raise your staff, stretch your hand over the sea and split it, so that the Israelites may enter the sea on dry ground."
+    },
+    {
+      "id": "v17",
+      "hebrew": "וַאֲנִ֗י הִנְנִ֤י מְחַזֵּק֙ אֶת־לֵ֣ב מִצְרַ֔יִם וְיָבֹ֖אוּ אַחֲרֵיהֶ֑ם וְאִכָּבְדָ֤ה בְּפַרְעֹה֙ וּבְכׇל־חֵיל֔וֹ בְּרִכְבּ֖וֹ וּבְפָרָשָֽׁיו׃",
+      "english": "I am strengthening the Egyptians’ heart, so that they will enter after them; I will gain glory through Pharaoh and all his army, his chariots and horsemen."
+    },
+    {
+      "id": "v18",
+      "hebrew": "וְיָדְע֥וּ מִצְרַ֖יִם כִּי־אֲנִ֣י יְהֹוָ֑ה בְּהִכָּבְדִ֣י בְּפַרְעֹ֔ה בְּרִכְבּ֖וֹ וּבְפָרָשָֽׁיו׃",
+      "english": "The Egyptians will know that I am the LORD when I gain glory through Pharaoh, his chariots and horsemen.”"
+    },
+    {
+      "id": "v19",
+      "hebrew": "וַיִּסַּ֞ע מַלְאַ֣ךְ הָאֱלֹהִ֗ים הַהֹלֵךְ֙ לִפְנֵי֙ מַחֲנֵ֣ה יִשְׂרָאֵ֔ל וַיֵּ֖לֶךְ מֵאַחֲרֵיהֶ֑ם וַיִּסַּ֞ע עַמּ֤וּד הֶֽעָנָן֙ מִפְּנֵיהֶ֔ם וַֽיַּעֲמֹ֖ד מֵאַחֲרֵיהֶֽם׃",
+      "english": "The angel of God, who went before Israel’s camp, moved and went behind them; the pillar of cloud moved from before them and stood behind them."
+    },
+    {
+      "id": "v20",
+      "hebrew": "וַיָּבֹ֞א בֵּ֣ין ׀ מַחֲנֵ֣ה מִצְרַ֗יִם וּבֵין֙ מַחֲנֵ֣ה יִשְׂרָאֵ֔ל וַיְהִ֤י הֶֽעָנָן֙ וְהַחֹ֔שֶׁךְ וַיָּ֖אֶר אֶת־הַלָּ֑יְלָה וְלֹא־קָרַ֥ב זֶ֛ה אֶל־זֶ֖ה כׇּל־הַלָּֽיְלָה׃",
+      "english": "It came between the Egyptian camp and Israel’s camp. There were cloud and darkness, and it lit the night; neither camp approached the other all night."
+    },
+    {
+      "id": "v21",
+      "hebrew": "וַיֵּ֨ט מֹשֶׁ֣ה אֶת־יָדוֹ֮ עַל־הַיָּם֒ וַיּ֣וֹלֶךְ יְהֹוָ֣ה ׀ אֶת־הַ֠יָּ֠ם בְּר֨וּחַ קָדִ֤ים עַזָּה֙ כׇּל־הַלַּ֔יְלָה וַיָּ֥שֶׂם אֶת־הַיָּ֖ם לֶחָרָבָ֑ה וַיִּבָּקְע֖וּ הַמָּֽיִם׃",
+      "english": "Moses stretched his hand over the sea, and the LORD drove back the sea with a strong east wind all night, making the sea into dry ground; the waters split."
+    },
+    {
+      "id": "v22",
+      "hebrew": "וַיָּבֹ֧אוּ בְנֵֽי־יִשְׂרָאֵ֛ל בְּת֥וֹךְ הַיָּ֖ם בַּיַּבָּשָׁ֑ה וְהַמַּ֤יִם לָהֶם֙ חוֹמָ֔ה מִֽימִינָ֖ם וּמִשְּׂמֹאלָֽם׃",
+      "english": "The Israelites entered the sea on dry ground, with the waters a wall for them on their right and on their left."
+    },
+    {
+      "id": "v23",
+      "hebrew": "וַיִּרְדְּפ֤וּ מִצְרַ֙יִם֙ וַיָּבֹ֣אוּ אַחֲרֵיהֶ֔ם כֹּ֚ל ס֣וּס פַּרְעֹ֔ה רִכְבּ֖וֹ וּפָרָשָׁ֑יו אֶל־תּ֖וֹךְ הַיָּֽם׃",
+      "english": "The Egyptians pursued and entered after them into the sea: all Pharaoh’s horses, chariots and horsemen."
+    },
+    {
+      "id": "v24",
+      "hebrew": "וַֽיְהִי֙ בְּאַשְׁמֹ֣רֶת הַבֹּ֔קֶר וַיַּשְׁקֵ֤ף יְהֹוָה֙ אֶל־מַחֲנֵ֣ה מִצְרַ֔יִם בְּעַמּ֥וּד אֵ֖שׁ וְעָנָ֑ן וַיָּ֕הׇם אֵ֖ת מַחֲנֵ֥ה מִצְרָֽיִם׃",
+      "english": "At the morning watch, the LORD looked down upon the Egyptian camp through the pillar of fire and cloud and threw the Egyptian camp into confusion."
+    },
+    {
+      "id": "v25",
+      "hebrew": "וַיָּ֗סַר אֵ֚ת אֹפַ֣ן מַרְכְּבֹתָ֔יו וַֽיְנַהֲגֵ֖הוּ בִּכְבֵדֻ֑ת וַיֹּ֣אמֶר מִצְרַ֗יִם אָנ֙וּסָה֙ מִפְּנֵ֣י יִשְׂרָאֵ֔ל כִּ֣י יְהֹוָ֔ה נִלְחָ֥ם לָהֶ֖ם בְּמִצְרָֽיִם׃ {פ}",
+      "english": "He removed the wheels of their chariots and made them drive with difficulty. The Egyptians said, “Let me flee from Israel, for the LORD is fighting for them against Egypt!”"
+    },
+    {
+      "id": "v26",
+      "hebrew": "וַיֹּ֤אמֶר יְהֹוָה֙ אֶל־מֹשֶׁ֔ה נְטֵ֥ה אֶת־יָדְךָ֖ עַל־הַיָּ֑ם וְיָשֻׁ֤בוּ הַמַּ֙יִם֙ עַל־מִצְרַ֔יִם עַל־רִכְבּ֖וֹ וְעַל־פָּרָשָֽׁיו׃",
+      "english": "The LORD said to Moses, “Stretch your hand over the sea, so that the waters may return upon the Egyptians, their chariots and horsemen.”"
+    },
+    {
+      "id": "v27",
+      "hebrew": "וַיֵּט֩ מֹשֶׁ֨ה אֶת־יָד֜וֹ עַל־הַיָּ֗ם וַיָּ֨שׇׁב הַיָּ֜ם לִפְנ֥וֹת בֹּ֙קֶר֙ לְאֵ֣יתָנ֔וֹ וּמִצְרַ֖יִם נָסִ֣ים לִקְרָאת֑וֹ וַיְנַעֵ֧ר יְהֹוָ֛ה אֶת־מִצְרַ֖יִם בְּת֥וֹךְ הַיָּֽם׃",
+      "english": "Moses stretched his hand over the sea, and toward morning the sea returned to its strength. The Egyptians fled toward it, and the LORD shook the Egyptians into the sea."
+    },
+    {
+      "id": "v28",
+      "hebrew": "וַיָּשֻׁ֣בוּ הַמַּ֗יִם וַיְכַסּ֤וּ אֶת־הָרֶ֙כֶב֙ וְאֶת־הַפָּ֣רָשִׁ֔ים לְכֹל֙ חֵ֣יל פַּרְעֹ֔ה הַבָּאִ֥ים אַחֲרֵיהֶ֖ם בַּיָּ֑ם לֹֽא־נִשְׁאַ֥ר בָּהֶ֖ם עַד־אֶחָֽד׃",
+      "english": "The waters returned and covered the chariots and horsemen, all Pharaoh’s army that had entered the sea after them. Not even one of them remained."
+    },
+    {
+      "id": "v29",
+      "hebrew": "וּבְנֵ֧י יִשְׂרָאֵ֛ל הָלְכ֥וּ בַיַּבָּשָׁ֖ה בְּת֣וֹךְ הַיָּ֑ם וְהַמַּ֤יִם לָהֶם֙ חֹמָ֔ה מִֽימִינָ֖ם וּמִשְּׂמֹאלָֽם׃",
+      "english": "But the Israelites had walked on dry ground within the sea, with the waters a wall for them on their right and on their left."
+    },
+    {
+      "id": "v30",
+      "hebrew": "וַיּ֨וֹשַׁע יְהֹוָ֜ה בַּיּ֥וֹם הַה֛וּא אֶת־יִשְׂרָאֵ֖ל מִיַּ֣ד מִצְרָ֑יִם וַיַּ֤רְא יִשְׂרָאֵל֙ אֶת־מִצְרַ֔יִם מֵ֖ת עַל־שְׂפַ֥ת הַיָּֽם׃",
+      "english": "The LORD saved Israel that day from Egypt’s hand, and Israel saw the Egyptians dead upon the seashore."
+    },
+    {
+      "id": "v31",
+      "hebrew": "וַיַּ֨רְא יִשְׂרָאֵ֜ל אֶת־הַיָּ֣ד הַגְּדֹלָ֗ה אֲשֶׁ֨ר עָשָׂ֤ה יְהֹוָה֙ בְּמִצְרַ֔יִם וַיִּֽירְא֥וּ הָעָ֖ם אֶת־יְהֹוָ֑ה וַֽיַּאֲמִ֙ינוּ֙ בַּֽיהֹוָ֔ה וּבְמֹשֶׁ֖ה עַבְדּֽוֹ׃ {פ}",
+      "english": "Israel saw the great power that the LORD had exercised against Egypt; the people feared the LORD and trusted in the LORD and in Moses His servant."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced.",
+    "The great hand in verse 31 is rendered great power, retaining the idiom’s force without treating it as a bodily description of God."
+  ],
+  "limitations": [
+    "The text describes the miracle; it does not itself explain it through external vessels, encompassing limitation or the coexistence of metaphysical opposites. Those are the commentary’s applications."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

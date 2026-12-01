@@ -1,0 +1,40 @@
+{
+  "id": "walters2025-sotah2a-matching-formation",
+  "aliases": [],
+  "title": "Deeds, matching and the announcement before formation",
+  "author": "classical",
+  "authorName": "Sages of the Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, סוטה",
+  "workEnglish": "Babylonian Talmud, Sotah",
+  "locatorHebrew": "2a:8–9",
+  "locatorEnglish": "2a:8–9",
+  "url": "https://www.sefaria.org.il/Sotah.2a",
+  "status": "Digital primary text; printed scan not collated.",
+  "scope": "The complete two-statement tension and its stated first/second-match resolution, including all three objects named by the heavenly voice. The next unit begins the separate one-witness legal argument.",
+  "relation": "Provides the actual forty-days announcement invoked in Walters 2025 P1580/P1849/P1850.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "א\"ר שמואל בר רב יצחק כי הוה פתח ריש לקיש בסוטה אמר הכי אין מזווגין לו לאדם אשה אלא לפי מעשיו שנא' (תהלים קכה, ג) כי לא ינוח שבט הרשע על גורל הצדיקים אמר רבה בר בר חנה אמר ר' יוחנן וקשין לזווגן כקריעת ים סוף, שנאמר (תהלים סח, ז) אלהים מושיב יחידים ביתה מוציא אסירים בכושרות",
+      "english": "Rabbi Shmuel bar Rav Yitzchak said: When Reish Lakish opened the study of Sotah, he would say this: A woman is matched to a man only according to his deeds, as it is said, “For the rod of wickedness will not rest upon the lot of the righteous.” Rabbah bar bar Chanah said in Rabbi Yochanan’s name: Matching them is as difficult as the splitting of the Red Sea, as it is said, “God settles the solitary in a home; He brings out prisoners in prosperity.”",
+      "primaryLocator": "Sotah.2a:8"
+    },
+    {
+      "id": "p02",
+      "hebrew": "איני והא אמר רב יהודה אמר רב ארבעים יום קודם יצירת הולד בת קול יוצאת ואומרת בת פלוני לפלוני בית פלוני לפלוני שדה פלוני לפלוני לא קשיא הא בזוג ראשון הא בזוג שני",
+      "english": "Is that so? Did not Rav Yehudah say in Rav’s name: Forty days before the fetus is formed, a heavenly voice goes out and says, “The daughter of so-and-so for so-and-so; the house of so-and-so for so-and-so; the field of so-and-so for so-and-so”? There is no difficulty: One statement concerns a first match, the other a second match.",
+      "primaryLocator": "Sotah.2a:9"
+    }
+  ],
+  "editorialNotes": [
+    "The English is newly translated for this project from the preserved primary Hebrew/Aramaic. No modern English translation was copied.",
+    "The supplied manuscript remains unchanged; this separately attributed discussion preserves its own source boundaries.",
+    "Hebrew/Aramaic: Wikisource Talmud Bavli contributors, via Sefaria, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. New English adaptation: Shaar Hayichud study project, also CC BY-SA 4.0. Changes: source passages selected and segmented; markup removed; new English translation and separately labelled editorial explanations added. No endorsement by Wikisource, Sefaria or their contributors is implied."
+  ],
+  "limitations": [
+    "The source says forty days before formation of the fetus, not forty days before birth. The manuscript’s birth wording is preserved with this explicit locator-level correction.",
+    "The passage expressly distinguishes first and second matching while also speaking of deeds. Its complete argument cannot be reduced to an unqualified slogan that every outcome is fixed irrespective of action.",
+    "The source includes a house and a field as well as a match. It does not itself provide the manuscript’s detailed mystical account of the source of all these particulars."
+  ],
+  "witnessLabel": "Read the preserved primary Hebrew/Aramaic digital witness"
+}

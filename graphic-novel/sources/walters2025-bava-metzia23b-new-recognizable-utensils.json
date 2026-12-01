@@ -1,0 +1,65 @@
+{
+  "id": "walters2025-bava-metzia23b-new-recognizable-utensils",
+  "aliases": [],
+  "title": "New utensils, identifying marks and recognition",
+  "author": "classical",
+  "authorName": "Sages of the Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, בבא מציעא",
+  "workEnglish": "Babylonian Talmud, Bava Metzia",
+  "locatorHebrew": "21a:10; complete explanation 23b:10–24a:4",
+  "locatorEnglish": "21a:10; complete explanation 23b:10–24a:4",
+  "url": "https://www.sefaria.org.il/Bava_Metzia.21a",
+  "status": "Digital primary text; printed scan not collated.",
+  "scope": "The whole relevant Mishnah statement and the continuous explanation of anporya, marks versus recognition, reliability conditions, the attached property-respect narrative, the baraita’s familiarity and grouping qualifications, and the last vocabulary explanation. The next unit starts a different rule about rescue and heavily frequented places.",
+  "relation": "Locates the strongest actual new/familiar lost-utensil argument relevant to Walters 2025 P508 without turning his paraphrase into the source wording.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "רבי שמעון בן אלעזר אומר כל כלי אנפוריא אין חייב להכריז:",
+      "english": "Rabbi Shimon ben Elazar says: There is no obligation to announce any anporya utensils.",
+      "primaryLocator": "Bava_Metzia.21a:10"
+    },
+    {
+      "id": "p02",
+      "hebrew": "ר\"ש בן אלעזר אומר וכו': מאי אנפוריא א\"ר יהודה אמר שמואל כלים חדשים שלא שבעתן העין היכי דמי אי אית בהו סימן כי לא שבעתן העין מאי הוי אי דלית בהו סימן כי שבעתן העין מאי הוי",
+      "english": "“Rabbi Shimon ben Elazar says,” and so forth. What is anporya? Rav Yehudah said in Shmuel’s name: New utensils that the eye has not yet become familiar with. What is the case? If they have an identifying mark, what difference does it make that the eye is not familiar with them? If they have no identifying mark, what difference does it make that the eye is familiar with them?",
+      "primaryLocator": "Bava_Metzia.23b:10"
+    },
+    {
+      "id": "p03",
+      "hebrew": "לעולם דלית בהו סימן נפקא מינה לאהדורי לצורבא מרבנן בטביעות עינא שבעתן העין קים ליה בגוייהו ומהדרינן ליה כי לא שבעתן העין לא קים ליה בגוייהו ולא מהדרינן ליה דאמר רב יהודה אמר שמואל בהני תלת מילי עבידי רבנן דמשנו במלייהו במסכת ובפוריא ובאושפיזא מאי נפקא מינה אמר מר זוטרא לאהדורי ליה אבידתא בטביעות עינא אי ידעינן ביה דלא משני אלא בהני תלת מהדרינן ליה ואי משני במילי אחריני לא מהדרינן ליה",
+      "english": "In fact they have no identifying mark. The practical difference is returning them to a Torah scholar through visual recognition. If the eye has become familiar with them, he knows them and we return them to him; if the eye has not become familiar with them, he does not know them and we do not return them to him. For Rav Yehudah said in Shmuel’s name: Scholars may vary their words concerning these three matters: a tractate, the bed, and hospitality. What is the practical difference? Mar Zutra said: Returning a lost object to him through visual recognition. If we know that he varies his words only in these three matters, we return it to him; if he varies them in other matters, we do not return it to him.",
+      "primaryLocator": "Bava_Metzia.23b:11; Bava_Metzia.24a:1"
+    },
+    {
+      "id": "p04",
+      "hebrew": "מר זוטרא חסידא אגניב ליה כסא דכספא מאושפיזא חזיא לההוא בר בי רב דמשי ידיה ונגיב בגלימא דחבריה אמר היינו האי דלא איכפת ליה אממונא דחבריה כפתיה ואודי",
+      "english": "A silver cup was stolen from Mar Zutra the pious at his lodging. He saw a certain student wash his hands and wipe them on another person’s cloak. He said: “This is the one who has no concern for another’s property.” He had him bound, and he confessed.",
+      "primaryLocator": "Bava_Metzia.24a:2"
+    },
+    {
+      "id": "p05",
+      "hebrew": "תניא מודה ר\"ש בן אלעזר בכלים חדשים ששבעתן העין שחייב להכריז ואלו הן כלים חדשים שלא שבעתן העין שאינו חייב להכריז כגון בדי מחטין וצינוריות ומחרוזות של קרדומות כל אלו שאמרו אימתי מותרים בזמן שמצאן אחד אחד אבל מצאן שנים שנים חייב להכריז",
+      "english": "It was taught: Rabbi Shimon ben Elazar concedes that new utensils with which the eye has become familiar must be announced. These are new utensils with which the eye has not become familiar, which need not be announced: for example, rods of needles, small hooks, and strings of axes. All the things they said are permitted—when is this so? When he found them singly; but if he found them two by two, he must announce them.",
+      "primaryLocator": "Bava_Metzia.24a:3"
+    },
+    {
+      "id": "p06",
+      "hebrew": "מאי בדי שוכי ואמאי קרו ליה בדי דבר דתלו ביה מידי בד קרו ליה כי ההוא דתנן התם עלה אחד בבד אחד",
+      "english": "What are baddei? Rods. Why are they called baddei? Anything on which something is hung is called a bad, as in what we learned there: “One leaf on one branch.”",
+      "primaryLocator": "Bava_Metzia.24a:4"
+    }
+  ],
+  "editorialNotes": [
+    "The English is newly translated for this project from the preserved primary Hebrew/Aramaic. No modern English translation was copied.",
+    "The supplied manuscript remains unchanged; this separately attributed discussion preserves its own source boundaries.",
+    "Hebrew/Aramaic: Wikisource Talmud Bavli contributors, via Sefaria, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. New English adaptation: Shaar Hayichud study project, also CC BY-SA 4.0. Changes: source passages selected and segmented; markup removed; new English translation and separately labelled editorial explanations added. No endorsement by Wikisource, Sefaria or their contributors is implied."
+  ],
+  "limitations": [
+    "The source says new utensils, not a blanket old/new garment rule. Its key distinction is familiarity enabling visual recognition, specifically for a trustworthy scholar when there is no identifying mark. An identifying mark requires a separate analysis regardless of newness.",
+    "The baraita expressly allows even new objects to have become familiar and distinguishes single finds from pairs. These conditions are not captured by “new may always be kept; old must always be announced.”",
+    "The manuscript’s use of this legal example for contraction of intellectual light is its own analogy. The exact intended old-garment formulation is not established solely by this related passage.",
+    "The coercive investigation anecdote and qualified permission to vary words are retained as historical source content, not practical instructions or a general permission to deceive."
+  ],
+  "witnessLabel": "Read the preserved primary Hebrew/Aramaic digital witness"
+}

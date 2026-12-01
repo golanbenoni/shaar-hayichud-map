@@ -1,0 +1,70 @@
+{
+  "id": "walters-deuteronomy11-13-21",
+  "aliases": [],
+  "title": "Deuteronomy 11:13–21",
+  "author": "classical",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "מקרא",
+  "workEnglish": "Hebrew Bible",
+  "locatorHebrew": "דברים יא, יג–כא",
+  "locatorEnglish": "Deuteronomy 11:13–21",
+  "url": "https://www.sefaria.org/Deuteronomy_11:13-21",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The entire second Shema paragraph, including promise, warning and concluding purpose. The earlier prerelease commentary’s 72-word span ends at the first word of verse 18, “You shall place”; that shorter numerical span is not presented as the whole paragraph.",
+  "relation": "Earlier prerelease commentary context: supplies the actual biblical wording quoted in the earlier prerelease Walters commentary, with the stated immediate context.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "וְהָיָ֗ה אִם־שָׁמֹ֤עַ תִּשְׁמְעוּ֙ אֶל־מִצְוֺתַ֔י אֲשֶׁ֧ר אָנֹכִ֛י מְצַוֶּ֥ה אֶתְכֶ֖ם הַיּ֑וֹם לְאַהֲבָ֞ה אֶת־יְהֹוָ֤ה אֱלֹֽהֵיכֶם֙ וּלְעׇבְד֔וֹ בְּכׇל־לְבַבְכֶ֖ם וּבְכׇל־נַפְשְׁכֶֽם׃",
+      "english": "If you indeed heed My commandments that I command you today, to love Havayah your God and serve Him with all your heart and all your soul,"
+    },
+    {
+      "id": "p02",
+      "hebrew": "וְנָתַתִּ֧י מְטַֽר־אַרְצְכֶ֛ם בְּעִתּ֖וֹ יוֹרֶ֣ה וּמַלְק֑וֹשׁ וְאָסַפְתָּ֣ דְגָנֶ֔ךָ וְתִירֹֽשְׁךָ֖ וְיִצְהָרֶֽךָ׃",
+      "english": "I shall give the rain of your land in its season, early rain and late rain, and you shall gather your grain, wine and oil."
+    },
+    {
+      "id": "p03",
+      "hebrew": "וְנָתַתִּ֛י עֵ֥שֶׂב בְּשָׂדְךָ֖ לִבְהֶמְתֶּ֑ךָ וְאָכַלְתָּ֖ וְשָׂבָֽעְתָּ׃",
+      "english": "I shall give grass in your field for your livestock, and you shall eat and be satisfied."
+    },
+    {
+      "id": "p04",
+      "hebrew": "הִשָּֽׁמְר֣וּ לָכֶ֔ם פֶּ֥ן יִפְתֶּ֖ה לְבַבְכֶ֑ם וְסַרְתֶּ֗ם וַעֲבַדְתֶּם֙ אֱלֹהִ֣ים אֲחֵרִ֔ים וְהִשְׁתַּחֲוִיתֶ֖ם לָהֶֽם׃",
+      "english": "Take care lest your hearts be enticed, and you turn aside and serve other gods and bow to them."
+    },
+    {
+      "id": "p05",
+      "hebrew": "וְחָרָ֨ה אַף־יְהֹוָ֜ה בָּכֶ֗ם וְעָצַ֤ר אֶת־הַשָּׁמַ֙יִם֙ וְלֹֽא־יִהְיֶ֣ה מָטָ֔ר וְהָ֣אֲדָמָ֔ה לֹ֥א תִתֵּ֖ן אֶת־יְבוּלָ֑הּ וַאֲבַדְתֶּ֣ם מְהֵרָ֗ה מֵעַל֙ הָאָ֣רֶץ הַטֹּבָ֔ה אֲשֶׁ֥ר יְהֹוָ֖ה נֹתֵ֥ן לָכֶֽם׃",
+      "english": "Then Havayah’s anger will burn against you, and He will close the heavens so that there is no rain; the land will not give its yield, and you will perish quickly from the good land that Havayah gives you."
+    },
+    {
+      "id": "p06",
+      "hebrew": "וְשַׂמְתֶּם֙ אֶת־דְּבָרַ֣י אֵ֔לֶּה עַל־לְבַבְכֶ֖ם וְעַֽל־נַפְשְׁכֶ֑ם וּקְשַׁרְתֶּ֨ם אֹתָ֤ם לְאוֹת֙ עַל־יֶדְכֶ֔ם וְהָי֥וּ לְטוֹטָפֹ֖ת בֵּ֥ין עֵינֵיכֶֽם׃",
+      "english": "You shall place these words of Mine upon your heart and your soul; you shall bind them as a sign upon your hand, and they shall be frontlets between your eyes."
+    },
+    {
+      "id": "p07",
+      "hebrew": "וְלִמַּדְתֶּ֥ם אֹתָ֛ם אֶת־בְּנֵיכֶ֖ם לְדַבֵּ֣ר בָּ֑ם בְּשִׁבְתְּךָ֤ בְּבֵיתֶ֙ךָ֙ וּבְלֶכְתְּךָ֣ בַדֶּ֔רֶךְ וּֽבְשׇׁכְבְּךָ֖ וּבְקוּמֶֽךָ׃",
+      "english": "You shall teach them to your children, speaking of them when you sit in your house, when you walk on the way, when you lie down and when you rise."
+    },
+    {
+      "id": "p08",
+      "hebrew": "וּכְתַבְתָּ֛ם עַל־מְזוּז֥וֹת בֵּיתֶ֖ךָ וּבִשְׁעָרֶֽיךָ׃",
+      "english": "You shall write them upon the doorposts of your house and upon your gates,"
+    },
+    {
+      "id": "p09",
+      "hebrew": "לְמַ֨עַן יִרְבּ֤וּ יְמֵיכֶם֙ וִימֵ֣י בְנֵיכֶ֔ם עַ֚ל הָֽאֲדָמָ֔ה אֲשֶׁ֨ר נִשְׁבַּ֧ע יְהֹוָ֛ה לַאֲבֹתֵיכֶ֖ם לָתֵ֣ת לָהֶ֑ם כִּימֵ֥י הַשָּׁמַ֖יִם עַל־הָאָֽרֶץ׃",
+      "english": "so that your days and your children’s days may be many upon the land that Havayah swore to your ancestors to give them, like the days of heaven upon the earth."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "No further mystical, historical or medical assertion in the earlier prerelease commentary is treated as part of the quoted biblical wording."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

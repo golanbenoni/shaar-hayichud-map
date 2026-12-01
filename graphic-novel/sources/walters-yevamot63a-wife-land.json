@@ -1,0 +1,31 @@
+{
+  "id": "walters-yevamot63a-wife-land",
+  "aliases": [],
+  "title": "Two human-completeness sayings: wife and land",
+  "author": "classical",
+  "authorName": "Rabbi Elazar, in the Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, יבמות",
+  "workEnglish": "Babylonian Talmud, Yevamot",
+  "locatorHebrew": "יבמות סג ע״א, שתי מימרות ר׳ אלעזר בעניין אשה וקרקע",
+  "locatorEnglish": "63a:2, the two Rabbi Elazar sayings",
+  "url": "https://www.sefaria.org/Yevamot_63a",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "Both complete independent sayings attributed to Rabbi Elazar, each with its scriptural proof. The prefatory mnemonic listing subsequent topics is excluded, and the following help/opposition exposition is a new saying.",
+  "relation": "Earlier prerelease commentary context: Supplies an identified classical parallel to the earlier prerelease commentary’s “a man without a house is not a man” expression, preserving the actual different words.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "אָמַר רַבִּי אֶלְעָזָר: כׇּל אָדָם שֶׁאֵין לוֹ אִשָּׁה — אֵינוֹ אָדָם, שֶׁנֶּאֱמַר: ״זָכָר וּנְקֵבָה בְּרָאָם וַיִּקְרָא אֶת שְׁמָם אָדָם״. וְאָמַר רַבִּי אֶלְעָזָר: כׇּל אָדָם שֶׁאֵין לוֹ קַרְקַע — אֵינוֹ אָדָם, שֶׁנֶּאֱמַר: ״הַשָּׁמַיִם שָׁמַיִם לַה׳ וְהָאָרֶץ נָתַן לִבְנֵי אָדָם״.",
+      "english": "Rabbi Elazar said: Any person who has no wife is not called adam, as it says, “Male and female He created them, and called their name Adam.” Rabbi Elazar also said: Any person who has no land is not called adam, as it says, “The heavens are Havayah’s heavens, but He gave the earth to human beings [benei adam].”"
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "Neither saying literally says “house”: the first says “wife,” the second “land.” The earlier prerelease commentary’s house-language is therefore not presented as an exact quotation or automatically identified as the intended source.",
+    "These are the source’s rhetorical interpretations of adam and its proof-verses, not a project declaration about the human worth of unmarried or landless people."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: William Davidson Edition - Vocalized Aramaic, via Sefaria; CC-BY-NC (license version not specified in the preserved metadata). This Hebrew reproduction and this source discussion’s new English translation are supplied for attributed noncommercial reuse under the same terms."
+}

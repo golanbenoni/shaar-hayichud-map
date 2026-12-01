@@ -1,0 +1,40 @@
+{
+  "id": "walters-chullin28a-oral-slaughter-command",
+  "aliases": [],
+  "title": "The oral slaughter command: two contrasting teachings",
+  "author": "classical",
+  "authorName": "Sages of the Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, חולין",
+  "workEnglish": "Babylonian Talmud, Chullin",
+  "locatorHebrew": "כח ע״א, שתי הברייתות בעניין שחיטה",
+  "locatorEnglish": "28a:3–5",
+  "url": "https://www.sefaria.org/Chullin_28a",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The complete contrasting pair of tannaitic teachings, from the first scriptural question through Rabbi’s explicit oral-command interpretation. The preceding challenge and following discussion of which organ count as a different unit.",
+  "relation": "Earlier prerelease commentary context: Supplies the actual traditional inference from “as I have commanded you” used in the earlier prerelease commentary.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "הוּא דְּאָמַר כִּי הַאי תַּנָּא, דְּתַנְיָא: רַבִּי אֶלְעָזָר הַקַּפָּר בְּרַבִּי אוֹמֵר: מָה תַּלְמוּד לוֹמַר ״אַךְ כַּאֲשֶׁר יֵאָכֵל אֶת הַצְּבִי וְגוֹ׳״? וְכִי מָה לָמַדְנוּ מִצְּבִי וְאַיָּל מֵעַתָּה?",
+      "english": "That [preceding] view follows this tanna, as it was taught: Rabbi Elazar HaKappar Berabbi says: Why does Scripture say, “Only, as the gazelle and the deer are eaten,” and so on? What have we learned about gazelle and deer up to this point?"
+    },
+    {
+      "id": "p02",
+      "hebrew": "הֲרֵי זֶה בָּא לְלַמֵּד וְנִמְצָא לָמֵד, מַקִּישׁ צְבִי וְאַיָּל לִפְסוּלֵי הַמּוּקְדָּשִׁין: מָה פְּסוּלֵי הַמּוּקְדָּשִׁין בִּשְׁחִיטָה – אַף צְבִי וְאַיָּל בִּשְׁחִיטָה; וְעוֹף אֵין לוֹ שְׁחִיטָה מִדִּבְרֵי תוֹרָה, אֶלָּא מִדִּבְרֵי סוֹפְרִים.",
+      "english": "It comes to teach but is itself taught: Scripture compares gazelle and deer to consecrated animals disqualified from sacrifice. Just as the disqualified consecrated animals require slaughter, so gazelle and deer require slaughter. But slaughter of a bird is not required by the words of Torah, only by the words of the Sages."
+    },
+    {
+      "id": "p03",
+      "hebrew": "מַאן תַּנָּא דִּפְלִיג עֲלֵיהּ דְּרַבִּי אֶלְעָזָר הַקַּפָּר? רַבִּי הִיא, דְּתַנְיָא: רַבִּי אוֹמֵר: ״וְזָבַחְתָּ … כַּאֲשֶׁר צִוִּיתִךָ״ – מְלַמֵּד שֶׁנִּצְטַוָּה מֹשֶׁה עַל הַוֶּושֶׁט וְעַל הַקָּנֶה, וְעַל רוֹב אֶחָד בָּעוֹף, וְעַל רוֹב שְׁנַיִם בִּבְהֵמָה.",
+      "english": "Which tanna disagrees with Rabbi Elazar HaKappar? It is Rabbi [Yehudah HaNasi], as it was taught: Rabbi says: “You shall slaughter … as I have commanded you” teaches that Moses was commanded concerning the esophagus and the windpipe, concerning the majority of one [of these organs] in a bird and the majority of both in an animal."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "This locates a particular slaughter-law teaching. It does not by itself establish every broader claim in the earlier prerelease commentary about all four dimensions of PaRDeS having been delivered in full at Sinai.",
+    "The first view’s dependence on the preceding discussion is marked openly in translation; it is not assigned to an invented named speaker."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness"
+}

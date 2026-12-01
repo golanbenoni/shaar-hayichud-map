@@ -1,0 +1,26 @@
+{
+  "id": "chapter-shabbat77b-dark-before-light",
+  "aliases": [],
+  "title": "Why the dark goats precede the sheep",
+  "author": "classical",
+  "authorName": "Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, שבת",
+  "workEnglish": "Babylonian Talmud, Shabbat",
+  "locatorHebrew": "עז,ב, תחילת שאלות רבי זירא",
+  "locatorEnglish": "77 b:8, first question and answer",
+  "url": "https://www.sefaria.org/Shabbat.77b",
+  "status": "Primary authorial text; the later Chassidic application remains separately attributed.",
+  "scope": "The complete opening scene and first question-and-answer of RabbiZeira’s sequence. Ends before the next independent question about covered and uncovered animals.",
+  "relation": "Provides the complete relevant primary argument for the cited expression. The Chassidic interpretation is distinguished from the source’s own wording.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "רַבִּי זֵירָא אַשְׁכַּח לְרַב יְהוּדָה דַּהֲוָה קָאֵי אַפִּיתְחָא דְּבֵי חֲמוּהּ, וְחַזְיֵיהּ דַּהֲוָה בְּדִיחָא דַּעְתֵּיהּ, וְאִי בָּעֵי מִינֵּיהּ כׇּל חֲלָלֵי עָלְמָא הֲוָה אָמַר לֵיהּ. אֲמַר לֵיהּ: מַאי טַעְמָא עִיזֵּי מְסַגָּן בְּרֵישָׁא וַהֲדַר אִימְּרֵי? אֲמַר לֵיהּ כִּבְרִיָּיתוֹ שֶׁל עוֹלָם, דִּבְרֵישָׁא חֲשׁוֹכָא וַהֲדַר נְהוֹרָא.",
+      "english": "Rabbi Zeira found Rav Yehudah standing at the entrance of his father-in-law’s house. Seeing that he was in good spirits, he could have asked him about all the world’s spaces and received an answer. He asked: Why do goats walk first, followed by sheep? He answered: Like the creation of the world, where darkness came first and afterward light."
+    }
+  ],
+  "editorialNotes": [
+    "The source gives a creation-order comparison within this exchange. It does not itself supply the later metaphysical account of concealment’s purpose."
+  ],
+  "limitations": []
+}

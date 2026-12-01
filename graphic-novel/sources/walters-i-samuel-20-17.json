@@ -1,0 +1,30 @@
+{
+  "id": "walters-i-samuel-20-17",
+  "aliases": [],
+  "title": "I Samuel 20:17",
+  "author": "classical",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "שמואל א",
+  "workEnglish": "Hebrew Bible",
+  "locatorHebrew": "I Samuel 20:17",
+  "locatorEnglish": "I Samuel 20:17",
+  "url": "https://www.sefaria.org/I_Samuel_20:17",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The complete cited verse I Samuel 20:17; no surrounding commentary is represented as biblical text.",
+  "relation": "Earlier prerelease commentary context: supplies the biblical wording cited or invoked in the earlier prerelease Walters commentary.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "וַיּ֤וֹסֶף יְהֽוֹנָתָן֙ לְהַשְׁבִּ֣יעַ אֶת־דָּוִ֔ד בְּאַהֲבָת֖וֹ אֹת֑וֹ כִּֽי־אַהֲבַ֥ת נַפְשׁ֖וֹ אֲהֵבֽוֹ׃ {ס}",
+      "english": "Jonathan again made David swear, because of his love for him, for he loved him as he loved his own soul."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "The complete cited verse or verse pair is given. The earlier prerelease commentary’s conceptual application is an interpretation, not part of the biblical wording."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

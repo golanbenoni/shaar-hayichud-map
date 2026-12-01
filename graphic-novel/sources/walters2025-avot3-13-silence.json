@@ -1,0 +1,32 @@
+{
+  "id": "walters2025-avot3-13-silence",
+  "aliases": [],
+  "title": "Silence as a fence for wisdom",
+  "author": "classical",
+  "authorName": "Rabbi Akiva in the Mishnah",
+  "workHebrew": "משנה, אבות",
+  "workEnglish": "Mishnah, Pirkei Avot",
+  "locatorHebrew": "3:13, complete mishnah",
+  "locatorEnglish": "3:13, complete mishnah",
+  "url": "https://www.sefaria.org.il/Pirkei_Avot.3.13",
+  "status": "Digital primary text; printed scan not collated.",
+  "scope": "The entire saying of Rabbi Akiva, including its opening warning and all four fences. The next mishnah begins a different saying.",
+  "relation": "Supplies the complete source of the fence-for-wisdom phrase in Walters 2025 P1057.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "רַבִּי עֲקִיבָא אוֹמֵר, שְׂחוֹק וְקַלּוּת רֹאשׁ, מַרְגִּילִין לְעֶרְוָה. מָסֹרֶת, סְיָג לַתּוֹרָה. מַעַשְׂרוֹת, סְיָג לָעשֶׁר. נְדָרִים, סְיָג לַפְּרִישׁוּת. סְיָג לַחָכְמָה, שְׁתִיקָה:",
+      "english": "Rabbi Akiva says: Laughter and frivolity accustom a person to sexual wrongdoing. The received textual tradition is a fence for Torah; tithes are a fence for wealth; vows are a fence for abstinence; a fence for wisdom is silence.",
+      "primaryLocator": "Pirkei_Avot.3.13:1"
+    }
+  ],
+  "editorialNotes": [
+    "The English is newly translated for this project from the preserved primary Hebrew/Aramaic. No modern English translation was copied.",
+    "The supplied manuscript remains unchanged; this separately attributed discussion preserves its own source boundaries."
+  ],
+  "limitations": [
+    "The mishnah names silence as a fence for wisdom. It does not itself state the later metaphysical explanation that silence reaches a higher root than articulated Chochmah.",
+    "Masoret is translated as the received textual tradition; the manuscript cites only the concluding fence."
+  ],
+  "witnessLabel": "Read the preserved Hebrew/Aramaic digital witness"
+}

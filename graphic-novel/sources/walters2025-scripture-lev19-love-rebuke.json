@@ -1,0 +1,46 @@
+{
+  "id": "walters2025-scripture-lev19-love-rebuke",
+  "aliases": [],
+  "title": "Justice, rebuke and love of one’s fellow",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "ויקרא",
+  "workEnglish": "Leviticus",
+  "locatorHebrew": "ויקרא י״ט:ט״ו-י״ח",
+  "locatorEnglish": "Leviticus 19:15-18",
+  "url": "https://www.sefaria.org/Leviticus.19.15-18?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Leviticus 19:15–18, the linked interpersonal commandments culminating in love your fellow as yourself.",
+  "relation": "Manuscript paragraph 1585 invokes the prohibition against hatred and the command to love one’s fellow. The connected commands include justice, protection from harm, direct rebuke and rejection of revenge.",
+  "paragraphs": [
+    {
+      "id": "v15",
+      "hebrew": "לֹא־תַעֲשׂ֥וּ עָ֙וֶל֙ בַּמִּשְׁפָּ֔ט לֹא־תִשָּׂ֣א פְנֵי־דָ֔ל וְלֹ֥א תֶהְדַּ֖ר פְּנֵ֣י גָד֑וֹל בְּצֶ֖דֶק תִּשְׁפֹּ֥ט עֲמִיתֶֽךָ׃",
+      "english": "Do not act unjustly in judgment. Do not favor the poor or defer to the powerful; judge your fellow with righteousness."
+    },
+    {
+      "id": "v16",
+      "hebrew": "לֹא־תֵלֵ֤ךְ רָכִיל֙ בְּעַמֶּ֔יךָ לֹ֥א תַעֲמֹ֖ד עַל־דַּ֣ם רֵעֶ֑ךָ אֲנִ֖י יְהֹוָֽה׃",
+      "english": "Do not go about as a talebearer among your people; do not stand by your neighbor’s blood. I am the LORD."
+    },
+    {
+      "id": "v17",
+      "hebrew": "לֹֽא־תִשְׂנָ֥א אֶת־אָחִ֖יךָ בִּלְבָבֶ֑ךָ הוֹכֵ֤חַ תּוֹכִ֙יחַ֙ אֶת־עֲמִיתֶ֔ךָ וְלֹא־תִשָּׂ֥א עָלָ֖יו חֵֽטְא׃",
+      "english": "Do not hate your brother in your heart. You shall surely rebuke your fellow, and do not bear sin on his account."
+    },
+    {
+      "id": "v18",
+      "hebrew": "לֹֽא־תִקֹּ֤ם וְלֹֽא־תִטֹּר֙ אֶת־בְּנֵ֣י עַמֶּ֔ךָ וְאָֽהַבְתָּ֥ לְרֵעֲךָ֖ כָּמ֑וֹךָ אֲנִ֖י יְהֹוָֽה׃",
+      "english": "Do not take revenge or bear a grudge against the members of your people. Love your fellow as yourself. I am the LORD."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced."
+  ],
+  "limitations": [
+    "The passage supplies commandments governing relationships. Identification of the relation between love and hatred with different aspects of Daat is the manuscript’s psychological and mystical exposition."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

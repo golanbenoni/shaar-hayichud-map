@@ -1,0 +1,52 @@
+{
+  "id": "walters2025-scripture-num24-jacob-ruler",
+  "aliases": [],
+  "title": "Balaam’s star, scepter and ruler from Jacob",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "במדבר",
+  "workEnglish": "Numbers",
+  "locatorHebrew": "במדבר כ״ד:ט״ו-י״ט",
+  "locatorEnglish": "Numbers 24:15-19",
+  "url": "https://www.sefaria.org/Numbers.24.15-19?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Numbers 24:15–19, the complete fourth oracle before Balaam turns separately to Amalek.",
+  "relation": "Manuscript paragraph 2085 invokes Balaam as knowing the knowledge of the Most High. This complete oracle supplies that exact description in verse 16, alongside the distant star-and-ruler vision.",
+  "paragraphs": [
+    {
+      "id": "v15",
+      "hebrew": "וַיִּשָּׂ֥א מְשָׁל֖וֹ וַיֹּאמַ֑ר נְאֻ֤ם בִּלְעָם֙ בְּנ֣וֹ בְעֹ֔ר וּנְאֻ֥ם הַגֶּ֖בֶר שְׁתֻ֥ם הָעָֽיִן׃",
+      "english": "He took up his oracle and said: The utterance of Balaam son of Beor, the utterance of the man of the shatum eye,"
+    },
+    {
+      "id": "v16",
+      "hebrew": "נְאֻ֗ם שֹׁמֵ֙עַ֙ אִמְרֵי־אֵ֔ל וְיֹדֵ֖עַ דַּ֣עַת עֶלְי֑וֹן מַחֲזֵ֤ה שַׁדַּי֙ יֶֽחֱזֶ֔ה נֹפֵ֖ל וּגְל֥וּי עֵינָֽיִם׃",
+      "english": "The utterance of one who hears the sayings of God and knows the knowledge of the Most High, who sees the vision of Shaddai, fallen down with eyes uncovered:"
+    },
+    {
+      "id": "v17",
+      "hebrew": "אֶרְאֶ֙נּוּ֙ וְלֹ֣א עַתָּ֔ה אֲשׁוּרֶ֖נּוּ וְלֹ֣א קָר֑וֹב דָּרַ֨ךְ כּוֹכָ֜ב מִֽיַּעֲקֹ֗ב וְקָ֥ם שֵׁ֙בֶט֙ מִיִּשְׂרָאֵ֔ל וּמָחַץ֙ פַּאֲתֵ֣י מוֹאָ֔ב וְקַרְקַ֖ר כׇּל־בְּנֵי־שֵֽׁת׃",
+      "english": "I see him, but not now; I behold him, but not near. A star has stepped forth from Jacob and a scepter has arisen from Israel. He shall strike the corners of Moab and shatter all the children of Sheth."
+    },
+    {
+      "id": "v18",
+      "hebrew": "וְהָיָ֨ה אֱד֜וֹם יְרֵשָׁ֗ה וְהָיָ֧ה יְרֵשָׁ֛ה שֵׂעִ֖יר אֹיְבָ֑יו וְיִשְׂרָאֵ֖ל עֹ֥שֶׂה חָֽיִל׃",
+      "english": "Edom shall become a possession, and Seir, his enemies, shall become a possession, while Israel acts with strength."
+    },
+    {
+      "id": "v19",
+      "hebrew": "וְיֵ֖רְדְּ מִֽיַּעֲקֹ֑ב וְהֶֽאֱבִ֥יד שָׂרִ֖יד מֵעִֽיר׃",
+      "english": "One shall rule from Jacob, and he shall destroy the survivor from the city."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced.",
+    "Shatum in verse 15 is an unusual and disputed eye-description, interpreted as open or defective/closed in different traditions; it is retained rather than silently deciding that issue."
+  ],
+  "limitations": [
+    "The oracle describes Balaam’s prophetic claim. It does not itself say that knowing divine sovereignty implies willing submission; the manuscript’s contrast between knowledge and rebellion is an interpretation."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

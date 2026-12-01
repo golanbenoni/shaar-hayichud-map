@@ -1,0 +1,41 @@
+{
+  "id": "walters2025-scripture-mic7-mercy-truth-kindness",
+  "aliases": [],
+  "title": "Mercy, truth to Jacob and kindness to Abraham",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "מיכה",
+  "workEnglish": "Micah",
+  "locatorHebrew": "מיכה ז׳:י״ח-כ׳",
+  "locatorEnglish": "Micah 7:18-20",
+  "url": "https://www.sefaria.org/Micah.7.18-20?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Micah 7:18–20, the complete final praise and petition of the book.",
+  "relation": "Manuscript paragraph 1421 quotes truth to Jacob and kindness to Abraham, then connects Jacob with the letter vav and Tiferet. Verse 20 is the exact biblical clause; the letter and sefirah interpretation belongs to the later discussion.",
+  "paragraphs": [
+    {
+      "id": "v18",
+      "hebrew": "מִי־אֵ֣ל כָּמ֗וֹךָ נֹשֵׂ֤א עָוֺן֙ וְעֹבֵ֣ר עַל־פֶּ֔שַׁע לִשְׁאֵרִ֖ית נַחֲלָת֑וֹ לֹֽא־הֶחֱזִ֤יק לָעַד֙ אַפּ֔וֹ כִּֽי־חָפֵ֥ץ חֶ֖סֶד הֽוּא׃",
+      "english": "Who is a God like You, lifting iniquity and passing over transgression for the remnant of His inheritance? He does not hold His anger forever, for He delights in kindness."
+    },
+    {
+      "id": "v19",
+      "hebrew": "יָשׁ֣וּב יְרַחֲמֵ֔נוּ יִכְבֹּ֖שׁ עֲוֺנֹתֵ֑ינוּ וְתַשְׁלִ֛יךְ בִּמְצֻל֥וֹת יָ֖ם כׇּל־חַטֹּאותָֽם׃",
+      "english": "He will again have compassion on us; He will subdue our iniquities. You will cast all their sins into the depths of the sea."
+    },
+    {
+      "id": "v20",
+      "hebrew": "תִּתֵּ֤ן אֱמֶת֙ לְיַֽעֲקֹ֔ב חֶ֖סֶד לְאַבְרָהָ֑ם אֲשֶׁר־נִשְׁבַּ֥עְתָּ לַאֲבֹתֵ֖ינוּ מִ֥ימֵי קֶֽדֶם׃",
+      "english": "You will give truth to Jacob, kindness to Abraham, as You swore to our ancestors from days of old."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced."
+  ],
+  "limitations": [
+    "The prophetic conclusion does not itself identify truth’s sign with vav, assign Jacob to six sefirot, or state the Zohar interpretation of Joshua’s sign. Those are distinct sources and applications."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

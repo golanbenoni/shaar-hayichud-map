@@ -1,0 +1,30 @@
+{
+  "id": "walters-psalms-139-12",
+  "aliases": [],
+  "title": "Psalms 139:12",
+  "author": "classical",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "תהילים",
+  "workEnglish": "Hebrew Bible",
+  "locatorHebrew": "Psalms 139:12",
+  "locatorEnglish": "Psalms 139:12",
+  "url": "https://www.sefaria.org/Psalms_139:12",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The complete cited verse Psalms 139:12; no surrounding commentary is represented as biblical text.",
+  "relation": "Earlier prerelease commentary context: supplies the biblical wording cited or invoked in the earlier prerelease Walters commentary.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "גַּם־חֹשֶׁךְ֮ לֹא־יַחְשִׁ֢יךְ מִ֫מֶּ֥ךָּ וְ֭לַיְלָה כַּיּ֣וֹם יָאִ֑יר כַּ֝חֲשֵׁיכָ֗ה כָּאוֹרָֽה׃",
+      "english": "Even darkness does not darken for You, and night shines like day; darkness is like light."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "The complete cited verse or verse pair is given. The earlier prerelease commentary’s conceptual application is an interpretation, not part of the biblical wording."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

@@ -1,0 +1,30 @@
+{
+  "id": "walters-onkelos-genesis1-1",
+  "aliases": [],
+  "title": "Targum Onkelos on the beginning",
+  "author": "classical",
+  "authorName": "Targum tradition; exact witness attribution retained",
+  "workHebrew": "תרגום אונקלוס",
+  "workEnglish": "Targum Onkelos",
+  "locatorHebrew": "Genesis 1:1",
+  "locatorEnglish": "Genesis 1:1",
+  "url": "https://www.sefaria.org/Onkelos_Genesis_1:1",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The entire Genesis 1:1 entry in the named digital witness.",
+  "relation": "Earlier prerelease commentary context: Checks the distinct Targum names and renderings in the earlier prerelease commentary.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "בְּקַדְמִין בְּרָא יְיָ יָת שְׁמַיָּא וְיָת אַרְעָא:",
+      "english": "At the beginning Havayah created the heavens and the earth."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "The Aramaic bekadmin means at the beginning. The earlier prerelease commentary’s “preceding” and simple-transcendence reading is its conceptual interpretation, not a literal replacement for this complete verse."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: Sifsei Chachomim Chumash, Metsudah Publications, 2009, via Sefaria; CC-BY-NC (license version not specified in the preserved metadata). This Hebrew reproduction and this source discussion’s new English translation are supplied for attributed noncommercial reuse under the same terms."
+}

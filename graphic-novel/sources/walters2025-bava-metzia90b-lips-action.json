@@ -1,0 +1,59 @@
+{
+  "id": "walters2025-bava-metzia90b-lips-action",
+  "aliases": [],
+  "title": "Muzzling by voice and whether movement of the mouth counts as action",
+  "author": "classical",
+  "authorName": "Sages of the Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, בבא מציעא",
+  "workEnglish": "Babylonian Talmud, Bava Metzia",
+  "locatorHebrew": "90b:12–91a:3",
+  "locatorEnglish": "90b:12–91a:3",
+  "url": "https://www.sefaria.org.il/Bava_Metzia.90b",
+  "status": "Digital primary text; printed scan not collated.",
+  "scope": "The complete local liability-by-voice debate: distinction from mere preparation, the named dispute, sacrificial-substitution objection, Rabbi Yehudah answer, inheritance counter-objection and final mixed-position resolution. The next baraita begins the separate lashes-and-compensation question.",
+  "relation": "Gives the actual legal statement relevant to Walters 2025 P2070, moving the lips is an action. The precise phrase here is movement of his mouth, עקימת פיו; parallels use lips. This source is Bava Metzia, not an assumed Berakhot 15a citation.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "תנו רבנן החוסם את הפרה והמזווג בכלאים פטור ואינו לוקה אלא דש ומנהיג בלבד",
+      "english": "The Rabbis taught: One who merely muzzles a cow or yokes different species is exempt; lashes apply only to the one who threshes or drives them.",
+      "primaryLocator": "Bava_Metzia.90b:12"
+    },
+    {
+      "id": "p02",
+      "hebrew": "איתמר חסמה בקול והנהיגה בקול ר' יוחנן אמר חייב ריש לקיש אמר פטור רבי יוחנן אמר חייב עקימת פיו הויא מעשה ריש לקיש אמר פטור קלא לא הוי מעשה",
+      "english": "It was stated: If he muzzled it by voice or drove it by voice, Rabbi Yochanan says he is liable, while Reish Lakish says he is exempt. Rabbi Yochanan says he is liable because movement of his mouth counts as an action. Reish Lakish says he is exempt because a voice is not an action.",
+      "primaryLocator": "Bava_Metzia.90b:13"
+    },
+    {
+      "id": "p03",
+      "hebrew": "איתיביה רבי יוחנן לריש לקיש לא שאדם רשאי להמיר אלא שאם המיר מומר וסופג את הארבעים א\"ל הא מני ר' יהודה היא דאמר לאו שאין בו מעשה לוקין עליו",
+      "english": "Rabbi Yochanan objected to Reish Lakish: “Not that a person is permitted to substitute, but if he did substitute, the substitution takes effect, and he incurs the forty lashes.” He said to him: Whose opinion is this? It is Rabbi Yehudah’s, who says that one incurs lashes for a prohibition without an action.",
+      "primaryLocator": "Bava_Metzia.90b:14; Bava_Metzia.91a:1"
+    },
+    {
+      "id": "p04",
+      "hebrew": "ומי מצית מוקמת לה כר' יהודה והא קתני רישא הכל ממירין אחד האנשים ואחד הנשים והוינן בה הכל לאתויי מאי לאתויי יורש ודלא כר' יהודה",
+      "english": "Can you establish it as Rabbi Yehudah’s opinion? The first clause teaches: “Everyone can effect substitution, both men and women.” We asked: What does everyone include? It includes an heir, contrary to Rabbi Yehudah.",
+      "primaryLocator": "Bava_Metzia.91a:2"
+    },
+    {
+      "id": "p05",
+      "hebrew": "דאי כר\"י האמר יורש אינו ממיר יורש אינו סומך האי תנא סבר לה כוותיה בחדא ופליג עליה בחדא",
+      "english": "For if it were Rabbi Yehudah’s opinion, did he not say that an heir cannot effect substitution and an heir does not perform the laying-on of hands? This tanna follows his opinion on one point and disagrees with him on another.",
+      "primaryLocator": "Bava_Metzia.91a:3"
+    }
+  ],
+  "editorialNotes": [
+    "The English is newly translated for this project from the preserved primary Hebrew/Aramaic. No modern English translation was copied.",
+    "The supplied manuscript remains unchanged; this separately attributed discussion preserves its own source boundaries.",
+    "Hebrew/Aramaic: Wikisource Talmud Bavli contributors, via Sefaria, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. New English adaptation: Shaar Hayichud study project, also CC BY-SA 4.0. Changes: source passages selected and segmented; markup removed; new English translation and separately labelled editorial explanations added. No endorsement by Wikisource, Sefaria or their contributors is implied."
+  ],
+  "limitations": [
+    "The authorities disagree in this defined legal case. The statement does not establish that every kind of speech universally counts as physical action for every legal purpose.",
+    "The connection between articulated words, commands and divine creation is the manuscript’s further application. This sugya does not itself give the ten-sefirot account of speech.",
+    "The forty-lashes phrase reproduces the cited source’s wording; no practical adjudication or penalty is prescribed to the reader."
+  ],
+  "witnessLabel": "Read the preserved primary Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: Wikisource Talmud Bavli contributors, via Sefaria, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. New English adaptation: Shaar Hayichud study project, also CC BY-SA 4.0. Changes: source passages selected and segmented; markup removed; new English translation and separately labelled editorial explanations added. No endorsement by Wikisource, Sefaria or their contributors is implied."
+}

@@ -1,0 +1,83 @@
+{
+  "id": "walters2025-scripture-2kings20-hezekiah-wall",
+  "aliases": [],
+  "title": "Hezekiah turns to the wall and prays",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "מלכים ב",
+  "workEnglish": "II Kings",
+  "locatorHebrew": "מלכים ב כ׳:א׳-י״א",
+  "locatorEnglish": "II Kings 20:1-11",
+  "url": "https://www.sefaria.org/II_Kings.20.1-11?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "II Kings 20:1–11, the complete illness, prayer, healing promise and sign episode.",
+  "relation": "Manuscript paragraph 1543 cites praying toward the wall. This narrative identifies the speaker, crisis, prayer and answer without deriving a rule for every prayer setting.",
+  "paragraphs": [
+    {
+      "id": "v01",
+      "hebrew": "בַּיָּמִ֣ים הָהֵ֔ם חָלָ֥ה חִזְקִיָּ֖הוּ לָמ֑וּת וַיָּבֹ֣א אֵ֠לָ֠יו יְשַׁעְיָ֨הוּ בֶן־אָמ֜וֹץ הַנָּבִ֗יא וַיֹּ֨אמֶר אֵלָ֜יו כֹּֽה־אָמַ֤ר יְהֹוָה֙ צַ֣ו לְבֵיתֶ֔ךָ כִּ֛י מֵ֥ת אַתָּ֖ה וְלֹ֥א תִֽחְיֶֽה׃",
+      "english": "In those days Hezekiah became mortally ill. The prophet Isaiah son of Amoz came to him and said: Thus says the LORD: Put your household in order, for you are dying and will not live."
+    },
+    {
+      "id": "v02",
+      "hebrew": "וַיַּסֵּ֥ב אֶת־פָּנָ֖יו אֶל־הַקִּ֑יר וַיִּ֨תְפַּלֵּ֔ל אֶל־יְהֹוָ֖ה לֵאמֹֽר׃",
+      "english": "He turned his face to the wall and prayed to the LORD, saying:"
+    },
+    {
+      "id": "v03",
+      "hebrew": "אָנָּ֣ה יְהֹוָ֗ה זְכׇר־נָ֞א אֵ֣ת אֲשֶׁ֧ר הִתְהַלַּ֣כְתִּי לְפָנֶ֗יךָ בֶּאֱמֶת֙ וּבְלֵבָ֣ב שָׁלֵ֔ם וְהַטּ֥וֹב בְּעֵינֶ֖יךָ עָשִׂ֑יתִי וַיֵּ֥בְךְּ חִזְקִיָּ֖הוּ בְּכִ֥י גָדֽוֹל׃ {ס}",
+      "english": "Please, LORD, remember how I walked before You in truth and with a whole heart, and did what was good in Your eyes. Hezekiah wept greatly."
+    },
+    {
+      "id": "v04",
+      "hebrew": "וַיְהִ֣י יְשַֽׁעְיָ֔הוּ לֹ֣א יָצָ֔א (העיר) [חָצֵ֖ר] הַתִּיכֹנָ֑ה וּ֨דְבַר־יְהֹוָ֔ה הָיָ֥ה אֵלָ֖יו לֵאמֹֽר׃",
+      "english": "Before Isaiah had gone out of the middle courtyard, the word of the LORD came to him, saying:"
+    },
+    {
+      "id": "v05",
+      "hebrew": "שׁ֣וּב וְאָמַרְתָּ֞ אֶל־חִזְקִיָּ֣הוּ נְגִיד־עַמִּ֗י כֹּֽה־אָמַ֤ר יְהֹוָה֙ אֱלֹהֵי֙ דָּוִ֣ד אָבִ֔יךָ שָׁמַ֙עְתִּי֙ אֶת־תְּפִלָּתֶ֔ךָ רָאִ֖יתִי אֶת־דִּמְעָתֶ֑ךָ הִנְנִי֙ רֹ֣פֶא לָ֔ךְ בַּיּוֹם֙ הַשְּׁלִישִׁ֔י תַּעֲלֶ֖ה בֵּ֥ית יְהֹוָֽה׃",
+      "english": "Return and tell Hezekiah, ruler of My people: Thus says the LORD, God of David your ancestor: I have heard your prayer and seen your tears. I am healing you; on the third day you shall go up to the house of the LORD."
+    },
+    {
+      "id": "v06",
+      "hebrew": "וְהֹסַפְתִּ֣י עַל־יָמֶ֗יךָ חֲמֵ֤שׁ עֶשְׂרֵה֙ שָׁנָ֔ה וּמִכַּ֤ף מֶֽלֶךְ־אַשּׁוּר֙ אַצִּ֣ילְךָ֔ וְאֵ֖ת הָעִ֣יר הַזֹּ֑את וְגַנּוֹתִי֙ עַל־הָעִ֣יר הַזֹּ֔את לְמַֽעֲנִ֔י וּלְמַ֖עַן דָּוִ֥ד עַבְדִּֽי׃",
+      "english": "I shall add fifteen years to your days. From the hand of the king of Assyria I shall rescue you and this city, and I shall defend this city for My sake and for the sake of David My servant."
+    },
+    {
+      "id": "v07",
+      "hebrew": "וַיֹּ֣אמֶר יְשַׁעְיָ֔הוּ קְח֖וּ דְּבֶ֣לֶת תְּאֵנִ֑ים וַיִּקְח֛וּ וַיָּשִׂ֥ימוּ עַֽל־הַשְּׁחִ֖ין וַיֶּֽחִי׃",
+      "english": "Isaiah said: Take a cake of figs. They took it, placed it on the boil, and he recovered."
+    },
+    {
+      "id": "v08",
+      "hebrew": "וַיֹּ֤אמֶר חִזְקִיָּ֙הוּ֙ אֶֽל־יְשַׁעְיָ֔הוּ מָ֣ה א֔וֹת כִּֽי־יִרְפָּ֥א יְהֹוָ֖ה לִ֑י וְעָלִ֛יתִי בַּיּ֥וֹם הַשְּׁלִישִׁ֖י בֵּ֥ית יְהֹוָֽה׃",
+      "english": "Hezekiah said to Isaiah: What is the sign that the LORD will heal me and that I shall go up to the house of the LORD on the third day?"
+    },
+    {
+      "id": "v09",
+      "hebrew": "וַיֹּ֣אמֶר יְשַׁעְיָ֗הוּ זֶה־לְּךָ֤ הָאוֹת֙ מֵאֵ֣ת יְהֹוָ֔ה כִּ֚י יַעֲשֶׂ֣ה יְהֹוָ֔ה אֶת־הַדָּבָ֖ר אֲשֶׁ֣ר דִּבֵּ֑ר הָלַ֤ךְ הַצֵּל֙ עֶ֣שֶׂר מַעֲל֔וֹת אִם־יָשׁ֖וּב עֶ֥שֶׂר מַעֲלֽוֹת׃",
+      "english": "Isaiah said: This is your sign from the LORD that the LORD will do the thing He has spoken: Shall the shadow advance ten steps or turn back ten steps?"
+    },
+    {
+      "id": "v10",
+      "hebrew": "וַיֹּ֙אמֶר֙ יְחִזְקִיָּ֔הוּ נָקֵ֣ל לַצֵּ֔ל לִנְט֖וֹת עֶ֣שֶׂר מַעֲל֑וֹת לֹ֣א כִ֔י יָשׁ֥וּב הַצֵּ֛ל אֲחֹרַנִּ֖ית עֶ֥שֶׂר מַעֲלֽוֹת׃",
+      "english": "Hezekiah said: It is easy for the shadow to stretch forward ten steps. No; let the shadow turn backward ten steps."
+    },
+    {
+      "id": "v11",
+      "hebrew": "וַיִּקְרָ֛א יְשַׁעְיָ֥הוּ הַנָּבִ֖יא אֶל־יְהֹוָ֑ה וַיָּ֣שֶׁב אֶת־הַצֵּ֗ל בַּֽ֠מַּעֲל֠וֹת אֲשֶׁ֨ר יָרְדָ֜ה בְּמַעֲל֥וֹת אָחָ֛ז אֲחֹרַנִּ֖ית עֶ֥שֶׂר מַעֲלֽוֹת׃ {פ}",
+      "english": "The prophet Isaiah called to the LORD, and He made the shadow return ten steps backward on the steps of Ahaz, by which it had descended."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced.",
+    "Verse 4’s written and read forms are both preserved in Hebrew; the English follows the read form courtyard."
+  ],
+  "limitations": [
+    "The passage reports Hezekiah turning to a wall. The general rule about an unobstructed wall, and identification of wall with Malchut, require their separately attributed rabbinic and mystical sources.",
+    "The ancient narrative and its fig treatment are presented as a source text, not as current medical advice."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

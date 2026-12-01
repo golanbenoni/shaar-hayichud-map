@@ -1,0 +1,30 @@
+{
+  "id": "walters-yevamot16b-no-old-age",
+  "aliases": [],
+  "title": "The Prince of the World and the question of old age",
+  "author": "classical",
+  "authorName": "Sages of the Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, יבמות",
+  "workEnglish": "Babylonian Talmud, Yevamot",
+  "locatorHebrew": "16b:6",
+  "locatorEnglish": "16b:6",
+  "url": "https://www.sefaria.org/Yevamot_16b",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The complete attributed saying and its elimination of the alternative speakers, ending with the conclusion.",
+  "relation": "Earlier prerelease commentary context: locates the no-old-age aphorism used in the earlier prerelease commentary, chapter 24.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "אָמַר רַבִּי שְׁמוּאֵל בַּר נַחְמָנִי אָמַר רַבִּי יוֹנָתָן, פָּסוּק זֶה שַׂר הָעוֹלָם אֲמָרוֹ: ״נַעַר הָיִיתִי גַּם זָקַנְתִּי״. מַאן אַמְרֵיהּ? אִילֵּימָא קוּדְשָׁא בְּרִיךְ הוּא — מִי אִיכָּא זִקְנָה קַמֵּיהּ? וְאֶלָּא דָּוִד אַמְרֵיהּ — מִי קַשִּׁישׁ כּוּלֵּי הַאי? אֶלָּא שְׁמַע מִינַּהּ שַׂר הָעוֹלָם אֲמָרוֹ.",
+      "english": "Rabbi Shmuel bar Nachmani said in Rabbi Yonatan’s name: The Prince of the World said the verse “I was young, and have also grown old.” Who said it? If you say the Holy One, blessed be He—does old age apply before Him? If David said it—was he so old [as to make this claim]? Rather, conclude that the Prince of the World said it."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "The source asks whether old age applies to God. The earlier prerelease commentary’s Atik/time interpretation goes beyond this brief argument."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: William Davidson Edition - Vocalized Aramaic, via Sefaria; CC-BY-NC (license version not specified in the preserved metadata). This Hebrew reproduction and this source discussion’s new English translation are supplied for attributed noncommercial reuse under the same terms."
+}

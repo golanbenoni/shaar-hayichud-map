@@ -1,0 +1,59 @@
+{
+  "id": "walters2025-sotah11b-birthstones",
+  "aliases": [],
+  "title": "Two readings of the birth-stones and the midwives’ defiance",
+  "author": "classical",
+  "authorName": "Sages of the Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, סוטה",
+  "workEnglish": "Babylonian Talmud, Sotah",
+  "locatorHebrew": "11b:14–18",
+  "locatorEnglish": "11b:14–18",
+  "url": "https://www.sefaria.org.il/Sotah.11b?lang=he&vhe=Wikisource_Talmud_Bavli",
+  "status": "Digital primary text; printed scan not collated.",
+  "scope": "The complete sequence on Pharaoh’s instructions at childbirth: both interpretations of birth-stones, the sign distinguishing the child, and the midwives’ refusal and active care. The following unit begins the explanation of chayot in their answer to Pharaoh.",
+  "relation": "Supplies the actual passage cited as “Sotah 11. a.” in Walters 2025 P1370 and preserves the alternative interpretation.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "(שמות א, טז) ויאמר בילדכן את העבריות וגו' מאי אבנים א\"ר חנן סימן גדול מסר להן אמר להן בשעה שכורעת לילד יריכותיה מצטננות כאבנים",
+      "english": "“He said: When you assist the Hebrew women in giving birth…” What are the “birth-stones”? Rabbi Chanan said: He gave them an important sign. He told them: When a woman crouches to give birth, her thighs grow cold like stones.",
+      "primaryLocator": "Sotah.11b:14"
+    },
+    {
+      "id": "p02",
+      "hebrew": "ואית דאמר כדכתיב (ירמיהו יח, ג) וארד בית היוצר והנה הוא עושה מלאכה על האבנים מה יוצר זה ירך מכאן וירך מכאן וסדן באמצע אף אשה ירך מכאן וירך מכאן והולד באמצע",
+      "english": "Some explain it by the verse, “I went down to the potter’s house, and there he was doing work upon the wheel.” Just as the potter has one thigh on this side, one on that side, and the work block in the middle, so a woman has one thigh on this side, one on that side, and the child in the middle.",
+      "primaryLocator": "Sotah.11b:15"
+    },
+    {
+      "id": "p03",
+      "hebrew": "(שמות א, טז) אם בן הוא והמתן אותו א\"ר חנינא סימן גדול מסר להן בן פניו למטה בת פניה למעלה",
+      "english": "“If it is a son, you shall put him to death.” Rabbi Chanina said: He gave them an important sign: a boy’s face is downward, and a girl’s face upward.",
+      "primaryLocator": "Sotah.11b:16"
+    },
+    {
+      "id": "p04",
+      "hebrew": "(שמות א, יז) ותיראן המילדות את האלהים ולא עשו כאשר דבר אליהן וגו' להן מיבעי ליה א\"ר יוסי בר' חנינא מלמד שתבען לדבר עבירה ולא נתבעו",
+      "english": "“The midwives feared God and did not do as he spoke to them…” The text should have used lahen, “to them,” rather than aleihen! Rabbi Yosei son of Rabbi Chanina said: This teaches that he solicited them for a sexual transgression, but they did not yield.",
+      "primaryLocator": "Sotah.11b:17"
+    },
+    {
+      "id": "p05",
+      "hebrew": "(שמות א, יז) ותחיין את הילדים תנא לא דיין שלא המיתו אותן אלא שהיו מספיקות להם מים ומזון",
+      "english": "“They kept the children alive.” It was taught: Not only did they refrain from killing them; they also supplied them with water and food.",
+      "primaryLocator": "Sotah.11b:18"
+    }
+  ],
+  "editorialNotes": [
+    "The English is newly translated for this project from the preserved primary Hebrew/Aramaic. No modern English translation was copied.",
+    "The supplied manuscript remains unchanged; this separately attributed discussion preserves its own source boundaries.",
+    "Hebrew/Aramaic: Wikisource Talmud Bavli contributors, via Sefaria (selected Wikisource Hebrew version), CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. New English adaptation: Shaar Hayichud study project, also CC BY-SA 4.0. Changes: source passages selected and segmented; markup removed; a new English translation and separately labelled editorial explanations added. No endorsement by Wikisource, Sefaria or their contributors is implied."
+  ],
+  "limitations": [
+    "The supplied manuscript says 11a; this passage is on 11b in the preserved digital witness. The manuscript locator is retained, with the discrepancy stated.",
+    "The first interpretation says thighs grow cold when the woman crouches to give birth. It does not say that cold legs prove she has already delivered.",
+    "The explanation about preventing a false miscarriage claim is not stated in this selected Talmudic unit.",
+    "The alternative potter-posture interpretation is retained. These are the source’s traditional expositions, not a modern medical account."
+  ],
+  "witnessLabel": "Read Wikisource Talmud Bavli through the Sefaria Hebrew reader"
+}

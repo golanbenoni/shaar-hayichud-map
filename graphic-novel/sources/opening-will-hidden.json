@@ -1,0 +1,45 @@
+{
+  "id": "opening-will-hidden",
+  "aliases": [
+    "opening-settled-will",
+    "cx-opening-settled-will"
+  ],
+  "title": "Settled agreement precedes an actively drawn will",
+  "author": "rashab",
+  "authorName": "Rabbi Shalom Dovber Schneersohn, the Rebbe Rashab",
+  "workHebrew": "המשך תער״ב",
+  "workEnglish": "Hemshech Ayin Beis",
+  "locatorHebrew": "חלק ראשון / בס\"ד. ש\"פ נצבים, תער\"ב / קכב",
+  "locatorEnglish": "Part I, Shabbat Nitzavim5672, reader p122",
+  "url": "https://www.chabadlibrary.org/books/3601330276",
+  "status": "authorial text",
+  "scope": "Complete authorial chapter65 across reader pp.121–122, before chapter66’s Divine application. The separately tagged summary is omitted.",
+  "relation": "Distinguishes two uses of settled will and explains why the particular agreement discussed here is already a descent, yet still differs from actual attraction toward an object.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "סה) אך יש עוד בחי' רצון לפני רצון זה (ונק' רצון הנעלם או כח הרצון), והוא שאינו נמשך נפשו עדיין לאותו הדבר בבחי' הטי' והמשכה ממש להשתוקק אליה, כ\"א שהוחלט והוסכם אצל עצמותו שראוי ונכון להיות רוצה בדבר ההוא שיבוא לידי מעשה, אבל אין כאן עדיין רצון והמשכה ממש שמשתוקק בזה רק הסכם בלבד שראוי לרצות כו'.",
+      "english": "65. There is a further mode of will before this will, called hidden will or the power of will. The soul is not yet actually inclined and drawn toward the object so as to long for it. Rather, it has been decided and agreed within oneself that it is fitting and right to want that thing and bring it into action. There is not yet actual desire and attraction toward it, only an agreement that it is fitting to want it."
+    },
+    {
+      "id": "p02",
+      "hebrew": "והסכם והחלט זה הוא לאחר שנתעורר בהדבר, ואין זה ענין רצון המוחלט המבו' במ\"א שהוא בלי התעוררות כלל, והוא מה שיש בעצם הנפש רצונות מוחלטי' מצד העצם שלא נתעורר בהם ויכול להיות שלא יתעורר בהם לעולם, והן מוחלטים בהעצם מצד העצם כו' וכמ\"ש במ\"א. אבל הרצון המוחלט המבו' כאן הוא שבא לאחר שכבר נתעורר בהדבר והי' אצלו שקלא וטריא אם ראוי לרצות א\"ל והוחלט אצלו שראוי לרצות כו', אך הוא בבחי' הסכם והחלט בלבד לא בבחי' רצון ממש כו', ויוכל לימשך כמה שנים עד שיתעורר ברצון ותשוקה ממש כו'. ומ\"מ במשך הזמן יבוא הרצון וגם הפועל מפני שכבר נתעורר בהדבר והוחלט אצלו שראוי לרצון ע\"כ יבוא הרצון כו', רק שיכול להיות נמשך משך זמן כו'. והסכם זה נק' מחשבה ולא רצון ממש, דרצון אותיות צנור וכמו הצנור שהוא המשכה כך הוא ענין הרצון שנמשך נפשו לאיזה דבר, והיינו שזהו בהתפעלו' שנתפעל בנפשו בהדבר ההוא כו', אבל ההסכם אינו רצון בהתפעלות עדיין כ\"א מח' והוא שהוסכם והוחלט במחשבתו להיות רוצה כו', והוא בעומק בנפש שמובדל בערך מהדבר להיות מתפעל מזה כו'. והיינו שהרצון הגלוי הוא במדרי' בנפש שבבחי' קירוב אל הפועל ובבחי' שייכות אליו וע\"כ הוא בבחי' התפעלות כו', אבל ההסכם והרצון הנעלם הוא במדרי' כזו שהוא בבחי' הבדלה עדיין כו'.",
+      "english": "This agreement and decision follow an awakening toward the subject. This is not the settled will explained elsewhere, which involves no awakening at all: essential determinations within the soul that have not been aroused and may never be aroused, determined within the essence on account of the essence itself. The settled will explained here, however, follows an awakening toward the subject and deliberation over whether it is fitting to want it, after which it is decided that it is fitting. Nevertheless, it remains only agreement and decision, not actual will. Several years may pass before actual desire and longing arise. In time the will, and also the deed, will nevertheless come, because the subject has already been aroused and it has been decided that it is fitting to desire it. Only a period of time may intervene. This agreement is called thought, rather than actual will. Ratzon, will, has the same letters as tzinor, a conduit. Just as a conduit conveys, will is the soul’s being drawn toward something, its being stirred by that object. Agreement is not yet will in a state of arousal, but thought: it has been agreed and determined in thought that one should want it. This is at a depth of the soul removed from the object, too removed to be stirred by it. Disclosed will belongs to a level of the soul close and related to the deed, and therefore involves arousal. The agreement and hidden will belong to a level still separate from it."
+    },
+    {
+      "id": "p03",
+      "hebrew": "וע\"ד שבמוחין ומדות שעפ\"י טו\"ד שכאשר רואה איזה דבר האהוב ומבין בשכלו שהדבר טוב לו ה\"ה מתפעל באהבה אל הדבר, והנה אנו רואין שלפעמים גם אם מבין שהדבר טוב לו ומ\"מ אינו מתפעל באהבה, והיינו מפני שהוא בבחי' ריחוק והבדלה מהדבר כו' (ושם הוא מצד העדר ההתקשרות כו' וכמ\"ש במ\"א, מ\"מ איך שיהי' ה\"ה בבחי' הבדלה ומשו\"ז אינו מתפעל בהדבר כו'). ועד\"ז הוא ברצון הנעלם שהוא במדרי' גבוה בנפש שהוא בבחי' הבדלה מהפועל, וע\"כ הגם שנתעורר בהדבר והוחלט אצלו אינו מתפעל בזה להיות לו רצון ממש רק שראוי לרצות כו'. ולכן הרצון זה נק' מח' ע\"ד מח' קרה שאינו בהתפעלות כו', וכמו\"כ הרצון הזה הוא רק הסכם והחלט במח' כו'.",
+      "english": "An analogy is intellect and the qualities that follow reason. Seeing something lovable and understanding that it is good normally arouses love for it. Yet sometimes one understands that it is good and still feels no love, because one is distant and separate from it. There this is due to a lack of attachment, as explained elsewhere. However it occurs, one is separate and therefore not stirred by the object. Similarly, hidden will belongs to a higher level of the soul separate from the deed. Even though the subject has been aroused and decided upon, it does not stir one into actual will, only the judgment that it is fitting to want it. This will is therefore called thought, like cool thought without arousal. It is merely an agreement and decision in thought."
+    },
+    {
+      "id": "p04",
+      "hebrew": "ונמצא ההפרש בין הסכם לרצון הוא, שהרצון הוא המשכת הנפש מהיותה עומדת בעצמותה שהיתה מופשטת משום דבר, להיות נמשכת למהות ודבר זולתה כשהוא רוצה בה כו', משא\"כ בההסכם שהנפש מסכמת שראוי לרצות בדבר פלוני עדיין אין מהותה נמשכת לאותו דבר כלל, רק שהוא בבחי' הסכמה בעצמותה להיות מקור ושרש לרצון אח\"כ במשך הזמן כו'. אמנם עכ\"ז ג\"ז הוא בחי' ירידה לגבי עצמות הנפש טרם שנעשה בה הסכם הזה, שהיתה בעצמותה ממש ומופשטת ומושללת משום דבר זולתה ולא הי' אפי' מקור להמשכה והטי' לאיזה דבר זולתה, משא\"כ בחי' ההסכם הוא הורדת המהות להיות מתחבר לזולתה, אלא שאינו כירידת המהות שע\"י הרצון שהוא הטי' והמשכה ממש לאותה הדבר, משא\"כ בההסכם שאינה נמשך עדיין לרצות רק שהוא בחי' הסכם בעצמותה שתימשך אח\"כ לרצות כו', והוא בבחי' ממוצע בין עצם הנפש לרצון הגלוי כו'. דהנה נת\"ל פמ\"ט דהרצון אינו כח בפ\"ע רק שהוא הטיית והמשכת הנפש כו', והרי הנפש עצמה מובדלת ומושללת לגמרי מכל דבר, ובכדי שיהי' רצון הגלוי בבחי' המשכה לאיזה דבר זהו ע\"י אמצעות ההסכם הנ\"ל שהוא בעצמותו עדיין רק בבחי' הורדת המהות לבד ה\"ז בבחי' ממוצע להיות הרצון הגלוי כו'.",
+      "english": "The distinction is thus that will draws the soul from its standing within itself, abstracted from any object, into attraction toward another thing that it wants. When the soul agrees that it is fitting to want a particular thing, however, its substance has not yet been drawn toward that thing. There is only an agreement within itself that will be the source and root of will later in time. Nevertheless, this too is a descent relative to the soul’s essence before the agreement. Previously it was entirely within itself, abstracted and removed from anything other than itself, not even a source for an inclination or extension toward another thing. Agreement lowers its substance toward connection with another thing, but not as will does, through an actual inclination and attraction toward that thing. In agreement it is not yet drawn into wanting. There is only an agreement within itself that it will later be drawn into wanting. It is an intermediary between the soul’s essence and disclosed will. As explained above in chapter49, will is not an independent faculty but the soul’s inclination and extension. Since the soul itself is entirely separate and removed from every object, disclosed will extending toward an object requires the mediation of this agreement. It remains within oneself but involves a lowering of the substance, and so mediates the emergence of disclosed will."
+    }
+  ],
+  "editorialNotes": [],
+  "limitations": [
+    "The source explicitly distinguishes this deliberated agreement from essential determinations that involve no awakening at all. They must not be collapsed.",
+    "The temporal delay belongs to the human analogy. It does not establish successive changes in Divine essence."
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "walters-deuteronomy-28-47",
+  "aliases": [],
+  "title": "Joy in abundance and its stated consequence",
+  "author": "classical",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "דברים",
+  "workEnglish": "Hebrew Bible",
+  "locatorHebrew": "Deuteronomy 28:47–48",
+  "locatorEnglish": "Deuteronomy 28:47–48",
+  "url": "https://www.sefaria.org/Deuteronomy_28:47",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The complete cause-and-consequence unit of Deuteronomy 28:47–48: failure to serve with joy amid abundance and the ensuing lack and servitude. It is part of the longer covenant admonition.",
+  "relation": "Earlier prerelease commentary context: supplies the biblical wording cited or invoked in the earlier prerelease Walters commentary.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "תַּ֗חַת אֲשֶׁ֤ר לֹא־עָבַ֙דְתָּ֙ אֶת־יְהֹוָ֣ה אֱלֹהֶ֔יךָ בְּשִׂמְחָ֖ה וּבְט֣וּב לֵבָ֑ב מֵרֹ֖ב כֹּֽל׃",
+      "english": "Because you did not serve Havayah your God with joy and gladness of heart amid an abundance of everything."
+    },
+    {
+      "id": "p02",
+      "hebrew": "וְעָבַדְתָּ֣ אֶת־אֹיְבֶ֗יךָ אֲשֶׁ֨ר יְשַׁלְּחֶ֤נּוּ יְהֹוָה֙ בָּ֔ךְ בְּרָעָ֧ב וּבְצָמָ֛א וּבְעֵירֹ֖ם וּבְחֹ֣סֶר כֹּ֑ל וְנָתַ֞ן עֹ֤ל בַּרְזֶל֙ עַל־צַוָּארֶ֔ךָ עַ֥ד הִשְׁמִיד֖וֹ אֹתָֽךְ׃",
+      "english": "You will serve your enemies, whom Havayah sends against you, in hunger, thirst, nakedness and lack of everything. He will place an iron yoke upon your neck until He has destroyed you."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "The earlier prerelease commentary labels the reference Exodus 28:47. The quoted joy clause identifies Deuteronomy 28:47; the original locator remains visible in its own record.",
+    "The full cause-and-consequence wording is retained. The earlier prerelease commentary’s reading of “abundance of everything” as spiritual comparison is an interpretive application, not a replacement for the verse’s covenant setting."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

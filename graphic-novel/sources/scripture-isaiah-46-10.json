@@ -1,0 +1,28 @@
+{
+  "id": "scripture-isaiah-46-10",
+  "aliases": [
+    "ch11-reference-declares"
+  ],
+  "title": "Isaiah 46:10",
+  "author": "scripture",
+  "authorName": "Tanakh · Hebrew Bible",
+  "workHebrew": "ישעיהו",
+  "workEnglish": "Isaiah",
+  "locatorHebrew": "ישעיהו מ״ו:י׳",
+  "locatorEnglish": "Isaiah 46:10",
+  "url": "https://www.sefaria.org/Isaiah.46.10",
+  "status": "Biblical source; the later Chassidic interpretation retains its separate authorship.",
+  "scope": "Complete cited verse, with its clauses preserved. The verse is the source of the cited expression; the accompanying lesson explains the specific later use.",
+  "relation": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "מַגִּ֤יד מֵֽרֵאשִׁית֙ אַחֲרִ֔ית וּמִקֶּ֖דֶם אֲשֶׁ֣ר לֹא־נַֽעֲשׂ֑וּ אֹמֵר֙ עֲצָתִ֣י תָק֔וּם וְכׇל־חֶפְצִ֖י אֶעֱשֶֽׂה׃",
+      "english": "I declare the end from the beginning, and from ancient times what has not yet been done. I say: My counsel will stand, and I will accomplish all My desire."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew witness: Miqra according to the Masorah (MAM), accessed through Sefaria. The digital Hebrew edition is identified by Sefaria as CC BY-SA. The English here is newly translated for this study."
+  ],
+  "limitations": []
+}

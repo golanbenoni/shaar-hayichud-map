@@ -1,0 +1,28 @@
+{
+  "id": "scripture-jeremiah-23-24",
+  "aliases": [
+    "ch09-reference-fills"
+  ],
+  "title": "Jeremiah 23:24",
+  "author": "scripture",
+  "authorName": "Tanakh · Hebrew Bible",
+  "workHebrew": "ירמיהו",
+  "workEnglish": "Jeremiah",
+  "locatorHebrew": "ירמיהו כ״ג:כ״ד",
+  "locatorEnglish": "Jeremiah 23:24",
+  "url": "https://www.sefaria.org/Jeremiah.23.24",
+  "status": "Biblical source; the later Chassidic interpretation retains its separate authorship.",
+  "scope": "Complete cited verse, with its clauses preserved. The verse is the source of the cited expression; the accompanying lesson explains the specific later use.",
+  "relation": "The complete Hebrew verse or verse range was read. The book quotes or abbreviates this wording; the source identification is confirmed. Its metaphysical application remains the book’s interpretation.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "אִם־יִסָּתֵ֨ר אִ֧ישׁ בַּמִּסְתָּרִ֛ים וַאֲנִ֥י לֹֽא־אֶרְאֶ֖נּוּ נְאֻם־יְהֹוָ֑ה הֲל֨וֹא אֶת־הַשָּׁמַ֧יִם וְאֶת־הָאָ֛רֶץ אֲנִ֥י מָלֵ֖א נְאֻם־יְהֹוָֽה׃",
+      "english": "Can a person hide in secret places so that I do not see him? says the Lord. Do I not fill the heavens and the earth? says the Lord."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew witness: Miqra according to the Masorah (MAM), accessed through Sefaria. The digital Hebrew edition is identified by Sefaria as CC BY-SA. The English here is newly translated for this study."
+  ],
+  "limitations": []
+}

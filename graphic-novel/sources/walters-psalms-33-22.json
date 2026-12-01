@@ -1,0 +1,30 @@
+{
+  "id": "walters-psalms-33-22",
+  "aliases": [],
+  "title": "Psalms 33:22",
+  "author": "classical",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "תהילים",
+  "workEnglish": "Hebrew Bible",
+  "locatorHebrew": "Psalms 33:22",
+  "locatorEnglish": "Psalms 33:22",
+  "url": "https://www.sefaria.org/Psalms_33:22",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The complete cited verse Psalms 33:22.",
+  "relation": "Earlier prerelease commentary context: supplies the actual biblical wording invoked by the earlier prerelease commentary.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "יְהִי־חַסְדְּךָ֣ יְהֹוָ֣ה עָלֵ֑ינוּ כַּ֝אֲשֶׁ֗ר יִחַ֥לְנוּ לָֽךְ׃ {פ}",
+      "english": "Let Your kindness, Havayah, be upon us, as we have hoped for You."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "The complete cited verse is supplied. The earlier prerelease commentary’s Chassidic application remains distinguished from the biblical wording."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

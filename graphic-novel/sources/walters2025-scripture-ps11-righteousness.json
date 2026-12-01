@@ -1,0 +1,62 @@
+{
+  "id": "walters2025-scripture-ps11-righteousness",
+  "aliases": [],
+  "title": "Refuge, divine scrutiny and love of righteousness",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "תהילים",
+  "workEnglish": "Psalms",
+  "locatorHebrew": "תהילים י״א",
+  "locatorEnglish": "Psalms 11",
+  "url": "https://www.sefaria.org/Psalms.11?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Psalm 11 in full, including its superscription, threat, question about foundations and concluding account of divine righteousness.",
+  "relation": "Manuscript paragraph 1510 quotes the righteous one who loves righteous deeds while linking tzaddik with bestowal. Verse 7 concludes a complete psalm of refuge and divine scrutiny.",
+  "paragraphs": [
+    {
+      "id": "v01",
+      "hebrew": "לַמְנַצֵּ֗חַ לְדָ֫וִ֥ד בַּֽיהֹוָ֨ה ׀ חָסִ֗יתִי אֵ֭יךְ תֹּאמְר֣וּ לְנַפְשִׁ֑י (נודו) [נ֝֗וּדִי] הַרְכֶ֥ם צִפּֽוֹר׃",
+      "english": "For the leader. Of David. In the LORD I take refuge. How can you say to my soul, “Flee like a bird to your mountain”?"
+    },
+    {
+      "id": "v02",
+      "hebrew": "כִּ֤י הִנֵּ֪ה הָרְשָׁעִ֡ים יִדְרְכ֬וּן קֶ֗שֶׁת כּוֹנְנ֣וּ חִצָּ֣ם עַל־יֶ֑תֶר לִיר֥וֹת בְּמוֹ־אֹ֝֗פֶל לְיִשְׁרֵי־לֵֽב׃",
+      "english": "For the wicked bend the bow; they set their arrow upon the string to shoot in darkness at the upright in heart."
+    },
+    {
+      "id": "v03",
+      "hebrew": "כִּ֣י הַ֭שָּׁתוֹת יֵהָרֵס֑וּן צַ֝דִּ֗יק מַה־פָּעָֽל׃",
+      "english": "When the foundations are destroyed, what has the righteous person accomplished?"
+    },
+    {
+      "id": "v04",
+      "hebrew": "יְהֹוָ֤ה ׀ בְּֽהֵ֘יכַ֤ל קׇדְשׁ֗וֹ יְהֹוָה֮ בַּשָּׁמַ֢יִם כִּ֫סְא֥וֹ עֵינָ֥יו יֶחֱז֑וּ עַפְעַפָּ֥יו יִ֝בְחֲנ֗וּ בְּנֵ֣י אָדָֽם׃",
+      "english": "The LORD is in His holy palace; the LORD’s throne is in heaven. His eyes behold; His eyelids examine humankind."
+    },
+    {
+      "id": "v05",
+      "hebrew": "יְהֹוָה֮ צַדִּ֢יק יִ֫בְחָ֥ן וְ֭רָשָׁע וְאֹהֵ֣ב חָמָ֑ס שָֽׂנְאָ֥ה נַפְשֽׁוֹ׃",
+      "english": "The LORD examines the righteous, but His soul hates the wicked and the lover of violence."
+    },
+    {
+      "id": "v06",
+      "hebrew": "יַמְטֵ֥ר עַל־רְשָׁעִ֗ים פַּ֫חִ֥ים אֵ֣שׁ וְ֭גׇפְרִית וְר֥וּחַ זִלְעָפ֗וֹת מְנָ֣ת כּוֹסָֽם׃",
+      "english": "He rains snares upon the wicked; fire, sulfur and a scorching wind are the portion of their cup."
+    },
+    {
+      "id": "v07",
+      "hebrew": "כִּֽי־צַדִּ֣יק יְ֭הֹוָה צְדָק֣וֹת אָהֵ֑ב יָ֝שָׁ֗ר יֶחֱז֥וּ פָנֵֽימוֹ׃ {פ}",
+      "english": "For the LORD is righteous; He loves righteous deeds. The upright shall behold His face."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced.",
+    "The English reads the upright as those who behold in the last clause. The face image is the psalm’s figurative language; no physical body of God is asserted."
+  ],
+  "limitations": [
+    "The psalm does not explicitly identify the righteous one or righteous deeds with Yesod. The metaphysical correlation belongs to the later exposition."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

@@ -1,0 +1,42 @@
+{
+  "id": "walters2025-zohar216b-wine-two-hearts",
+  "aliases": [],
+  "title": "Wine, two hearts and the thirty-two Elohim names",
+  "author": "zohar",
+  "authorName": "Zohar; speakers named in the selected passage",
+  "workHebrew": "זהר",
+  "workEnglish": "Zohar",
+  "locatorHebrew": "III 216b, full wine/levav numerical explanation",
+  "locatorEnglish": "III 216b, full wine/levav numerical explanation",
+  "url": "https://he.wikisource.org/wiki/זהר_חלק_ג_רטז_ב",
+  "status": "Owning digital text and exact revisions retained; no printed-edition collation claimed.",
+  "scope": "The complete local wine/levav explanation: wine and secrecy, colors, two hearts and thirty-two Elohim names, the sixty-four/seventy-two question and its eighth-unit answer. The host labels the broader block a temporary Raaya Meheimna section. The preceding paragraph concerns renewed generations; the following paragraph starts the next Psalm clause about shining faces and oil.",
+  "relation": "Manuscript paragraphs 1309 and 1883 discuss thirty-two creation formulas. This actual Zohar argument explicitly says thirty-two Elohim names in the work of creation, rather than thirty-two literal and-Elohim-said phrases.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "\"ויין ישמח לבב אנוש\" (תהלים, קד) - דא יינא דאורייתא דכתיב \"לכו לחמו ושתו ביין מסכתי\"; דהכי סליק יין, כחושבן סו\"ד. ומה יי\"ן צריך למהוי סתים וחתים דלא יתנסך לעבודה זרה -- אוף הכי צריך למהוי סתים וחתים סוד דאורייתא, וכל רזין דילה. ולא אשתקיין אלא ליראיו. ולאו למגנא עבדין כמה פקודין ביין, ומברכין ביה לקודשא בריך הוא. ויין אית ליה תרי גוונין - חיור וסומק, דינא ורחמי, והיינו ב' תוספת \"ביין\". כגוונא דשושנה חיורא וסומקא; חוור - מסטרא דימינא, סומק - מסטרא דשמאלא.",
+      "english": "“Wine gladdens the heart of man”—this is the wine of Torah, of which it is written, “Come, eat and drink of the wine I have mixed”; for yayin, wine, equals the numerical value of sod, secret. Just as wine must be closed and sealed so that it is not poured out for foreign worship, so too the secret of Torah and all its mysteries must be closed and sealed. They are given to drink only to those who fear Him. It is not for nothing that many commandments are performed with wine and that the Holy One, blessed be He, is blessed over it. Wine has two colors, white and red: judgment and mercy. These are the additional bet in bayayin, “with wine,” like a rose that is white and red: white is from the right side, red from the left."
+    },
+    {
+      "id": "p02",
+      "hebrew": "ומאי \"לבב אנוש\"? \"לב\" הוה ליה למימר? אלא אית לב מסור ללב. ואינון ל\"ב \"אלהים דעובדא דבראשית\". ב' מן \"בראשית\", ל' מן \"לעיני כל ישראל\" - איהו ל\"ב תניינא. דא ל\"ב ל\"ב - שנים - ס\"ד. חסר תמניא לע\"ב, דאיהו ויכלו.",
+      "english": "What is “the heart,” levav, “of man”? It should have said lev! Rather, one heart is entrusted to another heart. These are the thirty-two Elohim names in the work of creation. The bet from Bereshit and the lamed from “before the eyes of all Israel” are a second lev. These two lev values, thirty-two and thirty-two, make sixty-four. Eight are lacking to reach seventy-two; this is Vayekhullu."
+    },
+    {
+      "id": "p03",
+      "hebrew": "אינון שבעה ימי בראשית. תמינאה מאי היא? הוי ספר בראשית עד \"זה ספר תולדות אדם\". זה ע\"ב בחושבן ביין.",
+      "english": "These are the seven days of creation. What is the eighth? It is the Book of Genesis through “This is the book of the generations of Adam.” This makes seventy-two, the numerical value of bayayin."
+    }
+  ],
+  "editorialNotes": [
+    "Original-language text: Hebrew Wikisource contributors, from the linked owning source and exact retained parse revision; CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). HTML and reference-callout markup removed; display whitespace normalized. New English adaptation: Shaar Hayichud study project, also CC BY-SA 4.0. Source uncertainties and variants retained. No contributor endorsement is implied."
+  ],
+  "limitations": [
+    "The host’s temporary-section label and exact revision identify the digital witness; no critical-edition placement or printed folio collation is claimed.",
+    "The text states a symbolic letter/number interpretation and does not itself count thirty-two literal occurrences of the whole phrase and Elohim said. Both the supplied manuscript and accepted Hebrew base retain their wording unchanged; the separate Genesis concordance supplies literal token counts.",
+    "The source does not itself give the manuscript’s full thirty-two brain chambers or complete Chochmah/Binah/heart physiology account. Its final eighth-unit calculation remains attributed to the source, without an invented harmonization."
+  ],
+  "witnessLabel": "Read the owning original-language witness",
+  "publicationAttribution": "Original-language text: Hebrew Wikisource contributors, from the linked owning source and exact retained parse revision; CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). HTML and reference-callout markup removed; display whitespace normalized. New English adaptation: Shaar Hayichud study project, also CC BY-SA 4.0. Source uncertainties and variants retained. No contributor endorsement is implied."
+}

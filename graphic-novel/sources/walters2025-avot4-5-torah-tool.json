@@ -1,0 +1,34 @@
+{
+  "id": "walters2025-avot4-5-torah-tool",
+  "aliases": [],
+  "title": "Learning to teach and act, and the warning against using Torah as a tool",
+  "author": "classical",
+  "authorName": "Sages of the Mishnah",
+  "workHebrew": "משנה, אבות",
+  "workEnglish": "Mishnah, Avot",
+  "locatorHebrew": "4:5, complete mishnah",
+  "locatorEnglish": "4:5, complete mishnah",
+  "url": "https://www.sefaria.org.il/Pirkei_Avot.4.5",
+  "status": "Digital primary text; printed scan not collated.",
+  "scope": "The entire mishnah, retaining the learning/teaching/action teaching, Rabbi Tzadok’s two warnings, Hillel’s saying and the concluding inference. Other editions may divide these sayings differently; the selected witness numbers the complete unit 4:5.",
+  "relation": "Gives the actual Torah-as-digging-tool maxim invoked in Walters 2025 P203.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "רַבִּי יִשְׁמָעֵאל בְּנוֹ אוֹמֵר, הַלּוֹמֵד תּוֹרָה עַל מְנָת לְלַמֵּד, מַסְפִּיקִין בְּיָדוֹ לִלְמֹד וּלְלַמֵּד. וְהַלּוֹמֵד עַל מְנָת לַעֲשׂוֹת, מַסְפִּיקִין בְּיָדוֹ לִלְמֹד וּלְלַמֵּד לִשְׁמֹר וְלַעֲשׂוֹת. רַבִּי צָדוֹק אוֹמֵר, אַל תַּעֲשֵׂם עֲטָרָה לְהִתְגַּדֵּל בָּהֶם, וְלֹא קַרְדֹּם לַחְפֹּר בָּהֶם. וְכָךְ הָיָה הִלֵּל אוֹמֵר, וּדְאִשְׁתַּמֵּשׁ בְּתָגָא, חָלָף. הָא לָמַדְתָּ, כָּל הַנֶּהֱנֶה מִדִּבְרֵי תוֹרָה, נוֹטֵל חַיָּיו מִן הָעוֹלָם:",
+      "english": "Rabbi Yishmael, his son, says: One who learns Torah in order to teach is given the opportunity to learn and teach. One who learns in order to act is given the opportunity to learn, teach, observe and act. Rabbi Tzadok says: Do not make them a crown with which to magnify yourself, or a tool with which to dig. Hillel likewise used to say: One who makes use of the crown passes away. From this you learn that anyone who derives personal benefit from words of Torah removes his life from the world.",
+      "primaryLocator": "Pirkei_Avot.4.5:1"
+    }
+  ],
+  "editorialNotes": [
+    "The English is newly translated for this project from the preserved primary Hebrew/Aramaic. No modern English translation was copied.",
+    "The supplied manuscript remains unchanged; this separately attributed discussion preserves its own source boundaries.",
+    "Selected original-language digital version: Torat Emet 357, via Sefaria, explicitly labelled Public Domain in the retained metadata. The modern API English is not reused."
+  ],
+  "limitations": [
+    "The general/particular contemplative synthesis and the requirement to direct all technical study toward divine essence are the manuscript’s application, not the literal topic of this mishnah.",
+    "The historical maxim is reproduced in full. This unit does not supply every later legal qualification concerning teachers’ support or remuneration."
+  ],
+  "witnessLabel": "Read the preserved primary Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Selected original-language digital version: Torat Emet 357, via Sefaria, explicitly labelled Public Domain in the retained metadata. The modern API English is not reused."
+}

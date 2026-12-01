@@ -1,0 +1,123 @@
+{
+  "id": "walters-lekhah-dodi-full-hymn",
+  "aliases": [],
+  "title": "Last in deed, first in thought: the complete Lekhah Dodi hymn",
+  "author": "liturgy",
+  "authorName": "Traditional Jewish liturgy; hymn Lekhah Dodi",
+  "workHebrew": "סידור אשכנז, לכה דודי",
+  "workEnglish": "Siddur Ashkenaz, Lekhah Dodi",
+  "locatorHebrew": "קבלת שבת, פיוט לכה דודי בשלמותו: פזמון ותשעה בתים",
+  "locatorEnglish": "Kabbalat Shabbat, entire hymn: opening refrain and all nine stanzas, with repeated refrains",
+  "url": "https://www.sefaria.org/Siddur_Ashkenaz,_Shabbat,_Kabbalat_Shabbat,_Lekha_Dodi",
+  "status": "Complete Hebrew hymn from the named digital Hebrew witness; no printed-page collation claimed",
+  "scope": "The complete hymn in the identified digital Siddur Ashkenaz witness: initial refrain, all nine stanzas, and the refrain repeated after every stanza. No opening or concluding stanza is omitted.",
+  "relation": "Earlier prerelease commentary context: Supplies the actual final-deed/first-thought liturgical formula used and expanded in the earlier prerelease commentary.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "לכה דודי לקראת כלה. פני שבת נקבלה:",
+      "english": "Come, my beloved, to meet the bride; let us welcome the presence of Shabbat."
+    },
+    {
+      "id": "p02",
+      "hebrew": "שמור וזכור בדבור אחד. השמיענו אל המיוחד. יהוה אחד ושמו אחד. לשם ולתפארת ולתהלה:",
+      "english": "“Keep” and “remember” in one utterance, the uniquely One God made us hear. Havayah is One and His name is one, for renown, for splendor and for praise."
+    },
+    {
+      "id": "p03",
+      "hebrew": "לכה דודי לקראת כלה. פני שבת נקבלה:",
+      "english": "Come, my beloved, to meet the bride; let us welcome the presence of Shabbat."
+    },
+    {
+      "id": "p04",
+      "hebrew": "לקראת שבת לכו ונלכה. כי היא מקור הברכה. מראש מקדם נסוכה. סוף מעשה במחשבה תחלה:",
+      "english": "Let us go forth to meet Shabbat, for she is the source of blessing. From the beginning, from ancient time she was appointed: last in deed, first in thought."
+    },
+    {
+      "id": "p05",
+      "hebrew": "לכה דודי לקראת כלה. פני שבת נקבלה:",
+      "english": "Come, my beloved, to meet the bride; let us welcome the presence of Shabbat."
+    },
+    {
+      "id": "p06",
+      "hebrew": "מקדש מלך עיר מלוכה. קומי צאי מתוך ההפכה. רב לך שבת בעמק הבכא. והוא יחמול עליך חמלה:",
+      "english": "Sanctuary of the King, royal city, arise; come out from the upheaval. You have dwelt long enough in the valley of weeping; He will show you compassion."
+    },
+    {
+      "id": "p07",
+      "hebrew": "לכה דודי לקראת כלה. פני שבת נקבלה:",
+      "english": "Come, my beloved, to meet the bride; let us welcome the presence of Shabbat."
+    },
+    {
+      "id": "p08",
+      "hebrew": "התנערי מעפר קומי. לבשי בגדי תפארתך עמי. על יד בן ישי בית הלחמי. קרבה אל נפשי גאלה:",
+      "english": "Shake off the dust; arise. Put on your garments of splendor, my people. Through the son of Jesse, the Bethlehemite, draw near to my soul; redeem it."
+    },
+    {
+      "id": "p09",
+      "hebrew": "לכה דודי לקראת כלה. פני שבת נקבלה:",
+      "english": "Come, my beloved, to meet the bride; let us welcome the presence of Shabbat."
+    },
+    {
+      "id": "p10",
+      "hebrew": "התעוררי. התעוררי. כי בא אורך קומי אורי. עורי עורי שיר דברי. כבוד יהוה עליך נגלה:",
+      "english": "Awaken, awaken, for your light has come; arise and shine. Wake, wake; utter a song. The glory of Havayah has been revealed upon you."
+    },
+    {
+      "id": "p11",
+      "hebrew": "לכה דודי לקראת כלה. פני שבת נקבלה:",
+      "english": "Come, my beloved, to meet the bride; let us welcome the presence of Shabbat."
+    },
+    {
+      "id": "p12",
+      "hebrew": "לא תבושי ולא תכלמי. מה תשתוחחי ומה תהמי. בך יחסו עניי עמי. ונבנתה עיר על תלה:",
+      "english": "Do not be ashamed and do not be humiliated. Why are you bowed down and why do you moan? The poor of my people will take refuge in you, and a city will be rebuilt upon its mound."
+    },
+    {
+      "id": "p13",
+      "hebrew": "לכה דודי לקראת כלה. פני שבת נקבלה:",
+      "english": "Come, my beloved, to meet the bride; let us welcome the presence of Shabbat."
+    },
+    {
+      "id": "p14",
+      "hebrew": "והיו למשסה שסיך. ורחקו כל מבלעיך. ישיש עליך אלהיך. כמשוש חתן על כלה:",
+      "english": "Those who plundered you will become plunder, and all who devoured you will be far away. Your God will rejoice over you as a bridegroom rejoices over a bride."
+    },
+    {
+      "id": "p15",
+      "hebrew": "לכה דודי לקראת כלה. פני שבת נקבלה:",
+      "english": "Come, my beloved, to meet the bride; let us welcome the presence of Shabbat."
+    },
+    {
+      "id": "p16",
+      "hebrew": "ימין ושמאל תפרוצי. ואת יהוה תעריצי. על יד איש בן פרצי. ונשמחה ונגילה:",
+      "english": "You will spread out to the right and to the left, and revere Havayah. Through the man descended from Peretz, let us rejoice and be glad."
+    },
+    {
+      "id": "p17",
+      "hebrew": "לכה דודי לקראת כלה. פני שבת נקבלה:",
+      "english": "Come, my beloved, to meet the bride; let us welcome the presence of Shabbat."
+    },
+    {
+      "id": "p18",
+      "hebrew": "בואי בשלום עטרת בעלה. גם בשמחה ובצהלה. תוך אמוני עם סגלה. באי כלה באי כלה באי כלה שבת מלכתא:",
+      "english": "Come in peace, crown of her husband, with joy and exultation, among the faithful of a treasured people. Come, bride; come, bride; come, bride, Shabbat the queen."
+    },
+    {
+      "id": "p19",
+      "hebrew": "לכה דודי לקראת כלה. פני שבת נקבלה:",
+      "english": "Come, my beloved, to meet the bride; let us welcome the presence of Shabbat."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the saved Hebrew primary witness, not the manuscript’s English or a modern published English translation.",
+    "Hebrew from The Metsudah siddur, 1981, via Sefaria (CC-BY; license version unstated in the retained response), newly unpointed; English newly authored. Version source: https://www.nli.org.il/he/books/NNL_ALEPH002211687."
+  ],
+  "limitations": [
+    "The earlier prerelease commentary does not identify a prayer rite or print edition. The exact formula occurs in stanza two; this is an explicitly identified Ashkenaz witness rather than an inferred manuscript edition.",
+    "The hymn’s Shabbat, Jerusalem and redemption argument is retained. Its wording does not itself mention the end of the seventh millennium, Adam Kadmon, or the earlier prerelease commentary’s technical first-thought interpretation.",
+    "Only the Hebrew hymn is taken from the named CC-BY digital version. Vowel points and cantillation are omitted consistently, and HTML small-type tags are removed; all nineteen segments, including repeated refrains, are retained. The English is newly authored from the Hebrew, not copied from Metsudah’s English translation."
+  ],
+  "witnessLabel": "Inspect the identified primary witness",
+  "publicationAttribution": "Hebrew/Aramaic: The Metsudah siddur, 1981, via Sefaria; CC-BY (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution terms."
+}

@@ -1,0 +1,57 @@
+{
+  "id": "walters2025-genesis47-jacob-seventeen-years",
+  "aliases": [],
+  "title": "Jacob’s seventeen years in Egypt and his burial request",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "מקרא",
+  "workEnglish": "Hebrew Bible",
+  "locatorHebrew": "בראשית מ״ז:כ״ז-ל״א",
+  "locatorEnglish": "Genesis 47:27-31",
+  "url": "https://www.sefaria.org.il/Genesis.47.27-31",
+  "status": "Digital Hebrew witness identified; no printed-edition collation claimed.",
+  "scope": "The complete settlement-and-burial-request narrative, Genesis 47:27–31: settlement, Jacob’s seventeen years and total lifespan, his full request, Joseph’s reply, oath and concluding bow. The preceding statute concerns Egyptian land; the next chapter begins a subsequent illness visit.",
+  "relation": "Manuscript paragraph 1513 attributes seventeen years with Joseph in Egypt to Jacob. This unit explicitly says Jacob lived seventeen years in Egypt, unlike Genesis 37:2, which says Joseph was seventeen.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "וַיֵּ֧שֶׁב יִשְׂרָאֵ֛ל בְּאֶ֥רֶץ מִצְרַ֖יִם בְּאֶ֣רֶץ גֹּ֑שֶׁן וַיֵּאָחֲז֣וּ בָ֔הּ וַיִּפְר֥וּ וַיִּרְבּ֖וּ מְאֹֽד׃",
+      "english": "Israel settled in the land of Egypt, in the land of Goshen. They gained holdings there, were fruitful and multiplied greatly.",
+      "primaryLocator": "Genesis 47:27-31, selected verse 1"
+    },
+    {
+      "id": "p02",
+      "hebrew": "וַיְחִ֤י יַעֲקֹב֙ בְּאֶ֣רֶץ מִצְרַ֔יִם שְׁבַ֥ע עֶשְׂרֵ֖ה שָׁנָ֑ה וַיְהִ֤י יְמֵֽי־יַעֲקֹב֙ שְׁנֵ֣י חַיָּ֔יו שֶׁ֣בַע שָׁנִ֔ים וְאַרְבָּעִ֥ים וּמְאַ֖ת שָׁנָֽה׃",
+      "english": "Jacob lived in the land of Egypt for seventeen years. The days of Jacob, the years of his life, were one hundred and forty-seven years.",
+      "primaryLocator": "Genesis 47:27-31, selected verse 2"
+    },
+    {
+      "id": "p03",
+      "hebrew": "וַיִּקְרְב֣וּ יְמֵֽי־יִשְׂרָאֵל֮ לָמוּת֒ וַיִּקְרָ֣א ׀ לִבְנ֣וֹ לְיוֹסֵ֗ף וַיֹּ֤אמֶר לוֹ֙ אִם־נָ֨א מָצָ֤אתִי חֵן֙ בְּעֵינֶ֔יךָ שִֽׂים־נָ֥א יָדְךָ֖ תַּ֣חַת יְרֵכִ֑י וְעָשִׂ֤יתָ עִמָּדִי֙ חֶ֣סֶד וֶאֱמֶ֔ת אַל־נָ֥א תִקְבְּרֵ֖נִי בְּמִצְרָֽיִם׃",
+      "english": "Israel’s days drew near to death. He called his son Joseph and said to him: If I have found favor in your eyes, please place your hand beneath my thigh and deal with me with kindness and truth. Please do not bury me in Egypt.",
+      "primaryLocator": "Genesis 47:27-31, selected verse 3"
+    },
+    {
+      "id": "p04",
+      "hebrew": "וְשָֽׁכַבְתִּי֙ עִם־אֲבֹתַ֔י וּנְשָׂאתַ֙נִי֙ מִמִּצְרַ֔יִם וּקְבַרְתַּ֖נִי בִּקְבֻרָתָ֑ם וַיֹּאמַ֕ר אָנֹכִ֖י אֶֽעֱשֶׂ֥ה כִדְבָרֶֽךָ׃",
+      "english": "When I lie with my fathers, carry me out of Egypt and bury me in their burial place. He said: I will do as you say.",
+      "primaryLocator": "Genesis 47:27-31, selected verse 4"
+    },
+    {
+      "id": "p05",
+      "hebrew": "וַיֹּ֗אמֶר הִשָּֽׁבְעָה֙ לִ֔י וַיִּשָּׁבַ֖ע ל֑וֹ וַיִּשְׁתַּ֥חוּ יִשְׂרָאֵ֖ל עַל־רֹ֥אשׁ הַמִּטָּֽה׃ {פ}",
+      "english": "He said: Swear to me. So he swore to him, and Israel bowed at the head of the bed.",
+      "primaryLocator": "Genesis 47:27-31, selected verse 5"
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew: Miqra according to the Masorah (MAM) contributors, via Sefaria; selected Hebrew version explicitly labelled CC-BY-SA, with no license version stated in the retained API metadata. Source: https://he.wikisource.org/wiki/משתמש:Dovi/מקרא_על_פי_המסורה . HTML markup and display spacing removed; vowels, cantillation, reading brackets and section markers retained. New English adaptation: Shaar Hayichud study project, shared under the same attribution and share-alike terms. No modern supplied English translation copied; no contributor endorsement implied.",
+    "Hebrew {פ} is a source section marker; square brackets retain the selected witness’s reading annotation. They are not invented source words."
+  ],
+  "limitations": [
+    "The text names Joseph as the son addressed in the burial request. Verse 28 itself says in Egypt, not literally with Joseph or in Joseph’s house. The manuscript’s further Yesod/bond interpretation is its exposition.",
+    "The earlier Genesis 37:2 Joseph-age verse and this Jacob-duration verse must not be interchanged."
+  ],
+  "witnessLabel": "Read the actual selected Hebrew Bible witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah (MAM) contributors, via Sefaria; selected Hebrew version explicitly labelled CC-BY-SA, with no license version stated in the retained API metadata. Source: https://he.wikisource.org/wiki/משתמש:Dovi/מקרא_על_פי_המסורה . HTML markup and display spacing removed; vowels, cantillation, reading brackets and section markers retained. New English adaptation: Shaar Hayichud study project, shared under the same attribution and share-alike terms. No modern supplied English translation copied; no contributor endorsement implied."
+}

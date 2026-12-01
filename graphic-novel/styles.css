@@ -256,6 +256,67 @@ dialog::backdrop { background: #1c2724a3; backdrop-filter: blur(3px); }
 .source-discussion-nav > div { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 8px; }
 .source-tab { border: 1px solid var(--line); background: transparent; font-size: 11px; padding: 8px 11px; text-align: left; }
 .source-tab.active { border-color: #a6af97; background: #e7ebdf; color: var(--olive-dark); }
+.volume-commentary { margin-top: 40px; padding-top: 28px; border-top: 1px solid var(--line); }
+.volume-commentary > p { max-width: 65ch; font-size: 14px; line-height: 1.9; }
+.commentary-contents { display: flex; flex-wrap: wrap; gap: 12px 25px; padding: 0; list-style: none; font-size: 13px; }
+.page-commentary { margin: 26px 0; }
+.page-commentary h2 { font: 19px/1.5 var(--serif); margin-bottom: 12px; }
+.page-commentary > p { font-size: 12px; line-height: 1.8; color: var(--muted); }
+.commentary-introduction { max-width: 74ch; font: 15px/1.9 var(--serif); }
+.commentary-scene-note { padding-bottom: 16px; }
+.commentary-scene-note > .inline-button { display: block; text-align: left; margin: 10px 0; }
+.commentary-binding-notes { font-size: 13px; line-height: 1.85; }
+.commentary-binding-notes summary { cursor: pointer; margin-bottom: 10px; }
+.native-manuscript { max-width: 76ch; margin: 35px auto; }
+.native-manuscript[data-reading-mode='passages'] > .manuscript-paragraph:not(.is-cited) { display: none; }
+.manuscript-blank { display: none !important; }
+.manuscript-paragraph { position: relative; margin: 0 0 29px; scroll-margin-top: 85px; }
+.manuscript-paragraph.is-cited { border-left: 2px solid #9ba98a; padding-left: 17px; }
+.manuscript-paragraph-locator, .manuscript-role { font: 11px/1.75 var(--sans); color: var(--muted); margin: 0 0 8px; }
+.manuscript-original, .manuscript-note-text p { font: 17px/1.95 'GN Serif', Georgia, serif; white-space: pre-wrap; overflow-wrap: anywhere; margin: 0 0 16px; }
+.manuscript-original[lang='he'] { font-family: 'GN Hebrew', serif; font-size: 23px; }
+.manuscript-paragraph h4.manuscript-original { font-size: 22px; line-height: 1.6; }
+.manuscript-focus { background: #e8eddd; color: inherit; }
+.manuscript-focus-destination { scroll-margin-top: 95px; }
+.manuscript-focus-destination:focus { outline: none; }
+.manuscript-focus-return { display: block; margin: 10px 0 12px; font: 11px/1.8 var(--sans); }
+.manuscript-note-marker { border: 0; background: none; color: var(--rust); padding: 0 2px; font-family: var(--sans); cursor: pointer; }
+.manuscript-passage-tools, .commentary-source-links { display: flex; flex-wrap: wrap; gap: 7px 18px; font-size: 12px; line-height: 1.8; margin: 10px 0 18px; }
+.commentary-note, .commentary-comparison, .commentary-citation, .commentary-primary-anchors, .commentary-annotation, .commentary-supporting-source, .commentary-related-context, .commentary-manuscript-context { border-top: 1px solid var(--line); padding: 17px 0; margin: 0; scroll-margin-top: 85px; overflow-wrap: anywhere; }
+.commentary-note > summary, .commentary-comparison > summary, .commentary-citation > summary, .commentary-primary-anchors > summary, .commentary-annotation > summary, .commentary-supporting-source > summary, .commentary-related-context > summary, .commentary-manuscript-context > summary { cursor: pointer; font: 15px/1.7 var(--serif); color: var(--olive-dark); }
+.commentary-comparison.is-relevant > summary, .commentary-citation.is-relevant > summary { font-weight: 600; }
+#source-content[data-commentary-reading-mode='passages'] .commentary-apparatus:not(.has-scene-content),
+#source-content[data-commentary-reading-mode='passages'] .commentary-comparisons:not(.has-scene-content),
+#source-content[data-commentary-reading-mode='passages'] .commentary-citations:not(.has-scene-content),
+#source-content[data-commentary-reading-mode='passages'] .commentary-annotations:not(.has-scene-content),
+#source-content[data-commentary-reading-mode='passages'] .commentary-primary-anchors:not(.has-scene-content),
+#source-content[data-commentary-reading-mode='passages'] .commentary-supporting-sources:not(.has-scene-content),
+#source-content[data-commentary-reading-mode='passages'] .commentary-scoped-navigation:not(.has-scene-content),
+#source-content[data-commentary-reading-mode='passages'] .commentary-related-context:not(.is-relevant),
+#source-content[data-commentary-reading-mode='passages'] .related-manuscript-passage:not(.is-relevant),
+#source-content[data-commentary-reading-mode='passages'] .commentary-note:not(.is-relevant),
+#source-content[data-commentary-reading-mode='passages'] .commentary-comparison:not(.is-relevant),
+#source-content[data-commentary-reading-mode='passages'] .commentary-citation:not(.is-relevant),
+#source-content[data-commentary-reading-mode='passages'] .commentary-annotation:not(.is-relevant),
+#source-content[data-commentary-reading-mode='passages'] .commentary-supporting-source:not(.is-relevant),
+#source-content[data-commentary-reading-mode='passages'] .commentary-primary-anchors .bilingual-row:not(.is-cited) { display: none; }
+.commentary-citation-title { display: inline; }
+.commentary-citation-status { display: block; margin: 6px 0 0 17px; font: 11px/1.7 var(--sans); color: var(--muted); font-weight: 400; }
+
+.commentary-comparison > p, .commentary-citation > p, .commentary-annotation > p, .commentary-source-body > p, .commentary-external-source p, .commentary-related-context > p, .commentary-primary-anchors > p { margin-top: 17px; font-size: 14px; line-height: 1.95; white-space: pre-wrap; }
+.commentary-editorial-text, .manuscript-original-citation { white-space: pre-wrap; font-size: 14px; line-height: 1.95; overflow-wrap: anywhere; }
+.commentary-original-citation { margin-left: 0; }
+.commentary-source-status { border-left: 3px solid #879771; background: #eef0e7; padding: 15px 20px; margin: 20px 0; }
+.commentary-source-status h4 { font: 600 14px/1.6 var(--sans); margin: 0 0 10px; }
+.commentary-source-status p { font-size: 14px; line-height: 1.9; }
+.commentary-apparatus, .commentary-comparisons, .commentary-citations, .commentary-annotations, .commentary-supporting-sources { margin: 32px 0; }
+.commentary-primary-anchors .bilingual-row { align-items: start; }
+.primary-anchor-locator { grid-column: 1 / -1; font: 11px/1.8 var(--sans); color: var(--muted); }
+.commentary-primary-anchors .commentary-source-links { grid-column: 1 / -1; }
+.commentary-source-body { padding-top: 22px; }
+.commentary-source-body .source-footer { margin-top: 25px; }
+.commentary-source-body .source-locators { display: block; }
+.commentary-annotation[open], .commentary-note[open], .commentary-citation[open], .commentary-comparison[open] { padding-bottom: 25px; }
 .chapters-dialog { width: min(780px, calc(100% - 48px)); max-width: none; max-height: calc(100dvh - 65px); }
 .chapters-dialog .dialog-bar { padding: 14px 25px; }
 .chapters-dialog h2 { font-size: 18px; margin: 0; }

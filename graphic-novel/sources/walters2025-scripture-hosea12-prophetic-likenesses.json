@@ -1,0 +1,56 @@
+{
+  "id": "walters2025-scripture-hosea12-prophetic-likenesses",
+  "aliases": [],
+  "title": "Through the prophets I use likenesses",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "הושע",
+  "workEnglish": "Hosea",
+  "locatorHebrew": "הושע י״ב:י׳-ט״ו",
+  "locatorEnglish": "Hosea 12:10-15",
+  "url": "https://www.sefaria.org/Hosea.12.10-15?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Hosea 12:10–15 in Hebrew chapter numbering, the closing oracle linking Egypt, prophetic visions, Jacob, Moses and Ephraim’s guilt.",
+  "relation": "Manuscript paragraph 1740 cites prophetic likeness or imagination. This oracle states God’s use of visions and likenesses while placing prophecy within Israel’s history and accountability.",
+  "paragraphs": [
+    {
+      "id": "v10",
+      "hebrew": "וְאָנֹכִ֛י יְהֹוָ֥ה אֱלֹהֶ֖יךָ מֵאֶ֣רֶץ מִצְרָ֑יִם עֹ֛ד אוֹשִֽׁיבְךָ֥ בׇאֳהָלִ֖ים כִּימֵ֥י מוֹעֵֽד׃",
+      "english": "I am the LORD your God from the land of Egypt; I shall again make you dwell in tents, as in the days of festival."
+    },
+    {
+      "id": "v11",
+      "hebrew": "וְדִבַּ֙רְתִּי֙ עַל־הַנְּבִיאִ֔ים וְאָנֹכִ֖י חָז֣וֹן הִרְבֵּ֑יתִי וּבְיַ֥ד הַנְּבִיאִ֖ים אֲדַמֶּֽה׃",
+      "english": "I spoke through the prophets, and I multiplied visions; through the prophets I use likenesses."
+    },
+    {
+      "id": "v12",
+      "hebrew": "אִם־גִּלְעָ֥ד אָ֙וֶן֙ אַךְ־שָׁ֣וְא הָי֔וּ בַּגִּלְגָּ֖ל שְׁוָרִ֣ים זִבֵּ֑חוּ גַּ֤ם מִזְבְּחוֹתָם֙ כְּגַלִּ֔ים עַ֖ל תַּלְמֵ֥י שָׂדָֽי׃",
+      "english": "If Gilead is iniquity, surely they have become emptiness. At Gilgal they sacrificed bulls; their altars too shall be like heaps upon the furrows of a field."
+    },
+    {
+      "id": "v13",
+      "hebrew": "וַיִּבְרַ֥ח יַעֲקֹ֖ב שְׂדֵ֣ה אֲרָ֑ם וַיַּעֲבֹ֤ד יִשְׂרָאֵל֙ בְּאִשָּׁ֔ה וּבְאִשָּׁ֖ה שָׁמָֽר׃",
+      "english": "Jacob fled to the countryside of Aram; Israel served for a wife, and for a wife he tended flocks."
+    },
+    {
+      "id": "v14",
+      "hebrew": "וּבְנָבִ֕יא הֶעֱלָ֧ה יְהֹוָ֛ה אֶת־יִשְׂרָאֵ֖ל מִמִּצְרָ֑יִם וּבְנָבִ֖יא נִשְׁמָֽר׃",
+      "english": "Through a prophet the LORD brought Israel up from Egypt, and through a prophet it was guarded."
+    },
+    {
+      "id": "v15",
+      "hebrew": "הִכְעִ֥יס אֶפְרַ֖יִם תַּמְרוּרִ֑ים וְדָמָיו֙ עָלָ֣יו יִטּ֔וֹשׁ וְחֶ֨רְפָּת֔וֹ יָשִׁ֥יב ל֖וֹ אֲדֹנָֽיו׃",
+      "english": "Ephraim provoked bitter anger; his Lord shall leave his bloodguilt upon him and repay him for his disgrace."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced."
+  ],
+  "limitations": [
+    "The Hebrew adammeh can be rendered I use likenesses. This clause alone does not say every prophet receives prophecy asleep or define a modern psychological faculty. Those claims require separately identified sources."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

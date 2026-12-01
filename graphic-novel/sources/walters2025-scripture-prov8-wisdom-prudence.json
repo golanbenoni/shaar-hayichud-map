@@ -1,0 +1,77 @@
+{
+  "id": "walters2025-scripture-prov8-wisdom-prudence",
+  "aliases": [],
+  "title": "I, Wisdom, dwell with prudence",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "משלי",
+  "workEnglish": "Proverbs",
+  "locatorHebrew": "משלי ח׳:י״ב-כ״א",
+  "locatorEnglish": "Proverbs 8:12-21",
+  "url": "https://www.sefaria.org/Proverbs.8.12-21?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Proverbs 8:12–21, Wisdom’s complete self-description and promise before the new primordial-creation speech at verse 22.",
+  "relation": "Manuscript paragraph 2088 invokes Wisdom dwelling beside cunning in its account of holy and opposing faculties. The actual speech personifies Wisdom and explicitly rejects evil.",
+  "paragraphs": [
+    {
+      "id": "v12",
+      "hebrew": "אֲֽנִי־חׇ֭כְמָה שָׁכַ֣נְתִּי עׇרְמָ֑ה וְדַ֖עַת מְזִמּ֣וֹת אֶמְצָֽא׃",
+      "english": "I, Wisdom, dwell with prudence, and I find knowledge of designs."
+    },
+    {
+      "id": "v13",
+      "hebrew": "יִ֥רְאַ֣ת יְהֹוָה֮ שְֽׂנֹ֫את־רָ֥ע גֵּ֘אָ֤ה וְגָא֨וֹן ׀ וְדֶ֣רֶךְ רָ֭ע וּפִ֨י תַהְפֻּכ֬וֹת שָׂנֵֽאתִי׃",
+      "english": "Fear of the LORD is hatred of evil; pride, arrogance, an evil way and a perverse mouth I hate."
+    },
+    {
+      "id": "v14",
+      "hebrew": "לִֽי־עֵ֭צָה וְתוּשִׁיָּ֑ה אֲנִ֥י בִ֝ינָ֗ה לִ֣י גְבוּרָֽה׃",
+      "english": "Mine are counsel and sound wisdom; I am understanding; mine is strength."
+    },
+    {
+      "id": "v15",
+      "hebrew": "בִּ֭י מְלָכִ֣ים יִמְלֹ֑כוּ וְ֝רֹזְנִ֗ים יְחֹ֣קְקוּ צֶֽדֶק׃",
+      "english": "Through me kings reign and rulers decree justice."
+    },
+    {
+      "id": "v16",
+      "hebrew": "בִּ֭י שָׂרִ֣ים יָשֹׂ֑רוּ וּ֝נְדִיבִ֗ים כׇּל־שֹׁ֥פְטֵי צֶֽדֶק׃",
+      "english": "Through me princes govern, and nobles—all who judge righteously."
+    },
+    {
+      "id": "v17",
+      "hebrew": "אֲ֭נִי (אהביה) [אֹהֲבַ֣י] אֵהָ֑ב וּ֝מְשַׁחֲרַ֗י יִמְצָאֻֽנְנִי׃",
+      "english": "I love those who love me, and those who seek me earnestly shall find me."
+    },
+    {
+      "id": "v18",
+      "hebrew": "עֹֽשֶׁר־וְכָב֥וֹד אִתִּ֑י ה֥וֹן עָ֝תֵ֗ק וּצְדָקָֽה׃",
+      "english": "Wealth and honor are with me, enduring riches and righteousness."
+    },
+    {
+      "id": "v19",
+      "hebrew": "ט֣וֹב פִּ֭רְיִי מֵחָר֣וּץ וּמִפָּ֑ז וּ֝תְבוּאָתִ֗י מִכֶּ֥סֶף נִבְחָֽר׃",
+      "english": "My fruit is better than gold and fine gold, and my yield than choice silver."
+    },
+    {
+      "id": "v20",
+      "hebrew": "בְּאֹֽרַח־צְדָקָ֥ה אֲהַלֵּ֑ךְ בְּ֝ת֗וֹךְ נְתִיב֥וֹת מִשְׁפָּֽט׃",
+      "english": "I walk in the path of righteousness, amid the ways of justice,"
+    },
+    {
+      "id": "v21",
+      "hebrew": "לְהַנְחִ֖יל אֹהֲבַ֥י ׀ יֵ֑שׁ וְאֹצְרֹ֖תֵיהֶ֣ם אֲמַלֵּֽא׃",
+      "english": "To endow those who love me with substance and fill their storehouses."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced.",
+    "Ormah may mean prudence, shrewdness or cunning. In this speech its company with Wisdom is not itself a statement that it is evil; the following verse expressly rejects evil."
+  ],
+  "limitations": [
+    "The passage does not itself identify Wisdom’s neighbor as an independent impure power. That is the manuscript’s contrastive mystical reading and must not be substituted for the source’s ethical setting."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

@@ -1,0 +1,46 @@
+{
+  "id": "walters2025-berakhot58a-earthly-heavenly-kingship",
+  "aliases": [],
+  "title": "Rav Sheshet and the quiet arrival of the king",
+  "author": "classical",
+  "authorName": "Sages of the Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, ברכות",
+  "workEnglish": "Babylonian Talmud, Berakhot",
+  "locatorHebrew": "58a:10–12, complete RavSheshet royal-arrival narrative",
+  "locatorEnglish": "58a:10–12, complete Rav Sheshet royal-arrival narrative",
+  "url": "https://www.sefaria.org.il/Berakhot.58a",
+  "status": "Digital primary text; printed scan not collated.",
+  "scope": "The entire encounter from Rav Sheshet joining the procession, through noisy troops and quiet arrival, the explicit earthly/heavenly analogy, blessing and both narrative endings. The following Rabbi Shila account is a separate story.",
+  "relation": "Provides an actual complete primary occurrence of the earthly-kingship/heavenly-kingship comparison invoked in Walters 2025 P2066.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "רב ששת סגי נהור הוה הוו קאזלי כולי עלמא לקבולי אפי מלכא וקם אזל בהדייהו רב ששת אשכחיה ההוא צדוקי אמר ליה חצבי לנהרא כגני לייא אמר ליה תא חזי דידענא טפי מינך חלף גונדא קמייתא כי קא אוושא אמר ליה ההוא צדוקי אתא מלכא אמר ליה רב ששת לא קאתי חלף גונדא תניינא כי קא אוושא אמר ליה ההוא צדוקי השתא קא אתי מלכא אמר ליה רב ששת לא קא אתי מלכא חליף תליתאי כי קא שתקא אמר ליה רב ששת ודאי השתא אתי מלכא",
+      "english": "Rav Sheshet was blind. Everyone was going to greet the king, and he rose and went with them. A certain Sadducee encountered him and said: Whole pitchers go to the river; where do broken ones go? He said to him: Come and see that I know more than you. The first troop passed with a clamor. The Sadducee said: The king has come. Rav Sheshet said: He has not come. The second troop passed with a clamor. The Sadducee said: Now the king is coming. Rav Sheshet said: The king is not coming. The third passed in silence. Rav Sheshet said: Now the king is certainly coming.",
+      "primaryLocator": "Berakhot.58a:10"
+    },
+    {
+      "id": "p02",
+      "hebrew": "אמר ליה ההוא צדוקי מנא לך הא אמר ליה דמלכותא דארעא כעין מלכותא דרקיעא דכתיב (מלכים א יט, יא) צא ועמדת בהר לפני ה' והנה ה' עובר ורוח גדולה וחזק מפרק הרים ומשבר סלעים לפני ה' לא ברוח ה' ואחר הרוח רעש לא ברעש ה' ואחר הרעש אש לא באש ה' ואחר האש קול דממה דקה",
+      "english": "The Sadducee said to him: How do you know this? He said: Earthly kingship resembles heavenly kingship, as it is written: “Go out and stand upon the mountain before the LORD. Behold, the LORD passes, and a great, strong wind tears mountains and breaks rocks before the LORD; the LORD is not in the wind. After the wind, an earthquake; the LORD is not in the earthquake. After the earthquake, fire; the LORD is not in the fire. After the fire, a sound of fine stillness.”",
+      "primaryLocator": "Berakhot.58a:11"
+    },
+    {
+      "id": "p03",
+      "hebrew": "כי אתא מלכא פתח רב ששת וקא מברך ליה אמר ליה ההוא צדוקי למאן דלא חזית ליה קא מברכת ומאי הוי עליה דההוא צדוקי איכא דאמרי חברוהי כחלינהו לעיניה ואיכא דאמרי רב ששת נתן עיניו בו ונעשה גל של עצמות",
+      "english": "When the king came, Rav Sheshet began to bless him. The Sadducee said to him: Are you blessing someone whom you cannot see? What became of that Sadducee? Some say that his companions blinded him; others say that Rav Sheshet directed his eyes toward him, and he became a heap of bones.",
+      "primaryLocator": "Berakhot.58a:12"
+    }
+  ],
+  "editorialNotes": [
+    "The English is newly translated for this project from the preserved primary Hebrew/Aramaic. No modern English translation was copied.",
+    "The supplied manuscript remains unchanged; this separately attributed discussion preserves its own source boundaries.",
+    "Hebrew/Aramaic: Wikisource Talmud Bavli contributors, via Sefaria, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. New English adaptation: Shaar Hayichud study project, also CC BY-SA 4.0. Changes: source passages selected and segmented; markup removed; new English translation and separately labelled editorial explanations added. No endorsement by Wikisource, Sefaria or their contributors is implied."
+  ],
+  "limitations": [
+    "This narrative’s specific comparison concerns the manner of royal arrival and the stillness of the divine appearance to Elijah. It does not itself teach the manuscript’s detailed development of Malchut or the separate maxim that there is no king without a people.",
+    "The broken-pitcher expression is the character’s taunt toward blind Rav Sheshet, retained as part of the story rather than offered as an evaluation of a person’s worth."
+  ],
+  "witnessLabel": "Read the preserved primary Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: Wikisource Talmud Bavli contributors, via Sefaria, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. New English adaptation: Shaar Hayichud study project, also CC BY-SA 4.0. Changes: source passages selected and segmented; markup removed; new English translation and separately labelled editorial explanations added. No endorsement by Wikisource, Sefaria or their contributors is implied."
+}

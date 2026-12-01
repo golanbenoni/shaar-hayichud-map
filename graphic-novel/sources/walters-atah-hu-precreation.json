@@ -1,0 +1,30 @@
+{
+  "id": "walters-atah-hu-precreation",
+  "aliases": [],
+  "title": "You are He before and after creation",
+  "author": "liturgy",
+  "authorName": "Traditional Jewish liturgy",
+  "workHebrew": "סידור תהלת ה׳, נוסח האר״י",
+  "workEnglish": "Siddur Tehillat Hashem, Nusach Ari",
+  "locatorHebrew": "תפילת השחר, אתה הוא עד שלא נברא העולם; דפי הקובץ כ–כא",
+  "locatorEnglish": "Morning preliminaries, Atah Hu benediction; PDF20–21",
+  "url": "https://www.chabad.org/library/article_cdo/aid/3796901/jewish/Siddur-App-Classic-Hebrew-Edition.htm",
+  "status": "Original Hebrew manually transcribed from individually inspected Kehot Classic Siddur pages",
+  "scope": "The complete short morning benediction beginning “You are He before the world was created” and ending “who sanctifies His name publicly.” The preceding preliminary Shema and the following “You are Havayah God in heaven and earth” prayer are separate neighboring units.",
+  "relation": "Earlier prerelease commentary context: Supplies the actual morning-prayer clause named generally and quoted in the earlier prerelease commentary.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "אתה הוא עד שלא נברא העולם, אתה הוא משנברא העולם, אתה הוא בעולם הזה, ואתה הוא לעולם הבא. קדש את שמך בעולמך על עם מקדישי שמך, ובישועתך מלכנו תרום ותגביה קרננו, והושיענו בקרוב למען שמך. ברוך המקדש שמו ברבים.",
+      "english": "You are He before the world was created; You are He since the world was created. You are He in this world, and You are He in the World to Come. Sanctify Your name in Your world among the people who sanctify Your name. Through Your salvation, our King, raise and lift our strength, and save us soon for the sake of Your name. Blessed is He who sanctifies His name publicly."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the saved Hebrew primary witness, not the manuscript’s English or a modern published English translation.",
+    "Vowel points and pronunciation asterisks are omitted; divine-name typography is represented by יי. The English is newly authored from the individually read actual Hebrew image, not copied from a modern published prayer translation."
+  ],
+  "limitations": [
+    "The theological conclusion that there is no change in the Divine is the earlier prerelease commentary’s interpretation of the wording. This source does not independently establish every technical distinction between precreation, emanation and the four worlds."
+  ],
+  "witnessLabel": "Inspect the identified primary witness"
+}

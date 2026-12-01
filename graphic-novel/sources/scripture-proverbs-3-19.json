@@ -1,0 +1,28 @@
+{
+  "id": "scripture-proverbs-3-19",
+  "aliases": [
+    "ch02-reference-heavens"
+  ],
+  "title": "Proverbs 3:19",
+  "author": "scripture",
+  "authorName": "Tanakh · Hebrew Bible",
+  "workHebrew": "משלי",
+  "workEnglish": "Proverbs",
+  "locatorHebrew": "משלי ג׳:י״ט",
+  "locatorEnglish": "Proverbs 3:19",
+  "url": "https://www.sefaria.org/Proverbs.3.19",
+  "status": "Biblical source; the later Chassidic interpretation retains its separate authorship.",
+  "scope": "Complete cited verse, with its clauses preserved. The verse is the source of the cited expression; the accompanying lesson explains the specific later use.",
+  "relation": "The Hebrew target was retrieved and read. Its wording confirms this source identification; the book’s interpretation is treated in its own context.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "יְֽהֹוָ֗ה בְּחׇכְמָ֥ה יָסַד־אָ֑רֶץ כּוֹנֵ֥ן שָׁ֝מַ֗יִם בִּתְבוּנָֽה׃",
+      "english": "The Lord founded the earth through wisdom; He established the heavens through understanding [Tevunah, תבונה]."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew witness: Miqra according to the Masorah (MAM), accessed through Sefaria. The digital Hebrew edition is identified by Sefaria as CC BY-SA. The English here is newly translated for this study."
+  ],
+  "limitations": []
+}

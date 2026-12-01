@@ -1,0 +1,32 @@
+{
+  "id": "walters2025-prayer-maariv-aravim",
+  "aliases": [],
+  "title": "Maariv Aravim: ordering the stars according to His will",
+  "author": "liturgy",
+  "authorName": "Traditional Jewish liturgy; Ashkenaz digital witness",
+  "workHebrew": "סידור אשכנז",
+  "workEnglish": "Siddur Ashkenaz",
+  "locatorHebrew": "סידור אשכנז, ימי חול, מעריב, ברכות קריאת שמע, המעריב ערבים",
+  "locatorEnglish": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, First Blessing before Shema",
+  "url": "https://www.sefaria.org/Siddur_Ashkenaz,_Weekday,_Maariv,_Blessings_of_the_Shema,_First_Blessing_before_Shema?lang=he",
+  "status": "Attributed digital liturgical witness; no Nusach Ari collation claimed.",
+  "scope": "The entire Maariv Aravim blessing as delimited by the primary Ashkenaz witness, with both opening and closing benedictions.",
+  "relation": "Manuscript paragraph 2085 quotes the ordering of stars in their watches according to His will. This is the full first evening blessing before the Shema.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "בָּרוּךְ אַתָּה יְהֹוָה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם אֲשֶׁר בִּדְבָרוֹ מַעֲרִיב עֲרָבִים בְּחָכְמָה פּוֹתֵֽחַ שְׁעָרִים וּבִתְבוּנָה מְשַׁנֶּה עִתִּים וּמַחֲלִיף אֶת־הַזְּ֒מַנִּים וּמְסַדֵּר אֶת־הַכּוֹכָבִים בְּמִשְׁמְ֒רוֹתֵיהֶם בָּרָקִֽיעַ כִּרְצוֹנוֹ: בּוֹרֵא יוֹם וָלָֽיְלָה גּוֹלֵל אוֹר מִפְּ֒נֵי חֽשֶׁךְ וְחֽשֶׁךְ מִפְּ֒נֵי אוֹר וּמַעֲבִיר יוֹם וּמֵבִיא לָֽיְלָה וּמַבְדִּיל בֵּין יוֹם וּבֵין לָֽיְלָה יְהֹוָה צְבָאוֹת שְׁמוֹ: אֵל חַי וְקַיָּם תָּמִיד יִמְלֹךְ עָלֵֽינוּ לְעוֹלָם וָעֶד: בָּרוּךְ אַתָּה יְהֹוָה הַמַּעֲרִיב עֲרָבִים:",
+      "english": "Blessed are You, LORD our God, King of the world, who by His word brings on evenings, with wisdom opens gates, with understanding changes times and alternates seasons, and orders the stars in their watches in the firmament according to His will. He creates day and night, rolls away light before darkness and darkness before light, makes day pass and brings night, and distinguishes between day and night; the LORD of hosts is His name. Living and enduring God, may He continually reign over us forever. Blessed are You, LORD, who brings on evenings."
+    }
+  ],
+  "editorialNotes": [
+    "The selected witness is explicitly Ashkenaz. This reproduces the named liturgical formula without claiming identical wording in every rite.",
+    "Original vowel points and wording are retained; HTML display tags are removed and display whitespace normalized. Modern introductory instructions outside the selected liturgical body are excluded. English is newly translated from the original for this project.",
+    "Hebrew/Aramaic: The Metsudah siddur, 1981, via Sefaria; CC-BY (no license version specified in retained metadata). English: new project translation."
+  ],
+  "limitations": [
+    "The prayer attributes the ordering to God’s will. Its identification of stars, posts or angelic forces with the manuscript’s graded divine intermediaries is interpretation."
+  ],
+  "witnessLabel": "Read the attributed Ashkenaz Hebrew/Aramaic witness",
+  "publicationAttribution": "Hebrew/Aramaic: The Metsudah siddur, 1981, via Sefaria; CC-BY (no license version specified in retained metadata). English: new project translation."
+}

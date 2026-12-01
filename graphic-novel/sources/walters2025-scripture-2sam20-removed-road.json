@@ -1,0 +1,56 @@
+{
+  "id": "walters2025-scripture-2sam20-removed-road",
+  "aliases": [],
+  "title": "Amasa removed from the road: the verb hogah",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "שמואל ב",
+  "workEnglish": "II Samuel",
+  "locatorHebrew": "שמואל ב כ׳:ח׳-י״ג",
+  "locatorEnglish": "II Samuel 20:8-13",
+  "url": "https://www.sefaria.org/II_Samuel.20.8-13?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "II Samuel 20:8–13, the complete Amasa encounter, killing, halted march and removal that permits the pursuit to continue.",
+  "relation": "Manuscript paragraphs 2020 and 2049 invoke hogah min haMesillah to distinguish removal from the meditation sense of hagah. This narrative supplies the actual removal usage.",
+  "paragraphs": [
+    {
+      "id": "v08",
+      "hebrew": "הֵ֗ם עִם־הָאֶ֤בֶן הַגְּדוֹלָה֙ אֲשֶׁ֣ר בְּגִבְע֔וֹן וַעֲמָשָׂ֖א בָּ֣א לִפְנֵיהֶ֑ם וְיוֹאָ֞ב חָג֣וּר ׀ מִדּ֣וֹ לְבֻשׁ֗וֹ וְעָלָ֞ו חֲג֥וֹר חֶ֙רֶב֙ מְצֻמֶּ֤דֶת עַל־מׇתְנָיו֙ בְּתַעְרָ֔הּ וְה֥וּא יָצָ֖א וַתִּפֹּֽל׃ {ס}",
+      "english": "They were beside the great stone at Gibeon when Amasa came toward them. Joab was dressed in his military garment, with a sword fastened over it in its sheath at his waist; as he went forward, it fell out."
+    },
+    {
+      "id": "v09",
+      "hebrew": "וַיֹּ֤אמֶר יוֹאָב֙ לַעֲמָשָׂ֔א הֲשָׁל֥וֹם אַתָּ֖ה אָחִ֑י וַתֹּ֜חֶז יַד־יְמִ֥ין יוֹאָ֛ב בִּזְקַ֥ן עֲמָשָׂ֖א לִנְשׇׁק־לֽוֹ׃",
+      "english": "Joab said to Amasa: Are you well, my brother? Joab’s right hand grasped Amasa’s beard to kiss him."
+    },
+    {
+      "id": "v10",
+      "hebrew": "וַעֲמָשָׂ֨א לֹא־נִשְׁמַ֜ר בַּחֶ֣רֶב ׀ אֲשֶׁ֣ר בְּיַד־יוֹאָ֗ב וַיַּכֵּ֩הוּ֩ בָ֨הּ אֶל־הַחֹ֜מֶשׁ וַיִּשְׁפֹּ֨ךְ מֵעָ֥יו אַ֛רְצָה וְלֹא־שָׁ֥נָה ל֖וֹ וַיָּמֹ֑ת וְיוֹאָב֙ וַאֲבִישַׁ֣י אָחִ֔יו רָדַ֕ף אַחֲרֵ֖י שֶׁ֥בַע בֶּן־בִּכְרִֽי׃",
+      "english": "Amasa did not guard against the sword in Joab’s hand. He struck him with it in the abdomen and spilled his entrails to the ground; he did not strike him again, and he died. Joab and his brother Abishai pursued Sheba son of Bichri."
+    },
+    {
+      "id": "v11",
+      "hebrew": "וְאִישׁ֙ עָמַ֣ד עָלָ֔יו מִֽנַּעֲרֵ֖י יוֹאָ֑ב וַיֹּ֗אמֶר מִי֩ אֲשֶׁ֨ר חָפֵ֧ץ בְּיוֹאָ֛ב וּמִ֥י אֲשֶׁר־לְדָוִ֖ד אַחֲרֵ֥י יוֹאָֽב׃",
+      "english": "One of Joab’s young men stood over him and said: Whoever favors Joab and whoever is for David—follow Joab!"
+    },
+    {
+      "id": "v12",
+      "hebrew": "וַעֲמָשָׂ֛א מִתְגֹּלֵ֥ל בַּדָּ֖ם בְּת֣וֹךְ הַֽמְסִלָּ֑ה וַיַּ֨רְא הָאִ֜ישׁ כִּֽי־עָמַ֣ד כׇּל־הָעָ֗ם וַיַּסֵּב֩ אֶת־עֲמָשָׂ֨א מִן־הַֽמְסִלָּ֤ה הַשָּׂדֶה֙ וַיַּשְׁלֵ֤ךְ עָלָיו֙ בֶּ֔גֶד כַּאֲשֶׁ֣ר רָאָ֔ה כׇּל־הַבָּ֥א עָלָ֖יו וְעָמָֽד׃",
+      "english": "Amasa was wallowing in blood in the middle of the road. The man saw that all the people stopped, so he moved Amasa from the road into the field and threw a garment over him, because he saw that everyone coming upon him stopped."
+    },
+    {
+      "id": "v13",
+      "hebrew": "כַּאֲשֶׁ֥ר הֹגָ֖ה מִן־הַֽמְסִלָּ֑ה עָבַ֤ר כׇּל־אִישׁ֙ אַחֲרֵ֣י יוֹאָ֔ב לִרְדֹּ֕ף אַחֲרֵ֖י שֶׁ֥בַע בֶּן־בִּכְרִֽי׃",
+      "english": "When he had been removed from the road, everyone passed on after Joab to pursue Sheba son of Bichri."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced."
+  ],
+  "limitations": [
+    "The verb in this narrative means removed. Its resemblance to words for meditation or shining does not mean the narrative itself teaches their mystical relationship."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

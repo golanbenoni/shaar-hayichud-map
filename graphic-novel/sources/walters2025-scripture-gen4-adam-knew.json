@@ -1,0 +1,36 @@
+{
+  "id": "walters2025-scripture-gen4-adam-knew",
+  "aliases": [],
+  "title": "Adam knew Eve: the births of Cain and Abel",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "בראשית",
+  "workEnglish": "Genesis",
+  "locatorHebrew": "בראשית ד׳:א׳-ב׳",
+  "locatorEnglish": "Genesis 4:1-2",
+  "url": "https://www.sefaria.org/Genesis.4.1-2?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Genesis 4:1–2, the complete introduction of the two brothers, their births and occupations, before the offering episode begins.",
+  "relation": "Manuscript paragraph 1467 invokes Adam knew his wife as an illustration of Daat and connection between giver and recipient. This opening birth unit supplies the actual wording and its outcome.",
+  "paragraphs": [
+    {
+      "id": "v01",
+      "hebrew": "וְהָ֣אָדָ֔ם יָדַ֖ע אֶת־חַוָּ֣ה אִשְׁתּ֑וֹ וַתַּ֙הַר֙ וַתֵּ֣לֶד אֶת־קַ֔יִן וַתֹּ֕אמֶר קָנִ֥יתִי אִ֖ישׁ אֶת־יְהֹוָֽה׃",
+      "english": "The man knew Eve his wife; she conceived and bore Cain. She said, “I have acquired a man with the LORD.”"
+    },
+    {
+      "id": "v02",
+      "hebrew": "וַתֹּ֣סֶף לָלֶ֔דֶת אֶת־אָחִ֖יו אֶת־הָ֑בֶל וַֽיְהִי־הֶ֙בֶל֙ רֹ֣עֵה צֹ֔אן וְקַ֕יִן הָיָ֖ה עֹבֵ֥ד אֲדָמָֽה׃",
+      "english": "She again gave birth, to his brother Abel. Abel became a shepherd of flocks, while Cain worked the ground."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced."
+  ],
+  "limitations": [
+    "The verse’s sexual use of knowing does not itself establish every physiological or metaphysical claim about Daat and Yesod."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

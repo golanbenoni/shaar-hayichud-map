@@ -1,0 +1,51 @@
+{
+  "id": "walters-bava-batra75a-leviathan-rewards",
+  "aliases": [],
+  "title": "Leviathan’s feast and skin-canopy: the complete reward sequence",
+  "author": "classical",
+  "authorName": "Sages of the Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, בבא בתרא",
+  "workEnglish": "Babylonian Talmud, Bava Batra",
+  "locatorHebrew": "בבא בתרא עה ע״א, סעודת הלויתן וסוכת עורו",
+  "locatorEnglish": "75a:4–8",
+  "url": "https://www.sefaria.org/Bava_Batra_75a",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The entire paired flesh-feast and skin-canopy reward sequence, including both remainders, graduated rewards and concluding universal radiance. The following paragraph begins a separate precious-stones dispute.",
+  "relation": "Earlier prerelease commentary context: Supplies a complete classical argument for the additional skin-sukkah claim in the earlier prerelease commentary, distinct from its expressly named Vayikra Rabbah passage.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "אָמַר רַבָּה אָמַר רַבִּי יוֹחָנָן: עָתִיד הַקָּדוֹשׁ בָּרוּךְ הוּא לַעֲשׂוֹת סְעוּדָה לַצַּדִּיקִים מִבְּשָׂרוֹ שֶׁל לִוְיָתָן, שֶׁנֶּאֱמַר: ״יִכְרוּ עָלָיו חַבָּרִים״; וְאֵין ״כֵּרָה״ אֶלָּא סְעוּדָה – שֶׁנֶּאֱמַר: ״וַיִּכְרֶה לָהֶם כֵּרָה גְדוֹלָה וַיֹּאכְלוּ וַיִּשְׁתּוּ״; וְאֵין ״חֲבֵרִים״ אֶלָּא תַּלְמִידֵי חֲכָמִים – שֶׁנֶּאֱמַר: ״הַיּוֹשֶׁבֶת בַּגַּנִּים, חֲבֵרִים מַקְשִׁיבִים לְקוֹלֵךְ, הַשְׁמִיעִנִי״.",
+      "english": "Rabbah said in Rabbi Yochanan’s name: In the future the Holy One, blessed be He, will make a feast for the righteous from Leviathan’s flesh, as it says, “Companions will make a feast over him.” Kerah means a feast, as in “He prepared a great feast for them, and they ate and drank.” “Companions” means Torah scholars, as in “You who dwell in the gardens, companions listen to your voice; let me hear it.”"
+    },
+    {
+      "id": "p02",
+      "hebrew": "וְהַשְּׁאָר – מְחַלְּקִין אוֹתוֹ, וְעוֹשִׂין בּוֹ סְחוֹרָה בְּשׁוּקֵי יְרוּשָׁלַיִם – שֶׁנֶּאֱמַר: ״יֶחֱצוּהוּ בֵּין כְּנַעֲנִים״; וְאֵין ״כְּנַעֲנִים״ אֶלָּא תַּגָּרִים – שֶׁנֶּאֱמַר: ״כְּנַעַן בְּיָדוֹ מֹאזְנֵי מִרְמָה לַעֲשֹׁק אָהֵב״. וְאִי בָּעֵית אֵימָא, מֵהָכָא: ״אֲשֶׁר סֹחֲרֶיהָ שָׂרִים, כִּנְעָנֶיהָ נִכְבַּדֵּי אָרֶץ״.",
+      "english": "The remainder will be divided and traded in Jerusalem’s markets, as it says, “They shall divide him among the merchants.” “Canaanites” means merchants, as in “A merchant has deceitful scales in his hand; he loves oppression.” Alternatively, it follows from “Her merchants are princes, her traders the honored of the earth.”"
+    },
+    {
+      "id": "p03",
+      "hebrew": "וְאָמַר רַבָּה אָמַר רַבִּי יוֹחָנָן: עָתִיד הַקָּדוֹשׁ בָּרוּךְ הוּא לַעֲשׂוֹת סוּכָּה לַצַּדִּיקִים מֵעוֹרוֹ שֶׁל לִוְיָתָן, שֶׁנֶּאֱמַר: ״הַתְמַלֵּא בְשֻׂכּוֹת עוֹרוֹ״. זָכָה – עוֹשִׂין לוֹ סוּכָּה, לֹא זָכָה – עוֹשִׂין לוֹ צִלְצָל; שֶׁנֶּאֱמַר: ״וּבְצִלְצַל דָּגִים רֹאשׁוֹ״.",
+      "english": "Rabbah also said in Rabbi Yochanan’s name: In the future the Holy One, blessed be He, will make a sukkah for the righteous from Leviathan’s skin, as it says, “Can you fill booths with his skin?” If one merits it, a sukkah is made for him; otherwise, a shade-covering, as it says, “And his head with fish-harpoons” [the teaching reads tzelatzal as a shade-covering]."
+    },
+    {
+      "id": "p04",
+      "hebrew": "זָכָה – עוֹשִׂין לוֹ צִלְצָל, לֹא זָכָה – עוֹשִׂין לוֹ עֲנָק; שֶׁנֶּאֱמַר: ״וַעֲנָקִים לְגַרְגְּרֹתֶיךָ״. זָכָה – עוֹשִׂין לוֹ עֲנָק, לֹא זָכָה – עוֹשִׂין לוֹ קָמֵיעַ; שֶׁנֶּאֱמַר: ״וְתִקְשְׁרֶנּוּ לְנַעֲרוֹתֶיךָ״.",
+      "english": "If one merits a shade-covering, it is made for him; otherwise, a necklace, as it says, “And necklaces for your throat.” If one merits a necklace, it is made for him; otherwise, an amulet, as it says, “And you shall tie it for your maidens.”"
+    },
+    {
+      "id": "p05",
+      "hebrew": "וְהַשְּׁאָר – פּוֹרְסוֹ הַקָּדוֹשׁ בָּרוּךְ הוּא עַל חוֹמוֹת יְרוּשָׁלַיִם, וְזִיווֹ מַבְהִיק מִסּוֹף הָעוֹלָם וְעַד סוֹפוֹ, שֶׁנֶּאֱמַר: ״וְהָלְכוּ גוֹיִם לְאוֹרֵךְ, וּמְלָכִים לְנֹגַהּ זַרְחֵךְ״.",
+      "english": "The remainder the Holy One, blessed be He, spreads over Jerusalem’s walls. Its radiance shines from one end of the world to the other, as it says, “Nations shall walk by your light, and kings by the brightness of your shining.”"
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "This is an identified classical parallel for the additional claim, not a false assertion that all these clauses appear in Vayikra Rabbah 13:3.",
+    "The unit does not name Moses, the Patriarchs or the Shepherds as the feast companions and does not itself state the earlier prerelease commentary’s secrets-of-Torah interpretation."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: William Davidson Edition - Vocalized Aramaic, via Sefaria; CC-BY-NC (license version not specified in the preserved metadata). This Hebrew reproduction and this source discussion’s new English translation are supplied for attributed noncommercial reuse under the same terms."
+}

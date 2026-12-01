@@ -1,0 +1,74 @@
+{
+  "id": "walters2025-zohar-terumah45-three-rulers",
+  "aliases": [],
+  "title": "The three rulers and the king’s table",
+  "author": "zohar",
+  "authorName": "Zohar; teachings attributed in the text to Rabbi Shimon bar Yochai and his companions",
+  "workHebrew": "זהר",
+  "workEnglish": "Zohar",
+  "locatorHebrew": "חלק ב קנב, ב–קנג, א, תרומה; שאלת בני ברזילי ותשובת תלת שליטין",
+  "locatorEnglish": "II 152b–153a, Terumah; complete Barzillai/table question and three-rulers response",
+  "url": "https://he.wikisource.org/wiki/זהר_חלק_ב_קנב_ב",
+  "status": "Digital Aramaic/Hebrew text checked in the actual owning page; no printed-edition collation claimed.",
+  "scope": "The full road-narrative question about Barzillai’s sons at the king’s table, the explicit refusal to invent an unheard answer, Rabbi Yeisa’s three-rulers explanation and fasting qualification, its return to the question, and the concluding praise and Torah-at-meal application. Ends before Rabbi Chiyya begins a new exposition of Deuteronomy 8:10. Both above/below organ-distribution list items in the owning HTML are included.",
+  "relation": "Provides the direct three-rulers brain/heart/liver argument invoked in manuscript paragraphs 1111and 1170, supplementing the separately attributed later Rebbe quotation.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "רבי חייא הוה אזיל לגבי דרבי שמעון לטבריה, והוו עמיה רבי יעקב בר אידי, ורבי ייסא זעירא. עד דהוו אזלי, אמר רב ייסא לרבי חייא, תימא מה דכתיב \"ולבני ברזילי הגלעדי תעשה חסד, והיו באוכלי שלחנך וגו'\" (מ\"א ב, ז) - אי הכי כל טיבו וקשוט, למיכל על פתוריה ולא יתיר, מדקאמר הכא \"והיו באוכלי שלחנך\"?! ותו - לאו יקרא דמלכא איהו למיכל בר נש אחרא על פתוריה דמלכא! ולא אצטריך דא אלא מלכא בלחודוי וכלהו רברבנוהי סחרניה לתתא מניה!?",
+      "english": "Rabbi Chiyya was traveling to Rabbi Shimon in Tiberias, accompanied by Rabbi Yaakov bar Idi and Rabbi Yeisa the Younger. As they walked, Rav Yeisa said to Rabbi Chiyya: It is puzzling what is written: “Show kindness to the sons of Barzillai the Gileadite, and let them be among those eating at your table.” If so, is all that goodness and faithfulness merely to eat at his table and no more, since it says “let them be among those eating at your table”? Moreover, it is no honor for a king that another person eat at the king’s table! Only the king himself should do so, with all his nobles around him, below him!"
+    },
+    {
+      "id": "p02",
+      "hebrew": "אמר רבי חייא \"לא שמענא בהאי מידי ולא אימא\". אמר ליה לרבי יעקב בר אידי \"ואת שמעת בהאי מידי?\". אמר ליה \"אתון דינקין בכל יומא מדובשא דמשחא עלאה - לא שמעתון, כל שכן אנא!\"",
+      "english": "Rabbi Chiyya said: “I have heard nothing about this, and I will not speak.” He asked Rabbi Yaakov bar Idi: “Have you heard anything about this?” He replied: “You, who nurse every day from the honey of the supernal oil, have not heard—how much less I!”"
+    },
+    {
+      "id": "p03",
+      "hebrew": "אמר ליה לרבי ייסא \"ואת שמעת מידי בהאי?\" אמר ליה \"אף על גב דאנא רביא, ומיומין זעירין אתינא לגבייכו, ולא זכינא מקדמת דנא -- אנא שמענא\".",
+      "english": "He asked Rabbi Yeisa: “Have you heard anything about this?” He answered: “Although I am young and came to you only recently, without having merited it earlier, I have heard.”"
+    },
+    {
+      "id": "p04",
+      "hebrew": "פתח ואמר \"נותן לחם לכל בשר כי לעולם חסדו\" (תהילים קלו, כט) -- מאי קא חמא דוד דסיום הללא רבא סיים הכי בהאי קרא? אלא תלת שליטין אינון לעילא, דקודשא בריך הוא אשתמודעא בהו, ואינון רזא יקירא דיליה. ואלין אינון -- מוחא, ולבא, וכבדא.",
+      "english": "He began: “He gives bread to all flesh, for His kindness is forever.” Why did David conclude the Great Hallel with this verse? Rather, there are three rulers above through which the Holy One, blessed be He, is made known; they are His precious mystery. They are the brain, the heart and the liver."
+    },
+    {
+      "id": "p05",
+      "hebrew": "ואינון בהפוכא דהאי עלמא.",
+      "english": "They are the reverse of this world."
+    },
+    {
+      "id": "p06",
+      "hebrew": "לעילא -- מוחא נטיל ברישא, ובתר יהיב ללבא, ולבא נטיל ויהיב לכבדא, ולבתר כבדא יהיב חולק לכל אינון מקורין דלתתא; כל חד וחד כדקא חזי ליה.",
+      "english": "Above: The brain receives first and then gives to the heart. The heart receives and gives to the liver. Afterward the liver gives a portion to all the lower sources, to each as fitting."
+    },
+    {
+      "id": "p07",
+      "hebrew": "לתתא -- כבדא נטיל ברישא, ולבתר איהו מקרב כלא ללבא, ונטיל לבא שפירו דמיכלא. כיון דנטיל ואתתקף מההוא תוקפא ורעו דקא נטיל, יהיב ואתער לגבי מוחא. ולבתר אהדר כבדא ופליג מזונא לכל מקורין דגופא.",
+      "english": "Below: The liver receives first, and afterward brings everything to the heart. The heart receives the choicest food. Having received it and gained strength from the power and satisfaction it receives, it gives and arouses the brain. Afterward the liver returns and distributes nourishment to all the body’s sources."
+    },
+    {
+      "id": "p08",
+      "hebrew": "(ביומא דבר נש אתער בתעניתא, אתער לעילא כגוונא ההוא ממש, וביומא דשבעא לאו הכי) ביומא דתעניתא בר נש מקרב מיכלא ומשתיא לגבי כבדא עלאה, ומאי איהו מקרב, חלביה ודמיה ורעותיה, ההוא כבדא נטיל כלא ברעותא, כיון דכלא איהו לגביה, נטיל ומקרב כלא לקמי לבא דאיהו רב ושליט עליה, כיון דלבא נטיל ואתתקף ברעוא, מקרב כלא לגבי מוחא דאיהו שליטא עלאה על כל גופא, לבתר אהדר כבדא ומפלג חולקין לכל אינון מקורין ושייפין דלתתא. בזמנא אחרא, כד (ד\"א כלא) מוחא נטיל בקדמיתא, ולבתר יהיב ללבא, ולבא יהיב לכבדא, וכבדא יהיב לכלהו מקורין ושייפין דלתתא. ולבתר כד בעי לפלגא מזונא להאי עלמא, ברישא יהיב ללבא דאיהו מלכא די בארעא, ופתורא דמלכא אתער בקדמיתא מכל שאר בני עלמא, זכאה איהו מאן דהוי בחושבנא דפתורא דמלכא, דהא אשתמודעא לאוטבא ליה בההוא טיבו דלעילא, (ובגיני כך) ודא איהו טיבו וקשוט דעבד דוד לבני ברזילי, דכתיב \"והיו באכלי שלחנך\". ואי תימא דבשלחנא דמלכא אכיל בר נש אחרא בר מניה, לא, אלא מלכא אכיל ברישא ובתר כל עמא, ואינון דאכלי עם מלכא בשעתא דאיהו אכיל, אינון דחביבין עליה מכלהו, ואינון אתמנון משלחנא דמלכא. ואי תימא הא כתיב \"על שלחן המלך תמיד הוא אוכל\" (ש\"ב ט, יג), בגין דכל מזונא דיליה לא עביד חושבנא אחרא, אלא על שלחן המלך, דמתמן הוה אתי מזונא ומיכלא דיליה, ודא איהו \"על שלחן המלך תמיד הוא אוכל\".",
+      "english": "(On a day when a person undertakes fasting, the same pattern is aroused above; on a day of satisfaction it is otherwise.) On a fast day, a person brings food and drink to the upper liver. What does he bring? His fat, blood and will. That liver willingly receives everything. Once all is with it, it takes and brings everything before the heart, which is great and rules over it. Once the heart receives and is strengthened in will, it brings everything to the brain, the supreme ruler over the whole body. Afterward the liver returns and distributes portions to all the lower sources and members. At another time, when (another reading: all) the brain receives first, afterward it gives to the heart, the heart to the liver, and the liver to all the lower sources and members. When it then wishes to distribute nourishment to this world, it first gives to the heart, the king on earth. The king’s table is aroused before all other people in the world. Happy is someone counted at the king’s table, for he is recognized for receiving that supernal goodness. (Therefore) this is the goodness and faithfulness David showed Barzillai’s sons, as it is written: “Let them be among those eating at your table.” If you ask whether anyone else eats at the king’s table besides him—no. Rather, the king eats first, then all the people. Those eating with the king while he eats are those he loves most, and they are assigned provision from the king’s table. If you ask about “He always eats at the king’s table,” it means that he accounts for none of his nourishment elsewhere, but at the king’s table, from which his nourishment and food came. This is “He always eats at the king’s table.”"
+    },
+    {
+      "id": "p09",
+      "hebrew": "אתא רבי חייא ונשקיה על רישיה. אמר ליה, רביא אנת וחכמתא עלאה שריא בלבך. אדהכי חמו ליה לרבי חזקיה דהוה אתי, אמר ליה רבי חייא ודאי בחברותא דא קודשא בריך הוא יתחבר עלנא, דהא מלין חדתין דאורייתא יתחדתון הכא. יתבו למיכל, אמרו, כל חד וחד לימא מלי דאורייתא בהאי סעודתא. אמר רבי ייסא סעודת עראי איהי, ועם כל דא סעודה אקרי, ולא עוד אלא דהאי אקרי סעודתא דקודשא בריך הוא אתהני מינה, ועל דא כתיב \"זה השלחן אשר לפני יהו\"ה\" (יחזקאל מא, כב), דהא מלין דאורייתא יסחרון להאי אתר.",
+      "english": "Rabbi Chiyya came and kissed him on his head, saying: “You are young, but supernal wisdom rests in your heart.” Meanwhile they saw Rabbi Chizkiyah approaching. Rabbi Chiyya said: “Certainly, in this company the Holy One, blessed be He, will join us, for new words of Torah will be renewed here.” They sat down to eat and said: “Let each say words of Torah at this meal.” Rabbi Yeisa said: “It is a casual meal, yet it is called a meal. Moreover, this is called a meal in which the Holy One, blessed be He, takes pleasure. Therefore it is written: ‘This is the table that is before Havayah,’ for words of Torah surround this place.”"
+    }
+  ],
+  "editorialNotes": [
+    "English is newly translated from the actually preserved Wikisource Aramaic/Hebrew. Its wording sometimes differs from the vocalized 2013 Sefaria version used only as a research locator; the present primary wording follows Wikisource.",
+    "The source’s symbolic bodily, sexual and physiological images remain the source’s historical religious account. They are not independently verified modern anatomy or health guidance.",
+    "Aramaic/Hebrew: Wikisource contributors, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Source passages selected and segmented; HTML and reference-callout markup removed; numeric source glosses, where present, retained. English newly translated by the Shaar Hayichud study project and shared under CC BY-SA 4.0. No contributor endorsement is implied."
+  ],
+  "limitations": [
+    "The source’s actual focus is nourishment/royal-table distribution and its fasting-related reversal. The manuscript’s precise nefesh/ruach/neshamah allocation is a further traditional application, not all stated in this local unit.",
+    "The owning page’s Psalm locator reads 136:29, although the quoted bread-for-all-flesh verse is 136:25. The manuscript is not silently altered; this source witness’s locator discrepancy is stated here.",
+    "This historical organ model and its religious fasting symbolism are not modern medical instructions or an assertion about verified organ function."
+  ],
+  "witnessLabel": "Read the owning Wikisource folio",
+  "publicationAttribution": "Aramaic/Hebrew: Wikisource contributors, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Source passages selected and segmented; HTML and reference-callout markup removed; numeric source glosses, where present, retained. English newly translated by the Shaar Hayichud study project and shared under CC BY-SA 4.0. No contributor endorsement is implied."
+}

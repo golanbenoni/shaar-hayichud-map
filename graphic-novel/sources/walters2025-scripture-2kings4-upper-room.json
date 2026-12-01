@@ -1,0 +1,76 @@
+{
+  "id": "walters2025-scripture-2kings4-upper-room",
+  "aliases": [],
+  "title": "The Shunammite’s upper room and promised son",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "מלכים ב",
+  "workEnglish": "II Kings",
+  "locatorHebrew": "מלכים ב ד׳:ח׳-י״ז",
+  "locatorEnglish": "II Kings 4:8-17",
+  "url": "https://www.sefaria.org/II_Kings.4.8-17?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "II Kings 4:8–17, the whole hospitality, upper-room, offered recompense and fulfilled birth-promise episode.",
+  "relation": "Manuscript paragraph 1543 quotes making an upper room by a wall. The actual biblical setting is the Shunammite woman’s hospitality to Elisha.",
+  "paragraphs": [
+    {
+      "id": "v08",
+      "hebrew": "וַיְהִ֨י הַיּ֜וֹם וַיַּעֲבֹ֧ר אֱלִישָׁ֣ע אֶל־שׁוּנֵ֗ם וְשָׁם֙ אִשָּׁ֣ה גְדוֹלָ֔ה וַתַּחֲזֶק־בּ֖וֹ לֶאֱכׇל־לָ֑חֶם וַֽיְהִי֙ מִדֵּ֣י עׇבְר֔וֹ יָסֻ֥ר שָׁ֖מָּה לֶאֱכׇל־לָֽחֶם׃",
+      "english": "One day Elisha passed through Shunem, where a prominent woman urged him to eat. Whenever he passed through, he would turn aside there to eat."
+    },
+    {
+      "id": "v09",
+      "hebrew": "וַתֹּ֙אמֶר֙ אֶל־אִישָׁ֔הּ הִנֵּה־נָ֣א יָדַ֔עְתִּי כִּ֛י אִ֥ישׁ אֱלֹהִ֖ים קָד֣וֹשׁ ה֑וּא עֹבֵ֥ר עָלֵ֖ינוּ תָּמִֽיד׃",
+      "english": "She said to her husband: Look, I know that this man who regularly passes by us is a holy man of God."
+    },
+    {
+      "id": "v10",
+      "hebrew": "נַעֲשֶׂה־נָּ֤א עֲלִיַּת־קִיר֙ קְטַנָּ֔ה וְנָשִׂ֨ים ל֥וֹ שָׁ֛ם מִטָּ֥ה וְשֻׁלְחָ֖ן וְכִסֵּ֣א וּמְנוֹרָ֑ה וְהָיָ֛ה בְּבֹא֥וֹ אֵלֵ֖ינוּ יָס֥וּר שָֽׁמָּה׃",
+      "english": "Let us make a small walled upper room and put there for him a bed, table, chair and lamp. When he comes to us, he can turn aside there."
+    },
+    {
+      "id": "v11",
+      "hebrew": "וַיְהִ֥י הַיּ֖וֹם וַיָּ֣בֹא שָׁ֑מָּה וַיָּ֥סַר אֶל־הָעֲלִיָּ֖ה וַיִּשְׁכַּב־שָֽׁמָּה׃",
+      "english": "One day he came there, turned aside to the upper room and lay down there."
+    },
+    {
+      "id": "v12",
+      "hebrew": "וַיֹּ֙אמֶר֙ אֶל־גֵּיחֲזִ֣י נַעֲר֔וֹ קְרָ֖א לַשּׁוּנַמִּ֣ית הַזֹּ֑את וַיִּ֨קְרָא־לָ֔הּ וַֽתַּעֲמֹ֖ד לְפָנָֽיו׃",
+      "english": "He said to his servant Gehazi: Call this Shunammite woman. He called her, and she stood before him."
+    },
+    {
+      "id": "v13",
+      "hebrew": "וַיֹּ֣אמֶר ל֗וֹ אֱמׇר־נָ֣א אֵלֶ֘יהָ֮ הִנֵּ֣ה חָרַ֣דְתְּ ׀ אֵלֵ֘ינוּ֮ אֶת־כׇּל־הַחֲרָדָ֣ה הַזֹּאת֒ מֶ֚ה לַעֲשׂ֣וֹת לָ֔ךְ הֲיֵ֤שׁ לְדַבֶּר־לָךְ֙ אֶל־הַמֶּ֔לֶךְ א֖וֹ אֶל־שַׂ֣ר הַצָּבָ֑א וַתֹּ֕אמֶר בְּת֥וֹךְ עַמִּ֖י אָנֹכִ֥י יֹשָֽׁבֶת׃",
+      "english": "He said to him: Please tell her: You have taken all this trouble for us; what can be done for you? Can one speak for you to the king or the army commander? She said: I dwell among my own people."
+    },
+    {
+      "id": "v14",
+      "hebrew": "וַיֹּ֕אמֶר וּמֶ֖ה לַעֲשׂ֣וֹת לָ֑הּ וַיֹּ֣אמֶר גֵּיחֲזִ֗י אֲבָ֛ל בֵּ֥ן אֵֽין־לָ֖הּ וְאִישָׁ֥הּ זָקֵֽן׃",
+      "english": "He said: Then what can be done for her? Gehazi said: She has no son, and her husband is old."
+    },
+    {
+      "id": "v15",
+      "hebrew": "וַיֹּ֖אמֶר קְרָא־לָ֑הּ וַיִּ֨קְרָא־לָ֔הּ וַֽתַּעֲמֹ֖ד בַּפָּֽתַח׃",
+      "english": "He said: Call her. He called her, and she stood in the doorway."
+    },
+    {
+      "id": "v16",
+      "hebrew": "וַיֹּ֗אמֶר לַמּוֹעֵ֤ד הַזֶּה֙ כָּעֵ֣ת חַיָּ֔ה (אתי) [אַ֖תְּ] חֹבֶ֣קֶת בֵּ֑ן וַתֹּ֗אמֶר אַל־אֲדֹנִי֙ אִ֣ישׁ הָאֱלֹהִ֔ים אַל־תְּכַזֵּ֖ב בְּשִׁפְחָתֶֽךָ׃",
+      "english": "He said: At this season, at the time life returns, you shall be embracing a son. She said: No, my lord, man of God; do not deceive your servant."
+    },
+    {
+      "id": "v17",
+      "hebrew": "וַתַּ֥הַר הָאִשָּׁ֖ה וַתֵּ֣לֶד בֵּ֑ן לַמּוֹעֵ֤ד הַזֶּה֙ כָּעֵ֣ת חַיָּ֔ה אֲשֶׁר־דִּבֶּ֥ר אֵלֶ֖יהָ אֱלִישָֽׁע׃",
+      "english": "The woman conceived and bore a son at that season, at the time life returns, as Elisha had told her."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced."
+  ],
+  "limitations": [
+    "The biblical text lists concrete furnishings and hospitality. Their identification with Malchut or other sefirotic structures belongs to separately attributed interpretation."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

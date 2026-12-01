@@ -1,0 +1,47 @@
+{
+  "id": "walters2025-scripture-gen6-noah-righteous",
+  "aliases": [],
+  "title": "Noah’s righteousness amid a corrupted earth",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "בראשית",
+  "workEnglish": "Genesis",
+  "locatorHebrew": "בראשית ו׳:ט׳-י״ב",
+  "locatorEnglish": "Genesis 6:9-12",
+  "url": "https://www.sefaria.org/Genesis.6.9-12?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Genesis 6:9–12, the complete Noah introduction and description of the world’s corruption, before the ensuing divine ark instructions.",
+  "relation": "Manuscript paragraph 1514 calls Noah a perfect tzaddik while contrasting him with Joseph in the Yesod discussion. Verse 9 supplies the righteous/whole description in its family and corrupted-world setting.",
+  "paragraphs": [
+    {
+      "id": "v09",
+      "hebrew": "אֵ֚לֶּה תּוֹלְדֹ֣ת נֹ֔חַ נֹ֗חַ אִ֥ישׁ צַדִּ֛יק תָּמִ֥ים הָיָ֖ה בְּדֹֽרֹתָ֑יו אֶת־הָֽאֱלֹהִ֖ים הִֽתְהַלֶּךְ־נֹֽחַ׃",
+      "english": "These are the generations of Noah: Noah was a righteous man, whole in his generations; Noah walked with God."
+    },
+    {
+      "id": "v10",
+      "hebrew": "וַיּ֥וֹלֶד נֹ֖חַ שְׁלֹשָׁ֣ה בָנִ֑ים אֶת־שֵׁ֖ם אֶת־חָ֥ם וְאֶת־יָֽפֶת׃",
+      "english": "Noah fathered three sons: Shem, Ham and Japheth."
+    },
+    {
+      "id": "v11",
+      "hebrew": "וַתִּשָּׁחֵ֥ת הָאָ֖רֶץ לִפְנֵ֣י הָֽאֱלֹהִ֑ים וַתִּמָּלֵ֥א הָאָ֖רֶץ חָמָֽס׃",
+      "english": "The earth became corrupted before God, and the earth was filled with violence."
+    },
+    {
+      "id": "v12",
+      "hebrew": "וַיַּ֧רְא אֱלֹהִ֛ים אֶת־הָאָ֖רֶץ וְהִנֵּ֣ה נִשְׁחָ֑תָה כִּֽי־הִשְׁחִ֧ית כׇּל־בָּשָׂ֛ר אֶת־דַּרְכּ֖וֹ עַל־הָאָֽרֶץ׃ {ס}",
+      "english": "God saw the earth, and it was corrupted, for all flesh had corrupted its way upon the earth."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced.",
+    "Tamim is rendered whole; perfect and blameless are other possible English renderings. The phrase in his generations is retained rather than choosing among its later interpretations."
+  ],
+  "limitations": [
+    "The paragraph does not itself rank Noah against Joseph or identify either with an inward or outward aspect of Yesod."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

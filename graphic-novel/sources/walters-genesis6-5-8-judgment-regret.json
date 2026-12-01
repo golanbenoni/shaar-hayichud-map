@@ -1,0 +1,47 @@
+{
+  "id": "walters-genesis6-5-8-judgment-regret",
+  "aliases": [],
+  "title": "Wickedness, regret, judgment and Noah’s favor",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "בראשית",
+  "workEnglish": "Genesis",
+  "locatorHebrew": "בראשית ו, ה–ח",
+  "locatorEnglish": "Genesis 6:5-8",
+  "url": "https://www.sefaria.org/Genesis_6:5-8",
+  "status": "Actual preserved digital Hebrew/Aramaic witness; printed-page collation not claimed",
+  "scope": "The complete pre-Flood judgment unit from the observation of wickedness through regret, the announced destruction and the concluding exception of Noah’s favor. The next verse begins the separate generations-of-Noah unit.",
+  "relation": "Earlier prerelease commentary context: supplies the actual regret verse 6:6 alongside 6:5, rather than treating regret as wording present in 6:5.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "וירא יהוה כי רבה רעת האדם בארץ וכל־יצר מחשבת לבו רק רע כל־היום׃",
+      "english": "Havayah saw that human wickedness was great on the earth, and that every inclination of the thoughts of the human heart was only evil all day."
+    },
+    {
+      "id": "p02",
+      "hebrew": "וינחם יהוה כי־עשה את־האדם בארץ ויתעצב אל־לבו׃",
+      "english": "Havayah regretted having made humankind on the earth, and was grieved in His heart."
+    },
+    {
+      "id": "p03",
+      "hebrew": "ויאמר יהוה אמחה את־האדם אשר־בראתי מעל פני האדמה מאדם עד־בהמה עד־רמש ועד־עוף השמים כי נחמתי כי עשיתם׃",
+      "english": "Havayah said: I will wipe the human beings whom I created from the face of the ground—from human beings to livestock, creeping things and the birds of heaven—for I regret having made them."
+    },
+    {
+      "id": "p04",
+      "hebrew": "ונח מצא חן בעיני יהוה׃",
+      "english": "But Noah found favor in the eyes of Havayah."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the saved Hebrew primary witness, not the manuscript’s English or a modern published English translation.",
+    "Modern vocalization is omitted; source punctuation and explicit reading/writing variants are retained. The complete raw response remains preserved for comparison."
+  ],
+  "limitations": [
+    "The earlier prerelease commentary’s comparison with Genesis 8:21 and its metaphysical explanation of opposite conclusions from one consideration remain its attributed interpretation.",
+    "The anthropomorphic language is translated as the source presents it; this unit does not itself supply a philosophical definition of Divine regret."
+  ],
+  "witnessLabel": "Inspect the identified primary witness",
+  "publicationAttribution": "Hebrew/Aramaic: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

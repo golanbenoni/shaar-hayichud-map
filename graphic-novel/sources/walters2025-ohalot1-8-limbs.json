@@ -1,0 +1,33 @@
+{
+  "id": "walters2025-ohalot1-8-limbs",
+  "aliases": [],
+  "title": "The Mishnah’s count of two hundred and forty-eight limbs",
+  "author": "classical",
+  "authorName": "Sages of the Mishnah",
+  "workHebrew": "משנה, אהלות",
+  "workEnglish": "Mishnah, Ohalot",
+  "locatorHebrew": "1:8, entire mishnah",
+  "locatorEnglish": "1:8, entire mishnah",
+  "url": "https://www.sefaria.org.il/Mishnah_Oholot.1.8",
+  "status": "Digital primary text; printed scan not collated.",
+  "scope": "The entire list and total, followed by the legal conclusion and the distinction based on sufficient flesh. No limb count or impurity qualification is omitted.",
+  "relation": "Supplies the actual classical 248-limb count related to Walters 2025 P1126.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "מָאתַיִם וְאַרְבָּעִים וּשְׁמֹנָה אֵבָרִים בָּאָדָם, שְׁלשִׁים בְּפִסַּת הָרֶגֶל, שִׁשָּׁה בְכָל אֶצְבַּע, עֲשָׂרָה בַקֻּרְסָל, שְׁנַיִם בַּשּׁוֹק, חֲמִשָּׁה בָאַרְכֻּבָּה, אֶחָד בַּיָּרֵךְ, שְׁלשָׁה בַקַּטְלִית, אַחַת עֶשְׂרֵה צְלָעוֹת, שְׁלשִׁים בְּפִסַּת הַיָּד, שִׁשָּׁה בְכָל אֶצְבַּע, שְׁנַיִם בַּקָּנֶה, וּשְׁנַיִם בַּמַּרְפֵּק, אֶחָד בַּזְּרוֹעַ, וְאַרְבָּעָה בַכָּתֵף. מֵאָה וְאֶחָד מִזֶּה וּמֵאָה וְאֶחָד מִזֶּה. וּשְׁמֹנֶה עֶשְׂרֵה חֻלְיוֹת בַּשִּׁדְרָה, תִּשְׁעָה בָרֹאשׁ, שְׁמֹנָה בַצַּוָּאר, שִׁשָּׁה בַמַּפְתֵּחַ שֶׁל לֵב, וַחֲמִשָּׁה בִנְקָבָיו. כָּל אֶחָד וְאֶחָד מְטַמֵּא בְמַגָּע וּבְמַשָּׂא וּבְאֹהֶל. אֵימָתַי, בִּזְמַן שֶׁיֵּשׁ עֲלֵיהֶן בָּשָׂר כָּרָאוּי. אֲבָל אִם אֵין עֲלֵיהֶן בָּשָׂר כָּרָאוּי, מְטַמְּאִין בְּמַגָּע וּבְמַשָּׂא, וְאֵין מְטַמְּאִין בְּאֹהֶל:",
+      "english": "There are two hundred and forty-eight limbs in a person: Thirty in the foot, six in each toe; ten in the ankle; two in the lower leg; five in the knee; one in the thigh; three in the hip; eleven ribs; thirty in the hand, six in each finger; two in the forearm; two in the elbow; one in the upper arm; and four in the shoulder. One hundred and one on this side and one hundred and one on that side. There are eighteen vertebrae in the spine, nine in the head, eight in the neck, six at the opening of the heart, and five at its openings. Each one conveys impurity by contact, carrying, and being under the same covering. When is this so? When there is a proper amount of flesh upon them. But if there is not a proper amount of flesh upon them, they convey impurity by contact and carrying, but do not convey impurity under the same covering.",
+      "primaryLocator": "Mishnah_Oholot.1.8:1"
+    }
+  ],
+  "editorialNotes": [
+    "The English is newly translated for this project from the preserved primary Hebrew/Aramaic. No modern English translation was copied.",
+    "The supplied manuscript remains unchanged; this separately attributed discussion preserves its own source boundaries."
+  ],
+  "limitations": [
+    "The mishnah is a traditional classification for the laws of corpse impurity. Eiver is rendered “limb” in that legal taxonomy; it is not silently equated to a count of adult bones in current anatomy.",
+    "The source does not give the manuscript’s cartilage/modern-count reconciliation or the nine-by-nine sefirotic calculation. Its list and legal conclusion remain distinct from those added explanations.",
+    "Ancient anatomical terms such as the opening of the heart and its openings are translated closely without imposing a modern anatomical identification not provided here."
+  ],
+  "witnessLabel": "Read the preserved primary Hebrew/Aramaic digital witness"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "walters-deuteronomy32-39",
+  "aliases": [],
+  "title": "Deuteronomy 32:39",
+  "author": "classical",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "דברים",
+  "workEnglish": "Hebrew Bible",
+  "locatorHebrew": "Deuteronomy 32:39",
+  "locatorEnglish": "Deuteronomy 32:39",
+  "url": "https://www.sefaria.org/Deuteronomy_32:39",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The complete divine proclamation, including its declarations of power.",
+  "relation": "Earlier prerelease commentary context: locates a biblical quotation or allusion in the earlier prerelease Walters commentary.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "רְא֣וּ ׀ עַתָּ֗ה כִּ֣י אֲנִ֤י אֲנִי֙ ה֔וּא וְאֵ֥ין אֱלֹהִ֖ים עִמָּדִ֑י אֲנִ֧י אָמִ֣ית וַאֲחַיֶּ֗ה מָחַ֙צְתִּי֙ וַאֲנִ֣י אֶרְפָּ֔א וְאֵ֥ין מִיָּדִ֖י מַצִּֽיל׃",
+      "english": "See now that I, I am He, and there is no god with Me. I put to death and bring to life; I have wounded, and I shall heal; none can rescue from My hand."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "“Nothing in the middle” is an interpretive gloss in the earlier prerelease commentary, not the wording of this verse."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

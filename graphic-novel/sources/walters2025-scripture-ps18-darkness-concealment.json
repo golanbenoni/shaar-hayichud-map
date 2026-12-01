@@ -1,0 +1,71 @@
+{
+  "id": "walters2025-scripture-ps18-darkness-concealment",
+  "aliases": [],
+  "title": "He made darkness His hiding place",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "תהילים",
+  "workEnglish": "Psalms",
+  "locatorHebrew": "תהילים י״ח:ח׳-ט״ז",
+  "locatorEnglish": "Psalms 18:8-16",
+  "url": "https://www.sefaria.org/Psalms.18.8-16?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Psalm 18:8–16 in Hebrew numbering, the complete cosmic storm-and-descent movement before the speaker’s direct rescue from the waters at verse 17.",
+  "relation": "Manuscript paragraph 2078 invokes darkness as God’s concealment while comparing light and divine garments. These verses supply the full divine-descent imagery around that clause.",
+  "paragraphs": [
+    {
+      "id": "v08",
+      "hebrew": "וַתִּגְעַ֬שׁ וַתִּרְעַ֨שׁ ׀ הָאָ֗רֶץ וּמוֹסְדֵ֣י הָרִ֣ים יִרְגָּ֑זוּ וַ֝יִּתְגָּֽעֲשׁ֗וּ כִּי־חָ֥רָה לֽוֹ׃",
+      "english": "The earth shook and quaked; the foundations of mountains trembled and shook because He was angry."
+    },
+    {
+      "id": "v09",
+      "hebrew": "עָ֘לָ֤ה עָשָׁ֨ן ׀ בְּאַפּ֗וֹ וְאֵשׁ־מִפִּ֥יו תֹּאכֵ֑ל גֶּ֝חָלִ֗ים בָּעֲר֥וּ מִמֶּֽנּוּ׃",
+      "english": "Smoke rose in His nostrils, and consuming fire from His mouth; coals blazed from Him."
+    },
+    {
+      "id": "v10",
+      "hebrew": "וַיֵּ֣ט שָׁ֭מַיִם וַיֵּרַ֑ד וַ֝עֲרָפֶ֗ל תַּ֣חַת רַגְלָֽיו׃",
+      "english": "He bent the heavens and descended, with thick cloud beneath His feet."
+    },
+    {
+      "id": "v11",
+      "hebrew": "וַיִּרְכַּ֣ב עַל־כְּ֭רוּב וַיָּעֹ֑ף וַ֝יֵּ֗דֶא עַל־כַּנְפֵי־רֽוּחַ׃",
+      "english": "He rode upon a cherub and flew, soaring upon the wings of the wind."
+    },
+    {
+      "id": "v12",
+      "hebrew": "יָ֤שֶׁת־חֹ֨שֶׁךְ ׀ סִתְר֗וֹ סְבִֽיבוֹתָ֥יו סֻכָּת֑וֹ חֶשְׁכַת־מַ֝֗יִם עָבֵ֥י שְׁחָקִֽים׃",
+      "english": "He made darkness His hiding place, His shelter around Him: dark waters, thick clouds of the skies."
+    },
+    {
+      "id": "v13",
+      "hebrew": "מִנֹּ֗גַהּ נֶ֫גְדּ֥וֹ עָבָ֥יו עָבְר֑וּ בָּ֝רָ֗ד וְגַֽחֲלֵי־אֵֽשׁ׃",
+      "english": "From the brightness before Him His clouds passed, hail and coals of fire."
+    },
+    {
+      "id": "v14",
+      "hebrew": "וַיַּרְעֵ֬ם בַּשָּׁמַ֨יִם ׀ יְֽהֹוָ֗ה וְ֭עֶלְיוֹן יִתֵּ֣ן קֹל֑וֹ בָּ֝רָ֗ד וְגַֽחֲלֵי־אֵֽשׁ׃",
+      "english": "The LORD thundered in the heavens; the Most High gave His voice—hail and coals of fire."
+    },
+    {
+      "id": "v15",
+      "hebrew": "וַיִּשְׁלַ֣ח חִ֭צָּיו וַיְפִיצֵ֑ם וּבְרָקִ֥ים רָ֝֗ב וַיְהֻמֵּֽם׃",
+      "english": "He sent His arrows and scattered them, multiplied lightning flashes and confounded them."
+    },
+    {
+      "id": "v16",
+      "hebrew": "וַיֵּ֤רָא֨וּ ׀ אֲפִ֥יקֵי מַ֗יִם וַֽיִּגָּלוּ֮ מוֹסְד֢וֹת תֵּ֫בֵ֥ל מִגַּעֲרָ֣תְךָ֣ יְהֹוָ֑ה מִ֝נִּשְׁמַ֗ת ר֣וּחַ אַפֶּֽךָ׃",
+      "english": "The channels of water appeared and the foundations of the world were uncovered, at Your rebuke, LORD, at the blast of the breath of Your nostrils."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced."
+  ],
+  "limitations": [
+    "The physical-sounding body and weather language is poetic divine imagery. The passage does not itself identify the cloud with a particular angel or establish the manuscript’s technical sequence of tzimtzum and garments."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

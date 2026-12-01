@@ -1,0 +1,46 @@
+{
+  "id": "walters2025-megillah18a-silence",
+  "aliases": [],
+  "title": "Limits of praise and the value of silence",
+  "author": "classical",
+  "authorName": "Sages of the Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, מגילה",
+  "workEnglish": "Babylonian Talmud, Megillah",
+  "locatorHebrew": "18a:9–11",
+  "locatorEnglish": "18a:9–11",
+  "url": "https://www.sefaria.org.il/Megillah.18a?lang=he&vhe=Wikisource_Talmud_Bavli",
+  "status": "Digital primary text; printed scan not collated.",
+  "scope": "The complete concluding discussion of adding Divine praise beyond the fixed prayer, ending with the two sayings about silence. Segment 8 has completed the question about restoring the order of prayer; segment 12 returns to reading the Megillah from memory.",
+  "relation": "Locates the silence-for-two maxim cited in Walters 2025 P1057 while retaining its actual praise-and-silence setting.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "מכאן ואילך אסור לספר בשבחו של הקב\"ה דא\"ר אלעזר מאי דכתיב (תהלים קו, ב) מי ימלל גבורות ה' ישמיע כל תהלתו למי נאה למלל גבורות ה' למי שיכול להשמיע כל תהלתו",
+      "english": "Beyond this, it is forbidden to recount the praise of the Holy One, blessed be He. For Rabbi Elazar said: What does the verse mean, “Who can recount the mighty acts of Havayah, make all His praise heard”? Who is fit to recount the mighty acts of Havayah? Someone able to make all His praise heard.",
+      "primaryLocator": "Megillah.18a:9"
+    },
+    {
+      "id": "p02",
+      "hebrew": "אמר רבה בר בר חנה א\"ר יוחנן המספר בשבחו של הקב\"ה יותר מדאי נעקר מן העולם שנאמר (איוב לז, כ) היסופר לו כי אדבר אם אמר איש כי יבלע",
+      "english": "Rabbah bar bar Chanah said in Rabbi Yochanan’s name: Someone who recounts the praise of the Holy One, blessed be He, excessively is uprooted from the world, as it is said: “Shall it be told Him that I speak? If a man says it, he will be swallowed up.”",
+      "primaryLocator": "Megillah.18a:10"
+    },
+    {
+      "id": "p03",
+      "hebrew": "דרש ר' יהודה איש כפר גבוריא ואמרי לה איש כפר גבור חיל מאי דכתיב (תהלים סה, ב) לך דומיה תהלה סמא דכולה משתוקא כי אתא רב דימי אמר אמרי במערבא מלה בסלע משתוקא בתרין:",
+      "english": "Rabbi Yehudah of Kefar Gibboraya—and some say of Kefar Gibbor Chayil—expounded: What does the verse “To You, silence is praise” mean? The remedy for everything is silence. When Rav Dimi came, he said: In the West they say, “A word for one sela; silence for two.”",
+      "primaryLocator": "Megillah.18a:11"
+    }
+  ],
+  "editorialNotes": [
+    "The English is newly translated for this project from the preserved primary Hebrew/Aramaic. No modern English translation was copied.",
+    "The supplied manuscript remains unchanged; this separately attributed discussion preserves its own source boundaries.",
+    "Hebrew/Aramaic: Wikisource Talmud Bavli contributors, via Sefaria (selected Wikisource Hebrew version), CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. New English adaptation: Shaar Hayichud study project, also CC BY-SA 4.0. Changes: source passages selected and segmented; markup removed; a new English translation and separately labelled editorial explanations added. No endorsement by Wikisource, Sefaria or their contributors is implied."
+  ],
+  "limitations": [
+    "This unit says one sela and two; the manuscript paraphrases the ratio as one hundred and two hundred.",
+    "No litigant losing money through an admission appears in this passage. The manuscript’s litigation illustration and its Chassidic account of Chochmah’s higher root are additional explanations, not this Talmudic narrative.",
+    "“Beyond this” refers to the established liturgical context. This is not a blanket statement forbidding every description of Divine goodness."
+  ],
+  "witnessLabel": "Read Wikisource Talmud Bavli through the Sefaria Hebrew reader"
+}

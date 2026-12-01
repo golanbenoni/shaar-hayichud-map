@@ -1,0 +1,52 @@
+{
+  "id": "walters2025-niddah16b-conception-choice",
+  "aliases": [],
+  "title": "The conception angel and what is not decreed",
+  "author": "classical",
+  "authorName": "Sages of the Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, נדה",
+  "workEnglish": "Babylonian Talmud, Niddah",
+  "locatorHebrew": "16b:11–14",
+  "locatorEnglish": "16b:11–14",
+  "url": "https://www.sefaria.org.il/Niddah.16b",
+  "status": "Digital primary text; printed scan not collated.",
+  "scope": "The entire immediate verse discussion introducing the conception angel: the two opening derivations, Laylah’s list, the explicit exception of wicked/righteous and fear of Heaven, and Rabbi Yochanan’s grammatical reply. The following unit starts a separate exposition of Reish Lakish’s other verse.",
+  "relation": "Supplies a distinct primary argument relevant to the prenatal-decree account in Walters 2025 P1580/P1849/P1850.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "א\"ר יוחנן אסור לאדם שישמש מטתו ביום אמר רב המנונא מאי קרא שנאמר (איוב ג, ג) יאבד יום אולד בו והלילה אמר הורה גבר לילה ניתן להריון ויום לא ניתן להריון ריש לקיש אמר מהכא (משלי יט, טז) בוזה דרכיו ימות",
+      "english": "Rabbi Yochanan said: A person is forbidden to have marital relations during the day. Rav Hamnuna said: What is the verse? “May the day on which I was born perish, and the night that said, ‘A man has been conceived.’” Night was given for conception, but day was not given for conception. Reish Lakish said: It is derived from here: “One who despises his ways will die.”",
+      "primaryLocator": "Niddah.16b:11"
+    },
+    {
+      "id": "p02",
+      "hebrew": "ור\"ל האי קרא דר' יוחנן מאי דריש ביה מבעי ליה לכדדריש רבי חנינא בר פפא דדריש ר' חנינא בר פפא אותו מלאך הממונה על ההריון לילה שמו ונוטל טפה ומעמידה לפני הקב\"ה ואומר לפניו רבש\"ע טפה זו מה תהא עליה גבור או חלש חכם או טיפש עשיר או עני",
+      "english": "How does Reish Lakish interpret Rabbi Yochanan’s verse? He needs it for Rabbi Chanina bar Pappa’s exposition. Rabbi Chanina bar Pappa expounded: The angel appointed over conception is named Laylah, Night. It takes a drop, sets it before the Holy One, blessed be He, and says: “Master of the world, what will become of this drop? Strong or weak, wise or foolish, wealthy or poor?”",
+      "primaryLocator": "Niddah.16b:12"
+    },
+    {
+      "id": "p03",
+      "hebrew": "ואילו רשע או צדיק לא קאמר כדר' חנינא דא\"ר חנינא הכל בידי שמים חוץ מיראת שמים שנאמר (דברים י, יב) ועתה ישראל מה ה' אלהיך שואל מעמך כי אם ליראה וגו'",
+      "english": "But it does not ask whether he will be wicked or righteous. This accords with Rabbi Chanina, for Rabbi Chanina said: Everything is in the hands of Heaven except fear of Heaven, as it is said, “And now, Israel, what does Havayah your God ask of you, except to fear,” and so forth.",
+      "primaryLocator": "Niddah.16b:13"
+    },
+    {
+      "id": "p04",
+      "hebrew": "ור' יוחנן א\"כ נכתוב קרא גבר הורה מאי הורה גבר לילה ניתן להריון ויום לא ניתן להריון",
+      "english": "And Rabbi Yochanan? If so, Scripture could have written “a man was conceived.” Why does it place “conceived” before “a man”? It teaches that night was given for conception, but day was not given for conception.",
+      "primaryLocator": "Niddah.16b:14"
+    }
+  ],
+  "editorialNotes": [
+    "The English is newly translated for this project from the preserved primary Hebrew/Aramaic. No modern English translation was copied.",
+    "The supplied manuscript remains unchanged; this separately attributed discussion preserves its own source boundaries.",
+    "Hebrew/Aramaic: Wikisource Talmud Bavli contributors, via Sefaria, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. New English adaptation: Shaar Hayichud study project, also CC BY-SA 4.0. Changes: source passages selected and segmented; markup removed; new English translation and separately labelled editorial explanations added. No endorsement by Wikisource, Sefaria or their contributors is implied."
+  ],
+  "limitations": [
+    "The angel passage does not give the forty-day timing; that comes from the separate Sotah unit. The two teachings are related but are not one continuous quotation.",
+    "The source expressly excludes whether a person is wicked or righteous from the angel’s decree. That moral-choice qualification is retained in full.",
+    "The source’s ancient reproductive and conduct account is translated as its own argument, not recast as a modern medical account of conception."
+  ],
+  "witnessLabel": "Read the preserved primary Hebrew/Aramaic digital witness"
+}

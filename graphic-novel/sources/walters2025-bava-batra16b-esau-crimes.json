@@ -1,0 +1,52 @@
+{
+  "id": "walters2025-bava-batra16b-esau-crimes",
+  "aliases": [],
+  "title": "Abraham’s lifetime and the five transgressions attributed to Esau",
+  "author": "classical",
+  "authorName": "Sages of the Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, בבא בתרא",
+  "workEnglish": "Babylonian Talmud, Bava Batra",
+  "locatorHebrew": "16b:11–14",
+  "locatorEnglish": "16b:11–14",
+  "url": "https://www.sefaria.org.il/Bava_Batra.16b",
+  "status": "Digital primary text; printed scan not collated.",
+  "scope": "The complete Abraham/Esau branch of the explanation of Abraham’s blessing: death-day setting and lentils, both explanations of the mourning food, the complete five-transgression list and every offered verse derivation. The next unit turns to the separate Ishmael-repentance explanation.",
+  "relation": "Provides the actual rabbinic background relevant to the added portrayal of Esau in Walters 2025 P777.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "דבר אחר שלא מרד עשו בימיו דבר אחר שעשה ישמעאל תשובה בימיו שלא מרד עשו בימיו מנלן דכתיב (בראשית כה, כט) ויבא עשו מן השדה והוא עיף ותנא אותו היום נפטר אברהם אבינו ועשה יעקב אבינו תבשיל של עדשים לנחם את יצחק אביו",
+      "english": "Another explanation: Esau did not rebel during his lifetime. Another explanation: Ishmael repented during his lifetime. From where do we know that Esau did not rebel during his lifetime? For it is written, “Esau came from the field, and he was weary.” It was taught: That day Abraham our father died, and Jacob our father made a lentil dish to comfort his father Isaac.",
+      "primaryLocator": "Bava_Batra.16b:11"
+    },
+    {
+      "id": "p02",
+      "hebrew": "[ומ\"ש של עדשים] אמרי במערבא משמיה דרבה בר מרי מה עדשה זו אין לה פה אף אבל אין לו פה דבר אחר מה עדשה זו מגולגלת אף אבילות מגלגלת ומחזרת על באי העולם מאי בינייהו איכא בינייהו לנחומי בביעי",
+      "english": "Why lentils? In the West they said in Rabbah bar Mari’s name: Just as a lentil has no mouth, so a mourner has no mouth. Another explanation: Just as a lentil is round, so mourning rolls around and comes back upon the world’s inhabitants. What is the difference between these explanations? Whether one may comfort a mourner with eggs.",
+      "primaryLocator": "Bava_Batra.16b:12"
+    },
+    {
+      "id": "p03",
+      "hebrew": "אמר רבי יוחנן חמש עבירות עבר אותו רשע באותו היום בא על נערה מאורסה והרג את הנפש וכפר בעיקר וכפר בתחיית המתים ושט את הבכורה",
+      "english": "Rabbi Yochanan said: That wicked man committed five transgressions on that day: He had intercourse with a betrothed young woman, killed a person, denied the fundamental principle, denied resurrection of the dead, and despised the birthright.",
+      "primaryLocator": "Bava_Batra.16b:13"
+    },
+    {
+      "id": "p04",
+      "hebrew": "בא על נערה מאורסה כתיב הכא (בראשית כה, כט) ויבא עשו מן השדה וכתיב התם (דברים כב, כז) כי בשדה מצאה הרג את הנפש כתיב הכא עיף וכתיב התם (ירמיהו ד, לא) אוי נא לי כי עיפה נפשי להורגים וכפר בעיקר כתיב הכא (בראשית כה, לב) למה זה לי וכתיב התם (שמות טו, ב) זה אלי ואנוהו וכפר בתחיית המתים דכתיב (בראשית כה, לב) הנה אנכי הולך למות ושט את הבכורה דכתיב (בראשית כה, לד) ויבז עשו את הבכורה",
+      "english": "He had intercourse with a betrothed young woman: Here it is written, “Esau came from the field,” and there it is written, “For he found her in the field.” He killed a person: Here it says “weary,” and there it is written, “Woe is me, for my soul is weary before killers.” He denied the fundamental principle: Here it is written, “What use is this to me?” and there it is written, “This is my God, and I will glorify Him.” He denied resurrection of the dead, as it is written, “Behold, I am going to die.” He despised the birthright, as it is written, “Esau despised the birthright.”",
+      "primaryLocator": "Bava_Batra.16b:14"
+    }
+  ],
+  "editorialNotes": [
+    "The English is newly translated for this project from the preserved primary Hebrew/Aramaic. No modern English translation was copied.",
+    "The supplied manuscript remains unchanged; this separately attributed discussion preserves its own source boundaries.",
+    "Hebrew/Aramaic: Wikisource Talmud Bavli contributors, via Sefaria, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. New English adaptation: Shaar Hayichud study project, also CC BY-SA 4.0. Changes: source passages selected and segmented; markup removed; new English translation and separately labelled editorial explanations added. No endorsement by Wikisource, Sefaria or their contributors is implied."
+  ],
+  "limitations": [
+    "This is Rabbi Yochanan’s homiletical account with its scriptural associations, separately attributed from the wording of Genesis itself.",
+    "The five-item list contains homicide and a forbidden sexual union; it does not contain theft. Its betrothed-woman derivation cites the Torah’s field-assault passage, but the verb in the listed accusation itself is “had intercourse.” These textual distinctions remain visible rather than flattening the whole list into the manuscript’s stealing/killing/raping summary.",
+    "The identification of Esau and Jacob with Tohu and Tikkun is the manuscript’s Kabbalistic application, not this local Talmudic argument."
+  ],
+  "witnessLabel": "Read the preserved primary Hebrew/Aramaic digital witness"
+}

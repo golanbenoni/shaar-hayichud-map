@@ -1,0 +1,46 @@
+{
+  "id": "walters2025-scripture-num23-first-oracle",
+  "aliases": [],
+  "title": "Balaam’s first oracle: seeing Israel from the rocks",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "במדבר",
+  "workEnglish": "Numbers",
+  "locatorHebrew": "במדבר כ״ג:ז׳-י׳",
+  "locatorEnglish": "Numbers 23:7-10",
+  "url": "https://www.sefaria.org/Numbers.23.7-10?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Numbers 23:7–10, Balaam’s first oracle in full, from Balak’s invitation through the concluding wish concerning the upright.",
+  "relation": "Manuscript paragraph 1383 quotes from the head of the rocks while discussing the maturation of Abba. Verse 9 supplies the literal lookout image within Balaam’s complete first oracle.",
+  "paragraphs": [
+    {
+      "id": "v07",
+      "hebrew": "וַיִּשָּׂ֥א מְשָׁל֖וֹ וַיֹּאמַ֑ר מִן־אֲ֠רָ֠ם יַנְחֵ֨נִי בָלָ֤ק מֶֽלֶךְ־מוֹאָב֙ מֵֽהַרְרֵי־קֶ֔דֶם לְכָה֙ אָֽרָה־לִּ֣י יַעֲקֹ֔ב וּלְכָ֖ה זֹעֲמָ֥ה יִשְׂרָאֵֽל׃",
+      "english": "He took up his oracle and said: “From Aram Balak brought me, Moab’s king, from the eastern mountains: ‘Come, curse Jacob for me; come, denounce Israel.’"
+    },
+    {
+      "id": "v08",
+      "hebrew": "מָ֣ה אֶקֹּ֔ב לֹ֥א קַבֹּ֖ה אֵ֑ל וּמָ֣ה אֶזְעֹ֔ם לֹ֥א זָעַ֖ם יְהֹוָֽה׃",
+      "english": "How can I curse whom God has not cursed? How can I denounce whom the LORD has not denounced?"
+    },
+    {
+      "id": "v09",
+      "hebrew": "כִּֽי־מֵרֹ֤אשׁ צֻרִים֙ אֶרְאֶ֔נּוּ וּמִגְּבָע֖וֹת אֲשׁוּרֶ֑נּוּ הֶן־עָם֙ לְבָדָ֣ד יִשְׁכֹּ֔ן וּבַגּוֹיִ֖ם לֹ֥א יִתְחַשָּֽׁב׃",
+      "english": "For I see them from the tops of the rocks, and behold them from the hills. It is a people dwelling apart, not reckoning itself among the nations."
+    },
+    {
+      "id": "v10",
+      "hebrew": "מִ֤י מָנָה֙ עֲפַ֣ר יַעֲקֹ֔ב וּמִסְפָּ֖ר אֶת־רֹ֣בַע יִשְׂרָאֵ֑ל תָּמֹ֤ת נַפְשִׁי֙ מ֣וֹת יְשָׁרִ֔ים וּתְהִ֥י אַחֲרִיתִ֖י כָּמֹֽהוּ׃",
+      "english": "Who can count Jacob’s dust, or number even a quarter of Israel? Let me die the death of the upright, and let my end be like theirs.”"
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced."
+  ],
+  "limitations": [
+    "The oracle does not state the developmental ages or assign the rocks to Chochmah. Those are the manuscript’s later mystical interpretation."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

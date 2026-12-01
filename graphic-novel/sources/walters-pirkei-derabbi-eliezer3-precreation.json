@@ -1,0 +1,29 @@
+{
+  "id": "walters-pirkei-derabbi-eliezer3-precreation",
+  "aliases": [],
+  "title": "He and His name alone before creation",
+  "author": "classical",
+  "authorName": "Pirkei De Rabbi Eliezer",
+  "workHebrew": "פרקי דרבי אליעזר",
+  "workEnglish": "Pirkei De Rabbi Eliezer",
+  "locatorHebrew": "Chapter 3, complete precreation-planning paragraph",
+  "locatorEnglish": "Chapter 3, complete precreation-planning paragraph",
+  "url": "https://www.sefaria.org/Pirkei_DeRabbi_Eliezer_3",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The complete paragraph beginning “Before the world was created” through the necessity of repentance. The preceding paragraph introduces praise of Divine works; the following paragraph begins the distinct list of seven precreated things.",
+  "relation": "Earlier prerelease commentary context: identifies the earlier prerelease commentary’s Pirkei De Rabbi Eliezer chapter 3 reference, including the entire immediate teaching rather than only its first clause.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "עַד שֶׁלֹּא נִבְרָא הָעוֹלָם, הָיָה הַקָּדוֹשׁ בָּרוּךְ הוּא וּשְׁמוֹ הַגָּדוֹל בִּלְבַד, וְעָלָה בְּמַחֲשָׁבָה לִבְרֹא אֶת הָעוֹלָם, וְהָיָה מַחֲרִיט אֶת הָעוֹלָם לְפָנָיו וְלֹא הָיָה עוֹמֵד. מָשְׁלוּ מָשָׁל, לְמָה הַדָּבָר דּוֹמֶה? לְמֶלֶךְ שֶׁהוּא רוֹצֶה לִבְנוֹת פַּלְטֵרִים שֶׁלּוֹ, אִם אֵינוֹ מַחֲרִיט בָּאָרֶץ יְסוֹדוֹתָיו וּמוֹבָאָיו וּמוֹצָאָיו, אֵינוֹ מַתְחִיל לִבְנוֹת, כָּךְ הַקָּדוֹשׁ בָּרוּךְ הוּא הֶחֱרִיט לְפָנָיו אֶת הָעוֹלָם וְלֹא הָיָה עוֹמֵד עַד שֶׁבָּרָא אֶת הַתְּשׁוּבָה.",
+      "english": "Before the world was created, the Holy One, blessed be He, and His great name alone existed. It arose in thought to create the world. He traced the world before Him, but it could not stand. An analogy was given: to what is this comparable? To a king who wishes to build his palace. Unless he first marks out on the ground its foundations, entrances and exits, he does not begin to build. So the Holy One, blessed be He, traced the world before Him, and it could not stand until He created repentance."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "The earlier prerelease commentary’s pre-contraction interpretation is a later reading; this paragraph itself does not use the terminology of tzimtzum or the three modes Yachid/Echad/Kadmon."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness"
+}

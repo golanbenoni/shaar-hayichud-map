@@ -1,0 +1,42 @@
+{
+  "id": "walters2025-scripture-isa50-heavens-sackcloth",
+  "aliases": [],
+  "title": "I clothe the heavens in darkness and make sackcloth their covering",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "ישעיהו",
+  "workEnglish": "Isaiah",
+  "locatorHebrew": "ישעיהו נ׳:א׳-ג׳",
+  "locatorEnglish": "Isaiah 50:1-3",
+  "url": "https://www.sefaria.org/Isaiah.50.1-3?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Isaiah 50:1–3, the complete divine rhetorical speech ending at the Hebrew paragraph break.",
+  "relation": "Manuscript paragraph 2085 quotes the heavens clothed in darkness and sackcloth as an image of concealing garments. The source’s immediate argument concerns guilt and God’s undiminished power to redeem.",
+  "paragraphs": [
+    {
+      "id": "v01",
+      "hebrew": "כֹּ֣ה ׀ אָמַ֣ר יְהֹוָ֗ה אֵ֣י זֶ֠ה סֵ֣פֶר כְּרִית֤וּת אִמְּכֶם֙ אֲשֶׁ֣ר שִׁלַּחְתִּ֔יהָ א֚וֹ מִ֣י מִנּוֹשַׁ֔י אֲשֶׁר־מָכַ֥רְתִּי אֶתְכֶ֖ם ל֑וֹ הֵ֤ן בַּעֲוֺנֹֽתֵיכֶם֙ נִמְכַּרְתֶּ֔ם וּבְפִשְׁעֵיכֶ֖ם שֻׁלְּחָ֥ה אִמְּכֶֽם׃",
+      "english": "Thus says the LORD: Where is your mother’s divorce document by which I sent her away? Or which of My creditors is it to whom I sold you? Look, for your iniquities you were sold, and for your transgressions your mother was sent away."
+    },
+    {
+      "id": "v02",
+      "hebrew": "מַדּ֨וּעַ בָּ֜אתִי וְאֵ֣ין אִ֗ישׁ קָרָ֘אתִי֮ וְאֵ֣ין עוֹנֶה֒ הֲקָצ֨וֹר קָצְרָ֤ה יָדִי֙ מִפְּד֔וּת וְאִם־אֵֽין־בִּ֥י כֹ֖חַ לְהַצִּ֑יל הֵ֣ן בְּגַעֲרָתִ֞י אַחֲרִ֣יב יָ֗ם אָשִׂ֤ים נְהָרוֹת֙ מִדְבָּ֔ר תִּבְאַ֤שׁ דְּגָתָם֙ מֵאֵ֣ין מַ֔יִם וְתָמֹ֖ת בַּצָּמָֽא׃",
+      "english": "Why, when I came, was there no one; when I called, no one answered? Has My hand become too short to redeem, or have I no strength to rescue? Look, at My rebuke I dry up the sea and make rivers a wilderness; their fish stink for lack of water and die of thirst."
+    },
+    {
+      "id": "v03",
+      "hebrew": "אַלְבִּ֥ישׁ שָׁמַ֖יִם קַדְר֑וּת וְשַׂ֖ק אָשִׂ֥ים כְּסוּתָֽם׃ {פ}",
+      "english": "I clothe the heavens in darkness and make sackcloth their covering."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced."
+  ],
+  "limitations": [
+    "The source says darkness and sackcloth, not pottery or leather. The manuscript’s draft alternatives are retained in its own text rather than substituted into this source translation.",
+    "The clothing image is part of a prophetic speech. Its identification with particular spiritual garments or angelic worlds is interpretive."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

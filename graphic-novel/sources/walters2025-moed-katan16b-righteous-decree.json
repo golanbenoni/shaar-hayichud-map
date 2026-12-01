@@ -1,0 +1,34 @@
+{
+  "id": "walters2025-moed-katan16b-righteous-decree",
+  "aliases": [],
+  "title": "The righteous person and the cancellation of a decree",
+  "author": "classical",
+  "authorName": "Sages of the Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, מועד קטן",
+  "workEnglish": "Babylonian Talmud, Moed Katan",
+  "locatorHebrew": "16b:22, complete exposition of II Samuel23:3",
+  "locatorEnglish": "16b:22, complete exposition of II Samuel 23:3",
+  "url": "https://www.sefaria.org.il/Moed_Katan.16b",
+  "status": "Digital primary text; printed scan not collated.",
+  "scope": "The full quoted verse, question and Rabbi Abbahu’s answer. The preceding unit interprets David’s raising repentance; the following one begins the separate names-of-David’s-heroes exposition.",
+  "relation": "Provides the actual righteous-one-rules formulation cited in Walters 2025 P2075.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "(שמואל ב כג, ג) אמר אלהי ישראל לי דבר צור ישראל מושל באדם צדיק מושל יראת אלהים מאי קאמר א\"ר אבהו ה\"ק אמר אלהי ישראל לי דבר צור ישראל אני מושל באדם מי מושל בי צדיק שאני גוזר גזרה ומבטלה",
+      "english": "“The God of Israel said; the Rock of Israel spoke to me: One who rules over humanity, a righteous one ruling in the fear of God.” What does this mean? Rabbi Abbahu said: This is what it means: The God of Israel said, the Rock of Israel spoke to me: I rule over humanity. Who rules over Me? The righteous one, for I decree a decree and he cancels it.",
+      "primaryLocator": "Moed_Katan.16b:22"
+    }
+  ],
+  "editorialNotes": [
+    "The English is newly translated for this project from the preserved primary Hebrew/Aramaic. No modern English translation was copied.",
+    "The supplied manuscript remains unchanged; this separately attributed discussion preserves its own source boundaries.",
+    "Hebrew/Aramaic: Wikisource Talmud Bavli contributors, via Sefaria, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. New English adaptation: Shaar Hayichud study project, also CC BY-SA 4.0. Changes: source passages selected and segmented; markup removed; new English translation and separately labelled editorial explanations added. No endorsement by Wikisource, Sefaria or their contributors is implied."
+  ],
+  "limitations": [
+    "This is Rabbi Abbahu’s homiletical exposition of David’s words. It does not itself explain the one hundred and twenty combinations of Elokim or define the divine intellectual faculties of Nukvah.",
+    "The source does not turn every person’s wish into an automatic guarantee or describe a creature as an independent power above God."
+  ],
+  "witnessLabel": "Read the preserved primary Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: Wikisource Talmud Bavli contributors, via Sefaria, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. New English adaptation: Shaar Hayichud study project, also CC BY-SA 4.0. Changes: source passages selected and segmented; markup removed; new English translation and separately labelled editorial explanations added. No endorsement by Wikisource, Sefaria or their contributors is implied."
+}

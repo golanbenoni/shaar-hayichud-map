@@ -1,0 +1,52 @@
+{
+  "id": "walters2025-bava-batra158b-israel-air",
+  "aliases": [],
+  "title": "Rabbi Zera’s revised ruling and the air of the land of Israel",
+  "author": "classical",
+  "authorName": "Sages of the Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, בבא בתרא",
+  "workEnglish": "Babylonian Talmud, Bava Batra",
+  "locatorHebrew": "158b:3–6",
+  "locatorEnglish": "158b:3–6",
+  "url": "https://www.sefaria.org.il/Bava_Batra.158b",
+  "status": "Digital primary text; printed scan not collated.",
+  "scope": "The whole local mother-and-son-collapse mishnah and Gemara, retaining the changed opinion, air-of-Israel saying, Abaye’s substantive inheritance reason and the final Ben Azzai inference. The next unit introduces a different loan-and-heir case.",
+  "relation": "Walters 2025 P2082 invokes a land growing wise people in the discussion of natural roots. This is the identified air-of-Israel primary teaching and its actual legal context.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "מתני׳ נפל הבית עליו ועל אמו אלו ואלו מודין שיחלוקו אמר ר\"ע מודה אני בזו שהנכסים בחזקתן אמר לו בן עזאי על חלוקין אנו מצטערין אלא שבאת לחלק עלינו את השוין:",
+      "english": "Mishnah: If the house fell upon him and upon his mother, both sides agree that they divide the property. Rabbi Akiva said: I concede in this case that the property remains in its established possession. Ben Azzai said to him: We are distressed by the cases of disagreement, and you have come to dispute even the cases of agreement!",
+      "primaryLocator": "Bava_Batra.158b:3"
+    },
+    {
+      "id": "p02",
+      "hebrew": "גמ׳ בחזקת מי ר' אילא אמר בחזקת יורשי האם ר' זירא אמר בחזקת יורשי הבן כי סליק רבי זירא קם בשיטתיה דרבי אילא קם רבה בשיטתיה דרבי זירא אמר רבי זירא שמע מינה אוירא דארץ ישראל מחכים",
+      "english": "Gemara: In whose possession? Rabbi Ila said: In the possession of the mother’s heirs. Rabbi Zera said: In the possession of the son’s heirs. When Rabbi Zera went up [to the land of Israel], he adopted Rabbi Ila’s position. Rabbah adopted Rabbi Zera’s [previous] position. Rabbi Zera said: Learn from this that the air of the land of Israel makes one wise.",
+      "primaryLocator": "Bava_Batra.158b:4"
+    },
+    {
+      "id": "p03",
+      "hebrew": "וטעמא מאי אמר אביי הואיל והוחזקה נחלה באותו שבט:",
+      "english": "What is the reason? Abaye said: Because the inheritance had been established within that tribe.",
+      "primaryLocator": "Bava_Batra.158b:5"
+    },
+    {
+      "id": "p04",
+      "hebrew": "אמר לו בן עזאי על החלוקין אנו מצטערין וכו': אמר ר' שמלאי עדא אמרה בן עזאי תלמיד חבר דרבי עקיבא הוה דקאמר ליה שבאת",
+      "english": "“Ben Azzai said to him: We are distressed by the cases of disagreement,” and so forth. Rabbi Simlai said: This shows that Ben Azzai was a student-colleague of Rabbi Akiva, for he said to him, “You have come.”",
+      "primaryLocator": "Bava_Batra.158b:6"
+    }
+  ],
+  "editorialNotes": [
+    "The English is newly translated for this project from the preserved primary Hebrew/Aramaic. No modern English translation was copied.",
+    "The supplied manuscript remains unchanged; this separately attributed discussion preserves its own source boundaries.",
+    "Hebrew/Aramaic: Wikisource Talmud Bavli contributors, via Sefaria, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. New English adaptation: Shaar Hayichud study project, also CC BY-SA 4.0. Changes: source passages selected and segmented; markup removed; new English translation and separately labelled editorial explanations added. No endorsement by Wikisource, Sefaria or their contributors is implied."
+  ],
+  "limitations": [
+    "The wording is the air of the land of Israel makes wise. The source links it to Rabbi Zera’s revised understanding after moving there; it does not supply a modern climatic or biological explanation of intelligence.",
+    "This is not the statement that every land grows wise people, nor an independent proof of the manuscript’s whole astrological hierarchy."
+  ],
+  "witnessLabel": "Read the preserved primary Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: Wikisource Talmud Bavli contributors, via Sefaria, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. New English adaptation: Shaar Hayichud study project, also CC BY-SA 4.0. Changes: source passages selected and segmented; markup removed; new English translation and separately labelled editorial explanations added. No endorsement by Wikisource, Sefaria or their contributors is implied."
+}

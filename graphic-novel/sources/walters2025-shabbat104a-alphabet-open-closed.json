@@ -1,0 +1,88 @@
+{
+  "id": "walters2025-shabbat104a-alphabet-open-closed",
+  "aliases": [],
+  "title": "The children’s alphabet interpretations, including open and closed mem",
+  "author": "classical",
+  "authorName": "Sages of the Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, שבת",
+  "workEnglish": "Babylonian Talmud, Shabbat",
+  "locatorHebrew": "104a:4–13, complete alphabet-homily sequence",
+  "locatorEnglish": "104a:4–13, complete alphabet-homily sequence",
+  "url": "https://www.sefaria.org.il/Shabbat.104a",
+  "status": "Digital primary text; printed scan not collated.",
+  "scope": "The full narrative introduction and alphabet sequence, from alef-bet through the open/closed letter forms, charity and repentance, truth/falsehood, and the subsequent exchanged-letter readings and final Gehinnom dialogue. The following 104b begins a new Mishnah on writing two letters; no continuation of this sequence is cut off.",
+  "relation": "Supplies the actual open/closed-mem and open/closed-utterance formula used in Walters 2025 P1600/P1872/P1889.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "אמרי ליה רבנן לריב\"ל אתו דרדקי האידנא לבי מדרשא ואמרו מילי דאפילו בימי יהושע בן נו\"ן לא איתמר כוותייהו אל\"ף בי\"ת אלף בינה גימ\"ל דל\"ת גמול דלים מ\"ט פשוטה כרעיה דגימ\"ל לגבי דל\"ת שכן דרכו של גומל חסדים לרוץ אחר דלים ומ\"ט פשוטה כרעיה דדל\"ת לגבי גימ\"ל דלימציה ליה נפשיה ומ\"ט מהדר אפיה דדל\"ת מגימ\"ל דליתן ליה בצינעה כי היכי דלא ליכסיף מיניה",
+      "english": "The Rabbis told Rabbi Yehoshua ben Levi: Children came to the study hall today and said things the like of which were not said even in Joshua son of Nun’s days. Alef-bet: Learn understanding. Gimel-dalet: Give to the poor. Why does the gimel’s leg extend toward the dalet? Because it is the way of one who bestows kindness to run after the poor. Why does the dalet’s leg extend toward the gimel? So he should make himself available to him. Why does the dalet turn its face away from the gimel? So he should give to him privately, without embarrassing him.",
+      "primaryLocator": "Shabbat.104a:4"
+    },
+    {
+      "id": "p02",
+      "hebrew": "ה\"ו זה שמו של הקב\"ה ז\"ח ט\"י כ\"ל ואם אתה עושה כן הקב\"ה זן אותך וחן אותך ומטיב לך ונותן לך ירושה וקושר לך כתר לעוה\"ב מ\"ם פתוחה מ\"ם סתומה מאמר פתוח מאמר סתום נו\"ן כפופה נו\"ן פשוטה נאמן כפוף נאמן פשוט",
+      "english": "Heh-vav: This is the Holy One’s name. Zayin-chet, tet-yud, kaf-lamed: If you do this, the Holy One, blessed be He, feeds you, favors you, does good to you, gives you an inheritance, and binds a crown for you in the World to Come. Open mem, closed mem: An open utterance, a closed utterance. Bent nun, straight nun: A faithful person bent low, a faithful person upright.",
+      "primaryLocator": "Shabbat.104a:5"
+    },
+    {
+      "id": "p03",
+      "hebrew": "ס\"ע סמוך עניים ל\"א סימנין עשה בתורה וקנה אותה פ' כפופה פ' פשוטה פה פתוח פה סתום צד\"י כפופה וצד\"י פשוטה צדיק כפוף צדיק פשוט היינו נאמן כפוף נאמן פשוט הוסיף לך הכתוב כפיפה על כפיפתו מכאן שנתנה התורה במנוד ראש",
+      "english": "Samekh-ayin: Support the poor. Another reading: Make signs for Torah and acquire it. Bent peh, straight peh: An open mouth, a closed mouth. Bent tzadi, straight tzadi: A righteous person bent low, a righteous person upright. Is that not the same as a faithful person bent low and upright? Scripture added further bending to his bending. From here we learn that Torah was given with a bowed head.",
+      "primaryLocator": "Shabbat.104a:6"
+    },
+    {
+      "id": "p04",
+      "hebrew": "קו\"ף קדוש רי\"ש רשע מאי טעמא מהדר אפיה דקו\"ף מרי\"ש אמר הקב\"ה אין אני יכול להסתכל ברשע ומאי טעמא מהדרה תגיה דקו\"ף לגבי רי\"ש אמר הקב\"ה אם חוזר בו אני קושר לו כתר כמותי ומ\"ט כרעיה דקו\"ף תלויה דאי הדר ביה ליעייל",
+      "english": "Kuf: Holy. Resh: Wicked. Why does kuf turn its face away from resh? The Holy One, blessed be He, says: “I cannot look at the wicked person.” Why does kuf turn its crown toward resh? The Holy One, blessed be He, says: “If he returns, I bind a crown for him like My own.” Why is kuf’s leg suspended? So that if he returns, he can enter.",
+      "primaryLocator": "Shabbat.104a:7"
+    },
+    {
+      "id": "p05",
+      "hebrew": "וליעול בהך מסייע ליה לריש לקיש) דאמר ר\"ל מ\"ד (משלי ג, לד) אם ללצים הוא יליץ ולענוים יתן חן בא ליטמא פותחין לו בא ליטהר מסייעים אותו",
+      "english": "Let him enter through the other opening! This supports Reish Lakish, for Reish Lakish said: What does “To scoffers He scoffs, but to the humble He gives favor” mean? One who comes to become impure is given an opening; one who comes to become pure is helped.",
+      "primaryLocator": "Shabbat.104a:8"
+    },
+    {
+      "id": "p06",
+      "hebrew": "שי\"ן שקר תי\"ו אמת מאי טעמא שקר מקרבן מיליה אמת מרחקא מיליה שיקרא שכיח קושטא לא שכיח ומ\"ט שיקרא אחדא כרעיה קאי ואמת מלבן לבוניה קושטא קאי שיקרא לא קאי",
+      "english": "Shin: Falsehood. Tav: Truth. Why are the letters of sheker, falsehood, close together, while those of emet, truth, are far apart? Falsehood is common; truth is not common. Why does falsehood stand on one leg while truth has a broad base? Truth stands; falsehood does not stand.",
+      "primaryLocator": "Shabbat.104a:9"
+    },
+    {
+      "id": "p07",
+      "hebrew": "א\"ת ב\"ש אותי תעב אתאוה לו ב\"ש בי לא חשק שמי יחול עליו ג\"ר גופו טימא ארחם עליו ד\"ק דלתותי נעל קרניו לא אגדע עד כאן מדת רשעים",
+      "english": "At-bash: “He loathed Me—would I desire him?” Bet-shin: “He did not desire Me—would My name rest upon him?” Gimel-resh: “He defiled his body—would I have mercy on him?” Dalet-kuf: “He locked My doors—shall I not cut off his horns?” Up to this point is the treatment of the wicked.",
+      "primaryLocator": "Shabbat.104a:10"
+    },
+    {
+      "id": "p08",
+      "hebrew": "אבל מדת צדיקים א\"ת ב\"ש אם אתה בוש ג\"ר ד\"ק אם אתה עושה כן גור בדוק ה\"ץ ו\"ף חציצה הוי בינך לאף ז\"ע ח\"ס ט\"ן ואין אתה מזדעזע מן השטן י\"ם כ\"ל אמר [שר של] גיהנם לפני הקב\"ה רבונו של עולם לים כל",
+      "english": "But the treatment of the righteous is: Alef-tav, bet-shin: “If you are ashamed.” Gimel-resh, dalet-kuf: “If you do this, dwell in the heights.” Heh-tzadi, vav-peh: “Let there be a barrier between you and wrath.” Zayin-ayin, chet-samekh, tet-nun: “And you will not tremble because of Satan.” Yud-mem, kaf-lamed: The prince of Gehinnom said before the Holy One, blessed be He: “Master of the world, cast everything into the sea!”",
+      "primaryLocator": "Shabbat.104a:11"
+    },
+    {
+      "id": "p09",
+      "hebrew": "אמר הקב\"ה אח\"ס בט\"ע גי\"ף אני חס עליהם מפני שבעטו בגי\"ף דכ\"ץ דכים הם כנים הם צדיקים הם הל\"ק אין לך חלק בהן ומרז\"ן ש\"ת אמר גיהנם לפניו רבונו של עולם מרי זניני מזרעו של שת",
+      "english": "The Holy One, blessed be He, said: Alef-chet-samekh, bet-tet-ayin, gimel-yud-peh: “I have compassion on them, because they rejected sexual wrongdoing.” Dalet-kaf-tzadi: “They are pure, they are upright, they are righteous.” Heh-lamed-kuf: “You have no portion in them.” Vav-mem-resh, zayin-nun-shin-tav: Gehinnom said before Him: “Master, sustain me from Seth’s descendants.”",
+      "primaryLocator": "Shabbat.104a:12"
+    },
+    {
+      "id": "p10",
+      "hebrew": "א\"ל א\"ל ב\"ם ג\"ן ד\"ס להיכן אוליכן לגן הדס ה\"ע ו\"ף אמר גיהנם לפני הקב\"ה רבונו של עולם עיף אנכי ז\"ץ ח\"ק הללו זרעו של יצחק ט\"ר י\"ש כ\"ת טר יש לי כיתות כיתות של עובדי כוכבים שאני נותן לך:",
+      "english": "He told him: Alef-lamed, bet-mem, gimel-nun, dalet-samekh: “Where shall I lead them? To a garden of myrtle.” Heh-ayin, vav-peh: Gehinnom said before the Holy One, blessed be He: “Master of the world, I am weary.” Zayin-tzadi, chet-kuf: “These are Isaac’s descendants.” Tet-resh, yud-shin, kaf-tav: “Wait; I have groups upon groups of idolaters whom I give to you.”",
+      "primaryLocator": "Shabbat.104a:13"
+    }
+  ],
+  "editorialNotes": [
+    "The English is newly translated for this project from the preserved primary Hebrew/Aramaic. No modern English translation was copied.",
+    "The supplied manuscript remains unchanged; this separately attributed discussion preserves its own source boundaries.",
+    "Hebrew/Aramaic: Wikisource Talmud Bavli contributors, via Sefaria, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. New English adaptation: Shaar Hayichud study project, also CC BY-SA 4.0. Changes: source passages selected and segmented; markup removed; new English translation and separately labelled editorial explanations added. No endorsement by Wikisource, Sefaria or their contributors is implied."
+  ],
+  "limitations": [
+    "The source directly pairs open/closed mem with open/closed utterance. Its brief pairing does not itself derive every Binah/Tevunah, thought/speech or supra-comprehension level in the manuscript.",
+    "The Hebrew letter names and wordplay are retained where no English acronym can reproduce them. The final dialogue’s historical punitive and sectarian imagery is source content, not an endorsement or an instruction to harm anyone.",
+    "The literal letter sequence includes an open and closed peh as well as mem. These adjacent examples remain visible, rather than extracting mem into an isolated invented definition."
+  ],
+  "witnessLabel": "Read the preserved primary Hebrew/Aramaic digital witness"
+}

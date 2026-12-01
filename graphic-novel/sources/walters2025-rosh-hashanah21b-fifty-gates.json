@@ -1,0 +1,45 @@
+{
+  "id": "walters2025-rosh-hashanah21b-fifty-gates",
+  "aliases": [],
+  "title": "Fifty gates and two readings of Solomon’s request",
+  "author": "classical",
+  "authorName": "Sages of the Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, ראש השנה",
+  "workEnglish": "Babylonian Talmud, Rosh Hashanah",
+  "locatorHebrew": "21b:11–13",
+  "locatorEnglish": "21b:11–13",
+  "url": "https://www.sefaria.org.il/Rosh_Hashanah.21b",
+  "status": "Digital primary text; printed scan not collated.",
+  "scope": "The full two-opinion digression: fifty gates given to Moses except one, the first reading of Solomon’s request and the alternative reading concerning judgment without witnesses or warning. Both sides and their proofs are retained; it ends before the next Mishnah.",
+  "relation": "Supplies the actual fifty-gates formulation behind Walters 2025 P1308.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "רב ושמואל חד אמר נ' שערי בינה נבראו בעולם וכולן ניתנו למשה חסר אחד שנאמר (תהלים ח, ו) ותחסרהו מעט מאלהים",
+      "english": "Rav and Shmuel differed. One said: Fifty gates of understanding were created in the world, and all but one were given to Moses, as it is said, “You made him lack a little of God.”",
+      "primaryLocator": "Rosh_Hashanah.21b:11"
+    },
+    {
+      "id": "p02",
+      "hebrew": "(קהלת יב, י) בקש קהלת למצוא דברי חפץ בקש קהלת להיות כמשה יצתה בת קול ואמרה לו וכתוב יושר דברי אמת (דברים לד, י) ולא קם נביא עוד בישראל כמשה",
+      "english": "“Kohelet sought to find words of delight”: Kohelet sought to be like Moses. A heavenly voice went out and told him: “And what was written uprightly, words of truth”—“No prophet arose again in Israel like Moses.”",
+      "primaryLocator": "Rosh_Hashanah.21b:12"
+    },
+    {
+      "id": "p03",
+      "hebrew": "וחד אמר בנביאים לא קם במלכים קם אלא מה אני מקיים בקש קהלת למצוא דברי חפץ בקש קהלת לדון דינין שבלב שלא בעדים ושלא בהתראה יצתה ב\"ק ואמרה לו וכתוב יושר דברי אמת (דברים יז, ו) על פי שנים עדים וגו':",
+      "english": "The other said: Among prophets none arose, but among kings one did arise. How, then, do I interpret “Kohelet sought to find words of delight”? Kohelet sought to judge matters in the heart, without witnesses or prior warning. A heavenly voice went out and told him: “And what was written uprightly, words of truth”—“On the testimony of two witnesses,” and so forth.",
+      "primaryLocator": "Rosh_Hashanah.21b:13"
+    }
+  ],
+  "editorialNotes": [
+    "The English is newly translated for this project from the preserved primary Hebrew/Aramaic. No modern English translation was copied.",
+    "The supplied manuscript remains unchanged; this separately attributed discussion preserves its own source boundaries.",
+    "Hebrew/Aramaic: Wikisource Talmud Bavli contributors, via Sefaria, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. New English adaptation: Shaar Hayichud study project, also CC BY-SA 4.0. Changes: source passages selected and segmented; markup removed; new English translation and separately labelled editorial explanations added. No endorsement by Wikisource, Sefaria or their contributors is implied."
+  ],
+  "limitations": [
+    "The Talmud here states fifty gates and the exception for Moses. It does not derive the fifty as seven-times-seven plus Binah within Binah or equate the gates with the manuscript’s whole scheme of intellectual emotions.",
+    "The two readings attributed to Rav and Shmuel are retained without assigning one name to a position when this witness leaves the assignment unspecified. The source’s judgment condition is not an authorization to decide a case from an inward impression."
+  ],
+  "witnessLabel": "Read the preserved primary Hebrew/Aramaic digital witness"
+}

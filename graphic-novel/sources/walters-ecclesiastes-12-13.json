@@ -1,0 +1,30 @@
+{
+  "id": "walters-ecclesiastes-12-13",
+  "aliases": [],
+  "title": "Ecclesiastes 12:13",
+  "author": "classical",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "קהלת",
+  "workEnglish": "Hebrew Bible",
+  "locatorHebrew": "Ecclesiastes 12:13",
+  "locatorEnglish": "Ecclesiastes 12:13",
+  "url": "https://www.sefaria.org/Ecclesiastes_12:13",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The complete cited verse Ecclesiastes 12:13.",
+  "relation": "Earlier prerelease commentary context: supplies the actual biblical wording invoked by the earlier prerelease commentary.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "ס֥וֹף דָּבָ֖ר הַכֹּ֣ל נִשְׁמָ֑ע אֶת־הָאֱלֹהִ֤ים יְרָא֙ וְאֶת־מִצְוֺתָ֣יו שְׁמ֔וֹר כִּי־זֶ֖ה כׇּל־הָאָדָֽם׃",
+      "english": "The end of the matter, when all has been heard: fear God and keep His commandments, for this is the whole of the human being."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "The complete cited verse is supplied. The earlier prerelease commentary’s Chassidic application remains distinguished from the biblical wording."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

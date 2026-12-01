@@ -1,0 +1,27 @@
+{
+  "id": "chapter-i-kings-8-27",
+  "aliases": [],
+  "title": "The heavens cannot contain You",
+  "author": "classical",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "מלכים א",
+  "workEnglish": "I Kings",
+  "locatorHebrew": "8.27",
+  "locatorEnglish": "I Kings:8.27",
+  "url": "https://www.sefaria.org/I_Kings.8.27",
+  "status": "Primary authorial text; the later Chassidic application remains separately attributed.",
+  "scope": "The complete biblical verse, using the verse number of the retained Hebrew witness.",
+  "relation": "Provides the complete relevant primary argument for the cited expression. The Chassidic interpretation is distinguished from the source’s own wording.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "כִּ֚י הַֽאֻמְנָ֔ם יֵשֵׁ֥ב אֱלֹהִ֖ים עַל־הָאָ֑רֶץ הִ֠נֵּ֠ה הַשָּׁמַ֜יִם וּשְׁמֵ֤י הַשָּׁמַ֙יִם֙ לֹ֣א יְכַלְכְּל֔וּךָ אַ֕ף כִּֽי־הַבַּ֥יִת הַזֶּ֖ה אֲשֶׁ֥ר בָּנִֽיתִי׃",
+      "english": "But will God truly dwell upon the earth? See, the heavens and the heavens of heavens cannot contain You—how much less this house that I have built!"
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew: Miqra according to the Masorah, accessed through Sefaria. English newly translated."
+  ],
+  "limitations": [],
+  "publicationAttribution": "Hebrew/Aramaic: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

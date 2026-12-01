@@ -1,0 +1,37 @@
+{
+  "id": "walters-proverbs3-11-12-loving-discipline",
+  "aliases": [],
+  "title": "A father’s loving discipline",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "משלי",
+  "workEnglish": "Proverbs",
+  "locatorHebrew": "משלי ג, יא–יב",
+  "locatorEnglish": "Proverbs 3:11-12",
+  "url": "https://www.sefaria.org/Proverbs_3:11-12",
+  "status": "Actual preserved digital Hebrew/Aramaic witness; printed-page collation not claimed",
+  "scope": "The complete two-verse admonition and its stated reason: do not reject discipline, because Divine rebuke is likened to that of a loving father.",
+  "relation": "Earlier prerelease commentary context: Supplies the actual biblical quotation in the earlier prerelease commentary.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "מוסר יהוה בני אל־תמאס ואל־תקץ בתוכחתו׃",
+      "english": "My son, do not reject Havayah’s discipline, and do not be disgusted by His rebuke."
+    },
+    {
+      "id": "p02",
+      "hebrew": "כי את־אשר יאהב יהוה יוכיח וכאב את־בן ירצה׃",
+      "english": "For Havayah rebukes the one He loves, like a father the son in whom he delights."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the saved Hebrew primary witness, not the manuscript’s English or a modern published English translation.",
+    "Modern vocalization is omitted; source punctuation and explicit reading/writing variants are retained. The complete raw response remains preserved for comparison."
+  ],
+  "limitations": [
+    "The source does not state the seventy-two-bridges teaching or the earlier prerelease commentary’s detailed account of suffering, remaining flaws and reward in the World to Come.",
+    "The final verb is rendered delights in/accepts; the earlier prerelease commentary’s tempers-the-child’s-impulses wording is an explanatory paraphrase rather than a literal translation of that verb."
+  ],
+  "witnessLabel": "Inspect the identified primary witness",
+  "publicationAttribution": "Hebrew/Aramaic: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

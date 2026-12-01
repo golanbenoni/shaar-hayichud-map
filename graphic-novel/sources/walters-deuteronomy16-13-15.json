@@ -1,0 +1,40 @@
+{
+  "id": "walters-deuteronomy16-13-15",
+  "aliases": [],
+  "title": "Deuteronomy 16:13-15",
+  "author": "classical",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "דברים",
+  "workEnglish": "Hebrew Bible",
+  "locatorHebrew": "Deuteronomy 16:13-15",
+  "locatorEnglish": "Deuteronomy 16:13-15",
+  "url": "https://www.sefaria.org/Deuteronomy_16:13-15",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The complete Sukkot joy instruction, its participants and blessing, verses 13–15.",
+  "relation": "Earlier prerelease commentary context: locates a biblical quotation or allusion in the earlier prerelease Walters commentary.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "חַ֧ג הַסֻּכֹּ֛ת תַּעֲשֶׂ֥ה לְךָ֖ שִׁבְעַ֣ת יָמִ֑ים בְּאׇ֨סְפְּךָ֔ מִֽגׇּרְנְךָ֖ וּמִיִּקְבֶֽךָ׃",
+      "english": "You shall observe the festival of Sukkot for seven days, when you gather from your threshing floor and winepress."
+    },
+    {
+      "id": "p02",
+      "hebrew": "וְשָׂמַחְתָּ֖ בְּחַגֶּ֑ךָ אַתָּ֨ה וּבִנְךָ֤ וּבִתֶּ֙ךָ֙ וְעַבְדְּךָ֣ וַאֲמָתֶ֔ךָ וְהַלֵּוִ֗י וְהַגֵּ֛ר וְהַיָּת֥וֹם וְהָאַלְמָנָ֖ה אֲשֶׁ֥ר בִּשְׁעָרֶֽיךָ׃",
+      "english": "You shall rejoice on your festival—you, your son and daughter, your male and female servants, the Levite, the stranger, the orphan and the widow within your gates."
+    },
+    {
+      "id": "p03",
+      "hebrew": "שִׁבְעַ֣ת יָמִ֗ים תָּחֹג֙ לַיהֹוָ֣ה אֱלֹהֶ֔יךָ בַּמָּק֖וֹם אֲשֶׁר־יִבְחַ֣ר יְהֹוָ֑ה כִּ֣י יְבָרֶכְךָ֞ יְהֹוָ֣ה אֱלֹהֶ֗יךָ בְּכֹ֤ל תְּבוּאָֽתְךָ֙ וּבְכֹל֙ מַעֲשֵׂ֣ה יָדֶ֔יךָ וְהָיִ֖יתָ אַ֥ךְ שָׂמֵֽחַ׃",
+      "english": "For seven days you shall celebrate to Havayah your God in the place Havayah will choose, because Havayah your God will bless all your produce and all the work of your hands, and you shall be wholly joyful."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "The earlier prerelease commentary’s general festival application and Chochmah/Binah comparison extend beyond this biblical instruction."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

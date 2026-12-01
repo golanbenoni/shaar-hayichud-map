@@ -1,0 +1,34 @@
+{
+  "id": "walters2025-rashi-genesis37-2-joseph-jacob",
+  "aliases": [],
+  "title": "Rashi: Joseph resembles Jacob and carries his unfolding history",
+  "author": "classical",
+  "authorName": "Rabbi Shlomo Yitzchaki, Rashi",
+  "workHebrew": "רש״י על בראשית",
+  "workEnglish": "Rashi on Genesis",
+  "locatorHebrew": "37:2:1, complete comment on These are the generations of Jacob",
+  "locatorEnglish": "37:2:1, complete comment on These are the generations of Jacob",
+  "url": "https://www.sefaria.org.il/Rashi_on_Genesis.37.2",
+  "status": "Digital primary text; printed scan not collated.",
+  "scope": "The entire first comment attached to Genesis 37:2, with its stated plain-sense and Midrashic approaches, every listed Jacob/Joseph parallel and the appended tranquility interpretation. Separate subsequent comments on other words of the verse are outside this selection.",
+  "relation": "Supplies the actual Joseph–Jacob facial-resemblance link relevant to Walters 2025 P1521; the Talmud’s separate chain supplies Jacob–Adam.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "אלה תולדות יעקב. וְאֵלֶּה שֶׁל תּוֹלְדוֹת יַעֲקֹב, אֵלּוּ יִשּׁוּבֵיהֶם וְגִלְגּוּלֵיהֶם עַד שֶׁבָּאוּ לִכְלַל יִשּׁוּב, סִבָּה רִאשׁוֹנָה יוֹסֵף בֶּן י\"ז וְגוֹמֵר, עַל יְדֵי זֶה נִתְגַּלְגְּלוּ וְיָרְדוּ לְמִצְרַיִם, זֶהוּ אַחַר יִשּׁוּב פְּשׁוּטוֹ שֶׁל מִקְרָא לִהְיוֹת דָּבָר דָּבוּר עַל אָפְנָיו. וּמִ\"אַ דּוֹרֵשׁ תָּלָה הַכָּתוּב תּוֹלְדוֹת יַעֲקֹב בְּיוֹסֵף מִפְּנֵי כַמָּה דְבָרִים, אַחַת, שֶׁכָּל עַצְמוֹ שֶׁל יַעֲקֹב לֹא עָבַד אֵצֶל לָבָן אֶלָּא בְרָחֵל, וְשֶׁהָיָה זִיו אִיקוֹנִין שֶׁל יוֹסֵף דּוֹמֶה לוֹ, וְכָל מַה שֶּׁאֵרַע לְיַעֲקֹב אֵרַע לְיוֹסֵף: זֶה נִשְׂטַם וְזֶה נִשְׂטַם, זֶה אָחִיו מְבַקֵּשׁ לְהָרְגוֹ וְזֶה אֶחָיו מְבַקְּשִׁים לְהָרְגוֹ, וְכֵן הַרְבֵּה בִּבְ\"רַ. וְעוֹד נִדְרָשׁ בּוֹ וישב, בִּקֵּשׁ יַעֲקֹב לֵישֵׁב בְּשַׁלְוָה, קָפַץ עָלָיו רָגְזוֹ שֶׁל יוֹסֵף – צַדִּיקִים מְבַקְּשִׁים לֵישֵׁב בְּשַׁלְוָה, אָמַר הַקָּבָּ\"ה לֹא דַיָּן לַצַּדִּיקִים מַה שֶּׁמְּתֻקָּן לָהֶם לָעוֹלָם הַבָּא, אֶלָּא שֶׁמְּבַקְּשִׁים לֵישֵׁב בְּשַׁלְוָה בָּעוֹלָם הַזֶּה:",
+      "english": "“These are the generations of Jacob.” These are the settlements and successive events of Jacob’s descendants until they came to settled residence. The first cause was “Joseph, seventeen years old,” and so forth: through this the events unfolded and they went down to Egypt. This follows an explanation of the plain sense of Scripture, so that each matter is stated in its proper place. A midrashic interpretation explains that Scripture connected Jacob’s generations with Joseph for several reasons. First, Jacob’s entire service with Laban was only for Rachel; Joseph’s facial appearance resembled his; and everything that happened to Jacob happened to Joseph. This one was hated and that one was hated; this one’s brother sought to kill him, and that one’s brothers sought to kill him. There are many such parallels in Bereshit Rabbah. “He settled” is also expounded: Jacob sought to live in tranquility, but Joseph’s turmoil sprang upon him. The righteous seek to live in tranquility. The Holy One, blessed be He, said: Is what is prepared for the righteous in the world to come not enough for them, that they also seek to live in tranquility in this world?",
+      "primaryLocator": "Rashi_on_Genesis.37.2:1"
+    }
+  ],
+  "editorialNotes": [
+    "The English is newly translated for this project from the preserved primary Hebrew/Aramaic. No modern English translation was copied.",
+    "The supplied manuscript remains unchanged; this separately attributed discussion preserves its own source boundaries.",
+    "Selected original-language digital version: Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934, via Sefaria, explicitly labelled Public Domain in the retained metadata. The modern API English is not reused."
+  ],
+  "limitations": [
+    "The comment says facial likeness, not that Joseph is a literal shadow or that the biblical persons are identical with particular divine configurations. Those are further interpretive applications.",
+    "Rashi explicitly distinguishes a plain-sense explanation from the midrashic parallels; the translation preserves that distinction."
+  ],
+  "witnessLabel": "Read the preserved primary Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Selected original-language digital version: Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934, via Sefaria, explicitly labelled Public Domain in the retained metadata. The modern API English is not reused."
+}

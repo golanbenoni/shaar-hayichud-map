@@ -1,0 +1,28 @@
+{
+  "id": "scripture-deuteronomy-4-39",
+  "aliases": [
+    "ch03-reference-know"
+  ],
+  "title": "Deuteronomy 4:39",
+  "author": "scripture",
+  "authorName": "Tanakh · Hebrew Bible",
+  "workHebrew": "דברים",
+  "workEnglish": "Deuteronomy",
+  "locatorHebrew": "דברים ד׳:ל״ט",
+  "locatorEnglish": "Deuteronomy 4:39",
+  "url": "https://www.sefaria.org/Deuteronomy.4.39",
+  "status": "Biblical source; the later Chassidic interpretation retains its separate authorship.",
+  "scope": "Complete cited verse, with its clauses preserved. The verse is the source of the cited expression; the accompanying lesson explains the specific later use.",
+  "relation": "Both Hebrew verses were retrieved and read: וידעת היום in Deuteronomy 4:39 and דע את אלהי אביך in I Chronicles 28:9. This verifies the verse identifications.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "וְיָדַעְתָּ֣ הַיּ֗וֹם וַהֲשֵׁבֹתָ֮ אֶל־לְבָבֶ֒ךָ֒ כִּ֤י יְהֹוָה֙ ה֣וּא הָֽאֱלֹהִ֔ים בַּשָּׁמַ֣יִם מִמַּ֔עַל וְעַל־הָאָ֖רֶץ מִתָּ֑חַת אֵ֖ין עֽוֹד׃",
+      "english": "Know today and take it to heart that the Lord is God in the heavens above and on the earth below; there is no other."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew witness: Miqra according to the Masorah (MAM), accessed through Sefaria. The digital Hebrew edition is identified by Sefaria as CC BY-SA. The English here is newly translated for this study."
+  ],
+  "limitations": []
+}

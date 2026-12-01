@@ -1,0 +1,36 @@
+{
+  "id": "walters2025-scripture-zech10-vain-dreams",
+  "aliases": [],
+  "title": "False dreams and the request for rain",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "זכריה",
+  "workEnglish": "Zechariah",
+  "locatorHebrew": "זכריה י׳:א׳-ב׳",
+  "locatorEnglish": "Zechariah 10:1-2",
+  "url": "https://www.sefaria.org/Zechariah.10.1-2?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Zechariah 10:1–2, the complete paragraph ending at the supplied Hebrew section break, before the next shepherd-judgment oracle.",
+  "relation": "Manuscript paragraph 1936 quotes dreams speak vanity. The source contrasts asking the LORD with deceptive idols, diviners and empty dreams.",
+  "paragraphs": [
+    {
+      "id": "v01",
+      "hebrew": "שַׁאֲל֨וּ מֵיְהֹוָ֤ה מָטָר֙ בְּעֵ֣ת מַלְק֔וֹשׁ יְהֹוָ֖ה עֹשֶׂ֣ה חֲזִיזִ֑ים וּמְטַר־גֶּ֙שֶׁם֙ יִתֵּ֣ן לָהֶ֔ם לְאִ֖ישׁ עֵ֥שֶׂב בַּשָּׂדֶֽה׃",
+      "english": "Ask the LORD for rain in the season of the late rain. The LORD makes lightning flashes, and He will give them showers of rain, to each person vegetation in the field."
+    },
+    {
+      "id": "v02",
+      "hebrew": "כִּ֧י הַתְּרָפִ֣ים דִּבְּרוּ־אָ֗וֶן וְהַקּֽוֹסְמִים֙ חָ֣זוּ שֶׁ֔קֶר וַֽחֲלֹמוֹת֙ הַשָּׁ֣וְא יְדַבֵּ֔רוּ הֶ֖בֶל יְנַחֵמ֑וּן עַל־כֵּן֙ נָסְע֣וּ כְמוֹ־צֹ֔אן יַעֲנ֖וּ כִּי־אֵ֥ין רֹעֶֽה׃ {פ}",
+      "english": "For the household idols spoke falsehood, the diviners saw a lie, and dreams speak emptiness; they comfort in vain. Therefore they wandered like sheep; they suffer because there is no shepherd."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced."
+  ],
+  "limitations": [
+    "The verse criticizes deceptive guidance. It does not establish that every dream lacks meaning or certify a physiological theory of dreams."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

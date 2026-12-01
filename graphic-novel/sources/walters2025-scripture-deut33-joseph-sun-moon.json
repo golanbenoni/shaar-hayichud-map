@@ -1,0 +1,52 @@
+{
+  "id": "walters2025-scripture-deut33-joseph-sun-moon",
+  "aliases": [],
+  "title": "Joseph’s blessing: the produce of sun and moons",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "דברים",
+  "workEnglish": "Deuteronomy",
+  "locatorHebrew": "דברים ל״ג:י״ג-י״ז",
+  "locatorEnglish": "Deuteronomy 33:13-17",
+  "url": "https://www.sefaria.org/Deuteronomy.33.13-17?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Deuteronomy 33:13–17, the complete Joseph blessing ending at the Hebrew paragraph break.",
+  "relation": "Manuscript paragraph 2082 invokes the produce of sun and moon as an image for natural influences under higher governance. This is the full blessing of Joseph in Moses’ tribal blessings.",
+  "paragraphs": [
+    {
+      "id": "v13",
+      "hebrew": "וּלְיוֹסֵ֣ף אָמַ֔ר מְבֹרֶ֥כֶת יְהֹוָ֖ה אַרְצ֑וֹ מִמֶּ֤גֶד שָׁמַ֙יִם֙ מִטָּ֔ל וּמִתְּה֖וֹם רֹבֶ֥צֶת תָּֽחַת׃",
+      "english": "Of Joseph he said: Blessed by the LORD be his land, with the precious gift of heaven, with dew, and with the deep lying below;"
+    },
+    {
+      "id": "v14",
+      "hebrew": "וּמִמֶּ֖גֶד תְּבוּאֹ֣ת שָׁ֑מֶשׁ וּמִמֶּ֖גֶד גֶּ֥רֶשׁ יְרָחִֽים׃",
+      "english": "With the precious produce of the sun and the precious yield of the moons;"
+    },
+    {
+      "id": "v15",
+      "hebrew": "וּמֵרֹ֖אשׁ הַרְרֵי־קֶ֑דֶם וּמִמֶּ֖גֶד גִּבְע֥וֹת עוֹלָֽם׃",
+      "english": "With the finest of the ancient mountains and the precious gift of the everlasting hills;"
+    },
+    {
+      "id": "v16",
+      "hebrew": "וּמִמֶּ֗גֶד אֶ֚רֶץ וּמְלֹאָ֔הּ וּרְצ֥וֹן שֹׁכְנִ֖י סְנֶ֑ה תָּב֙וֹאתָה֙ לְרֹ֣אשׁ יוֹסֵ֔ף וּלְקׇדְקֹ֖ד נְזִ֥יר אֶחָֽיו׃",
+      "english": "With the precious gift of earth and its fullness, and the favor of the One who dwelt in the bush. May these come upon Joseph’s head, upon the crown of the one set apart from his brothers."
+    },
+    {
+      "id": "v17",
+      "hebrew": "בְּכ֨וֹר שׁוֹר֜וֹ הָדָ֣ר ל֗וֹ וְקַרְנֵ֤י רְאֵם֙ קַרְנָ֔יו בָּהֶ֗ם עַמִּ֛ים יְנַגַּ֥ח יַחְדָּ֖ו אַפְסֵי־אָ֑רֶץ וְהֵם֙ רִבְב֣וֹת אֶפְרַ֔יִם וְהֵ֖ם אַלְפֵ֥י מְנַשֶּֽׁה׃ {ס}",
+      "english": "His firstborn ox has majesty, and his horns are the horns of a wild ox. With them he gores peoples together to the ends of the earth. These are the myriads of Ephraim, and these the thousands of Manasseh."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced.",
+    "Yerachim literally means moons and can signify months or their recurring cycles; the translation retains moons while acknowledging the calendrical sense."
+  ],
+  "limitations": [
+    "The blessing describes fertility and tribal strength through poetic images. It does not itself establish an astrological mechanism or identify the sun and moon with specific sefirot."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

@@ -1,0 +1,41 @@
+{
+  "id": "walters2025-scripture-ps18-lamp-darkness",
+  "aliases": [],
+  "title": "You light my lamp; my God brightens my darkness",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "תהילים",
+  "workEnglish": "Psalms",
+  "locatorHebrew": "תהילים י״ח:כ״ט-ל״א",
+  "locatorEnglish": "Psalms 18:29-31",
+  "url": "https://www.sefaria.org/Psalms.18.29-31?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Psalm 18:29–31 in Hebrew numbering, the linked lamp, military-capacity and divine-reliability praise sequence.",
+  "relation": "Manuscript paragraphs 2018, 2026 and 2048 invoke God brightening darkness. This three-verse praise places the lamp image beside divinely aided action and trust.",
+  "paragraphs": [
+    {
+      "id": "v29",
+      "hebrew": "כִּֽי־אַ֭תָּה תָּאִ֣יר נֵרִ֑י יְהֹוָ֥ה אֱ֝לֹהַ֗י יַגִּ֥יהַּ חׇשְׁכִּֽי׃",
+      "english": "For You light my lamp; the LORD my God brightens my darkness."
+    },
+    {
+      "id": "v30",
+      "hebrew": "כִּֽי־בְ֭ךָ אָרֻ֣ץ גְּד֑וּד וּ֝בֵֽאלֹהַ֗י אֲדַלֶּג־שֽׁוּר׃",
+      "english": "For with You I can charge a troop, and with my God I can leap a wall."
+    },
+    {
+      "id": "v31",
+      "hebrew": "הָאֵל֮ תָּמִ֢ים דַּ֫רְכּ֥וֹ אִמְרַֽת־יְהֹוָ֥ה צְרוּפָ֑ה מָגֵ֥ן ה֝֗וּא לְכֹ֤ל ׀ הַחֹסִ֬ים בּֽוֹ׃",
+      "english": "God—His way is perfect; the word of the LORD is refined. He is a shield to all who take refuge in Him."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced."
+  ],
+  "limitations": [
+    "The verse does not itself assign Yagiah to a particular faculty or describe a specific interface between hidden intellect and thought."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

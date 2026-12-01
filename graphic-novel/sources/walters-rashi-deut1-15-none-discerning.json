@@ -1,0 +1,29 @@
+{
+  "id": "walters-rashi-deut1-15-none-discerning",
+  "aliases": [],
+  "title": "Discerning people were not found",
+  "author": "classical",
+  "authorName": "Rabbi Shlomo Yitzchaki (Rashi)",
+  "workHebrew": "רש״י לדברים",
+  "workEnglish": "Rashi on Deuteronomy",
+  "locatorHebrew": "דברים א, טו, ד״ה אנשים חכמים וידעים",
+  "locatorEnglish": "1:15, comment on wise and known men",
+  "url": "https://www.sefaria.org/Rashi_on_Deuteronomy_1:15",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The complete independent Rashi comment on the selected headwords, including its seven-versus-three explanation.",
+  "relation": "Earlier prerelease commentary context: Supplies the exact absent-discernment statement cited in the earlier prerelease commentary beside the judicial appointment account.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "אנשים חכמים וידעים. אֲבָל נְבוֹנִים לֹא מָצָאתִי; זוֹ אַחַת מִשֶּׁבַע מִדּוֹת שֶׁאָמַר יִתְרוֹ לְמֹשֶׁה וְלֹא מָצָא אֶלָּא שָׁלוֹשׁ, אנשים צַדִּיקִים, חכמים, וידעים (שם):",
+      "english": "“Wise and known men”: But discerning men I did not find. This was one of the seven qualities that Jethro named to Moses, of which he found only three: righteous men, wise men and known men. (Sifrei.)"
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "It is Rashi’s interpretive statement, not an explicit phrase in Exodus 18’s biblical narrative."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness"
+}

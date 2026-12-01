@@ -1,0 +1,36 @@
+{
+  "id": "opening-circles-detail",
+  "aliases": [],
+  "title": "When more detail means growth, and when it means reduced capacity",
+  "author": "rashab",
+  "authorName": "Rabbi Shalom Dovber Schneersohn, the Rebbe Rashab",
+  "workHebrew": "המשך תער״ב",
+  "workEnglish": "Hemshech Ayin Beis",
+  "locatorHebrew": "חלק שלישי / בס\"ד. המשך בכתב, שלא נאמר / א'שעא",
+  "locatorEnglish": "Part III, Written continuation, not delivered, reader p1371",
+  "url": "https://www.chabadlibrary.org/books/3601331615",
+  "status": "authorial text",
+  "scope": "Complete resolution of the apparent contradiction between Scripture/Mishnah and Mishnah/baraita concerning detail, reader p.1371. Stops before the next historical-symbolic account of baraitot and exile.",
+  "relation": "Explicitly prevents treating every increase of detail as greater maturity: circles/upright growth is one relation; elaboration compensating for weaker reception is another.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "כמו\"כ הברייתות אשר נכללו במשנה ברמז וכמו שא' אילפא מי איכא מידי בברייתא דלא פשיטנא לה ממתניתא, רק אחר שנתמעטו כלי המקבל ושכלם היו צריכים לפרט יותר, וכמו לבעל שכל גדול מספיק לו הקיצור ואינו צריכים לפרט הרבה, רק לבעל שכל שמעצמו לא ידע ולא יבין את הפרטים צריכים לפרט לו הפרטי' כו', כמו\"כ ריבוי הפרטים דברייתות הוא מפני שנתמעטו הכלים כו'.",
+      "english": "Likewise, the baraitot were included by allusion within the Mishnah. As Ilfa said, is there anything in a baraita that I cannot resolve from our Mishnah? Only after recipients’ vessels and intellect diminished was greater detail required. A person of great intellect can be satisfied with a concise formulation and needs little elaboration. Someone who will not know or understand the particulars independently must have them explained. Similarly, the abundance of particulars in the baraitot results from diminished vessels."
+    },
+    {
+      "id": "p02",
+      "hebrew": "והגם דלעיל בענין מקרא ומשנה נת' דמקרא לפי שהוא בחי' נה\"י לכן בא בקיצור, ומעלת המשנה שנתגלו הפרטים מפני שהמשנה היא חג\"ת כו', הנה הקיצור דמקרא הוא כמו כלל דנקודה שאין בה התגלות הפרטים כלל, ולגבי כלל כזה התגלות הפרטים הוא מעלה לפי שהכלל הוא בחי' קטנות והפרטים הם בחי' גדלות כו', וכידוע בענין עיגולים ויושר דעיגולים הוא שבא בבחי' כללות לבד ה\"ז בחי' קטנות ויושר הוא שבא בבחי' פרטיות ה\"ז בחי' גדלות כו', ובדוגמא כזאת הוא במקרא ומשנה כו'.",
+      "english": "Earlier, however, in discussing Scripture and Mishnah, it was explained that Scripture is concise because it is Netzach, Hod, and Yesod, whereas the Mishnah’s advantage is that its particulars are revealed because it is Chesed, Gevurah, and Tiferet. Scripture’s concision is like the generality of a point in which the particulars are not revealed at all. Relative to such a generality, revealing particulars is an advantage: the generality is smallness, and the particulars are maturity. As is known concerning circles and the upright arrangement, circles come only in a general mode, which is smallness, whereas the upright arrangement comes in a particular mode, which is maturity. Scripture and Mishnah provide a comparable example."
+    },
+    {
+      "id": "p03",
+      "hebrew": "ומ\"מ מקרא הוא בחי' נה\"י שבעליון כמו עיגולים שהן למעלה מהיושר כו', רק שזהו מ\"מ בחי' חיצוניות שבעליון והמשנה היא פנימיות התחתון כו' כנ\"ל, ויש מעלה בבחי' פנימיות כו', אבל התחלקות הפרטים דברייתא לגבי הפרטים דמשנה אין בזה מעלה שזהו רק מצד הקטנות שצריך התגלות פרטים יותר כו'. וברייתות הן בחי' נה\"י שבתחתון ובאים בהתחלקות פרטים יותר ובאופן אחר מכמו המשנה והיינו בבחי' התעלמות האור כו', דאור החכ' מאיר במשנה יותר מבברייתות והוא מצד קטנות הכלים כו' (ועמשנת\"ל ד\"ה וידבר כו' וארא),",
+      "english": "Nevertheless, Scripture is Netzach, Hod, and Yesod of the higher level, just as circles are above the upright arrangement. Yet it remains the external aspect of the higher level, whereas Mishnah is the inward aspect of the lower, as explained above; inwardness possesses an advantage. The division into particulars in a baraita relative to the particulars of the Mishnah, however, possesses no such advantage. It results only from smallness, which requires more particulars to be revealed. The baraitot are Netzach, Hod, and Yesod of the lower level. They come in greater division into particulars, and in a different form than the Mishnah, with the light concealed. The light of wisdom shines more within the Mishnah than within the baraitot, because of the smallness of the vessels. See the earlier discourse “Vayedaber … Va’era.”"
+    }
+  ],
+  "editorialNotes": [],
+  "limitations": [
+    "The circles/upright comparison is explicitly an example within a Torah-transmission argument. It does not erase the superiority of the higher level’s root or make all elaboration intrinsically superior."
+  ]
+}

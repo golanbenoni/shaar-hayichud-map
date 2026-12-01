@@ -1,0 +1,41 @@
+{
+  "id": "walters2025-scripture-lev19-honest-scales",
+  "aliases": [],
+  "title": "Honest scales and measures",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "ויקרא",
+  "workEnglish": "Leviticus",
+  "locatorHebrew": "ויקרא י״ט:ל״ה-ל״ז",
+  "locatorEnglish": "Leviticus 19:35-37",
+  "url": "https://www.sefaria.org/Leviticus.19.35-37?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Leviticus 19:35–37, the prohibition of dishonest measures, its positive requirements and the chapter’s concluding command.",
+  "relation": "Manuscript paragraph 1028 calls Netzach and Hod righteous scales. Verse 36 supplies the exact phrase within the law of honest measures.",
+  "paragraphs": [
+    {
+      "id": "v35",
+      "hebrew": "לֹא־תַעֲשׂ֥וּ עָ֖וֶל בַּמִּשְׁפָּ֑ט בַּמִּדָּ֕ה בַּמִּשְׁקָ֖ל וּבַמְּשׂוּרָֽה׃",
+      "english": "Do not commit injustice in judgment, in measurement, in weight or in capacity."
+    },
+    {
+      "id": "v36",
+      "hebrew": "מֹ֧אזְנֵי צֶ֣דֶק אַבְנֵי־צֶ֗דֶק אֵ֥יפַת צֶ֛דֶק וְהִ֥ין צֶ֖דֶק יִהְיֶ֣ה לָכֶ֑ם אֲנִי֙ יְהֹוָ֣ה אֱלֹֽהֵיכֶ֔ם אֲשֶׁר־הוֹצֵ֥אתִי אֶתְכֶ֖ם מֵאֶ֥רֶץ מִצְרָֽיִם׃",
+      "english": "You shall have honest scales, honest weights, an honest ephah and an honest hin. I am the LORD your God, who brought you out of the land of Egypt."
+    },
+    {
+      "id": "v37",
+      "hebrew": "וּשְׁמַרְתֶּ֤ם אֶת־כׇּל־חֻקֹּתַי֙ וְאֶת־כׇּל־מִשְׁפָּטַ֔י וַעֲשִׂיתֶ֖ם אֹתָ֑ם אֲנִ֖י יְהֹוָֽה׃ {פ}",
+      "english": "Keep all My statutes and all My judgments, and perform them. I am the LORD."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced."
+  ],
+  "limitations": [
+    "The verse concerns honest judgment and commercial measures. Its identification with Netzach and Hod is the commentary’s metaphysical application."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

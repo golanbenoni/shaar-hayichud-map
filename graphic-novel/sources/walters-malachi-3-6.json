@@ -1,0 +1,30 @@
+{
+  "id": "walters-malachi-3-6",
+  "aliases": [],
+  "title": "Malachi 3:6",
+  "author": "classical",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "מלאכי",
+  "workEnglish": "Hebrew Bible",
+  "locatorHebrew": "Malachi 3:6",
+  "locatorEnglish": "Malachi 3:6",
+  "url": "https://www.sefaria.org/Malachi_3:6",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The complete cited verse Malachi 3:6.",
+  "relation": "Earlier prerelease commentary context: supplies the actual biblical wording invoked by the earlier prerelease commentary.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "כִּ֛י אֲנִ֥י יְהֹוָ֖ה לֹ֣א שָׁנִ֑יתִי וְאַתֶּ֥ם בְּנֵֽי־יַעֲקֹ֖ב לֹ֥א כְלִיתֶֽם׃",
+      "english": "For I, Havayah, have not changed; and you, children of Jacob, have not come to an end."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "The complete cited verse is supplied. The earlier prerelease commentary’s Chassidic application remains distinguished from the biblical wording."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

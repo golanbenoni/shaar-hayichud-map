@@ -1,0 +1,84 @@
+{
+  "id": "walters2025-scripture-gen32-jacob-wrestling",
+  "aliases": [],
+  "title": "Jacob’s wrestling, new name and injured hip",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "בראשית",
+  "workEnglish": "Genesis",
+  "locatorHebrew": "בראשית ל״ב:כ״ג-ל״ג",
+  "locatorEnglish": "Genesis 32:23-33",
+  "url": "https://www.sefaria.org/Genesis.32.23-33?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Genesis 32:23–33, the whole night-crossing and wrestling episode through the renaming, blessing, daylight aftermath and dietary explanation.",
+  "relation": "Manuscript paragraphs 1443 and 1488 call the injury a blow to Jacob’s foot and interpret it in the lower sefirot. The actual narrative repeatedly names the hip socket and concludes with the gid ha-nasheh.",
+  "paragraphs": [
+    {
+      "id": "v23",
+      "hebrew": "וַיָּ֣קׇם ׀ בַּלַּ֣יְלָה ה֗וּא וַיִּקַּ֞ח אֶת־שְׁתֵּ֤י נָשָׁיו֙ וְאֶת־שְׁתֵּ֣י שִׁפְחֹתָ֔יו וְאֶת־אַחַ֥ד עָשָׂ֖ר יְלָדָ֑יו וַֽיַּעֲבֹ֔ר אֵ֖ת מַעֲבַ֥ר יַבֹּֽק׃",
+      "english": "That night he rose and took his two wives, his two maidservants and his eleven children, and crossed the ford of the Jabbok."
+    },
+    {
+      "id": "v24",
+      "hebrew": "וַיִּ֨קָּחֵ֔ם וַיַּֽעֲבִרֵ֖ם אֶת־הַנָּ֑חַל וַֽיַּעֲבֵ֖ר אֶת־אֲשֶׁר־לֽוֹ׃",
+      "english": "He took them and brought them across the stream, and brought across everything he had."
+    },
+    {
+      "id": "v25",
+      "hebrew": "וַיִּוָּתֵ֥ר יַעֲקֹ֖ב לְבַדּ֑וֹ וַיֵּאָבֵ֥ק אִישׁ֙ עִמּ֔וֹ עַ֖ד עֲל֥וֹת הַשָּֽׁחַר׃",
+      "english": "Jacob was left alone, and a man wrestled with him until dawn rose."
+    },
+    {
+      "id": "v26",
+      "hebrew": "וַיַּ֗רְא כִּ֣י לֹ֤א יָכֹל֙ ל֔וֹ וַיִּגַּ֖ע בְּכַף־יְרֵכ֑וֹ וַתֵּ֙קַע֙ כַּף־יֶ֣רֶךְ יַעֲקֹ֔ב בְּהֵאָֽבְק֖וֹ עִמּֽוֹ׃",
+      "english": "When he saw that he could not prevail against him, he touched the socket of his hip, and Jacob’s hip socket was dislocated as he wrestled with him."
+    },
+    {
+      "id": "v27",
+      "hebrew": "וַיֹּ֣אמֶר שַׁלְּחֵ֔נִי כִּ֥י עָלָ֖ה הַשָּׁ֑חַר וַיֹּ֙אמֶר֙ לֹ֣א אֲשַֽׁלֵּחֲךָ֔ כִּ֖י אִם־בֵּרַכְתָּֽנִי׃",
+      "english": "He said, “Let me go, for dawn has risen.” He said, “I will not let you go unless you bless me.”"
+    },
+    {
+      "id": "v28",
+      "hebrew": "וַיֹּ֥אמֶר אֵלָ֖יו מַה־שְּׁמֶ֑ךָ וַיֹּ֖אמֶר יַעֲקֹֽב׃",
+      "english": "He said to him, “What is your name?” He said, “Jacob.”"
+    },
+    {
+      "id": "v29",
+      "hebrew": "וַיֹּ֗אמֶר לֹ֤א יַעֲקֹב֙ יֵאָמֵ֥ר עוֹד֙ שִׁמְךָ֔ כִּ֖י אִם־יִשְׂרָאֵ֑ל כִּֽי־שָׂרִ֧יתָ עִם־אֱלֹהִ֛ים וְעִם־אֲנָשִׁ֖ים וַתּוּכָֽל׃",
+      "english": "He said, “Your name shall no longer be called Jacob, but Israel, for you have striven with God and with men and have prevailed.”"
+    },
+    {
+      "id": "v30",
+      "hebrew": "וַיִּשְׁאַ֣ל יַעֲקֹ֗ב וַיֹּ֙אמֶר֙ הַגִּֽידָה־נָּ֣א שְׁמֶ֔ךָ וַיֹּ֕אמֶר לָ֥מָּה זֶּ֖ה תִּשְׁאַ֣ל לִשְׁמִ֑י וַיְבָ֥רֶךְ אֹת֖וֹ שָֽׁם׃",
+      "english": "Jacob asked, “Please tell me your name.” He said, “Why do you ask my name?” And he blessed him there."
+    },
+    {
+      "id": "v31",
+      "hebrew": "וַיִּקְרָ֧א יַעֲקֹ֛ב שֵׁ֥ם הַמָּק֖וֹם פְּנִיאֵ֑ל כִּֽי־רָאִ֤יתִי אֱלֹהִים֙ פָּנִ֣ים אֶל־פָּנִ֔ים וַתִּנָּצֵ֖ל נַפְשִֽׁי׃",
+      "english": "Jacob called the place Peniel: “For I have seen God face to face, and my life was delivered.”"
+    },
+    {
+      "id": "v32",
+      "hebrew": "וַיִּֽזְרַֽח־ל֣וֹ הַשֶּׁ֔מֶשׁ כַּאֲשֶׁ֥ר עָבַ֖ר אֶת־פְּנוּאֵ֑ל וְה֥וּא צֹלֵ֖עַ עַל־יְרֵכֽוֹ׃",
+      "english": "The sun rose upon him as he passed Penuel, and he was limping because of his hip."
+    },
+    {
+      "id": "v33",
+      "hebrew": "עַל־כֵּ֡ן לֹֽא־יֹאכְל֨וּ בְנֵֽי־יִשְׂרָאֵ֜ל אֶת־גִּ֣יד הַנָּשֶׁ֗ה אֲשֶׁר֙ עַל־כַּ֣ף הַיָּרֵ֔ךְ עַ֖ד הַיּ֣וֹם הַזֶּ֑ה כִּ֤י נָגַע֙ בְּכַף־יֶ֣רֶךְ יַעֲקֹ֔ב בְּגִ֖יד הַנָּשֶֽׁה׃",
+      "english": "Therefore the Israelites do not eat the gid ha-nasheh at the socket of the hip, to this day, because he touched Jacob’s hip socket at the gid ha-nasheh."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced.",
+    "The Hebrew initially calls the opponent a man. The translation does not replace that word with a specific angelic name. Elohim in Jacob’s explanation is rendered God, without treating the vision as a physical body of God.",
+    "Gid ha-nasheh is retained as the traditional anatomical/legal name; the passage’s repeated hip socket is not replaced by foot.",
+    "A prior short unit gives the renaming verse alone. This complete episode has its own boundaries and is not asserted to be an identical selection."
+  ],
+  "limitations": [
+    "Identifying the affected part with Netzach or Hod and connecting it with the Zohar’s sotah discussion are later interpretations, not explicit terms in this narrative."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

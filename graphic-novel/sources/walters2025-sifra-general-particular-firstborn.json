@@ -1,0 +1,60 @@
+{
+  "id": "walters2025-sifra-general-particular-firstborn",
+  "aliases": [],
+  "title": "A general statement and a particular that require each other",
+  "author": "classical",
+  "authorName": "Baraita of Rabbi Ishmael, preserved in Sifra",
+  "workHebrew": "ספרא, ברייתא דרבי ישמעאל",
+  "workEnglish": "Sifra, Baraita of Rabbi Ishmael",
+  "locatorHebrew": "ויקיטקסט, י״ג מדות דר׳ ישמעאל, פרשה א, י",
+  "locatorEnglish": "Wikisource Thirteen Middot, Parashah I, section 10, complete firstborn argument",
+  "url": "https://he.wikisource.org/wiki/י\"ג_מדות_דר'_ישמעאל",
+  "status": "Contributor digital transcription; no printed-edition or manuscript collation claimed.",
+  "scope": "The complete firstborn illustration of a general statement requiring a particular and vice versa, from its explicit how question through all three tests and its concluding identification. The next heading begins the different rule about an item leaving a general category.",
+  "relation": "Walters 2025 P203 invokes the general and particular needing one another in explaining contemplation. This is the full identified hermeneutical argument, whose immediate subject is the classification of firstborn offspring.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "מכלל שהוא צריך לפרט, ומפרט שהוא צריך לכלל – כיצד?",
+      "english": "From a general statement that needs a particular, and from a particular that needs a general statement—how?",
+      "primaryLocator": "Parashah I, section10, selected line1"
+    },
+    {
+      "id": "p02",
+      "hebrew": "\"קדש לי כל בכור\" – יכול אף נקבה במשמע? תלמוד לומר \"זכר\".",
+      "english": "“Consecrate to Me every firstborn”—might this include a female? Scripture teaches: “Male.”",
+      "primaryLocator": "Parashah I, section10, selected line2"
+    },
+    {
+      "id": "p03",
+      "hebrew": "אי 'זכר' – יכול אפילו יצאת לפניו? תלמוד לומר \"פטר רחם\" .",
+      "english": "If “male,” might this apply even when [a female] emerged before him? Scripture teaches: “The first to open the womb.”",
+      "primaryLocator": "Parashah I, section10, selected line3"
+    },
+    {
+      "id": "p04",
+      "hebrew": "אי 'פטר רחם' – יכול אפילו לאחר יוצא דופן? תלמוד לומד \"בכור\" –",
+      "english": "If “the first to open the womb,” might this apply even after one born through the abdominal wall? Scripture teaches: “Firstborn.”",
+      "primaryLocator": "Parashah I, section10, selected line4"
+    },
+    {
+      "id": "p05",
+      "hebrew": "זהו כלל הצריך לפרט, ופרט שהוא צריך לכלל.",
+      "english": "This is a general statement that needs a particular, and a particular that needs a general statement.",
+      "primaryLocator": "Parashah I, section10, selected line5"
+    }
+  ],
+  "editorialNotes": [
+    "The actual selected text is the identified Wikisource revision. A separately retained Sefaria witness labelled Venice 1545 has different wording and unknown license metadata; it is research evidence only, not substituted for this reproduced witness.",
+    "The displayed modern linked verse callouts are excluded from the primary words but remain in both preserved raw representations. Wording, punctuation and the question/answer sequence are otherwise retained.",
+    "The host reads יכול אפילו יצאת לפניו without writing the noun female at this point. The English supplies [a female] in brackets from the preceding contrast. The host also reads תלמוד לומד in the third test; that actual spelling is retained. The English renders the familiar inferential formula as Scripture teaches, without silently correcting the Hebrew.",
+    "Born through the abdominal wall renders yotze dofen, conventionally a birth by caesarean delivery. The final requirement distinguishes that situation from the firstborn who opens the womb.",
+    "Hebrew: Hebrew Wikisource contributors, Thirteen Middot of Rabbi Ishmael, revision 2833869 (https://he.wikisource.org/wiki/י\"ג_מדות_דר'_ישמעאל), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). The complete local argument is selected and segmented; display markup and modern verse-reference callouts are removed; new English translation and separately labelled explanatory notes are added. English adaptation by the Shaar Hayichud study project, also CC BY-SA 4.0. No contributor endorsement is implied."
+  ],
+  "limitations": [
+    "The primary rule concerns mutually specifying biblical terms in a legal interpretation. The manuscript’s reciprocity of comprehensive and detailed contemplation is a further philosophical application.",
+    "No claim is made that this digital witness’s exact spelling establishes a critical text of Sifra or that every occurrence of general/particular language uniquely cites this one passage."
+  ],
+  "witnessLabel": "Read the explicitly identified Hebrew Wikisource witness",
+  "publicationAttribution": "Hebrew: Hebrew Wikisource contributors, Thirteen Middot of Rabbi Ishmael, revision 2833869 (https://he.wikisource.org/wiki/י\"ג_מדות_דר'_ישמעאל), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). The complete local argument is selected and segmented; display markup and modern verse-reference callouts are removed; new English translation and separately labelled explanatory notes are added. English adaptation by the Shaar Hayichud study project, also CC BY-SA 4.0. No contributor endorsement is implied."
+}

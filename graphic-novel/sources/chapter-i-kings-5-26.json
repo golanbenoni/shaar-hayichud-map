@@ -1,0 +1,27 @@
+{
+  "id": "chapter-i-kings-5-26",
+  "aliases": [],
+  "title": "Wisdom given to Solomon",
+  "author": "classical",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "מלכים א",
+  "workEnglish": "I Kings",
+  "locatorHebrew": "5.26",
+  "locatorEnglish": "I Kings:5.26",
+  "url": "https://www.sefaria.org/I_Kings.5.26",
+  "status": "Primary authorial text; the later Chassidic application remains separately attributed.",
+  "scope": "The complete biblical verse, using the verse number of the retained Hebrew witness.",
+  "relation": "Provides the complete relevant primary argument for the cited expression. The Chassidic interpretation is distinguished from the source’s own wording.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "וַֽיהֹוָ֗ה נָתַ֤ן חׇכְמָה֙ לִשְׁלֹמֹ֔ה כַּאֲשֶׁ֖ר דִּבֶּר־ל֑וֹ וַיְהִ֣י שָׁלֹ֗ם בֵּ֤ין חִירָם֙ וּבֵ֣ין שְׁלֹמֹ֔ה וַיִּכְרְת֥וּ בְרִ֖ית שְׁנֵיהֶֽם׃",
+      "english": "The LORD gave Solomon wisdom, as He had promised him. There was peace between Hiram and Solomon, and the two of them made a covenant."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew: Miqra according to the Masorah, accessed through Sefaria. English newly translated. I Kings 5:26 in Hebrew numbering corresponds to 5:12 in many English Bibles."
+  ],
+  "limitations": [],
+  "publicationAttribution": "Hebrew/Aramaic: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

@@ -1,0 +1,117 @@
+{
+  "id": "walters2025-scripture-ps40-wonders-thoughts",
+  "aliases": [],
+  "title": "Psalm 40: Your wonders and thoughts toward us",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "תהילים",
+  "workEnglish": "Psalms",
+  "locatorHebrew": "תהילים מ׳",
+  "locatorEnglish": "Psalms 40",
+  "url": "https://www.sefaria.org/Psalms.40?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "All eighteen verses of Psalm 40 in Hebrew numbering, including the opening thanksgiving, commitment to obedience and speech, renewed distress and final plea.",
+  "relation": "Manuscript paragraph 1823 quotes Your wonders and Your thoughts toward us and their uncountability. This is the full psalm in which that thanksgiving appears.",
+  "paragraphs": [
+    {
+      "id": "v01",
+      "hebrew": "לַ֝מְנַצֵּ֗חַ לְדָוִ֥ד מִזְמֽוֹר׃",
+      "english": "For the leader. Of David. A psalm."
+    },
+    {
+      "id": "v02",
+      "hebrew": "קַוֺּ֣ה קִוִּ֣יתִי יְהֹוָ֑ה וַיֵּ֥ט אֵ֝לַ֗י וַיִּשְׁמַ֥ע שַׁוְעָתִֽי׃",
+      "english": "I waited earnestly for the LORD; He inclined toward me and heard my cry."
+    },
+    {
+      "id": "v03",
+      "hebrew": "וַיַּעֲלֵ֤נִי ׀ מִבּ֥וֹר שָׁאוֹן֮ מִטִּ֢יט הַיָּ֫וֵ֥ן וַיָּ֖קֶם עַל־סֶ֥לַע רַגְלַ֗י כּוֹנֵ֥ן אֲשֻׁרָֽי׃",
+      "english": "He raised me from the roaring pit, from the muddy mire; He set my feet on a rock and made my steps firm."
+    },
+    {
+      "id": "v04",
+      "hebrew": "וַיִּתֵּ֬ן בְּפִ֨י ׀ שִׁ֥יר חָדָשׁ֮ תְּהִלָּ֢ה לֵאלֹ֫הֵ֥ינוּ יִרְא֣וּ רַבִּ֣ים וְיִירָ֑אוּ וְ֝יִבְטְח֗וּ בַּיהֹוָֽה׃",
+      "english": "He placed a new song in my mouth, praise to our God. Many shall see and fear, and trust in the LORD."
+    },
+    {
+      "id": "v05",
+      "hebrew": "אַ֥שְֽׁרֵי־הַגֶּ֗בֶר אֲשֶׁר־שָׂ֣ם יְ֭הֹוָה מִבְטַח֑וֹ וְֽלֹא־פָנָ֥ה אֶל־רְ֝הָבִ֗ים וְשָׂטֵ֥י כָזָֽב׃",
+      "english": "Happy is the person who makes the LORD his trust and does not turn to the arrogant or those who stray toward falsehood."
+    },
+    {
+      "id": "v06",
+      "hebrew": "רַבּ֤וֹת עָשִׂ֨יתָ ׀ אַתָּ֤ה ׀ יְהֹוָ֣ה אֱלֹהַי֮ נִ֥פְלְאֹתֶ֥יךָ וּמַחְשְׁבֹתֶ֗יךָ אֵ֫לֵ֥ינוּ אֵ֤ין ׀ עֲרֹ֬ךְ אֵלֶ֗יךָ אַגִּ֥ידָה וַאֲדַבֵּ֑רָה עָ֝צְמ֗וּ מִסַּפֵּֽר׃",
+      "english": "Many are the things You have done, LORD my God—Your wonders and Your thoughts toward us. None can be compared to You. Were I to tell and speak of them, they are too numerous to recount."
+    },
+    {
+      "id": "v07",
+      "hebrew": "זֶ֤בַח וּמִנְחָ֨ה ׀ לֹֽא־חָפַ֗צְתָּ אׇ֭זְנַיִם כָּרִ֣יתָ לִּ֑י עוֹלָ֥ה וַ֝חֲטָאָ֗ה לֹ֣א שָׁאָֽלְתָּ׃",
+      "english": "Sacrifice and offering You did not desire; ears You dug for me. Burnt offering and sin offering You did not request."
+    },
+    {
+      "id": "v08",
+      "hebrew": "אָ֣ז אָ֭מַרְתִּי הִנֵּה־בָ֑אתִי בִּמְגִלַּת־סֵ֝֗פֶר כָּת֥וּב עָלָֽי׃",
+      "english": "Then I said: Here I have come; in the scroll of the book it is written concerning me."
+    },
+    {
+      "id": "v09",
+      "hebrew": "לַ֥עֲשׂוֹת־רְצוֹנְךָ֣ אֱלֹהַ֣י חָפָ֑צְתִּי וְ֝ת֥וֹרָתְךָ֗ בְּת֣וֹךְ מֵעָֽי׃",
+      "english": "To do Your will, my God, I desire; Your teaching is within my inward parts."
+    },
+    {
+      "id": "v10",
+      "hebrew": "בִּשַּׂ֤רְתִּי צֶ֨דֶק ׀ בְּקָ֘הָ֤ל רָ֗ב הִנֵּ֣ה שְׂ֭פָתַי לֹ֣א אֶכְלָ֑א יְ֝הֹוָ֗ה אַתָּ֥ה יָדָֽעְתָּ׃",
+      "english": "I proclaimed righteousness in a great assembly. I do not restrain my lips; LORD, You know."
+    },
+    {
+      "id": "v11",
+      "hebrew": "צִדְקָתְךָ֬ לֹֽא־כִסִּ֨יתִי ׀ בְּת֬וֹךְ לִבִּ֗י אֱמוּנָתְךָ֣ וּתְשׁוּעָתְךָ֣ אָמָ֑רְתִּי לֹא־כִחַ֥דְתִּי חַסְדְּךָ֥ וַ֝אֲמִתְּךָ֗ לְקָהָ֥ל רָֽב׃",
+      "english": "I did not conceal Your righteousness in my heart; I declared Your faithfulness and salvation. I did not hide Your kindness and truth from a great assembly."
+    },
+    {
+      "id": "v12",
+      "hebrew": "אַתָּ֤ה יְהֹוָ֗ה לֹֽא־תִכְלָ֣א רַחֲמֶ֣יךָ מִמֶּ֑נִּי חַסְדְּךָ֥ וַ֝אֲמִתְּךָ֗ תָּמִ֥יד יִצְּרֽוּנִי׃",
+      "english": "You, LORD, do not withhold Your compassion from me. May Your kindness and truth continually guard me."
+    },
+    {
+      "id": "v13",
+      "hebrew": "כִּ֤י אָפְפֽוּ־עָלַ֨י ׀ רָע֡וֹת עַד־אֵ֬ין מִסְפָּ֗ר הִשִּׂיג֣וּנִי עֲ֭וֺנֹתַי וְלֹא־יָכֹ֣לְתִּי לִרְא֑וֹת עָצְמ֥וּ מִשַּׂעֲר֥וֹת רֹ֝אשִׁ֗י וְלִבִּ֥י עֲזָבָֽנִי׃",
+      "english": "For evils without number surround me; my iniquities overtake me, and I cannot see. They are more numerous than the hairs of my head, and my heart fails me."
+    },
+    {
+      "id": "v14",
+      "hebrew": "רְצֵ֣ה יְ֭הֹוָה לְהַצִּילֵ֑נִי יְ֝הֹוָ֗ה לְעֶזְרָ֥תִי חֽוּשָׁה׃",
+      "english": "Be willing, LORD, to rescue me; LORD, hasten to my help."
+    },
+    {
+      "id": "v15",
+      "hebrew": "יֵ֘בֹ֤שׁוּ וְיַחְפְּר֨וּ ׀ יַחַד֮ מְבַקְשֵׁ֥י נַפְשִׁ֗י לִסְפּ֫וֹתָ֥הּ יִסֹּ֣גוּ אָ֭חוֹר וְיִכָּלְמ֑וּ חֲ֝פֵצֵ֗י רָעָתִֽי׃",
+      "english": "May those who seek my life to destroy it be ashamed and humiliated together; may those who desire my harm retreat and be disgraced."
+    },
+    {
+      "id": "v16",
+      "hebrew": "יָ֭שֹׁמּוּ עַל־עֵ֣קֶב בׇּשְׁתָּ֑ם הָאֹמְרִ֥ים לִ֝֗י הֶ֘אָ֥ח ׀ הֶאָֽח׃",
+      "english": "May those who say to me Aha! Aha! be appalled because of their shame."
+    },
+    {
+      "id": "v17",
+      "hebrew": "יָ֘שִׂ֤ישׂוּ וְיִשְׂמְח֨וּ ׀ בְּךָ֗ כׇּֽל־מְבַ֫קְשֶׁ֥יךָ יֹאמְר֣וּ תָ֭מִיד יִגְדַּ֣ל יְהֹוָ֑ה אֹ֝הֲבֵ֗י תְּשׁוּעָתֶֽךָ׃",
+      "english": "May all who seek You rejoice and be glad in You; may those who love Your salvation continually say: Great is the LORD."
+    },
+    {
+      "id": "v18",
+      "hebrew": "וַאֲנִ֤י ׀ עָנִ֣י וְאֶבְיוֹן֮ אֲדֹנָ֢י יַחֲשׇׁ֫ב־לִ֥י עֶזְרָתִ֣י וּמְפַלְטִ֣י אַ֑תָּה אֱ֝לֹהַ֗י אַל־תְּאַחַֽר׃ {פ}",
+      "english": "I am poor and needy; may the Lord take thought for me. You are my help and rescuer; my God, do not delay."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced.",
+    "In verse 6 the speaker proposes telling and speaking, then says the wonders exceed counting. The manuscript’s brace query He Himself relates? is not resolved by changing the grammatical speaker."
+  ],
+  "limitations": [
+    "The psalm praises God’s wonders and care. It does not explicitly describe a numerical proportion between Chochmah, Daat and primordial thought."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

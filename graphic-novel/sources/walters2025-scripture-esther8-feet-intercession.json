@@ -1,0 +1,66 @@
+{
+  "id": "walters2025-scripture-esther8-feet-intercession",
+  "aliases": [],
+  "title": "Esther falls at the king’s feet and pleads for her people",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "אסתר",
+  "workEnglish": "Esther",
+  "locatorHebrew": "אסתר ח׳:א׳-ח׳",
+  "locatorEnglish": "Esther 8:1-8",
+  "url": "https://www.sefaria.org/Esther.8.1-8?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Esther 8:1–8, the changed royal access after Haman’s fall, Esther’s complete plea and the authorization to issue new documents.",
+  "relation": "Manuscript paragraph 2069 invokes Esther falling at the king’s feet as an image of a descending appeal or connection. This is the actual intercession and the king’s response.",
+  "paragraphs": [
+    {
+      "id": "v01",
+      "hebrew": "בַּיּ֣וֹם הַה֗וּא נָתַ֞ן הַמֶּ֤לֶךְ אֲחַשְׁוֵרוֹשׁ֙ לְאֶסְתֵּ֣ר הַמַּלְכָּ֔ה אֶת־בֵּ֥ית הָמָ֖ן צֹרֵ֣ר (היהודיים) [הַיְּהוּדִ֑ים] וּמׇרְדֳּכַ֗י בָּ֚א לִפְנֵ֣י הַמֶּ֔לֶךְ כִּֽי־הִגִּ֥ידָה אֶסְתֵּ֖ר מַ֥ה הוּא־לָֽהּ׃",
+      "english": "On that day King Ahasuerus gave Queen Esther the house of Haman, the enemy of the Jews. Mordecai came before the king, for Esther had told him what he was to her."
+    },
+    {
+      "id": "v02",
+      "hebrew": "וַיָּ֨סַר הַמֶּ֜לֶךְ אֶת־טַבַּעְתּ֗וֹ אֲשֶׁ֤ר הֶֽעֱבִיר֙ מֵֽהָמָ֔ן וַֽיִּתְּנָ֖הּ לְמׇרְדֳּכָ֑י וַתָּ֧שֶׂם אֶסְתֵּ֛ר אֶֽת־מׇרְדֳּכַ֖י עַל־בֵּ֥ית הָמָֽן׃ {ס}",
+      "english": "The king removed his signet ring, which he had taken from Haman, and gave it to Mordecai. Esther appointed Mordecai over Haman’s house."
+    },
+    {
+      "id": "v03",
+      "hebrew": "וַתּ֣וֹסֶף אֶסְתֵּ֗ר וַתְּדַבֵּר֙ לִפְנֵ֣י הַמֶּ֔לֶךְ וַתִּפֹּ֖ל לִפְנֵ֣י רַגְלָ֑יו וַתֵּ֣בְךְּ וַתִּתְחַנֶּן־ל֗וֹ לְהַֽעֲבִיר֙ אֶת־רָעַת֙ הָמָ֣ן הָֽאֲגָגִ֔י וְאֵת֙ מַֽחֲשַׁבְתּ֔וֹ אֲשֶׁ֥ר חָשַׁ֖ב עַל־הַיְּהוּדִֽים׃",
+      "english": "Esther again spoke before the king; she fell before his feet, wept and pleaded with him to remove the evil of Haman the Agagite and his plan against the Jews."
+    },
+    {
+      "id": "v04",
+      "hebrew": "וַיּ֤וֹשֶׁט הַמֶּ֙לֶךְ֙ לְאֶסְתֵּ֔ר אֵ֖ת שַׁרְבִ֣ט הַזָּהָ֑ב וַתָּ֣קׇם אֶסְתֵּ֔ר וַֽתַּעֲמֹ֖ד לִפְנֵ֥י הַמֶּֽלֶךְ׃",
+      "english": "The king extended the golden scepter to Esther, and Esther rose and stood before the king."
+    },
+    {
+      "id": "v05",
+      "hebrew": "וַ֠תֹּ֠אמֶר אִם־עַל־הַמֶּ֨לֶךְ ט֜וֹב וְאִם־מָצָ֧אתִי חֵ֣ן לְפָנָ֗יו וְכָשֵׁ֤ר הַדָּבָר֙ לִפְנֵ֣י הַמֶּ֔לֶךְ וְטוֹבָ֥ה אֲנִ֖י בְּעֵינָ֑יו יִכָּתֵ֞ב לְהָשִׁ֣יב אֶת־הַסְּפָרִ֗ים מַחֲשֶׁ֜בֶת הָמָ֤ן בֶּֽן־הַמְּדָ֙תָא֙ הָאֲגָגִ֔י אֲשֶׁ֣ר כָּתַ֗ב לְאַבֵּד֙ אֶת־הַיְּהוּדִ֔ים אֲשֶׁ֖ר בְּכׇל־מְדִינ֥וֹת הַמֶּֽלֶךְ׃",
+      "english": "She said: If it pleases the king, if I have found favor before him, if the matter is proper before the king and I am pleasing in his eyes, let it be written to revoke the letters—the plan of Haman son of Hammedatha the Agagite—which he wrote to destroy the Jews in all the king’s provinces."
+    },
+    {
+      "id": "v06",
+      "hebrew": "כִּ֠י אֵיכָכָ֤ה אוּכַל֙ וְֽרָאִ֔יתִי בָּרָעָ֖ה אֲשֶׁר־יִמְצָ֣א אֶת־עַמִּ֑י וְאֵֽיכָכָ֤ה אוּכַל֙ וְֽרָאִ֔יתִי בְּאׇבְדַ֖ן מוֹלַדְתִּֽי׃ {ס}",
+      "english": "For how could I bear to see the evil that would befall my people, and how could I bear to see the destruction of my kindred?"
+    },
+    {
+      "id": "v07",
+      "hebrew": "וַיֹּ֨אמֶר הַמֶּ֤לֶךְ אֲחַשְׁוֵרֹשׁ֙ לְאֶסְתֵּ֣ר הַמַּלְכָּ֔ה וּֽלְמׇרְדֳּכַ֖י הַיְּהוּדִ֑י הִנֵּ֨ה בֵית־הָמָ֜ן נָתַ֣תִּי לְאֶסְתֵּ֗ר וְאֹתוֹ֙ תָּל֣וּ עַל־הָעֵ֔ץ עַ֛ל אֲשֶׁר־שָׁלַ֥ח יָד֖וֹ (ביהודיים) [בַּיְּהוּדִֽים]׃",
+      "english": "King Ahasuerus said to Queen Esther and Mordecai the Jew: Look, I have given Esther Haman’s house, and they hanged him on the tree because he raised his hand against the Jews."
+    },
+    {
+      "id": "v08",
+      "hebrew": "וְ֠אַתֶּ֠ם כִּתְב֨וּ עַל־הַיְּהוּדִ֜ים כַּטּ֤וֹב בְּעֵֽינֵיכֶם֙ בְּשֵׁ֣ם הַמֶּ֔לֶךְ וְחִתְמ֖וּ בְּטַבַּ֣עַת הַמֶּ֑לֶךְ כִּֽי־כְתָ֞ב אֲשֶׁר־נִכְתָּ֣ב בְּשֵׁם־הַמֶּ֗לֶךְ וְנַחְתּ֛וֹם בְּטַבַּ֥עַת הַמֶּ֖לֶךְ אֵ֥ין לְהָשִֽׁיב׃",
+      "english": "You may write concerning the Jews as seems good to you in the king’s name, and seal it with the king’s signet. For a document written in the king’s name and sealed with the king’s signet cannot be revoked."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced."
+  ],
+  "limitations": [
+    "The biblical king is Ahasuerus in the narrative. Identification of Esther and the king with Malchut and higher divine levels is an interpretive application, not an erasure of that setting."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

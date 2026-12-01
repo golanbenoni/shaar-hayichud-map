@@ -1,0 +1,40 @@
+{
+  "id": "walters-exodus16-6-8",
+  "aliases": [],
+  "title": "Exodus 16:6–8",
+  "author": "classical",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "מקרא",
+  "workEnglish": "Hebrew Bible",
+  "locatorHebrew": "שמות טז, ו–ח",
+  "locatorEnglish": "Exodus 16:6–8",
+  "url": "https://www.sefaria.org/Exodus_16:6-8",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The full immediate exchange containing both “what are we” statements and their reference to complaints. The earlier prerelease commentary’s MaH, humility and sefirot application is not stated in the verses.",
+  "relation": "Earlier prerelease commentary context: supplies the actual biblical wording quoted in the earlier prerelease Walters commentary, with the stated immediate context.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "וַיֹּ֤אמֶר מֹשֶׁה֙ וְאַהֲרֹ֔ן אֶֽל־כׇּל־בְּנֵ֖י יִשְׂרָאֵ֑ל עֶ֕רֶב וִֽידַעְתֶּ֕ם כִּ֧י יְהֹוָ֛ה הוֹצִ֥יא אֶתְכֶ֖ם מֵאֶ֥רֶץ מִצְרָֽיִם׃",
+      "english": "Moses and Aaron said to all the children of Israel: “By evening you shall know that Havayah brought you out of the land of Egypt.”"
+    },
+    {
+      "id": "p02",
+      "hebrew": "וּבֹ֗קֶר וּרְאִיתֶם֙ אֶת־כְּב֣וֹד יְהֹוָ֔ה בְּשׇׁמְע֥וֹ אֶת־תְּלֻנֹּתֵיכֶ֖ם עַל־יְהֹוָ֑ה וְנַ֣חְנוּ מָ֔ה כִּ֥י (תלונו) [תַלִּ֖ינוּ] עָלֵֽינוּ׃",
+      "english": "“And in the morning you shall see the glory of Havayah, when He hears your complaints against Havayah. And what are we, that you complain against us?” [The preserved witness marks the written and read forms of “complain.”]"
+    },
+    {
+      "id": "p03",
+      "hebrew": "וַיֹּ֣אמֶר מֹשֶׁ֗ה בְּתֵ֣ת יְהֹוָה֩ לָכֶ֨ם בָּעֶ֜רֶב בָּשָׂ֣ר לֶאֱכֹ֗ל וְלֶ֤חֶם בַּבֹּ֙קֶר֙ לִשְׂבֹּ֔עַ בִּשְׁמֹ֤עַ יְהֹוָה֙ אֶת־תְּלֻנֹּ֣תֵיכֶ֔ם אֲשֶׁר־אַתֶּ֥ם מַלִּינִ֖ם עָלָ֑יו וְנַ֣חְנוּ מָ֔ה לֹא־עָלֵ֥ינוּ תְלֻנֹּתֵיכֶ֖ם כִּ֥י עַל־יְהֹוָֽה׃",
+      "english": "Moses said: “When Havayah gives you meat to eat in the evening and bread in the morning to satisfaction, when Havayah hears the complaints that you direct against Him—and what are we? Your complaints are against Havayah, not against us.”"
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "No further mystical, historical or medical assertion in the earlier prerelease commentary is treated as part of the quoted biblical wording."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

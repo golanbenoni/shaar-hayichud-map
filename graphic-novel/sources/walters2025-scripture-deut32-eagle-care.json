@@ -1,0 +1,57 @@
+{
+  "id": "walters2025-scripture-deut32-eagle-care",
+  "aliases": [],
+  "title": "Like an eagle hovering over its young",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "דברים",
+  "workEnglish": "Deuteronomy",
+  "locatorHebrew": "דברים ל״ב:ט׳-י״ד",
+  "locatorEnglish": "Deuteronomy 32:9-14",
+  "url": "https://www.sefaria.org/Deuteronomy.32.9-14?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Deuteronomy 32:9–14, the coherent poetic account of God’s election, wilderness care, eagle-like guidance and abundant provision, before Israel’s subsequent ingratitude.",
+  "relation": "Manuscript paragraphs 1891, 1895, 1913 and 2037 apply the eagle hovering over its young to the relation of encompassing intellect and its developing expression.",
+  "paragraphs": [
+    {
+      "id": "v09",
+      "hebrew": "כִּ֛י חֵ֥לֶק יְהֹוָ֖ה עַמּ֑וֹ יַעֲקֹ֖ב חֶ֥בֶל נַחֲלָתֽוֹ׃",
+      "english": "For the LORD’s portion is His people; Jacob is the allotment of His inheritance."
+    },
+    {
+      "id": "v10",
+      "hebrew": "יִמְצָאֵ֙הוּ֙ בְּאֶ֣רֶץ מִדְבָּ֔ר וּבְתֹ֖הוּ יְלֵ֣ל יְשִׁמֹ֑ן יְסֹבְבֶ֙נְהוּ֙ יְב֣וֹנְנֵ֔הוּ יִצְּרֶ֖נְהוּ כְּאִישׁ֥וֹן עֵינֽוֹ׃",
+      "english": "He found him in a wilderness land, in the howling waste of desolation. He surrounded him, attended to him, guarded him like the pupil of His eye."
+    },
+    {
+      "id": "v11",
+      "hebrew": "כְּנֶ֙שֶׁר֙ יָעִ֣יר קִנּ֔וֹ עַל־גּוֹזָלָ֖יו יְרַחֵ֑ף יִפְרֹ֤שׂ כְּנָפָיו֙ יִקָּחֵ֔הוּ יִשָּׂאֵ֖הוּ עַל־אֶבְרָתֽוֹ׃",
+      "english": "Like an eagle stirring its nest, hovering over its young, spreading its wings, taking him, bearing him on its pinion,"
+    },
+    {
+      "id": "v12",
+      "hebrew": "יְהֹוָ֖ה בָּדָ֣ד יַנְחֶ֑נּוּ וְאֵ֥ין עִמּ֖וֹ אֵ֥ל נֵכָֽר׃",
+      "english": "The LORD alone guided him, with no foreign god beside Him."
+    },
+    {
+      "id": "v13",
+      "hebrew": "יַרְכִּבֵ֙הוּ֙ עַל־[בָּ֣מֳתֵי] (במותי) אָ֔רֶץ וַיֹּאכַ֖ל תְּנוּבֹ֣ת שָׂדָ֑י וַיֵּנִקֵ֤הֽוּ דְבַשׁ֙ מִסֶּ֔לַע וְשֶׁ֖מֶן מֵחַלְמִ֥ישׁ צֽוּר׃",
+      "english": "He made him ride upon the heights of the earth, and he ate the produce of the field. He made him suck honey from a rock and oil from flinty stone:"
+    },
+    {
+      "id": "v14",
+      "hebrew": "חֶמְאַ֨ת בָּקָ֜ר וַחֲלֵ֣ב צֹ֗אן עִם־חֵ֨לֶב כָּרִ֜ים וְאֵילִ֤ים בְּנֵֽי־בָשָׁן֙ וְעַתּוּדִ֔ים עִם־חֵ֖לֶב כִּלְי֣וֹת חִטָּ֑ה וְדַם־עֵנָ֖ב תִּשְׁתֶּה־חָֽמֶר׃",
+      "english": "Curds of cattle and milk of sheep, with fat of lambs, rams of Bashan and goats, with the rich kernel of wheat; and you drank foaming wine, the blood of grapes."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced."
+  ],
+  "limitations": [
+    "The poem’s direct subject is God’s care for Israel. The identification of wings, mother, nest or hovering with specific faculties and sefirot is the manuscript’s mystical interpretation.",
+    "The eagle comparison is distinct from the legal command about sending away a mother bird in Deuteronomy 22:6–7."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

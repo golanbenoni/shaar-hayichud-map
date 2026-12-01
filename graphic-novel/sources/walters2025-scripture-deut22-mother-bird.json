@@ -1,0 +1,37 @@
+{
+  "id": "walters2025-scripture-deut22-mother-bird",
+  "aliases": [],
+  "title": "The mother bird crouching over her young",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "דברים",
+  "workEnglish": "Deuteronomy",
+  "locatorHebrew": "דברים כ״ב:ו׳-ז׳",
+  "locatorEnglish": "Deuteronomy 22:6-7",
+  "url": "https://www.sefaria.org/Deuteronomy.22.6-7?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Deuteronomy 22:6–7, the whole mother-bird command, condition, prohibition, positive instruction and conclusion.",
+  "relation": "Manuscript paragraphs 1891 and 1895 invoke a mother crouching over chicks as an image of Binah encompassing the emotions. This two-verse command supplies the actual crouching-mother wording and its full legal context.",
+  "paragraphs": [
+    {
+      "id": "v06",
+      "hebrew": "כִּ֣י יִקָּרֵ֣א קַן־צִפּ֣וֹר ׀ לְפָנֶ֡יךָ בַּדֶּ֜רֶךְ בְּכׇל־עֵ֣ץ ׀ א֣וֹ עַל־הָאָ֗רֶץ אֶפְרֹחִים֙ א֣וֹ בֵיצִ֔ים וְהָאֵ֤ם רֹבֶ֙צֶת֙ עַל־הָֽאֶפְרֹחִ֔ים א֖וֹ עַל־הַבֵּיצִ֑ים לֹא־תִקַּ֥ח הָאֵ֖ם עַל־הַבָּנִֽים׃",
+      "english": "If you happen upon a bird’s nest before you on the way, in any tree or upon the ground, with chicks or eggs and the mother crouching over the chicks or eggs, do not take the mother together with the young."
+    },
+    {
+      "id": "v07",
+      "hebrew": "שַׁלֵּ֤חַ תְּשַׁלַּח֙ אֶת־הָאֵ֔ם וְאֶת־הַבָּנִ֖ים תִּֽקַּֽח־לָ֑ךְ לְמַ֙עַן֙ יִ֣יטַב לָ֔ךְ וְהַאֲרַכְתָּ֖ יָמִֽים׃ {ס}",
+      "english": "You must send the mother away; you may take the young for yourself, so that it may be well with you and you may lengthen your days."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced.",
+    "The digital edition’s modern note about a large qof in the word qen in Yemenite scrolls is excluded from the biblical body and preserved in the raw witness."
+  ],
+  "limitations": [
+    "The verse says crouching, not simply flying or hovering. The separate eagle-hovering passage is Deuteronomy 32:11. The identification with Binah and the emotional faculties is a later interpretation."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

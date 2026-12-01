@@ -1,0 +1,39 @@
+{
+  "id": "walters2025-rambam-tefillin-knot-placement",
+  "aliases": [],
+  "title": "The dalet-shaped knot and the place of head tefillin",
+  "author": "classical",
+  "authorName": "Rabbi Moshe ben Maimon (Maimonides)",
+  "workHebrew": "משנה תורה, הלכות תפילין ומזוזה וספר תורה",
+  "workEnglish": "Mishneh Torah, Tefillin, Mezuzah and the Torah Scroll",
+  "locatorHebrew": "3:13 and 4:1, both complete halakhot",
+  "locatorEnglish": "3:13 and 4:1, both complete halakhot",
+  "url": "https://www.sefaria.org.il/Mishneh_Torah,_Tefillin,_Mezuzah_and_the_Torah_Scroll.3",
+  "status": "Digital primary text; printed scan not collated.",
+  "scope": "Two separately located complete halakhot: the head/arm knot instructions and the entire head-tefillin placement rule. The gap between them concerns other construction and material rules and is explicit; no continuous passage is falsely claimed.",
+  "relation": "Provides the actual dalet-knot and rear-skull placement rules relevant to Walters 2025 P1858.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "ומכניס רצועה של ראש בתובר שלה ומקיף במדת ראשו וקושר קשר מרובע כמין דל\"ת וקשר זה צריך כל תלמיד חכם ללמדו ואי אפשר להודיע צורתו בכתב אלא בראיית העין וכן בשל יד קושר קשר כמין יו\"ד ותהיה הרצועה של יד עולה ויורדת בתוך הקשר כדי שירחיב ויקצר בעת שירצה לקשור על ידו.",
+      "english": "He inserts the head-strap into its passage, fits it around the measure of his head, and ties a square knot shaped like a dalet. Every Torah scholar must learn this knot, and its shape cannot be communicated in writing, but only by seeing it. Likewise, for the arm tefillin he ties a knot shaped like a yud. The arm-strap should move up and down within the knot, so that he can widen or shorten it when he wishes to fasten it on his arm.",
+      "primaryLocator": "Mishneh_Torah,_Tefillin,_Mezuzah_and_the_Torah_Scroll.3:13"
+    },
+    {
+      "id": "p02",
+      "hebrew": "היכן מניחין תפילין של ראש מניחין אותן על הקדקד שהוא סוף השיער שכנגד הפנים והוא המקום שמוחו של תינוק רופס בו וצריך לכוין אותם באמצע כדי שיהיו בין העינים ויהיה הקשר בגובה העורף שהוא סוף הגולגולת.",
+      "english": "Where are the head tefillin placed? They are placed on the crown, at the end of the hair opposite the face—the place where an infant’s brain is soft. They must be centered so that they are between the eyes. The knot must be at the height of the nape, at the end of the skull.",
+      "primaryLocator": "Mishneh_Torah,_Tefillin,_Mezuzah_and_the_Torah_Scroll.4:1"
+    }
+  ],
+  "editorialNotes": [
+    "The English is newly translated for this project from the preserved primary Hebrew/Aramaic. No modern English translation was copied.",
+    "The supplied manuscript remains unchanged; this separately attributed discussion preserves its own source boundaries.",
+    "Hebrew/Aramaic: Wikisource Mishneh Torah contributors, via Sefaria, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. New English adaptation: Shaar Hayichud study project, also CC BY-SA 4.0. Changes: source passages selected and segmented; markup removed; new English translation and separately labelled editorial explanations added. No endorsement by Wikisource, Sefaria or their contributors is implied."
+  ],
+  "limitations": [
+    "The source supplies construction and placement. It does not identify the knot with a modern brain structure or derive the manuscript’s Binah/Tevunah/Daat symbolic account.",
+    "The source itself says the knot’s exact form must be learned visually. This text unit is not presented as sufficient practical instruction for making a valid knot."
+  ],
+  "witnessLabel": "Read the preserved primary Hebrew/Aramaic digital witness"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "walters2025-scripture-jer4-wise-to-do-evil",
+  "aliases": [],
+  "title": "Wise to do evil, but not to do good",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "ירמיהו",
+  "workEnglish": "Jeremiah",
+  "locatorHebrew": "ירמיהו ד׳:י״ט-כ״ב",
+  "locatorEnglish": "Jeremiah 4:19-22",
+  "url": "https://www.sefaria.org/Jeremiah.4.19-22?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Jeremiah 4:19–22, the complete local distress speech and its explanatory accusation before the next visionary I saw sequence.",
+  "relation": "Manuscript paragraph 2088 quotes wise to do evil as a counterpart to holy wisdom. The source states that accusation as the divine explanation following the prophet’s war lament.",
+  "paragraphs": [
+    {
+      "id": "v19",
+      "hebrew": "מֵעַ֣י ׀ מֵעַ֨י ׀ [אוֹחִ֜ילָה] (אחולה) קִיר֥וֹת לִבִּ֛י הֹמֶה־לִּ֥י לִבִּ֖י לֹ֣א אַחֲרִ֑שׁ כִּ֣י ק֤וֹל שׁוֹפָר֙ (שמעתי) [שָׁמַ֣עַתְּ] נַפְשִׁ֔י תְּרוּעַ֖ת מִלְחָמָֽה׃",
+      "english": "My inward parts, my inward parts! I writhe; the walls of my heart! My heart pounds within me; I cannot be silent, for you have heard, my soul, the sound of the shofar, the alarm of war."
+    },
+    {
+      "id": "v20",
+      "hebrew": "שֶׁ֤בֶר עַל־שֶׁ֙בֶר֙ נִקְרָ֔א כִּ֥י שֻׁדְּדָ֖ה כׇּל־הָאָ֑רֶץ פִּתְאֹם֙ שֻׁדְּד֣וּ אֹֽהָלַ֔י רֶ֖גַע יְרִיעֹתָֽי׃",
+      "english": "Disaster upon disaster is proclaimed, for the whole land is devastated. Suddenly my tents are devastated, my curtains in a moment."
+    },
+    {
+      "id": "v21",
+      "hebrew": "עַד־מָתַ֖י אֶרְאֶה־נֵּ֑ס אֶשְׁמְעָ֖ה ק֥וֹל שׁוֹפָֽר׃ {פ}",
+      "english": "How long shall I see a signal and hear the sound of the shofar?"
+    },
+    {
+      "id": "v22",
+      "hebrew": "כִּ֣י ׀ אֱוִ֣יל עַמִּ֗י אוֹתִי֙ לֹ֣א יָדָ֔עוּ בָּנִ֤ים סְכָלִים֙ הֵ֔מָּה וְלֹ֥א נְבוֹנִ֖ים הֵ֑מָּה חֲכָמִ֥ים הֵ֙מָּה֙ לְהָרַ֔ע וּלְהֵיטִ֖יב לֹ֥א יָדָֽעוּ׃",
+      "english": "For My people is foolish; they do not know Me. They are senseless children, without understanding. They are wise to do evil, but to do good they do not know."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced.",
+    "The discourse changes from the lamenting first-person speaker to My people in verse 22, understood as divine speech; the shift is retained."
+  ],
+  "limitations": [
+    "The verse condemns misdirected ability and lack of knowledge of God. It does not itself name an autonomous faculty or sefirah belonging to evil."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

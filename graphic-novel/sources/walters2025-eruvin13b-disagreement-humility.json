@@ -1,0 +1,58 @@
+{
+  "id": "walters2025-eruvin13b-disagreement-humility",
+  "aliases": [],
+  "title": "Disagreement, practical ruling and humility",
+  "author": "classical",
+  "authorName": "Sages of the Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, עירובין",
+  "workEnglish": "Babylonian Talmud, Eruvin",
+  "locatorHebrew": "13b:10–14",
+  "locatorEnglish": "13b:10–14",
+  "url": "https://www.sefaria.org.il/Eruvin.13b",
+  "status": "Digital primary text; printed scan not collated.",
+  "scope": "The full living-God-words/practical-ruling unit: three-year dispute, heavenly voice, reasons for Beit Hillel’s precedence, complete sukkah illustration and humility conclusion. The adjacent complete voted dispute over creation is retained to distinguish its separate setting. The following Mishnah starts the alley-beam topic.",
+  "relation": "Gives actual sources for the disagreement and practical-ruling claims in Walters 2025 P746 and P785.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "א\"ר אבא אמר שמואל שלש שנים נחלקו ב\"ש וב\"ה הללו אומרים הלכה כמותנו והללו אומרים הלכה כמותנו  יצאה בת קול ואמרה אלו ואלו דברי אלהים חיים הן והלכה כב\"ה",
+      "english": "Rabbi Abba said in Shmuel’s name: For three years Beit Shammai and Beit Hillel disputed. These said, “The halakhah follows us,” and those said, “The halakhah follows us.” A heavenly voice went out and said: “Both these and those are the words of the living God, but the halakhah follows Beit Hillel.”",
+      "primaryLocator": "Eruvin.13b:10"
+    },
+    {
+      "id": "p02",
+      "hebrew": "וכי מאחר שאלו ואלו דברי אלהים חיים מפני מה זכו ב\"ה לקבוע הלכה כמותן מפני שנוחין ועלובין היו ושונין דבריהן ודברי ב\"ש ולא עוד אלא שמקדימין דברי ב\"ש לדבריהן",
+      "english": "Now that both these and those are the words of the living God, why did Beit Hillel merit that the halakhah be established according to them? Because they were gentle and forbearing, and taught both their own statements and those of Beit Shammai. Moreover, they put Beit Shammai’s statements before their own.",
+      "primaryLocator": "Eruvin.13b:11"
+    },
+    {
+      "id": "p03",
+      "hebrew": "כאותה ששנינו מי שהיה ראשו ורובו בסוכה ושלחנו בתוך הבית בית שמאי פוסלין וב\"ה מכשירין אמרו ב\"ה לב\"ש לא כך היה מעשה שהלכו זקני ב\"ש וזקני ב\"ה לבקר את ר' יוחנן בן החורנית ומצאוהו יושב ראשו ורובו בסוכה ושלחנו בתוך הבית אמרו להן בית שמאי (אי) משם ראיה אף הן אמרו לו אם כך היית נוהג לא קיימת מצות סוכה מימיך",
+      "english": "It is like what we learned: If someone’s head and most of his body are in the sukkah but his table is inside the house, Beit Shammai invalidate the arrangement and Beit Hillel validate it. Beit Hillel said to Beit Shammai: Did not the following incident occur? The elders of Beit Shammai and Beit Hillel went to visit Rabbi Yochanan ben HaChoranit, and found him sitting with his head and most of his body in the sukkah, but his table inside the house. Beit Shammai said to them: Do you bring a proof from there? They too told him, “If that was your practice, you never fulfilled the commandment of sukkah in your life.”",
+      "primaryLocator": "Eruvin.13b:12"
+    },
+    {
+      "id": "p04",
+      "hebrew": "ללמדך שכל המשפיל עצמו הקב\"ה מגביהו וכל המגביה עצמו הקב\"ה משפילו כל המחזר על הגדולה גדולה בורחת ממנו וכל הבורח מן הגדולה גדולה מחזרת אחריו וכל הדוחק את השעה שעה דוחקתו וכל הנדחה מפני שעה שעה עומדת לו",
+      "english": "This teaches you that the Holy One, blessed be He, raises anyone who lowers himself, and lowers anyone who raises himself. Greatness flees anyone who pursues it, and pursues anyone who flees it. The moment presses anyone who tries to force the moment, while the moment stands by anyone who yields to it.",
+      "primaryLocator": "Eruvin.13b:13"
+    },
+    {
+      "id": "p05",
+      "hebrew": "ת\"ר שתי שנים ומחצה נחלקו ב\"ש וב\"ה הללו אומרים נוח לו לאדם שלא נברא יותר משנברא והללו אומרים נוח לו לאדם שנברא יותר משלא נברא נמנו וגמרו נוח לו לאדם שלא נברא יותר משנברא עכשיו שנברא יפשפש במעשיו ואמרי לה ימשמש במעשיו",
+      "english": "The Rabbis taught: For two and a half years Beit Shammai and Beit Hillel disputed. These said, “It would have been better for a person not to have been created than to have been created,” and those said, “It is better for a person to have been created than not to have been created.” They took a vote and concluded: It would have been better for a person not to have been created than to have been created. Now that he has been created, he should examine his deeds. Some say: He should scrutinize his deeds.",
+      "primaryLocator": "Eruvin.13b:14"
+    }
+  ],
+  "editorialNotes": [
+    "The English is newly translated for this project from the preserved primary Hebrew/Aramaic. No modern English translation was copied.",
+    "The supplied manuscript remains unchanged; this separately attributed discussion preserves its own source boundaries.",
+    "Hebrew/Aramaic: Wikisource Talmud Bavli contributors, via Sefaria, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. New English adaptation: Shaar Hayichud study project, also CC BY-SA 4.0. Changes: source passages selected and segmented; markup removed; new English translation and separately labelled editorial explanations added. No endorsement by Wikisource, Sefaria or their contributors is implied."
+  ],
+  "limitations": [
+    "The source praises Beit Hillel for learning and presenting the opposing position. It does not portray every dispute as simple refusal to hear, nor say that every possible interpretation is equally valid.",
+    "The practical ruling in the first unit is announced by a heavenly voice and accompanied by a humility explanation. The following voted dispute concerns creation and examining deeds. These are not one universal account of the procedure governing every legal dispute.",
+    "The manuscript’s map, starting-point, majority’s spiritual route and minority backtracking are its own explanatory model, not phrases in this source."
+  ],
+  "witnessLabel": "Read the preserved primary Hebrew/Aramaic digital witness"
+}

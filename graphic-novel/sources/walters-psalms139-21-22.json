@@ -1,0 +1,35 @@
+{
+  "id": "walters-psalms139-21-22",
+  "aliases": [],
+  "title": "Psalms 139:21-22",
+  "author": "classical",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "תהילים",
+  "workEnglish": "Hebrew Bible",
+  "locatorHebrew": "Psalms 139:21-22",
+  "locatorEnglish": "Psalms 139:21-22",
+  "url": "https://www.sefaria.org/Psalms_139:21-22",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The complete two-verse declaration quoted by the earlier prerelease commentary.",
+  "relation": "Earlier prerelease commentary context: locates a biblical quotation or allusion in the earlier prerelease Walters commentary.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "הֲלֽוֹא־מְשַׂנְאֶ֖יךָ יְהֹוָ֥ה ׀ אֶשְׂנָ֑א וּ֝בִתְקוֹמְמֶ֗יךָ אֶתְקוֹטָֽט׃",
+      "english": "Do I not hate those who hate You, Havayah, and contend with those who rise against You?"
+    },
+    {
+      "id": "p02",
+      "hebrew": "תַּכְלִ֣ית שִׂנְאָ֣ה שְׂנֵאתִ֑ים לְ֝אוֹיְבִ֗ים הָ֣יוּ לִֽי׃",
+      "english": "I hate them with utmost hatred; they have become my enemies."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "The earlier prerelease commentary’s restrictions on inward attitude and its illustrative applications are distinct interpretation, not an additional biblical clause."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

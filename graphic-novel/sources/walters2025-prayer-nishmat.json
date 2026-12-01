@@ -1,0 +1,57 @@
+{
+  "id": "walters2025-prayer-nishmat",
+  "aliases": [],
+  "title": "Nishmat Kol Chai: every living soul and every stature",
+  "author": "liturgy",
+  "authorName": "Traditional Jewish liturgy; Ashkenaz digital witness",
+  "workHebrew": "סידור אשכנז",
+  "workEnglish": "Siddur Ashkenaz",
+  "locatorHebrew": "סידור אשכנז, שבת, שחרית, פסוקי דזמרה, נשמת כל חי",
+  "locatorEnglish": "Siddur Ashkenaz, Shabbat, Shacharit, Pesukei Dezimra, Nishmat Kol Chai",
+  "url": "https://www.sefaria.org/Siddur_Ashkenaz,_Shabbat,_Shacharit,_Pesukei_Dezimra,_Nishmat_Kol_Chai?lang=he",
+  "status": "Attributed digital liturgical witness; no Nusach Ari collation claimed.",
+  "scope": "Complete Nishmat Kol Chai as delimited by the primary digital section, ending with Psalm 103’s Bless the LORD, my soul; the following Shochen Ad and Yishtabach sections are separate.",
+  "relation": "Manuscript paragraph 697 names Soul of all living beings and applies it to Adam Kadmon. This is the full Nishmat text in the selected Ashkenaz witness.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "נִשְׁמַת כָּל חַי תְּבָרֵךְ אֶת שִׁמְךָ ה' אֱלהֵינוּ. וְרוּחַ כָּל בָּשר תְּפָאֵר וּתְרומֵם זִכְרְךָ מַלְכֵּנוּ תָּמִיד: מִן הָעולָם וְעַד הָעולָם אַתָּה אֵל. וּמִבַּלְעָדֶיךָ אֵין לָנוּ מֶלֶךְ גּואֵל וּמושִׁיעַ. פּודֶה וּמַצִּיל וּמְפַרְנֵס וּמְרַחֵם בְּכָל עֵת צָרָה וְצוּקָה. אֵין לָנוּ מֶלֶךְ עוזֵר וְסומֵךְ אֶלָּא אָתָּה: אֱלהֵי הָרִאשׁונִים וְהָאַחֲרונִים. אֱלוהַּ כָּל בְּרִיות. אֲדון כָּל תּולָדות. הַמְּהֻלָּל בְּרוב הַתִּשְׁבָּחות. הַמְּנַהֵג עולָמו בְּחֶסֶד וּבְרִיּותָיו בְּרַחֲמִים: וה' לא יָנוּם וְלא יִישָׁן. הַמְעורֵר יְשֵׁנִים. וְהַמֵּקִיץ נִרְדָּמִים. וְהַמֵּשיחַ אִלְמִים. וְהַמַּתִּיר אֲסוּרִים. וְהַסּומֵךְ נופְלִים. וְהַזּוקֵף כְּפוּפִים. לְךָ לְבַדְּךָ אֲנַחְנוּ מודִים:",
+      "english": "May the soul of every living being bless Your name, LORD our God, and may the spirit of all flesh continually glorify and exalt Your remembrance, our King. From eternity to eternity You are God; besides You we have no King who redeems and saves, frees and rescues, sustains and has compassion in every time of trouble and distress. We have no King who helps and supports except You: God of those who came first and those who come last, God of all creatures, Master of all generations, praised with abundant praises, who guides His world with kindness and His creatures with compassion. The LORD neither slumbers nor sleeps. He awakens sleepers and rouses those sunk in sleep, gives speech to the mute, releases prisoners, supports the fallen, and straightens the bent. To You alone we give thanks."
+    },
+    {
+      "id": "p02",
+      "hebrew": "אִלּוּ פִינוּ מָלֵא שִׁירָה כַּיָּם. וּלְשׁונֵנוּ רִנָּה כַּהֲמון גַּלָּיו. וְשפְתותֵינוּ שֶׁבַח כְּמֶרְחֲבֵי רָקִיעַ. וְעֵינֵינוּ מְאִירות כַּשֶּׁמֶשׁ וְכַיָּרֵחַ. וְיָדֵינוּ פְרוּשות כְּנִשְׁרֵי שָׁמָיִם. וְרַגְלֵינוּ קַלּות כָּאַיָּלות. אֵין אֲנַחְנוּ מַסְפִּיקִים לְהודות לְךָ ה' אֱלהֵינוּ וֵאלהֵי אֲבותֵינוּ. וּלְבָרֵךְ אֶת שְׁמֶךָ עַל אַחַת מֵאֶלֶף אַלְפֵי אֲלָפִים וְרִבֵּי רְבָבות פְּעָמִים. הַטּובות שֶׁעָשיתָ עִם אֲבותֵינוּ וְעִמָּנוּ:",
+      "english": "Even if our mouth were filled with song like the sea, our tongue with joyful sound like its many waves, our lips with praise like the expanses of the sky, our eyes shone like the sun and moon, our hands spread like eagles of the sky, and our feet were swift as deer, we could not adequately thank You, LORD our God and God of our ancestors, and bless Your name for even one of the many thousand thousands and myriad myriads of occasions of goodness that You have bestowed upon our ancestors and upon us."
+    },
+    {
+      "id": "p03",
+      "hebrew": "מִמִּצְרַיִם גְּאַלְתָּנוּ ה' אֱלהֵינוּ. וּמִבֵּית עֲבָדִים פְּדִיתָנוּ. בְּרָעָב זַנְתָּנוּ. וּבְשבָע כִּלְכַּלְתָּנוּ. מֵחֶרֶב הִצַּלְתָּנוּ. וּמִדֶּבֶר מִלַּטְתָּנוּ. וּמֵחֳלָיִם רָעִים וְנֶאֱמָנִים דִּלִּיתָנוּ: עַד הֵנָּה עֲזָרוּנוּ רַחֲמֶיךָ. וְלא עֲזָבוּנוּ חֲסָדֶיךָ וְאַל תִּטְּשֵׁנוּ ה' אֱלהֵינוּ לָנֶצַח:",
+      "english": "From Egypt You redeemed us, LORD our God, and from the house of slavery You freed us. In famine You fed us and in plenty You sustained us. From the sword You saved us, from pestilence You delivered us, and from grievous and persistent illnesses You raised us. Until now Your mercies have helped us and Your kindnesses have not abandoned us; do not forsake us forever, LORD our God."
+    },
+    {
+      "id": "p04",
+      "hebrew": "עַל כֵּן אֵבָרִים שֶׁפִּלַּגְתָּ בָּנוּ. וְרוּחַ וּנְשָׁמָה שֶׁנָּפַחְתָּ בְּאַפֵּינוּ. וְלָשׁון אֲשֶׁר שמְתָּ בְּפִינוּ. הֵן הֵם. יודוּ וִיבָרְכוּ וִישַׁבְּחוּ וִיפָאֲרוּ וִירומְמוּ וְיַעֲרִיצוּ וְיַקְדִּישׁוּ וְיַמְלִיכוּ אֶת שִׁמְךָ מַלְכֵּנוּ:",
+      "english": "Therefore the limbs that You apportioned within us, the spirit and soul that You breathed into our nostrils, and the tongue that You placed in our mouth—these shall thank, bless, praise, glorify, exalt, revere, sanctify and proclaim the kingship of Your name, our King."
+    },
+    {
+      "id": "p05",
+      "hebrew": "כִּי כָל פֶּה לְךָ יודֶה. וְכָל לָשׁון לְךָ תִשָּׁבַע. וְכָל בֶּרֶךְ לְךָ תִכְרַע. וְכָל קומָה לְפָנֶיךָ תִשְׁתַּחֲוֶה. וְכָל לְּבָבות יִירָאוּךָ. וְכָל קֶרֶב וּכְלָיות יְזַמְּרוּ לִשְׁמֶךָ. כַּדָּבָר שֶׁכָּתוּב. כָּל עַצְמותַי תּאמַרְנָה ה' מִי כָמוךָ. מַצִּיל עָנִי מֵחָזָק מִמֶּנּוּ. וְעָנִי וְאֶבְיון מִגּוזְלו. מִי יִדְמֶה לָּךְ. וּמִי יִשְׁוֶה לָּךְ. וּמִי יַעֲרָךְ לָךְ. הָאֵל הַגָּדול הַגִּבּור וְהַנּורָא אֵל עֶלְיון. קונֵה שָׁמַיִם וָאָרֶץ:",
+      "english": "For every mouth shall thank You, every tongue swear to You, every knee bend to You, every stature bow before You; all hearts shall fear You, and every inward part and kidney sing to Your name, as it is written: All my bones shall say, LORD, who is like You, rescuing the poor from one stronger than he, and the poor and needy from his robber? Who can resemble You, who can equal You, and who can be compared with You—the great, mighty and awesome God, God Most High, Possessor of heaven and earth?"
+    },
+    {
+      "id": "p06",
+      "hebrew": "נְהַלֶּלְךָ וּנְשַׁבֵּחֲךָ וּנְפָאֶרְךָ וּנְבָרֵךְ אֶת שֵׁם קָדְשֶׁךָ. כָּאָמוּר, לְדָוִד, בָּרְכִי נַפְשִׁי אֶת ה'. וְכָל קְרָבַי אֶת שֵׁם קָדְשׁו:",
+      "english": "We shall praise You, acclaim You, glorify You and bless Your holy name, as it is said: Of David. Bless the LORD, my soul, and all that is within me, His holy name."
+    }
+  ],
+  "editorialNotes": [
+    "The selected witness is explicitly Ashkenaz. This reproduces the named liturgical formula without claiming identical wording in every rite.",
+    "Original vowel points and wording are retained; HTML display tags are removed and display whitespace normalized. Modern introductory instructions outside the selected liturgical body are excluded. English is newly translated from the original for this project.",
+    "Hebrew/Aramaic: Daat Siddur Ashkenaz, via Sefaria; Public Domain (no license version specified in retained metadata). English: new project translation."
+  ],
+  "limitations": [
+    "The liturgical text does not explicitly name Adam Kadmon or equate the soul of all living beings with that kabbalistic level. Its bodily images and universal praise remain visible alongside the manuscript’s mystical interpretation."
+  ],
+  "witnessLabel": "Read the attributed Ashkenaz Hebrew/Aramaic witness",
+  "publicationAttribution": "Hebrew/Aramaic: Daat Siddur Ashkenaz, via Sefaria; Public Domain (no license version specified in retained metadata). English: new project translation."
+}

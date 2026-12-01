@@ -1,0 +1,35 @@
+{
+  "id": "walters-numbers11-16-17-elders-command",
+  "aliases": [],
+  "title": "The command to gather seventy elders",
+  "author": "classical",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "במדבר",
+  "workEnglish": "Numbers",
+  "locatorHebrew": "11:16–17",
+  "locatorEnglish": "11:16–17",
+  "url": "https://www.sefaria.org/Numbers_11:16-17",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The complete divine instruction concerning the seventy elders. The next instruction addresses the people about the separate issue of meat.",
+  "relation": "Earlier prerelease commentary context: Identifies the actual command containing “I shall draw from the spirit,” invoked in the earlier prerelease commentary.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "וַיֹּ֨אמֶר יְהֹוָ֜ה אֶל־מֹשֶׁ֗ה אֶסְפָה־לִּ֞י שִׁבְעִ֣ים אִישׁ֮ מִזִּקְנֵ֣י יִשְׂרָאֵל֒ אֲשֶׁ֣ר יָדַ֔עְתָּ כִּי־הֵ֛ם זִקְנֵ֥י הָעָ֖ם וְשֹׁטְרָ֑יו וְלָקַחְתָּ֤ אֹתָם֙ אֶל־אֹ֣הֶל מוֹעֵ֔ד וְהִֽתְיַצְּב֥וּ שָׁ֖ם עִמָּֽךְ׃",
+      "english": "Havayah said to Moses: Gather for Me seventy men from the elders of Israel, whom you know to be elders of the people and their officers. Bring them to the Tent of Meeting, and let them stand there with you."
+    },
+    {
+      "id": "p02",
+      "hebrew": "וְיָרַדְתִּ֗י וְדִבַּרְתִּ֣י עִמְּךָ֮ שָׁם֒ וְאָצַלְתִּ֗י מִן־הָר֛וּחַ אֲשֶׁ֥ר עָלֶ֖יךָ וְשַׂמְתִּ֣י עֲלֵיהֶ֑ם וְנָשְׂא֤וּ אִתְּךָ֙ בְּמַשָּׂ֣א הָעָ֔ם וְלֹא־תִשָּׂ֥א אַתָּ֖ה לְבַדֶּֽךָ׃",
+      "english": "I shall descend and speak with you there, and I shall draw from the spirit that is upon you and place it upon them. They shall bear the burden of the people with you, and you shall not bear it alone."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "This is the seventy-elders account in Numbers 11, not Yitro’s advice in Exodus 18. The earlier prerelease commentary combines details from those distinct narratives."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

@@ -1,0 +1,30 @@
+{
+  "id": "walters-ecclesiastes-7-29",
+  "aliases": [],
+  "title": "Ecclesiastes 7:29",
+  "author": "classical",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "קהלת",
+  "workEnglish": "Hebrew Bible",
+  "locatorHebrew": "Ecclesiastes 7:29",
+  "locatorEnglish": "Ecclesiastes 7:29",
+  "url": "https://www.sefaria.org/Ecclesiastes_7:29",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The complete cited verse Ecclesiastes 7:29; no surrounding commentary is represented as biblical text.",
+  "relation": "Earlier prerelease commentary context: supplies the biblical wording cited or invoked in the earlier prerelease Walters commentary.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "לְבַד֙ רְאֵה־זֶ֣ה מָצָ֔אתִי אֲשֶׁ֨ר עָשָׂ֧ה הָאֱלֹהִ֛ים אֶת־הָאָדָ֖ם יָשָׁ֑ר וְהֵ֥מָּה בִקְשׁ֖וּ חִשְּׁבֹנ֥וֹת רַבִּֽים׃",
+      "english": "Only this, see, have I found: God made the human being upright, but they sought out many calculations."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "The complete cited verse or verse pair is given. The earlier prerelease commentary’s conceptual application is an interpretation, not part of the biblical wording."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

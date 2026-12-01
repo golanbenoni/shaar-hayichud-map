@@ -1,0 +1,31 @@
+{
+  "id": "walters2025-hosea11-1-israel-child",
+  "aliases": [],
+  "title": "Israel as child and son called from Egypt",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "הושע",
+  "workEnglish": "Hosea",
+  "locatorHebrew": "יא, א, הפסוק השלם",
+  "locatorEnglish": "11:1, entire cited verse",
+  "url": "https://www.sefaria.org.il/Hosea.11.1",
+  "status": "Actual complete digital chapter retained; selected unit is the entire quoted verse, not the whole oracle.",
+  "scope": "The complete independently numbered verse containing Israel as a youth, divine love and calling the son from Egypt. Its two linked clauses are both retained. The larger oracle continues through Israel’s response, judgment, mercy and return; that larger prophecy is not represented as wholly translated here.",
+  "relation": "Manuscript paragraph 1363 expressly quotes when Israel was a youth, I loved him while discussing the child/father image. This supplies the actual whole biblical statement separately from Proverbs 30:4’s name-and-son question.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "כִּ֛י נַ֥עַר יִשְׂרָאֵ֖ל וָאֹהֲבֵ֑הוּ וּמִמִּצְרַ֖יִם קָרָ֥אתִי לִבְנִֽי׃",
+      "english": "When Israel was a youth, I loved him; and from Egypt I called My son."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew: Miqra according to the Masorah contributors, via Sefaria, CC-BY-SA (license version not stated in the retained API metadata). Source: https://he.wikisource.org/wiki/משתמש:Dovi/מקרא_על_פי_המסורה . Hebrew points retained; new English adaptation by the Shaar Hayichud study project, shared under the same attribution/share-alike terms; no supplied modern API English reused."
+  ],
+  "limitations": [
+    "This is a narrow complete-verse source unit, not the whole Hosea 11 oracle. The full original-language chapter is preserved for its context.",
+    "The verse speaks of Israel, love and Egypt. It does not itself state the manuscript’s full Abba/Zeir-Anpin or intellect/emotions model."
+  ],
+  "witnessLabel": "Read the identified original-language Bible witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah contributors, via Sefaria, CC-BY-SA (license version not stated in the retained API metadata). Source: https://he.wikisource.org/wiki/משתמש:Dovi/מקרא_על_פי_המסורה . Hebrew points retained; new English adaptation by the Shaar Hayichud study project, shared under the same attribution/share-alike terms; no supplied modern API English reused."
+}

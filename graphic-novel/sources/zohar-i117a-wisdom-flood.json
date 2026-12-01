@@ -1,0 +1,28 @@
+{
+  "id": "zohar-i117a-wisdom-flood",
+  "aliases": [],
+  "title": "The gates and wellsprings of wisdom",
+  "author": "classical",
+  "authorName": "Zohar",
+  "workHebrew": "זהר, חלק א, וירא",
+  "workEnglish": "Zohar, Part I, Vayera",
+  "locatorHebrew": "קיז, א, ובשית מאה שנין לשתיתאה עד תהום רבה",
+  "locatorEnglish": "117a, the complete six-hundredth-year wisdom-gates paragraph",
+  "url": "https://he.wikisource.org/wiki/זהר_חלק_א_קיז_א",
+  "status": "Classical primary text; fresh English translation from the attributed source witness.",
+  "scope": "The complete paragraph beginning with the six hundredth year of the sixth millennium and ending with its Noah/flood prooftext. The preceding scan page develops sixth-millennium chronology; the following page changes to Rabbi Yosi’s discussion of the first day of the third millennium and the destroyed Temple. The selected paragraph contains the entire gates/wellsprings prediction, sixth-day analogy, and scriptural sign.",
+  "relation": "Supplies the original Aramaic prediction cited in the discussion of wisdom, without substituting the modern facing Hebrew explanation.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "ובשית מאה שנין לשתיתאה יתפתחון תרעי דחכמתא לעילא ומבועי דחכמתא לתתא ויתתקן עלמא לאעלא בשביעאה כבר נש דמתתקן ביומא שתיתאה מכי ערב שמשא לאעלא בשבתא. אוף הכי נמי וסימניך (בראשית ז) בשנת שש מאות שנה לחיי נח וגו׳ נבקעו כל מעיינות תהום רבה.",
+      "english": "In the six hundredth year of the sixth [millennium], the gates of wisdom above and the wellsprings of wisdom below will open, and the world will prepare to enter the seventh, like a person preparing on the sixth day, as the sun declines, to enter Shabbat. So it is here too. Your sign is: “In the six hundredth year of Noah’s life,” and so forth, “all the wellsprings of the great deep were split open.”"
+    }
+  ],
+  "editorialNotes": [
+    "The scan bears the heading דף קיז ע״א. Pointing is omitted in transcription; the biblical citation is reproduced as this witness prints it, including וגו׳. “Millennium” is supplied in brackets from the preceding chronological discussion."
+  ],
+  "limitations": [
+    "The unpointed text is transcribed from the right-hand Aramaic column on scan118; the parallel left-hand Hebrew explanation is not the original source. The paragraph does not itself identify particular modern discoveries or institutions."
+  ]
+}

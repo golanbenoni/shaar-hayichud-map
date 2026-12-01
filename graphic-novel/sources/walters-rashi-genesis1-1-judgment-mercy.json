@@ -1,0 +1,29 @@
+{
+  "id": "walters-rashi-genesis1-1-judgment-mercy",
+  "aliases": [],
+  "title": "Creation, judgment and mercy in Rashi",
+  "author": "classical",
+  "authorName": "Rabbi Shlomo Yitzchaki (Rashi)",
+  "workHebrew": "רש״י על בראשית",
+  "workEnglish": "Rashi on Genesis",
+  "locatorHebrew": "1:1, s.v. ברא אלהים",
+  "locatorEnglish": "1:1, s.v. ברא אלהים",
+  "url": "https://www.sefaria.org/Rashi_on_Genesis_1:1",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The complete independent comment on ברא אלהים, through its Genesis 2:4 proof. Other comments on this verse concern different questions.",
+  "relation": "Earlier prerelease commentary context: Locates the Rashi judgment/mercy teaching cited in the earlier prerelease commentary.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "ברא אלהים וְלֹא נֶאֱמַר בָּרָא ה', שֶׁבַּתְּחִלָּה עָלָה בְמַחֲשָׁבָה לִבְרֹאתוֹ בְּמִדַּת הַדִּין, רָאָה שֶׁאֵין הָעוֹלָם מִתְקַיֵּם, הִקְדִּים מִדַּת רַחֲמִים וְשִׁתְּפָהּ לְמִהַ\"דִּ, וְהַיְינוּ דִּכְתִיב בְּיוֹם עֲשׂוֹת ה' אֱלֹהִים אֶרֶץ וְשָׁמָיִם:",
+      "english": "“God [Elokim] created”: It does not say “Havayah created,” because at first it arose in thought to create it with the attribute of judgment. He saw that the world would not endure, so He put the attribute of mercy first and joined it to the attribute of judgment. This is what is written: “On the day Havayah Elokim made earth and heaven.”"
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "This verifies Rashi’s own wording. Later identifications with particular Kabbalistic levels remain attributed explanations."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness"
+}

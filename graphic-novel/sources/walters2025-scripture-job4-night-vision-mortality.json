@@ -1,0 +1,78 @@
+{
+  "id": "walters2025-scripture-job4-night-vision-mortality",
+  "aliases": [],
+  "title": "Eliphaz’s night vision and the frailty of human wisdom",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "איוב",
+  "workEnglish": "Job",
+  "locatorHebrew": "איוב ד׳:י״ב-כ״א",
+  "locatorEnglish": "Job 4:12-21",
+  "url": "https://www.sefaria.org/Job.4.12-21?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Job 4:12–21, Eliphaz’s complete night-vision report and the voice’s argument ending in death without wisdom. The preceding experience-based counsel and following appeal in chapter 5 are distinct discourse movements.",
+  "relation": "Manuscript paragraph 1486 joins Jacob did not die with died, but not with Chochmah. The latter words invoke Job 4:21, where they form the conclusion of Eliphaz’s reported night oracle about mortal frailty.",
+  "paragraphs": [
+    {
+      "id": "v12",
+      "hebrew": "וְ֭אֵלַי דָּבָ֣ר יְגֻנָּ֑ב וַתִּקַּ֥ח אׇ֝זְנִ֗י שֵׁ֣מֶץ מֶֽנְהֽוּ׃",
+      "english": "A word stole secretly to me, and my ear caught a whisper of it."
+    },
+    {
+      "id": "v13",
+      "hebrew": "בִּ֭שְׂעִפִּים מֵחֶזְיֹנ֣וֹת לָ֑יְלָה בִּנְפֹ֥ל תַּ֝רְדֵּמָ֗ה עַל־אֲנָשִֽׁים׃",
+      "english": "Amid unsettled thoughts from night visions, when deep sleep falls upon people,"
+    },
+    {
+      "id": "v14",
+      "hebrew": "פַּ֣חַד קְ֭רָאַנִי וּרְעָדָ֑ה וְרֹ֖ב עַצְמוֹתַ֣י הִפְחִֽיד׃",
+      "english": "Fear and trembling met me and shook my bones."
+    },
+    {
+      "id": "v15",
+      "hebrew": "וְ֭רוּחַ עַל־פָּנַ֣י יַחֲלֹ֑ף תְּ֝סַמֵּ֗ר שַׂעֲרַ֥ת בְּשָׂרִֽי׃",
+      "english": "A spirit passed before my face; the hair of my flesh stood on end."
+    },
+    {
+      "id": "v16",
+      "hebrew": "יַעֲמֹ֤ד ׀ וְֽלֹא־אַכִּ֬יר מַרְאֵ֗הוּ תְּ֭מוּנָה לְנֶ֣גֶד עֵינָ֑י דְּמָמָ֖ה וָק֣וֹל אֶשְׁמָֽע׃",
+      "english": "It stood still, but I could not recognize its appearance; a form was before my eyes. There was stillness, and I heard a voice:"
+    },
+    {
+      "id": "v17",
+      "hebrew": "הַ֭אֱנוֹשׁ מֵאֱל֣וֹהַּ יִצְדָּ֑ק אִ֥ם מֵ֝עֹשֵׂ֗הוּ יִטְהַר־גָּֽבֶר׃",
+      "english": "“Can a mortal be more righteous than God? Can a man be purer than his Maker?"
+    },
+    {
+      "id": "v18",
+      "hebrew": "הֵ֣ן בַּ֭עֲבָדָיו לֹ֣א יַאֲמִ֑ין וּ֝בְמַלְאָכָ֗יו יָשִׂ֥ים תׇּהֳלָֽה׃",
+      "english": "He puts no trust even in His servants, and finds fault even with His angels;"
+    },
+    {
+      "id": "v19",
+      "hebrew": "אַ֤ף ׀ שֹׁכְנֵ֬י בָֽתֵּי־חֹ֗מֶר אֲשֶׁר־בֶּעָפָ֥ר יְסוֹדָ֑ם יְ֝דַכְּא֗וּם לִפְנֵי־עָֽשׁ׃",
+      "english": "how much more those who dwell in houses of clay, whose foundation is in dust, who are crushed more readily than a moth!"
+    },
+    {
+      "id": "v20",
+      "hebrew": "מִבֹּ֣קֶר לָעֶ֣רֶב יֻכַּ֑תּוּ מִבְּלִ֥י מֵ֝שִׂ֗ים לָנֶ֥צַח יֹאבֵֽדוּ׃",
+      "english": "From morning to evening they are shattered; without anyone taking notice, they perish forever."
+    },
+    {
+      "id": "v21",
+      "hebrew": "הֲלֹא־נִסַּ֣ע יִתְרָ֣ם בָּ֑ם יָ֝מ֗וּתוּ וְלֹ֣א בְחׇכְמָֽה׃",
+      "english": "Is not their tent-cord pulled out within them? They die, and not with wisdom.”"
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced.",
+    "Yitram in verse 21 is rendered their tent-cord, following the image of a dwelling in the preceding verses. Other lexical readings exist; no identification with an anatomical organ is asserted.",
+    "The speaker is Eliphaz within Job’s debate. Preserving his speech does not treat every claim by Job’s friends as the book’s final divine verdict."
+  ],
+  "limitations": [
+    "The verse does not literally say that Jacob died or did not die. Connecting not-with-wisdom with a supernal Chochmah distinction is the manuscript’s further application; the separate Talmudic Jacob teaching retains its own argument."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

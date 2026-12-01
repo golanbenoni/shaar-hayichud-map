@@ -1,0 +1,30 @@
+{
+  "id": "walters-ecclesiastes8-1",
+  "aliases": [],
+  "title": "Ecclesiastes 8:1",
+  "author": "classical",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "קהלת",
+  "workEnglish": "Hebrew Bible",
+  "locatorHebrew": "Ecclesiastes 8:1",
+  "locatorEnglish": "Ecclesiastes 8:1",
+  "url": "https://www.sefaria.org/Ecclesiastes_8:1",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The complete wisdom/illuminated-face saying.",
+  "relation": "Earlier prerelease commentary context: locates a biblical quotation or allusion in the earlier prerelease Walters commentary.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "מִ֚י כְּהֶ֣חָכָ֔ם וּמִ֥י יוֹדֵ֖עַ פֵּ֣שֶׁר דָּבָ֑ר חׇכְמַ֤ת אָדָם֙ תָּאִ֣יר פָּנָ֔יו וְעֹ֥ז פָּנָ֖יו יְשֻׁנֶּֽא׃",
+      "english": "Who is like the wise person, and who knows the interpretation of a thing? A person’s wisdom lights up his face and changes the harshness of his face."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "The verse does not supply the earlier prerelease commentary’s subsequent proposed brain-fluid mechanism."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

@@ -1,0 +1,36 @@
+{
+  "id": "walters-exodus34-6-7",
+  "aliases": [],
+  "title": "Exodus 34:6-7",
+  "author": "classical",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "שמות",
+  "workEnglish": "Hebrew Bible",
+  "locatorHebrew": "Exodus 34:6-7",
+  "locatorEnglish": "Exodus 34:6-7",
+  "url": "https://www.sefaria.org/Exodus_34:6-7",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The complete two-verse proclamation of the divine attributes, including its final qualification about guilt and generations.",
+  "relation": "Earlier prerelease commentary context: locates a biblical quotation or allusion in the earlier prerelease Walters commentary.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "וַיַּעֲבֹ֨ר יְהֹוָ֥ה ׀ עַל־פָּנָיו֮ וַיִּקְרָא֒ יְהֹוָ֣ה ׀ יְהֹוָ֔ה אֵ֥ל רַח֖וּם וְחַנּ֑וּן אֶ֥רֶךְ אַפַּ֖יִם וְרַב־חֶ֥סֶד וֶאֱמֶֽת׃",
+      "english": "Havayah passed before his face and proclaimed: Havayah, Havayah, God, compassionate and gracious, slow to anger, abundant in kindness and truth;"
+    },
+    {
+      "id": "p02",
+      "hebrew": "נֹצֵ֥ר חֶ֙סֶד֙ לָאֲלָפִ֔ים נֹשֵׂ֥א עָוֺ֛ן וָפֶ֖שַׁע וְחַטָּאָ֑ה וְנַקֵּה֙ לֹ֣א יְנַקֶּ֔ה פֹּקֵ֣ד ׀ עֲוֺ֣ן אָב֗וֹת עַל־בָּנִים֙ וְעַל־בְּנֵ֣י בָנִ֔ים עַל־שִׁלֵּשִׁ֖ים וְעַל־רִבֵּעִֽים׃",
+      "english": "preserving kindness for thousands, bearing iniquity, rebellion and sin, yet not clearing [guilt] entirely, visiting the iniquity of fathers upon children and children’s children, to the third and fourth generations."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "The earlier prerelease commentary’s explanation of the thirteen attributes and their relation to a transcendent level remains separately attributed.",
+    "A modern digital editorial note about the Yemenite shape of the nun is omitted from the running primary verse; it remains in the saved response."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

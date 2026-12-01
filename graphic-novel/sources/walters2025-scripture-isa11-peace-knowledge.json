@@ -1,0 +1,74 @@
+{
+  "id": "walters2025-scripture-isa11-peace-knowledge",
+  "aliases": [],
+  "title": "They shall neither harm nor destroy: the righteous ruler and knowledge of God",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "ישעיהו",
+  "workEnglish": "Isaiah",
+  "locatorHebrew": "ישעיהו י״א:א׳-ט׳",
+  "locatorEnglish": "Isaiah 11:1-9",
+  "url": "https://www.sefaria.org/Isaiah.11.1-9?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Isaiah 11:1–9, the complete shoot-of-Jesse, righteous-rule and peaceable-creatures oracle ending at the Hebrew paragraph break.",
+  "relation": "Manuscript paragraphs 18 and 2088 invoke the world filled with divine knowledge and the ending of harm. This full oracle joins those promises to the ruler’s divine spirit, just judgment and peace imagery.",
+  "paragraphs": [
+    {
+      "id": "v01",
+      "hebrew": "וְיָצָ֥א חֹ֖טֶר מִגֵּ֣זַע יִשָׁ֑י וְנֵ֖צֶר מִשׇּׁרָשָׁ֥יו יִפְרֶֽה׃",
+      "english": "A shoot shall come forth from the stock of Jesse, and a branch from his roots shall bear fruit."
+    },
+    {
+      "id": "v02",
+      "hebrew": "וְנָחָ֥ה עָלָ֖יו ר֣וּחַ יְהֹוָ֑ה ר֧וּחַ חׇכְמָ֣ה וּבִינָ֗ה ר֤וּחַ עֵצָה֙ וּגְבוּרָ֔ה ר֥וּחַ דַּ֖עַת וְיִרְאַ֥ת יְהֹוָֽה׃",
+      "english": "The spirit of the LORD shall rest upon him: a spirit of wisdom and understanding, a spirit of counsel and might, a spirit of knowledge and fear of the LORD."
+    },
+    {
+      "id": "v03",
+      "hebrew": "וַהֲרִיח֖וֹ בְּיִרְאַ֣ת יְהֹוָ֑ה וְלֹֽא־לְמַרְאֵ֤ה עֵינָיו֙ יִשְׁפּ֔וֹט וְלֹא־לְמִשְׁמַ֥ע אׇזְנָ֖יו יוֹכִֽיחַ׃",
+      "english": "His scenting shall be in fear of the LORD. He shall not judge by what his eyes see or decide by what his ears hear."
+    },
+    {
+      "id": "v04",
+      "hebrew": "וְשָׁפַ֤ט בְּצֶ֙דֶק֙ דַּלִּ֔ים וְהוֹכִ֥יחַ בְּמִישׁ֖וֹר לְעַנְוֵי־אָ֑רֶץ וְהִֽכָּה־אֶ֙רֶץ֙ בְּשֵׁ֣בֶט פִּ֔יו וּבְר֥וּחַ שְׂפָתָ֖יו יָמִ֥ית רָשָֽׁע׃",
+      "english": "He shall judge the poor with righteousness and decide with equity for the humble of the earth. He shall strike the land with the rod of his mouth, and with the breath of his lips put the wicked to death."
+    },
+    {
+      "id": "v05",
+      "hebrew": "וְהָ֥יָה צֶ֖דֶק אֵז֣וֹר מׇתְנָ֑יו וְהָאֱמוּנָ֖ה אֵז֥וֹר חֲלָצָֽיו׃",
+      "english": "Righteousness shall be the belt of his waist, and faithfulness the belt of his loins."
+    },
+    {
+      "id": "v06",
+      "hebrew": "וְגָ֤ר זְאֵב֙ עִם־כֶּ֔בֶשׂ וְנָמֵ֖ר עִם־גְּדִ֣י יִרְבָּ֑ץ וְעֵ֨גֶל וּכְפִ֤יר וּמְרִיא֙ יַחְדָּ֔ו וְנַ֥עַר קָטֹ֖ן נֹהֵ֥ג בָּֽם׃",
+      "english": "The wolf shall dwell with the lamb, and the leopard lie down with the kid; calf, young lion and fatling together, with a little child leading them."
+    },
+    {
+      "id": "v07",
+      "hebrew": "וּפָרָ֤ה וָדֹב֙ תִּרְעֶ֔ינָה יַחְדָּ֖ו יִרְבְּצ֣וּ יַלְדֵיהֶ֑ן וְאַרְיֵ֖ה כַּבָּקָ֥ר יֹאכַל־תֶּֽבֶן׃",
+      "english": "Cow and bear shall graze; their young shall lie down together, and the lion shall eat straw like the ox."
+    },
+    {
+      "id": "v08",
+      "hebrew": "וְשִֽׁעֲשַׁ֥ע יוֹנֵ֖ק עַל־חֻ֣ר פָּ֑תֶן וְעַל֙ מְאוּרַ֣ת צִפְעוֹנִ֔י גָּמ֖וּל יָד֥וֹ הָדָֽה׃",
+      "english": "A nursing child shall play over a cobra’s hole, and a weaned child stretch his hand over a viper’s den."
+    },
+    {
+      "id": "v09",
+      "hebrew": "לֹא־יָרֵ֥עוּ וְלֹֽא־יַשְׁחִ֖יתוּ בְּכׇל־הַ֣ר קׇדְשִׁ֑י כִּֽי־מָלְאָ֣ה הָאָ֗רֶץ דֵּעָה֙ אֶת־יְהֹוָ֔ה כַּמַּ֖יִם לַיָּ֥ם מְכַסִּֽים׃ {ס}",
+      "english": "They shall neither harm nor destroy on all My holy mountain, for the earth shall be full of knowledge of the LORD as waters cover the sea."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced.",
+    "Verse 3 uses a root associated with scent; His scenting shall be in fear of the LORD retains that unusual language rather than silently replacing it with ordinary sensory judgment. It admits differing explanations.",
+    "The old animal names in verse 8 have varying zoological identifications; the translation gives conventional venomous-snake equivalents without claiming a scientific identification."
+  ],
+  "limitations": [
+    "The first no-harm quotation in manuscript paragraph 2088 corresponds to Isaiah’s they shall neither harm nor destroy. Its later separate You will not cause bad alludes to Psalm 5:5, whose actual clause means evil does not dwell with You. These are distinct biblical quotations within the same supplied paragraph; neither is silently substituted for the other.",
+    "The oracle itself does not enumerate the ten impure sefirot. Its prophetic peace language is not a practical instruction to expose children to dangerous animals."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

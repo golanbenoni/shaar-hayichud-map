@@ -1,0 +1,66 @@
+{
+  "id": "walters2025-scripture-isa57-lowly-peace",
+  "aliases": [],
+  "title": "The exalted One revives the lowly: healing and its qualification",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "ישעיהו",
+  "workEnglish": "Isaiah",
+  "locatorHebrew": "ישעיהו נ״ז:י״ד-כ״א",
+  "locatorEnglish": "Isaiah 57:14-21",
+  "url": "https://www.sefaria.org/Isaiah.57.14-21?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Isaiah 57:14–21, the complete way-clearing and healing oracle through its explicit closing contrast concerning the wicked.",
+  "relation": "Manuscript paragraph 1510 quotes reviving the spirit of the lowly as an example of bestowing vitality upon another. Verse 15 supplies that exact phrase within the prophet’s restoration oracle.",
+  "paragraphs": [
+    {
+      "id": "v14",
+      "hebrew": "וְאָמַ֥ר סֹֽלּוּ־סֹ֖לּוּ פַּנּוּ־דָ֑רֶךְ הָרִ֥ימוּ מִכְשׁ֖וֹל מִדֶּ֥רֶךְ עַמִּֽי׃ {ס}",
+      "english": "It shall be said: “Build up, build up! Clear the way; remove the stumbling block from My people’s road.”"
+    },
+    {
+      "id": "v15",
+      "hebrew": "כִּי֩ כֹ֨ה אָמַ֜ר רָ֣ם וְנִשָּׂ֗א שֹׁכֵ֥ן עַד֙ וְקָד֣וֹשׁ שְׁמ֔וֹ מָר֥וֹם וְקָד֖וֹשׁ אֶשְׁכּ֑וֹן וְאֶת־דַּכָּא֙ וּשְׁפַל־ר֔וּחַ לְהַחֲיוֹת֙ ר֣וּחַ שְׁפָלִ֔ים וּֽלְהַחֲי֖וֹת לֵ֥ב נִדְכָּאִֽים׃",
+      "english": "For thus says the high and exalted One, who dwells forever and whose name is holy: “I dwell in a high and holy place, and with the crushed and lowly in spirit, to revive the spirit of the lowly and revive the heart of the crushed."
+    },
+    {
+      "id": "v16",
+      "hebrew": "כִּ֣י לֹ֤א לְעוֹלָם֙ אָרִ֔יב וְלֹ֥א לָנֶ֖צַח אֶקְצ֑וֹף כִּי־ר֙וּחַ֙ מִלְּפָנַ֣י יַעֲט֔וֹף וּנְשָׁמ֖וֹת אֲנִ֥י עָשִֽׂיתִי׃",
+      "english": "For I will not contend forever, nor will I remain angry eternally, for the spirit would faint before Me, and the souls I have made."
+    },
+    {
+      "id": "v17",
+      "hebrew": "בַּעֲוֺ֥ן בִּצְע֛וֹ קָצַ֥פְתִּי וְאַכֵּ֖הוּ הַסְתֵּ֣ר וְאֶקְצֹ֑ף וַיֵּ֥לֶךְ שׁוֹבָ֖ב בְּדֶ֥רֶךְ לִבּֽוֹ׃",
+      "english": "Because of his sinful greed I was angry and struck him; I hid Myself and was angry, yet he went wayward in the path of his heart."
+    },
+    {
+      "id": "v18",
+      "hebrew": "דְּרָכָ֥יו רָאִ֖יתִי וְאֶרְפָּאֵ֑הוּ וְאַנְחֵ֕הוּ וַאֲשַׁלֵּ֧ם נִחֻמִ֛ים ל֖וֹ וְלַאֲבֵלָֽיו׃",
+      "english": "I have seen his ways, and I will heal him; I will guide him and restore comfort to him and to his mourners,"
+    },
+    {
+      "id": "v19",
+      "hebrew": "בּוֹרֵ֖א (נוב) [נִ֣יב] שְׂפָתָ֑יִם שָׁל֨וֹם ׀ שָׁל֜וֹם לָרָח֧וֹק וְלַקָּר֛וֹב אָמַ֥ר יְהֹוָ֖ה וּרְפָאתִֽיו׃",
+      "english": "creating the fruit of lips: ‘Peace, peace to the far and to the near,’ says the LORD, ‘and I will heal him.’"
+    },
+    {
+      "id": "v20",
+      "hebrew": "וְהָרְשָׁעִ֖ים כַּיָּ֣ם נִגְרָ֑שׁ כִּ֤י הַשְׁקֵט֙ לֹ֣א יוּכָ֔ל וַיִּגְרְשׁ֥וּ מֵימָ֖יו רֶ֥פֶשׁ וָטִֽיט׃",
+      "english": "But the wicked are like the troubled sea, which cannot be quiet, whose waters cast up mire and mud."
+    },
+    {
+      "id": "v21",
+      "hebrew": "אֵ֣ין שָׁל֔וֹם אָמַ֥ר אֱלֹהַ֖י לָרְשָׁעִֽים׃ {פ}",
+      "english": "There is no peace,” says my God, “for the wicked.”"
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced."
+  ],
+  "limitations": [
+    "The passage does not itself name Yesod. Its revival image is used by the commentary to explain a metaphysical relation; the text’s own ethical qualification concerning the wicked remains in the complete unit."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

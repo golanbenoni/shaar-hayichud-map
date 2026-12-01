@@ -1,0 +1,51 @@
+{
+  "id": "walters2025-scripture-jer10-king-nations",
+  "aliases": [],
+  "title": "Who would not fear You, King of the nations?",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "ירמיהו",
+  "workEnglish": "Jeremiah",
+  "locatorHebrew": "ירמיהו י׳:ו׳-י׳",
+  "locatorEnglish": "Jeremiah 10:6-10",
+  "url": "https://www.sefaria.org/Jeremiah.10.6-10?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Jeremiah 10:6–10, the complete praise-and-idol contrast ending at the Hebrew paragraph break.",
+  "relation": "Manuscript paragraph 2085 invokes the King of the nations. This passage contrasts the incomparable living divine King with manufactured idols.",
+  "paragraphs": [
+    {
+      "id": "v06",
+      "hebrew": "מֵאֵ֥ין כָּמ֖וֹךָ יְהֹוָ֑ה גָּד֥וֹל אַתָּ֛ה וְגָד֥וֹל שִׁמְךָ֖ בִּגְבוּרָֽה׃",
+      "english": "There is none like You, LORD; You are great, and great is Your name in might."
+    },
+    {
+      "id": "v07",
+      "hebrew": "מִ֣י לֹ֤א יִרָֽאֲךָ֙ מֶ֣לֶךְ הַגּוֹיִ֔ם כִּ֥י לְךָ֖ יָאָ֑תָה כִּ֣י בְכׇל־חַכְמֵ֧י הַגּוֹיִ֛ם וּבְכׇל־מַלְכוּתָ֖ם מֵאֵ֥ין כָּמֽוֹךָ׃",
+      "english": "Who would not fear You, King of the nations? For it befits You; among all the wise of the nations and in all their kingdoms, there is none like You."
+    },
+    {
+      "id": "v08",
+      "hebrew": "וּבְאַחַ֖ת יִבְעֲר֣וּ וְיִכְסָ֑לוּ מוּסַ֥ר הֲבָלִ֖ים עֵ֥ץ הֽוּא׃",
+      "english": "Altogether they are brutish and foolish; the instruction of vanities is wood."
+    },
+    {
+      "id": "v09",
+      "hebrew": "כֶּ֣סֶף מְרֻקָּ֞ע מִתַּרְשִׁ֣ישׁ יוּבָ֗א וְזָהָב֙ מֵֽאוּפָ֔ז מַעֲשֵׂ֥ה חָרָ֖שׁ וִידֵ֣י צוֹרֵ֑ף תְּכֵ֤לֶת וְאַרְגָּמָן֙ לְבוּשָׁ֔ם מַעֲשֵׂ֥ה חֲכָמִ֖ים כֻּלָּֽם׃",
+      "english": "Beaten silver is brought from Tarshish, and gold from Uphaz, the work of a craftsman and the hands of a goldsmith. Blue and purple are their clothing; they are all the work of skilled makers."
+    },
+    {
+      "id": "v10",
+      "hebrew": "וַיהֹוָ֤ה אֱלֹהִים֙ אֱמֶ֔ת הֽוּא־אֱלֹהִ֥ים חַיִּ֖ים וּמֶ֣לֶךְ עוֹלָ֑ם מִקִּצְפּוֹ֙ תִּרְעַ֣שׁ הָאָ֔רֶץ וְלֹא־יָכִ֥לוּ גוֹיִ֖ם זַעְמֽוֹ׃ {פ}",
+      "english": "But the LORD is the true God; He is the living God and everlasting King. At His anger the earth trembles, and nations cannot endure His indignation."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced."
+  ],
+  "limitations": [
+    "The text does not say nations are outside divine governance. The manuscript’s account of concealment, intermediaries and rebellion is its interpretive elaboration."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

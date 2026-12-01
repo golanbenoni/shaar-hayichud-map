@@ -1,0 +1,39 @@
+{
+  "id": "walters2025-ketubot62b-sabbath-eve",
+  "aliases": [],
+  "title": "Scholars’ conjugal obligation and the cost of neglect",
+  "author": "classical",
+  "authorName": "Sages of the Babylonian Talmud",
+  "workHebrew": "תלמוד בבלי, כתובות",
+  "workEnglish": "Babylonian Talmud, Ketubot",
+  "locatorHebrew": "62b:5–6",
+  "locatorEnglish": "62b:5–6",
+  "url": "https://www.sefaria.org.il/Ketubot.62b",
+  "status": "Digital primary text; printed scan not collated.",
+  "scope": "The complete local question and answer about scholars’ conjugal frequency, its verse interpretation, and the attached Yehudah narrative showing the seriousness of neglect. It ends before Rabbi’s different marriage-arrangement narrative.",
+  "relation": "Supplies the actual Sabbath-eve teaching invoked in Walters 2025 P1094.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "עונה של תלמידי חכמים אימת אמר רב יהודה אמר שמואל מע\"ש לע\"ש (תהלים א, ג) אשר פריו יתן בעתו אמר רב יהודה ואיתימא רב הונא ואיתימא רב נחמן זה המשמש מטתו מע\"ש לע\"ש",
+      "english": "When is the conjugal obligation of Torah scholars? Rav Yehudah said in Shmuel’s name: From Sabbath eve to Sabbath eve. “Who gives his fruit in its season”—Rav Yehudah said, and some say Rav Huna, and some say Rav Nachman: This refers to one who has marital relations from Sabbath eve to Sabbath eve.",
+      "primaryLocator": "Ketubot.62b:5"
+    },
+    {
+      "id": "p02",
+      "hebrew": "יהודה בריה דר' חייא חתניה דר' ינאי הוה אזיל ויתיב בבי רב וכל בי שמשי הוה אתי לביתיה וכי הוה אתי הוה קא חזי קמיה עמודא דנורא יומא חד משכתיה שמעתא כיון דלא חזי ההוא סימנא אמר להו רבי ינאי כפו מטתו שאילמלי יהודה קיים לא ביטל עונתו הואי (קהלת י, ה) כשגגה שיוצא מלפני השליט ונח נפשיה",
+      "english": "Yehudah, Rabbi Chiyya’s son and Rabbi Yannai’s son-in-law, would go and remain at the academy. Every Sabbath eve he would come home, and when he came, a pillar of fire could be seen before him. One day his learning drew him onward. When Rabbi Yannai did not see that sign, he told them: “Turn over his bed; if Yehudah were alive, he would not have neglected his conjugal obligation.” It was “like an error that proceeds from the ruler,” and he died.",
+      "primaryLocator": "Ketubot.62b:6"
+    }
+  ],
+  "editorialNotes": [
+    "The English is newly translated for this project from the preserved primary Hebrew/Aramaic. No modern English translation was copied.",
+    "The supplied manuscript remains unchanged; this separately attributed discussion preserves its own source boundaries.",
+    "Hebrew/Aramaic: Wikisource Talmud Bavli contributors, via Sefaria, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. New English adaptation: Shaar Hayichud study project, also CC BY-SA 4.0. Changes: source passages selected and segmented; markup removed; new English translation and separately labelled editorial explanations added. No endorsement by Wikisource, Sefaria or their contributors is implied."
+  ],
+  "limitations": [
+    "The discussion concerns conjugal obligation and study-related absence. It does not itself identify the occasion with the supernal union of the inward aspects of Abba and Imma or provide the manuscript’s generative metaphysics.",
+    "The narrative ends tragically; it is retained rather than extracting only a convenient frequency slogan. This historical source unit is not individualized practical marital guidance."
+  ],
+  "witnessLabel": "Read the preserved primary Hebrew/Aramaic digital witness"
+}

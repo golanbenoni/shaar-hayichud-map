@@ -1,0 +1,30 @@
+{
+  "id": "walters-genesis7-19-mountains",
+  "aliases": [],
+  "title": "The waters cover the high mountains",
+  "author": "classical",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "מקרא",
+  "workEnglish": "Hebrew Bible",
+  "locatorHebrew": "בראשית ז, יט",
+  "locatorEnglish": "Genesis 7:19",
+  "url": "https://www.sefaria.org/Genesis_7:19",
+  "status": "Digital primary text; printed witness not independently collated",
+  "scope": "The complete cited verse, retaining its waters and universal mountain-coverage clauses.",
+  "relation": "Earlier prerelease commentary context: Supplies the complete biblical high-mountains quotation in the earlier prerelease commentary.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "וְהַמַּ֗יִם גָּ֥בְר֛וּ מְאֹ֥ד מְאֹ֖ד עַל־הָאָ֑רֶץ וַיְכֻסּ֗וּ כׇּל־הֶֽהָרִים֙ הַגְּבֹהִ֔ים אֲשֶׁר־תַּ֖חַת כׇּל־הַשָּׁמָֽיִם׃",
+      "english": "The waters grew exceedingly strong over the earth, and all the high mountains under the whole heaven were covered."
+    }
+  ],
+  "editorialNotes": [
+    "The English is a new project translation from the preserved Hebrew/Aramaic, not the supplied manuscript’s English rendering."
+  ],
+  "limitations": [
+    "The earlier prerelease commentary’s mapping of waters to wisdom and its historical chronology are interpretive claims, not the biblical wording."
+  ],
+  "witnessLabel": "Inspect the Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Hebrew/Aramaic: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

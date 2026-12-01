@@ -1,0 +1,71 @@
+{
+  "id": "walters2025-scripture-josh1-day-night-study",
+  "aliases": [],
+  "title": "Joshua’s commission: meditate on Torah day and night",
+  "author": "scripture",
+  "authorName": "Hebrew Bible",
+  "workHebrew": "יהושע",
+  "workEnglish": "Joshua",
+  "locatorHebrew": "יהושע א׳:א׳-ט׳",
+  "locatorEnglish": "Joshua 1:1-9",
+  "url": "https://www.sefaria.org/Joshua.1.1-9?lang=he",
+  "status": "Attributed digital Hebrew witness; no printed-edition collation claimed.",
+  "scope": "Joshua 1:1–9, the complete divine commission after Moses’ death, ending at the Hebrew paragraph break.",
+  "relation": "Manuscript paragraphs 2020, 2026 and 2048 invoke veHagita bo, meditate on it. The complete commission joins the mouth, sustained Torah reflection and observance.",
+  "paragraphs": [
+    {
+      "id": "v01",
+      "hebrew": "וַֽיְהִ֗י אַחֲרֵ֛י מ֥וֹת מֹשֶׁ֖ה עֶ֣בֶד יְהֹוָ֑ה וַיֹּ֤אמֶר יְהֹוָה֙ אֶל־יְהוֹשֻׁ֣עַ בִּן־נ֔וּן מְשָׁרֵ֥ת מֹשֶׁ֖ה לֵאמֹֽר׃",
+      "english": "After the death of Moses, servant of the LORD, the LORD said to Joshua son of Nun, Moses’ attendant:"
+    },
+    {
+      "id": "v02",
+      "hebrew": "מֹשֶׁ֥ה עַבְדִּ֖י מֵ֑ת וְעַתָּה֩ ק֨וּם עֲבֹ֜ר אֶת־הַיַּרְדֵּ֣ן הַזֶּ֗ה אַתָּה֙ וְכׇל־הָעָ֣ם הַזֶּ֔ה אֶל־הָאָ֕רֶץ אֲשֶׁ֧ר אָנֹכִ֛י נֹתֵ֥ן לָהֶ֖ם לִבְנֵ֥י יִשְׂרָאֵֽל׃",
+      "english": "Moses My servant has died. Now arise, cross this Jordan, you and all this people, into the land that I am giving to them, to the children of Israel."
+    },
+    {
+      "id": "v03",
+      "hebrew": "כׇּל־מָק֗וֹם אֲשֶׁ֨ר תִּדְרֹ֧ךְ כַּֽף־רַגְלְכֶ֛ם בּ֖וֹ לָכֶ֣ם נְתַתִּ֑יו כַּאֲשֶׁ֥ר דִּבַּ֖רְתִּי אֶל־מֹשֶֽׁה׃",
+      "english": "Every place on which the sole of your foot treads I have given you, as I told Moses."
+    },
+    {
+      "id": "v04",
+      "hebrew": "מֵהַמִּדְבָּר֩ וְהַלְּבָנ֨וֹן הַזֶּ֜ה וְֽעַד־הַנָּהָ֧ר הַגָּד֣וֹל נְהַר־פְּרָ֗ת כֹּ֚ל אֶ֣רֶץ הַֽחִתִּ֔ים וְעַד־הַיָּ֥ם הַגָּד֖וֹל מְב֣וֹא הַשָּׁ֑מֶשׁ יִֽהְיֶ֖ה גְּבוּלְכֶֽם׃",
+      "english": "From the wilderness and this Lebanon to the great river, the Euphrates—all the land of the Hittites—and to the Great Sea toward the sunset, shall be your boundary."
+    },
+    {
+      "id": "v05",
+      "hebrew": "לֹא־יִתְיַצֵּ֥ב אִישׁ֙ לְפָנֶ֔יךָ כֹּ֖ל יְמֵ֣י חַיֶּ֑יךָ כַּאֲשֶׁ֨ר הָיִ֤יתִי עִם־מֹשֶׁה֙ אֶהְיֶ֣ה עִמָּ֔ךְ לֹ֥א אַרְפְּךָ֖ וְלֹ֥א אֶעֶזְבֶֽךָּ׃",
+      "english": "No one shall stand before you all the days of your life. As I was with Moses, I shall be with you; I shall not let go of you or abandon you."
+    },
+    {
+      "id": "v06",
+      "hebrew": "חֲזַ֖ק וֶאֱמָ֑ץ כִּ֣י אַתָּ֗ה תַּנְחִיל֙ אֶת־הָעָ֣ם הַזֶּ֔ה אֶת־הָאָ֕רֶץ אֲשֶׁר־נִשְׁבַּ֥עְתִּי לַאֲבוֹתָ֖ם לָתֵ֥ת לָהֶֽם׃",
+      "english": "Be strong and courageous, for you shall cause this people to inherit the land that I swore to their ancestors to give them."
+    },
+    {
+      "id": "v07",
+      "hebrew": "רַק֩ חֲזַ֨ק וֶאֱמַ֜ץ מְאֹ֗ד לִשְׁמֹ֤ר לַֽעֲשׂוֹת֙ כְּכׇל־הַתּוֹרָ֔ה אֲשֶׁ֤ר צִוְּךָ֙ מֹשֶׁ֣ה עַבְדִּ֔י אַל־תָּס֥וּר מִמֶּ֖נּוּ יָמִ֣ין וּשְׂמֹ֑אול לְמַ֣עַן תַּשְׂכִּ֔יל בְּכֹ֖ל אֲשֶׁ֥ר תֵּלֵֽךְ׃",
+      "english": "Only be very strong and courageous, carefully doing all the Torah that Moses My servant commanded you. Do not turn from it to the right or left, so that you may act wisely wherever you go."
+    },
+    {
+      "id": "v08",
+      "hebrew": "לֹֽא־יָמ֡וּשׁ סֵ֩פֶר֩ הַתּוֹרָ֨ה הַזֶּ֜ה מִפִּ֗יךָ וְהָגִ֤יתָ בּוֹ֙ יוֹמָ֣ם וָלַ֔יְלָה לְמַ֙עַן֙ תִּשְׁמֹ֣ר לַעֲשׂ֔וֹת כְּכׇל־הַכָּת֖וּב בּ֑וֹ כִּי־אָ֛ז תַּצְלִ֥יחַ אֶת־דְּרָכֶ֖ךָ וְאָ֥ז תַּשְׂכִּֽיל׃",
+      "english": "This book of the Torah shall not depart from your mouth; meditate on it day and night, so that you carefully do everything written in it. Then you shall make your way successful, and then you shall act wisely."
+    },
+    {
+      "id": "v09",
+      "hebrew": "הֲל֤וֹא צִוִּיתִ֙יךָ֙ חֲזַ֣ק וֶאֱמָ֔ץ אַֽל־תַּעֲרֹ֖ץ וְאַל־תֵּחָ֑ת כִּ֤י עִמְּךָ֙ יְהֹוָ֣ה אֱלֹהֶ֔יךָ בְּכֹ֖ל אֲשֶׁ֥ר תֵּלֵֽךְ׃ {פ}",
+      "english": "Have I not commanded you? Be strong and courageous. Do not be afraid or dismayed, for the LORD your God is with you wherever you go."
+    }
+  ],
+  "editorialNotes": [
+    "Hebrew follows the selected Miqra according to the Masorah digital edition. Vowel points, cantillation and supplied section markers are retained; HTML display tags are removed and display whitespace is normalized. One aligned pair corresponds to each successive verse.",
+    "English is newly translated from the Hebrew for this project. No API-provided modern English translation is reproduced."
+  ],
+  "limitations": [
+    "The verse commands sustained engagement with Torah. The distinction between two forms of speech or thought is the manuscript’s interpretive analysis of its language."
+  ],
+  "witnessLabel": "Read the attributed Hebrew digital witness",
+  "publicationAttribution": "Hebrew: Miqra according to the Masorah, Hebrew Wikisource contributors, via Sefaria; CC-BY-SA (license version not specified in the preserved metadata). The Hebrew reproduction and this source discussion’s new English translation are shared under the same attribution and share-alike terms."
+}

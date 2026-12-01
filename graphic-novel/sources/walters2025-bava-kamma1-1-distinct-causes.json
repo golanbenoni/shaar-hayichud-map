@@ -1,0 +1,34 @@
+{
+  "id": "walters2025-bava-kamma1-1-distinct-causes",
+  "aliases": [],
+  "title": "Distinct damage categories and their common responsibility",
+  "author": "classical",
+  "authorName": "Sages of the Mishnah",
+  "workHebrew": "משנה, בבא קמא",
+  "workEnglish": "Mishnah, Bava Kamma",
+  "locatorHebrew": "1:1, complete mishnah",
+  "locatorEnglish": "1:1, complete mishnah",
+  "url": "https://www.sefaria.org.il/Mishnah_Bava_Kamma.1.1",
+  "status": "Digital primary text; printed scan not collated.",
+  "scope": "The complete opening mishnah: four categories, each differentiating comparison, their common feature and the compensation conclusion. The following mishnah starts a new list of conditions.",
+  "relation": "The not-this-like-that formula in Walters 2025 P186 can be compared with this Mishnah while the manuscript introduces reciprocal advantages of general and particular contemplation.",
+  "paragraphs": [
+    {
+      "id": "p01",
+      "hebrew": "אַרְבָּעָה אֲבוֹת נְזִיקִין, הַשּׁוֹר וְהַבּוֹר וְהַמַּבְעֶה וְהַהֶבְעֵר. לֹא הֲרֵי הַשּׁוֹר כַּהֲרֵי הַמַּבְעֶה, וְלֹא הֲרֵי הַמַּבְעֶה כַּהֲרֵי הַשּׁוֹר. וְלֹא זֶה וָזֶה, שֶׁיֵּשׁ בָּהֶן רוּחַ חַיִּים, כַּהֲרֵי הָאֵשׁ, שֶׁאֵין בּוֹ רוּחַ חַיִּים. וְלֹא זֶה וָזֶה, שֶׁדַּרְכָּן לֵילֵךְ וּלְהַזִּיק, כַּהֲרֵי הַבּוֹר, שֶׁאֵין דַּרְכּוֹ לֵילֵךְ וּלְהַזִּיק. הַצַּד הַשָּׁוֶה שֶׁבָּהֶן, שֶׁדַּרְכָּן לְהַזִּיק וּשְׁמִירָתָן עָלֶיךָ. וּכְשֶׁהִזִּיק, חָב הַמַּזִּיק לְשַׁלֵּם תַּשְׁלוּמֵי נֶזֶק בְּמֵיטַב הָאָרֶץ:",
+      "english": "There are four primary categories of damage: the ox, the pit, the mav’eh and fire. The ox is not like the mav’eh, and the mav’eh is not like the ox. Nor are these two, which have a living spirit, like fire, which has no living spirit. Nor are these, whose way is to move and cause damage, like the pit, whose way is not to move and cause damage. Their common feature is that their way is to cause damage and you are responsible for guarding them. When one causes damage, the one responsible must pay compensation for the damage from the best land.",
+      "primaryLocator": "Mishnah_Bava_Kamma.1.1:1"
+    }
+  ],
+  "editorialNotes": [
+    "The English is newly translated for this project from the preserved primary Hebrew/Aramaic. No modern English translation was copied.",
+    "The supplied manuscript remains unchanged; this separately attributed discussion preserves its own source boundaries.",
+    "Selected original-language digital version: Torat Emet 357, via Sefaria, explicitly labelled Public Domain in the retained metadata. The modern API English is not reused."
+  ],
+  "limitations": [
+    "The generic English formula does not uniquely identify its intended rabbinic occurrence. This is an identified full primary parallel, not a verified exclusive citation. The Mishnah’s immediate subject is responsibility for damage, not contemplative methods. Its formula illustrates differentiation; it does not independently establish the manuscript’s philosophical claims.",
+    "Mav’eh is retained as the category’s Hebrew name because this mishnah does not itself define its disputed identification."
+  ],
+  "witnessLabel": "Read the preserved primary Hebrew/Aramaic digital witness",
+  "publicationAttribution": "Selected original-language digital version: Torat Emet 357, via Sefaria, explicitly labelled Public Domain in the retained metadata. The modern API English is not reused."
+}
