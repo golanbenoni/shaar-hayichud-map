@@ -135,7 +135,12 @@ async function readingRead(n,query,view='text',scroll=true){
   studyStorageSet('shaar-last-section',n?String(n):'intro');
   document.title=`${n?'Section '+n:'Introduction'} · ${view==='text'?'Text':READING_LABELS[level]} · Shaar Hayichud`;
   if(q.has('lesson'))courseReturnToLesson(q);
- if(scroll){const target=readingTarget(q),focus=target||document.getElementById('main');focus.tabIndex=-1;focus.focus({preventScroll:true});if(target)readingScrollTarget(target);else window.scrollTo({top:0,behavior:'instant'});}
+ if(scroll){
+  const target=readingTarget(q),focus=target||document.getElementById('main');
+  await new Promise(done=>requestAnimationFrame(()=>requestAnimationFrame(done)));
+  if(generation!==readingGeneration||!focus?.isConnected||document.getElementById('source-dialog')?.open)return;
+  focus.tabIndex=-1;focus.focus({preventScroll:true});if(target)readingScrollTarget(target);else window.scrollTo({top:0,behavior:'instant'});
+ }
  }catch(error){if(generation!==readingGeneration)return;setMain(`<main id="main" class="shell prose"><h1>This section could not be opened</h1><p role="alert">${E(error.message)}</p><button type="button" class="button" data-reading-retry>Try again</button><p>${link('translation','Return to contents')}</p></main>`,'translation');}
 }
 function readingScrollTarget(target){
